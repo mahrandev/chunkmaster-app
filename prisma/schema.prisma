@@ -1,0 +1,542 @@
+// ChunkMaster v2 — Prisma Schema
+// Docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ════════════════════════════════════════════════
+// AUTH MODELS (required by NextAuth.js / Auth.js)
+// ════════════════════════════════════════════════
+
+model User {
+  id            String    @id @default(cuid())
+  name          String?
+  email         String    @unique
+  emailVerified DateTime?
+  image         String?
+  migratedAt    DateTime? // Track when guest data was merged into the cloud
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+
+  currentStreak Int       @default(0)
+  bestStreak    Int       @default(0)
+  xp            Int       @default(0)
+  lastLoginDate String?
+  cefrLevel           String?   // "A1" | "A2" | "B1" | "B2"
+  cefrUpdatedAt       DateTime?
+  lastPlacementTestAt DateTime?
+
+  // Relations
+  studyPlan         StudyPlan?
+  accounts          Account[]
+  sessions          Session[]
+  authenticators    Authenticator[]
+  cards             Card[]
+  stats             StudyStat[]
+  reviewLogs        ReviewLog[]
+  journeyProgresses JourneyProgress[]
+  preference        UserPreference?
+  achievements      UserAchievement[]
+  readingProgresses ReadingProgress[]
+  xpEvents          XpEvent[]
+  speakingDays      Int @default(0)
+  practiceChallenges PracticeChallenge[]
+  testAttempts       TestAttempt[]
+  feedbacks          Feedback[]
+  lessonCompletions  UserLessonCompletion[]
+  weeklyExamSessions WeeklyExamSession[]
+  pushSubscriptions  PushSubscription[]
+  discordLink        DiscordLink?
+  discordChallenge   DiscordChallenge?
+  practiceRank       PracticeRank?
+
+  @@index([xp])
+}
+
+
+
+model DiscordChallenge {
+  userId         String   @id
+  proof          String
+  expiresAt      DateTime
+  discordUserId  String?
+  username       String?
+  user           User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([expiresAt])
+}
+
+model SpeakingRecap {
+  id         String   @id
+  guildId    String
+  topic      String?
+  title      String
+  grammar    String
+  sound      String
+  correction String?
+  words      String?
+  material   String?
+  createdAt  DateTime @default(now())
+
+  @@index([guildId, createdAt, id])
+}
+
+model PracticeRank {
+  userId String @id
+  level  String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model DiscordLink {
+  userId         String    @id
+  discordUserId  String    @unique
+  guildId        String
+  appliedLevel   String?
+  managedRoleIds String[]  @default([])
+  status         String    @default("pending")
+  unlinkAt       DateTime?
+  syncedAt       DateTime?
+  leaseUntil     DateTime?
+  retryAt        DateTime?
+  revision       Int       @default(0)
+  windowStart    DateTime  @default(now())
+  attempts       Int       @default(0)
+  failures       Int       @default(0)
+  checkIns       DiscordCheckIn[]
+  user           User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model DiscordClass {
+  id          String           @id
+  guildId     String
+  channelId   String
+  lessonTitle String
+  openedAt    DateTime         @default(now())
+  closedAt    DateTime?
+  checkIns    DiscordCheckIn[]
+
+  // The migration also enforces one open class per channel with a partial unique index.
+  @@index([guildId, openedAt])
+}
+
+model DiscordCheckIn {
+  classId    String
+  userId     String
+  checkedAt  DateTime     @default(now())
+  approvedAt DateTime?
+  session    DiscordClass @relation(fields: [classId], references: [id], onDelete: Cascade)
+  link       DiscordLink  @relation(fields: [userId], references: [userId], onDelete: Cascade)
+
+  @@id([classId, userId])
+  @@index([userId])
+}
+
+model Account {
+  id                String  @id @default(cuid())
+  userId            String
+  type              String
+  provider          String
+  providerAccountId String
+  refresh_token     String? @db.Text
+  access_token      String? @db.Text
+  expires_at        Int?
+  token_type        String?
+  scope             String?
+  id_token          String? @db.Text
+  session_state     String?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, providerAccountId])
+}
+
+model Session {
+  id           String   @id @default(cuid())
+  sessionToken String   @unique
+  userId       String
+  expires      DateTime
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model VerificationToken {
+  identifier String
+  token      String
+  expires    DateTime
+
+  @@unique([identifier, token])
+}
+
+
+
+model Authenticator {
+  credentialID         String  @unique
+  userId               String
+  providerAccountId    String
+  credentialPublicKey  String
+  counter              Int
+  credentialDeviceType String
+  credentialBackedUp   Boolean
+  transports           String?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([userId, credentialID])
+}
+
+// ════════════════════════════════════════════════
+// CORE APP MODELS
+// ════════════════════════════════════════════════
+
+model Card {
+  id             String    @id @default(cuid())
+  userId         String
+  user           User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  // Card content
+  chunk          String
+  ipa            String?
+  meaning        String    @db.Text
+  meaningAr      String?   @db.Text
+  example        String?   @db.Text
+  category       String?
+  wordType       String    @default("N/A")
+  tense          String    @default("N/A")
+  conclusions    String?   @db.Text
+  language       String    @default("en-US")
+
+  // Media references (stored as URLs - Vercel Blob / public path)
+  imageRef       String?   // pre-packaged illustration filename (e.g. "abandon.jpg")
+  imageUrl       String?   // user-uploaded image URL (Vercel Blob)
+  audioUrl       String?   // user-uploaded audio URL (Vercel Blob)
+
+  // FSRS Spaced Repetition fields
+  fsrsState      Int       @default(0)       // 0=New, 1=Learning, 2=Review, 3=Relearning
+  stability      Float     @default(0)
+  difficulty     Float     @default(0)
+  elapsedDays    Int       @default(0)
+  scheduledDays  Int       @default(0)
+  reps           Int       @default(0)
+  lapses         Int       @default(0)
+  learningSteps  Int       @default(0)
+  due            DateTime  @default(now())    // replaces nextReviewDate
+  lastReview     DateTime?                    // replaces lastReviewDate
+
+  // Timestamps
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+
+  reviewLogs     ReviewLog[]
+
+  @@index([userId, due])
+  @@index([userId, category])
+  @@index([userId, wordType])
+  @@unique([userId, chunk])
+}
+
+model StudyStat {
+  id             String @id @default(cuid())
+  userId         String
+  user           User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  date           String  // YYYY-MM-DD
+  cardsStudied   Int     @default(0)
+  correctCount   Int     @default(0)
+  sessionMinutes Float   @default(0)
+  cleanBonusAwarded Boolean @default(false)
+
+  @@unique([userId, date])
+  @@index([userId])
+}
+
+model JourneyProgress {
+  id           String   @id @default(cuid())
+  userId       String
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  level        String   // e.g. "A1", "A2", "B1", "B2", "4000_Book_1"
+  progress     Int      @default(0)    // number of words unlocked so far
+  dailyTarget  Int      @default(10)
+  lastUnlock   String?  // YYYY-MM-DD
+  isActive     Boolean  @default(false)
+
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@unique([userId, level])
+  @@index([userId])
+}
+
+model UserPreference {
+  id              String  @id @default(cuid())
+  userId          String  @unique
+  user            User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  theme            String  @default("dark")    // "dark" | "light"
+  language         String  @default("en")      // "en" | "ar"
+  showArabicAlways Boolean @default(false)
+  reminderEnabled  Boolean @default(false)
+  reminderTime    String  @default("09:00")   // HH:MM
+  seenHelpKeys    String  @default("[]")      // JSON array string of seen keys (e.g., '["dashboard_v1"]')
+
+  updatedAt       DateTime @updatedAt
+}
+
+model Achievement {
+  id            String            @id @default(cuid())
+  key           String            @unique // e.g. "streak_7", "vocab_100", "hard_50"
+  nameEn        String
+  nameAr        String
+  descriptionEn String
+  descriptionAr String
+  icon          String            // e.g. "Flame", "Crown", "Trophy", "Award"
+  type          String            // "STREAK" | "VOCAB" | "DIFFICULT"
+  targetValue   Int
+  createdAt     DateTime          @default(now())
+  updatedAt     DateTime          @updatedAt
+
+  users         UserAchievement[]
+}
+
+model UserAchievement {
+  id            String      @id @default(cuid())
+  userId        String
+  achievementId String
+  unlockedAt    DateTime    @default(now())
+
+  user          User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  achievement   Achievement @relation(fields: [achievementId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, achievementId])
+  @@index([userId])
+}
+
+model AiExplanation {
+  id        String   @id @default(cuid())
+  chunk     String
+  action    String   // "daily_use" | "common_sentences" | "situations"
+  response  String   @db.Text
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([chunk, action])
+  @@index([chunk])
+}
+
+enum ReadingItemType {
+  BOOK
+  STORY
+  ARTICLE
+}
+
+model ReadingProgress {
+  id                 String          @id @default(cuid())
+  userId             String
+  user               User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+  itemId             String          // ID of book or article (e.g. "sherlock_holmes", "future_ai")
+  itemType           ReadingItemType
+  chapterIndex       Int             @default(0) // 0-based chapter index
+  paragraphIndex     Int             @default(0) // 0-based paragraph index
+  progressPercentage Float           @default(0.0) // Cached progress percentage (0.0 to 100.0) across the entire book/article
+  maxProgressPercentage Float           @default(0.0)
+  updatedAt          DateTime        @updatedAt
+
+  @@unique([userId, itemId])
+  @@index([userId])
+}
+
+model XpEvent {
+  id        String   @id @default(cuid())
+  userId    String
+  amount    Int
+  reason    String
+  sourceType String?
+  sourceId   String?
+  dedupeKey  String?
+  createdAt DateTime @default(now())
+
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, dedupeKey])
+  @@index([userId, createdAt])
+  @@index([userId, sourceType, sourceId])
+  @@index([createdAt])
+}
+
+model ReviewLog {
+  id            String   @id @default(cuid())
+  userId        String
+  cardId        String
+  rating        Int
+  reviewedAt    DateTime @default(now())
+  previousState Json
+  nextState     Json
+  fsrsLog       Json
+
+  user          User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  card          Card     @relation(fields: [cardId], references: [id], onDelete: Cascade)
+
+  @@index([userId, reviewedAt])
+  @@index([cardId, reviewedAt])
+}
+
+model PracticeChallenge {
+  id                String    @id @default(cuid())
+  userId            String
+  kind              String
+  status            String    @default("ACTIVE")
+  promptFingerprint String?
+  completedAt       DateTime?
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
+
+  user              User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+  @@index([userId, status])
+  @@index([kind])
+}
+
+model Book {
+  id            String    @id @default(cuid())
+  titleEn       String
+  titleAr       String
+  author        String
+  difficulty    String    // e.g. "B1", "B2"
+  genre         String    // e.g. "Novels"
+  genreAr       String
+  category      String
+  coverGradient Json?     // e.g. { "from": "#3b82f6", "to": "#1d4ed8" }
+  iconName      String?   // Lucide icon name
+  coverImage    String?   // URL or path
+  pagesCount    Int       @default(1)
+  descriptionEn String    @db.Text
+  descriptionAr String    @db.Text
+  type          String    @default("BOOK") // "BOOK" | "STORY" | "ARTICLE"
+
+  chapters      Chapter[]
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+}
+
+model Chapter {
+  id           String   @id @default(cuid())
+  bookId       String
+  book         Book     @relation(fields: [bookId], references: [id], onDelete: Cascade)
+  chapterIndex Int
+  titleEn      String
+  titleAr      String
+  paragraphs   Json     // Stored as an array of strings: string[]
+
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@unique([bookId, chapterIndex])
+}
+
+model StudyPlan {
+  userId          String   @id
+  user            User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  content         Json?
+  generatedAt     DateTime?
+  renewAt         DateTime?
+  placementId     String?
+  completedKey    String?
+  leaseId         String?
+  leaseUntil      DateTime?
+  windowStart     DateTime?
+  attempts        Int      @default(0)
+}
+
+model TestAttempt {
+  id            String   @id @default(cuid())
+  userId        String
+  user          User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  testType      String   // "PLACEMENT" | "JOURNEY_BOOK" | "SPECIALIZED_TRACK" | "WEEKLY_AI_PROGRESS"
+  trackKey      String?
+  cefrLevel     String?
+  overallScore  Int
+  sectionScores Json
+  details       Json?
+  xpAwarded     Int      @default(0)
+  shareToken    String?  @unique
+  createdAt     DateTime @default(now())
+
+  @@index([userId, testType, createdAt])
+  @@index([userId, createdAt])
+}
+
+model Feedback {
+  id           String   @id @default(cuid())
+  userId       String?
+  user         User?    @relation(fields: [userId], references: [id], onDelete: SetNull)
+  category     String   @default("general") // "bug" | "feature" | "general"
+  message      String   @db.Text
+  contactEmail String?
+  pageUrl      String?
+  userAgent    String?
+  emailSent    Boolean  @default(false)
+  createdAt    DateTime @default(now())
+
+  @@index([createdAt])
+  @@index([userId])
+}
+
+model UserLessonCompletion {
+  id          String   @id @default(cuid())
+  userId      String
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  contentType String
+  contentId   String
+  level       String
+  score       Int?
+  completedAt DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@unique([userId, contentType, contentId])
+  @@index([userId, level])
+  @@index([userId, completedAt])
+}
+
+model WeeklyExamSession {
+  id            String    @id @default(cuid())
+  userId        String
+  user          User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  cefrLevel     String    // "A1" | "A2" | "B1" | "B2"
+  status        String    @default("IN_PROGRESS") // "IN_PROGRESS" | "SUBMITTED" | "EXPIRED"
+  groundedScope Json
+  examPayload   Json
+  attemptId     String?   @unique
+  generatedAt   DateTime  @default(now())
+  expiresAt     DateTime
+  submittedAt   DateTime?
+
+  @@index([userId, generatedAt])
+  @@index([userId, status])
+}
+
+model PushSubscription {
+  id             String    @id @default(cuid())
+  userId         String
+  user           User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  endpoint       String    @unique
+  p256dh         String
+  auth           String
+  userAgent      String?
+  lastNotifiedAt DateTime?
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+
+  @@index([userId])
+}

@@ -1,0 +1,251 @@
+{
+  "id": "a1-listening-18",
+  "level": "A1",
+  "orderInLevel": 18,
+  "titleAr": "البحث عن عيادة الأسنان داخل المركز التجاري",
+  "titleEn": "Finding a Clinic Inside a Mall",
+  "scenarioAr": "يسأل زائر موظفة الاستعلامات عن موقع عيادة الأسنان ومسار الوصول إليها داخل المركز التجاري.",
+  "scenarioEn": "A mall visitor asks an information desk assistant for the exact location and walking route to a dental clinic.",
+  "shortScenarioAr": "يسأل زائر عن موقع عيادة الأسنان وكيفية الوصول إليها داخل المركز التجاري.",
+  "shortScenarioEn": "A mall visitor asks how to reach a dental clinic inside the shopping center.",
+  "topicAr": "حروف الجر للموقع الدقيق والحركة",
+  "shortTopicEn": "Prepositions of Place & Movement",
+  "shortTopicAr": "حروف الجر للمكان والحركة",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Bilal",
+      "roleEn": "Mall Visitor",
+      "roleAr": "زائر المركز",
+      "voice": "arcas",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Mona",
+      "roleEn": "Information Assistant",
+      "roleAr": "موظفة الاستعلامات",
+      "voice": "helena",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a1-18-t1",
+      "speaker": "A",
+      "text": "Excuse me! I am looking for the dental clinic in this mall. Is it on the ground floor?",
+      "translationAr": "عفواً! أنا أبحث عن عيادة الأسنان في هذا المركز التجاري. هل هي في الطابق الأرضي؟"
+    },
+    {
+      "id": "a1-18-t2",
+      "speaker": "B",
+      "text": "No, it is on the second floor, right next to the green pharmacy.",
+      "translationAr": "لا، إنها في الطابق الثاني، بجانب الصيدلية الخضراء مباشرة."
+    },
+    {
+      "id": "a1-18-t3",
+      "speaker": "A",
+      "text": "Great, how do I get there from this main fountain?",
+      "translationAr": "رائع، كيف أصل إلى هناك من هذه النافورة الرئيسية؟"
+    },
+    {
+      "id": "a1-18-t4",
+      "speaker": "B",
+      "text": "First, walk through the glass doors behind my desk, and go up the wide escalator.",
+      "translationAr": "أولاً، امشِ عبر الأبواب الزجاجية خلف مكتبي، واصعد السلم الكهربائي العريض."
+    },
+    {
+      "id": "a1-18-t5",
+      "speaker": "A",
+      "text": "Okay, walk through the doors and go up. Where do I turn at the top?",
+      "translationAr": "حسناً، أمشي عبر الأبواب وأصعد. أين أنعطف في الأعلى؟"
+    },
+    {
+      "id": "a1-18-t6",
+      "speaker": "B",
+      "text": "At the top, walk past the small bank and go across the glass bridge.",
+      "translationAr": "في الأعلى، امشِ بمحاذاة البنك الصغير واعبر الجسر الزجاجي."
+    },
+    {
+      "id": "a1-18-t7",
+      "speaker": "A",
+      "text": "Got it. Is the clinic opposite the bookstore, or between the bookstore and the cafe?",
+      "translationAr": "فهمت. هل العيادة مقابل متجر الكتب، أم بين متجر الكتب والمقهى؟"
+    },
+    {
+      "id": "a1-18-t8",
+      "speaker": "B",
+      "text": "It is right between the bookstore and the cozy cafe, directly opposite the elevator.",
+      "translationAr": "إنها تماماً بين متجر الكتب والمقهى المريح، ومقابلة للمصعد مباشرة."
+    },
+    {
+      "id": "a1-18-t9",
+      "speaker": "A",
+      "text": "Oh, that is very clear! Is the entrance in front of the waiting chairs?",
+      "translationAr": "أوه، هذا واضح جداً! هل المدخل أمام كراسي الانتظار؟"
+    },
+    {
+      "id": "a1-18-t10",
+      "speaker": "B",
+      "text": "Yes! Just step into the reception room and check in at the desk under the blue clock.",
+      "translationAr": "نعم! فقط ادخل إلى غرفة الاستقبال وسجّل حضورك عند المكتب أسفل الساعة الزرقاء."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Describe where places are located and give step-by-step directions through a space.",
+    "roleAr": "تُستخدم لوصف مواقع الأماكن وتقديم إرشادات التنقل خطوة بخطوة داخل المكان.",
+    "topicEn": "Prepositions of Place & Movement",
+    "topicAr": "حروف الجر للموقع الدقيق والحركة",
+    "patternFormula": "Location (static): in / on / under / next to / between A and B / behind / in front of / opposite | Movement: into / out of / across / past / through / up / down",
+    "explanationAr": "نستخدم حروف المكان لوصف الموقع الثابت للأشياء والأماكن: next to (بجانب، ولا ننسى to)، و between A and B (بين شيئين مع and)، و behind (خلف)، و under (تحت)، ونفرق بين in front of (أمامه في نفس الاتجاه) و opposite (مواجه له في الجهة المقابلة). أما حروف الحركة فتصف المسار والانتقال: walk through (عبر ممر أو باب)، walk past (يمر بمحاذاة)، go across (يعبر من جانب لآخر)، go up (يصعد)، و step into (يدخل نحو الداخل، بخلاف in للثبات).",
+    "explanationEn": "Use place prepositions for where something stays (next to, between A and B, behind, in front of, opposite, under). Always keep to in next to and of in in front of. Use movement prepositions to describe a path (walk through, walk past, go across, go up, step into). Notice the difference between static in (inside) and movement into (entering).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 3,
+        "highlight": "walk through ... behind my desk ... go up",
+        "noteAr": "حرفا الحركة through و up مع فعلين حركيين، مقابل حرف المكان الثابت behind.",
+        "noteEn": "Walk through and go up show movement; behind shows static place."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "between the bookstore and the cozy cafe ... opposite the elevator",
+        "noteAr": "استخدام between لشيئين مع and، و opposite للمكان المواجه في الجهة الأخرى.",
+        "noteEn": "Between links two places with and; opposite means facing across."
+      },
+      {
+        "segmentIndex": 9,
+        "highlight": "step into ... under the blue clock",
+        "noteAr": "into للحركة نحو الداخل مع الفعل step، و under للموضع الثابت.",
+        "noteEn": "Step into shows entering a room; under shows static position."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "ground floor",
+      "ipa": "/ɡraʊnd flɔːr/",
+      "meaningEn": "the floor of a building at street level",
+      "meaningAr": "الطابق الأرضي",
+      "wordType": "noun phrase",
+      "example": "The main bakery is on the ground floor."
+    },
+    {
+      "chunk": "next to",
+      "ipa": "/nɛkst tuː/",
+      "meaningEn": "directly beside something or someone",
+      "meaningAr": "بجانب / مجاور لـ",
+      "wordType": "preposition",
+      "example": "The pharmacy is right next to the clinic."
+    },
+    {
+      "chunk": "walk past",
+      "ipa": "/wɔːk pæst/",
+      "meaningEn": "to continue walking beyond a place without stopping there",
+      "meaningAr": "يمرّ بمحاذاة / يتجاوز سيراً",
+      "wordType": "verb phrase",
+      "example": "Walk past the bank and turn left."
+    },
+    {
+      "chunk": "go across",
+      "ipa": "/ɡoʊ əˈkrɔːs/",
+      "meaningEn": "to move from one side of a bridge or street to the other",
+      "meaningAr": "يعبر إلى الجهة الأخرى",
+      "wordType": "verb phrase",
+      "example": "Go across the glass bridge to the east wing."
+    },
+    {
+      "chunk": "in front of",
+      "ipa": "/ɪn frʌnt ʌv/",
+      "meaningEn": "positioned ahead of something or someone",
+      "meaningAr": "أمام",
+      "wordType": "preposition",
+      "example": "Wait on the bench in front of the door."
+    },
+    {
+      "chunk": "check in",
+      "ipa": "/tʃɛk ɪn/",
+      "meaningEn": "to announce your arrival at a clinic, hotel, or desk",
+      "meaningAr": "يسجّل الوصول / الحضور",
+      "wordType": "phrasal verb",
+      "example": "Please check in at the front desk first."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a1-18-q1",
+      "questionEn": "Which floor is the dental clinic on?",
+      "questionAr": "في أي طابق تقع عيادة الأسنان؟",
+      "options": [
+        "The ground floor",
+        "The second floor",
+        "The third floor",
+        "The fourth floor"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت منى بوضوح: No, it is on the second floor.",
+      "explanationEn": "Mona tells Bilal the clinic is on the second floor."
+    },
+    {
+      "id": "a1-18-q2",
+      "questionEn": "What is directly opposite the dental clinic?",
+      "questionAr": "ما الذي يقع مقابل عيادة الأسنان مباشرة؟",
+      "options": [
+        "The small bank",
+        "The main fountain",
+        "The elevator",
+        "The glass doors"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "ذكرت منى أن العيادة تقع بين المتجر والمقهى، ومقابلة للمصعد مباشرة (directly opposite the elevator).",
+      "explanationEn": "Mona says the clinic is directly opposite the elevator."
+    },
+    {
+      "id": "a1-18-q3",
+      "questionEn": "Where should Bilal check in after stepping into the reception room?",
+      "questionAr": "أين يجب أن يسجل بلال حضوره بعد دخول غرفة الاستقبال؟",
+      "options": [
+        "At the desk under the blue clock",
+        "Inside the green pharmacy",
+        "At the coffee counter",
+        "Beside the escalator"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "قالت منى: check in at the desk under the blue clock.",
+      "explanationEn": "Mona tells him to check in at the desk under the blue clock."
+    },
+    {
+      "id": "a1-18-q4",
+      "questionEn": "Choose the sentence that uses prepositions of movement correctly:",
+      "questionAr": "اختر الجملة التي تستخدم حروف الجر للحركة بشكل صحيح:",
+      "options": [
+        "Walk in the glass doors and step in the waiting room.",
+        "Walk through the glass doors and step into the waiting room.",
+        "Walk between the glass doors and step next the waiting room.",
+        "Go up the glass bridge and walk under the bank."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "نستخدم through للمرور عبر الأبواب و into للحركة عند دخول الغرفة.",
+      "explanationEn": "Walk through doors and step into a room express movement accurately.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a1-18-q5",
+      "questionEn": "Which sentence describes a static location without missing any preposition word?",
+      "questionAr": "أي جملة تصف الموقع الثابت بشكل كامل دون حذف أي كلمة من حرف الجر؟",
+      "options": [
+        "The clinic is next the pharmacy and front of the chairs.",
+        "The clinic is between the bookstore, the cafe, and the bank.",
+        "The clinic is next to the pharmacy and between the bookstore and the cafe.",
+        "The clinic is opposite of the elevator and into the second floor."
+      ],
+      "correctIndex": 2,
+      "explanationAr": "الصياغة السليمة هي next to (مع to) و between A and B (بين اثنين فقط مع and).",
+      "explanationEn": "Next to keeps to, and between connects two places with and.",
+      "testsGrammar": true
+    }
+  ]
+}

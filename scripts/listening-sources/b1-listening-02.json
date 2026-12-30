@@ -1,0 +1,376 @@
+{
+  "id": "b1-listening-02",
+  "level": "B1",
+  "orderInLevel": 2,
+  "titleAr": "إعادة التفكير في تصميم طابق المكتب",
+  "titleEn": "Rethinking the Office Floor Plan",
+  "scenarioAr": "يتبادل المعماري شريف ومديرة العمليات ياسمين ومدير المالية جمال أفكاراً لتحسين طابق المكتب ومواعيد العمل. وعندما يعترض جمال على تكلفة بناء مقصورات عازلة للصوت، يتوصل الثلاثة لاقتراح عملي لا يحتاج ميزانية ضخمة.",
+  "scenarioEn": "Project architect Sherif, operations manager Yasmin, and finance director Gamal brainstorm ways to improve their noisy office floor and work schedule. When Gamal flags the renovation budget, they imagine alternatives and settle on a low-cost trial everyone can test.",
+  "shortScenarioAr": "يناقش شريف وياسمين وجمال غرف التركيز وساعات العمل ويوم بلا اجتماعات.",
+  "shortScenarioEn": "Sherif, Yasmin, and Gamal debate focus booths, hours, and a no-meeting trial.",
+  "topicAr": "الجملة الشرطية الثانية للمواقف الافتراضية",
+  "shortTopicEn": "Second Conditional",
+  "shortTopicAr": "الجملة الشرطية الثانية",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Sherif",
+      "roleEn": "Project Architect",
+      "roleAr": "معماري المشروع",
+      "voice": "orion",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Yasmin",
+      "roleEn": "Operations Manager",
+      "roleAr": "مديرة العمليات",
+      "voice": "helena",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Gamal",
+      "roleEn": "Finance Director",
+      "roleAr": "مدير المالية",
+      "voice": "zeus",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b1-02-t1",
+      "speaker": "A",
+      "text": "Suppose we had a brand-new budget to redesign this office floor. What would you change first?",
+      "translationAr": "لنفترض أن لدينا ميزانية جديدة لإعادة تصميم هذا الطابق. ما أول شيء ستغيرانه؟"
+    },
+    {
+      "id": "b1-02-t2",
+      "speaker": "B",
+      "text": "If I redesigned the floor, I would build three soundproof focus booths away from the hall.",
+      "translationAr": "لو أعدتُ تصميم الطابق، لبنيتُ ثلاث مقصورات تركيز عازلة للصوت بعيداً عن القاعة."
+    },
+    {
+      "id": "b1-02-t3",
+      "speaker": "C",
+      "text": "Nice dream, Yasmin! Still, if we spent that much right now, our yearly reserve would shrink fast.",
+      "translationAr": "حلم جميل يا ياسمين! لكن لو أنفقنا كل ذلك الآن، لتقلّص احتياطينا السنوي بسرعة."
+    },
+    {
+      "id": "b1-02-t4",
+      "speaker": "A",
+      "text": "Fair point. Right now, if someone took a call beside my desk, nobody nearby could concentrate.",
+      "translationAr": "نقطة عادلة. حالياً، لو أجرى أحد مكالمة قرب مكتبي، فلن يستطيع أحد حوله التركيز."
+    },
+    {
+      "id": "b1-02-t5",
+      "speaker": "B",
+      "text": "Exactly! Even low acoustic dividers could help if we couldn't afford full glass booths.",
+      "translationAr": "بالضبط! حتى الفواصل الصوتية المنخفضة قد تساعد لو لم نستطع تحمّل كلفة المقصورات الزجاجية الكاملة."
+    },
+    {
+      "id": "b1-02-t6",
+      "speaker": "C",
+      "text": "Now that's more realistic. What about schedules—would staff feel fresher if core hours started later?",
+      "translationAr": "هذا أكثر واقعية. وماذا عن الجداول—هل سيشعر الموظفون بنشاط أكبر لو بدأت الساعات الأساسية متأخرة؟"
+    },
+    {
+      "id": "b1-02-t7",
+      "speaker": "A",
+      "text": "Yes! If commuters avoided early rush hour, they would arrive calmer and waste less energy.",
+      "translationAr": "نعم! لو تجنب الموظفون ذروة الصباح الباكرة، لوصلوا أهدأ وأهدروا طاقة أقل."
+    },
+    {
+      "id": "b1-02-t8",
+      "speaker": "B",
+      "text": "Wait—if we started at nine-thirty, we might overlap less with our morning overseas clients.",
+      "translationAr": "لحظة، لو بدأنا في التاسعة والنصف، فقد يتقلص تقاطع ساعاتنا مع عملائنا الصباحيين بالخارج."
+    },
+    {
+      "id": "b1-02-t9",
+      "speaker": "C",
+      "text": "True, so what if we kept nine o'clock for client calls but shortened internal meetings?",
+      "translationAr": "صحيح، لذا ماذا لو أبقينا التاسعة لمكالمات العملاء واختصرنا الاجتماعات الداخلية؟"
+    },
+    {
+      "id": "b1-02-t10",
+      "speaker": "A",
+      "text": "If the company capped daily check-ins at fifteen minutes, everyone would gain hours every week.",
+      "translationAr": "لو حدّت الشركة الاجتماعات اليومية بخمس عشرة دقيقة، لاكتسب الجميع ساعات كل أسبوع."
+    },
+    {
+      "id": "b1-02-t11",
+      "speaker": "B",
+      "text": "And if I were the general manager for a week, I'd test No-Meeting Wednesdays right away!",
+      "translationAr": "ولو كنتُ أنا المديرة العامة لأسبوع، لاختبرتُ «أربعاء بلا اجتماعات» فوراً!"
+    },
+    {
+      "id": "b1-02-t12",
+      "speaker": "C",
+      "text": "If we ran that trial, productivity might jump without spending a single dollar on walls.",
+      "translationAr": "لو نفذنا تلك التجربة، فقد تقفز الإنتاجية دون إنفاق دولار واحد على الجدران."
+    },
+    {
+      "id": "b1-02-t13",
+      "speaker": "A",
+      "text": "I'd also turn that unused corner storage room into a quiet call space with simple curtains.",
+      "translationAr": "كما سأحوّل غرفة التخزين غير المستخدمة بالزاوية إلى ركن مكالمات هادئ بستائر بسيطة."
+    },
+    {
+      "id": "b1-02-t14",
+      "speaker": "B",
+      "text": "Brilliant! That wouldn't cost half as much as booths, and engineers could take urgent calls there.",
+      "translationAr": "رائع! لن يكلف ذلك نصف ثمن المقصورات، ويمكن للمهندسين إجراء مكالماتهم العاجلة هناك."
+    },
+    {
+      "id": "b1-02-t15",
+      "speaker": "C",
+      "text": "If Sherif sent me a quick estimate tomorrow, I would approve funds from the minor upkeep account.",
+      "translationAr": "لو أرسل لي شريف تقديراً سريعاً غداً، لوافقْتُ على تمويله من حساب الصيانة البسيطة."
+    },
+    {
+      "id": "b1-02-t16",
+      "speaker": "A",
+      "text": "Count on it! Where would you place the booking sheet if the quiet room opened next month?",
+      "translationAr": "اعتمد عليّ! أين ستضعين جدول الحجز لو افتُتحت الغرفة الهادئة الشهر القادم؟"
+    },
+    {
+      "id": "b1-02-t17",
+      "speaker": "B",
+      "text": "Right on our shared calendar so nobody walked over and found it occupied.",
+      "translationAr": "على تقويمنا المشترك مباشرة حتى لا يأتي أحد ويجدها مشغولة."
+    },
+    {
+      "id": "b1-02-t18",
+      "speaker": "C",
+      "text": "See? Asking what we would do without a huge budget gave us a smarter plan today.",
+      "translationAr": "أرأيتم؟ سؤالنا عما سنفعله دون ميزانية ضخمة أعطانا خطة أذكى اليوم."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Imagine unlikely or hypothetical present and future situations and their results.",
+    "roleAr": "تُستخدم لتخيل مواقف حاضرة أو مستقبلية غير محتملة ونتائجها.",
+    "topicEn": "Second Conditional (If + Past Simple, would / could / might)",
+    "topicAr": "الشرطية الثانية للمواقف التخيلية أو غير المحتملة حالياً",
+    "patternFormula": "If + Past Simple (incl. were), subject + would / could / might + base verb | Question: What would + subject + do if...?",
+    "explanationAr": "نستخدم الشرطية الثانية للتخيل أو اقتراح تغييرات غير مطبقة حالياً. بعد If يأتي الفعل في صيغة الماضي البسيط (redesigned, avoided, ran, sent, were) مع أن المعنى خيالي للحاضر أو المستقبل، بينما يأتي جواب الشرط مع would أو could أو might + المصدر المجرد. انتبه: لا نضع would داخل جملة If نفسها (خطأ: If I would be)، ومع الضمير I أو he/she يُفضَّل استخدام were: If I were the general manager.",
+    "explanationEn": "Use the Second Conditional for imaginary or unlikely situations now or in the future. After If, use Past Simple (redesigned, avoided, ran, were). In the result clause, use would, could, or might + base verb. NEVER put would inside the If clause (NOT If I would be). With I, he, or she, prefer were: If I were the general manager.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "If I redesigned the floor, I would build",
+        "noteAr": "ماضٍ بسيط بعد If للتخيل، ثم would + المصدر في النتيجة.",
+        "noteEn": "Past Simple after If for an imaginary plan, then would + base verb."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "could help if we couldn't afford",
+        "noteAr": "يمكن أن تأتي جملة If ثانياً، ونستخدم could للقدرة الافتراضية.",
+        "noteEn": "The If clause can come second, and could shows imaginary possibility."
+      },
+      {
+        "segmentIndex": 10,
+        "highlight": "if I were the general manager ... I'd test",
+        "noteAr": "الصيغة الفصيحة If I were مع would مختصرة (I'd).",
+        "noteEn": "Formal imaginary form If I were paired with I'd (I would)."
+      },
+      {
+        "segmentIndex": 11,
+        "highlight": "If we ran that trial, productivity might jump",
+        "noteAr": "يمكن استخدام might في الجواب لإبداء احتمال أضعف من would.",
+        "noteEn": "Use might in the result clause for a possible rather than certain outcome."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "soundproof focus booths",
+      "ipa": "/ˈsaʊndpruːf ˈfoʊkəs buːðz/",
+      "meaningEn": "small enclosed rooms blocking outside noise",
+      "meaningAr": "مقصورات تركيز عازلة للصوت",
+      "wordType": "noun phrase",
+      "example": "Open offices benefit from soundproof focus booths."
+    },
+    {
+      "chunk": "yearly reserve",
+      "ipa": "/ˈjɪrli rɪˈzɜːrv/",
+      "meaningEn": "money saved annually for unexpected needs",
+      "meaningAr": "الاحتياطي السنوي",
+      "wordType": "noun phrase",
+      "example": "Big renovations could shrink the yearly reserve."
+    },
+    {
+      "chunk": "acoustic dividers",
+      "ipa": "/əˈkuːstɪk dɪˈvaɪdərz/",
+      "meaningEn": "panels placed between desks to absorb noise",
+      "meaningAr": "فواصل عازلة للصوت",
+      "wordType": "noun phrase",
+      "example": "Low acoustic dividers cost far less than booths."
+    },
+    {
+      "chunk": "core hours",
+      "ipa": "/kɔːr ˈaʊərz/",
+      "meaningEn": "central hours when every teammate is online",
+      "meaningAr": "ساعات العمل الأساسية",
+      "wordType": "noun phrase",
+      "example": "Core hours keep teams aligned across projects."
+    },
+    {
+      "chunk": "rush hour",
+      "ipa": "/rʌʃ ˈaʊər/",
+      "meaningEn": "the busiest traffic time each morning and evening",
+      "meaningAr": "ساعة الذروة المرورية",
+      "wordType": "noun phrase",
+      "example": "Leaving later helps commuters avoid rush hour."
+    },
+    {
+      "chunk": "overseas clients",
+      "ipa": "/ˌoʊvərˈsiːz ˈklaɪənts/",
+      "meaningEn": "customers located in other countries and time zones",
+      "meaningAr": "عملاء بالخارج",
+      "wordType": "noun phrase",
+      "example": "Early mornings overlap with overseas clients."
+    },
+    {
+      "chunk": "daily check-ins",
+      "ipa": "/ˈdeɪli ˈtʃekɪnz/",
+      "meaningEn": "short daily team status meetings",
+      "meaningAr": "الاجتماعات اليومية السريعة",
+      "wordType": "noun phrase",
+      "example": "Fifteen-minute daily check-ins save hours each week."
+    },
+    {
+      "chunk": "general manager",
+      "ipa": "/ˈdʒenərəl ˈmænɪdʒər/",
+      "meaningEn": "the senior leader running an office or branch",
+      "meaningAr": "المدير العام",
+      "wordType": "noun phrase",
+      "example": "The general manager backed No-Meeting Wednesdays."
+    },
+    {
+      "chunk": "upkeep account",
+      "ipa": "/ˈʌpkiːp əˈkaʊnt/",
+      "meaningEn": "a small budget reserved for repairs and maintenance",
+      "meaningAr": "حساب الصيانة البسيطة",
+      "wordType": "noun phrase",
+      "example": "Gamal approved curtains from the upkeep account."
+    },
+    {
+      "chunk": "shared calendar",
+      "ipa": "/ʃerd ˈkælɪndər/",
+      "meaningEn": "a digital calendar visible to the whole team",
+      "meaningAr": "التقويم المشترك",
+      "wordType": "noun phrase",
+      "example": "Book the quiet call space on the shared calendar."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b1-02-q1",
+      "questionEn": "Why does Gamal hesitate to build three full soundproof booths?",
+      "questionAr": "لماذا يتردد جمال في بناء ثلاث مقصورات عازلة كاملة؟",
+      "options": [
+        "They block too much sunlight",
+        "They would shrink the yearly reserve quickly",
+        "Staff prefer loud offices",
+        "The landlord banned glass"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال جمال إن الإنفاق الكبير الآن سيقلّص الاحتياطي السنوي بسرعة.",
+      "explanationEn": "Gamal warns that spending that much now would shrink their yearly reserve fast."
+    },
+    {
+      "id": "b1-02-q2",
+      "questionEn": "What risk does Yasmin mention if work started at nine-thirty?",
+      "questionAr": "ما الخطر الذي تذكره ياسمين لو بدأ العمل في التاسعة والنصف؟",
+      "options": [
+        "Less overlap with morning overseas clients",
+        "Higher electricity bills",
+        "Longer lunches",
+        "Fewer parking spaces"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "قالت إن ذلك قد يقلل التقاطع مع عملائهم الصباحيين بالخارج.",
+      "explanationEn": "Yasmin warns they might overlap less with morning overseas clients."
+    },
+    {
+      "id": "b1-02-q3",
+      "questionEn": "Who suggests converting the unused corner storage room into a quiet call space?",
+      "questionAr": "من يقترح تحويل غرفة التخزين المهملة بالزاوية إلى ركن مكالمات هادئ؟",
+      "options": [
+        "Yasmin",
+        "Gamal",
+        "Sherif, the project architect",
+        "An overseas client"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "شريف المعماري هو من اقترح تحويل غرفة التخزين بالزاوية بستائر بسيطة.",
+      "explanationEn": "Sherif says he would turn the unused corner storage room into a quiet call space."
+    },
+    {
+      "id": "b1-02-q4",
+      "questionEn": "Where will staff reserve the quiet call space once it opens?",
+      "questionAr": "أين سيحجز الموظفون غرفة المكالمات الهادئة عند افتتاحها؟",
+      "options": [
+        "At the security desk",
+        "On the shared calendar",
+        "Inside Gamal's office",
+        "On a paper wall chart"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت ياسمين إنها ستضع جدول الحجز على التقويم المشترك.",
+      "explanationEn": "Yasmin says she would put booking on their shared calendar."
+    },
+    {
+      "id": "b1-02-q5",
+      "questionEn": "Which Second Conditional sentence is correct?",
+      "questionAr": "أي جملة شرطية ثانية صحيحة؟",
+      "options": [
+        "If I would be the manager, I changed the rule.",
+        "If I were the manager, I would test shorter meetings.",
+        "If we will run that trial, productivity jumped.",
+        "What will you do if we had more money?"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "نستخدم were/الماضي البسيط بعد If، وwould + المصدر في جواب الشرط.",
+      "explanationEn": "Use Past Simple (were) after If and would + base verb in the result clause.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-02-q6",
+      "questionEn": "Complete the sentence: If Sherif ___ an estimate tomorrow, I would approve it.",
+      "questionAr": "أكمل الجملة: If Sherif ___ an estimate tomorrow, I would approve it.",
+      "options": [
+        "sends",
+        "sent",
+        "would send",
+        "sending"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "مع would approve في النتيجة، نحتاج الماضي البسيط (sent) بعد If.",
+      "explanationEn": "Match would approve with Past Simple (sent) inside the If clause.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-02-q7",
+      "questionEn": "Choose the best result clause: If we shortened meetings, everyone ___ more time.",
+      "questionAr": "اختر جواب الشرط الأنسب: If we shortened meetings, everyone ___ more time.",
+      "options": [
+        "gains",
+        "would gain",
+        "gained",
+        "will gained"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الشرطية الثانية تقابل الماضي البسيط بـ would + المصدر: would gain.",
+      "explanationEn": "Pair shortened with would + base verb: would gain.",
+      "testsGrammar": true
+    }
+  ]
+}

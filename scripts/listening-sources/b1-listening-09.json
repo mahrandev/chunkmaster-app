@@ -1,0 +1,376 @@
+{
+  "id": "b1-listening-09",
+  "level": "B1",
+  "orderInLevel": 9,
+  "titleAr": "مراجعة إنجازات نهاية الأسبوع للمشروع",
+  "titleEn": "Reviewing Weekly Sprint Progress",
+  "scenarioAr": "تجتمع مديرة المنتجات نادين مع المطور وليد ومحلل البيانات سامر لمراجعة تقدم الأسبوع. يقارنون المدة التي قضوها في تصحيح الأعطال بعدد المهام المنجزة فعلاً، ويكتشفون سبباً مفاجئاً لتأخر تقرير الأداء قبل إغلاق الأسبوع.",
+  "scenarioEn": "Product manager Nadine meets developer Walid and data analyst Samer for a Friday sprint review. They compare hours spent debugging with completed tickets and catch a missing chart export right before sending the client report.",
+  "shortScenarioAr": "يراجع نادين ووليد وسامر إنجازات الأسبوع وعدد المهام المكتملة بالمشروع.",
+  "shortScenarioEn": "Nadine, Walid, and Samer review sprint bugs, hours spent, and finished tasks.",
+  "topicAr": "المقارنة بين المضارع التام البسيط (النتيجة والكمية) والمستمر (النشاط والمدة)",
+  "shortTopicEn": "Present Perfect Simple vs. Continuous",
+  "shortTopicAr": "المضارع التام البسيط والمستمر",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Nadine",
+      "roleEn": "Product Manager",
+      "roleAr": "مديرة منتجات",
+      "voice": "pandora",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Walid",
+      "roleEn": "Software Developer",
+      "roleAr": "مطور برمجيات",
+      "voice": "apollo",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Samer",
+      "roleEn": "Data Analyst",
+      "roleAr": "محلل بيانات",
+      "voice": "orion",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b1-09-t1",
+      "speaker": "A",
+      "text": "Good afternoon, team! Before we email the client, how many tickets have you closed this week, Walid?",
+      "translationAr": "مساء الخير يا فريق! قبل أن نراسل العميل، كم تذكرة أغلقتَ هذا الأسبوع يا وليد؟"
+    },
+    {
+      "id": "b1-09-t2",
+      "speaker": "B",
+      "text": "I've fixed twelve bugs so far, and I've been debugging the checkout screen since nine this morning.",
+      "translationAr": "أصلحتُ اثني عشر عطلاً حتى الآن، وما زلت أصحح شاشة الدفع منذ التاسعة صباحاً."
+    },
+    {
+      "id": "b1-09-t3",
+      "speaker": "C",
+      "text": "Nice work! I've been cleaning the analytics dashboard all afternoon, and I've written eight summary pages.",
+      "translationAr": "عمل رائع! كنت أنظف لوحة التحليلات طوال بعد الظهر، وكتبتُ ثماني صفحات ملخصة."
+    },
+    {
+      "id": "b1-09-t4",
+      "speaker": "A",
+      "text": "That sounds great. Wait—how long have you been testing the new payment timeout rule?",
+      "translationAr": "يبدو ذلك ممتازاً. لحظة، منذ متى وأنت تختبر قاعدة انتهاء مهلة الدفع الجديدة؟"
+    },
+    {
+      "id": "b1-09-t5",
+      "speaker": "B",
+      "text": "For about three hours. Honestly, we've had this slow test server since May, and it keeps dropping.",
+      "translationAr": "لحوالي ثلاث ساعات. بصراحة، لدينا هذا الخادم التجريبي البطيء منذ مايو، وهو ينقطع باستمرار."
+    },
+    {
+      "id": "b1-09-t6",
+      "speaker": "C",
+      "text": "True! I've known the hosting engineer for five years, so I already asked him to check it.",
+      "translationAr": "صحيح! أعرف مهندس الاستضافة منذ خمس سنوات، لذا طلبت منه بالفعل أن يفحصه."
+    },
+    {
+      "id": "b1-09-t7",
+      "speaker": "A",
+      "text": "Oh, smart move! How many emails have you sent to the client about today's release notes?",
+      "translationAr": "أوه، خطوة ذكية! كم رسالة بريدية أرسلتَ للعميل بشأن ملاحظات إطلاق اليوم؟"
+    },
+    {
+      "id": "b1-09-t8",
+      "speaker": "B",
+      "text": "None yet! I've been waiting for Samer's final conversion chart before hitting send.",
+      "translationAr": "لا شيء بعد! كنت أنتظر مخطط التحويل النهائي من سامر قبل الضغط على إرسال."
+    },
+    {
+      "id": "b1-09-t9",
+      "speaker": "C",
+      "text": "Hold on—I exported the chart an hour ago, wait! It has only saved the January tab!",
+      "translationAr": "لحظة، صدّرت المخطط قبل ساعة، انتظر! لم يحفظ سوى تبويب يناير فقط!"
+    },
+    {
+      "id": "b1-09-t10",
+      "speaker": "A",
+      "text": "Good thing we checked before emailing them! How many quarterly tabs have we missed?",
+      "translationAr": "جيد أننا تحققنا قبل مراسلتهم! كم تبويباً ربع سنوي فاتنا؟"
+    },
+    {
+      "id": "b1-09-t11",
+      "speaker": "B",
+      "text": "I can check the export script right away. I've been working with this library for two years.",
+      "translationAr": "يمكنني فحص نص التصدير فوراً. فأنا أعمل بهذه المكتبة منذ عامين."
+    },
+    {
+      "id": "b1-09-t12",
+      "speaker": "C",
+      "text": "And I've already checked the raw numbers twice, so the totals are definitely accurate.",
+      "translationAr": "وقد تحققتُ بالفعل من الأرقام الخام مرتين، لذا فالمجاميع دقيقة بالتأكيد."
+    },
+    {
+      "id": "b1-09-t13",
+      "speaker": "A",
+      "text": "Awesome. Remember how calm we were last sprint? We've lived through much tougher deadlines than this.",
+      "translationAr": "رائع. تذكران كم كنا هادئين في الدورة الماضية؟ لقد مررنا بمواعيد نهائية أصعب من هذا بكثير."
+    },
+    {
+      "id": "b1-09-t14",
+      "speaker": "B",
+      "text": "Found it! One line skipped the second quarter. I've regenerated the entire PDF file now.",
+      "translationAr": "وجدتها! سطر واحد تجاوز الربع الثاني. لقد أعدتُ توليد ملف PDF الكامل الآن."
+    },
+    {
+      "id": "b1-09-t15",
+      "speaker": "C",
+      "text": "Nice catch! Look—every chart is crisp, and the page count has jumped from eight to fourteen.",
+      "translationAr": "ملاحظة ممتازة! انظرا، كل مخطط واضح، وعدد الصفحات ارتفع من ثمانٍ إلى أربع عشرة."
+    },
+    {
+      "id": "b1-09-t16",
+      "speaker": "A",
+      "text": "Finally! I've been staring at that empty report folder all day, so this feels great.",
+      "translationAr": "أخيراً! كنت أحدّق في مجلد التقرير الفارغ طوال اليوم، لذا فهذا شعور رائع."
+    },
+    {
+      "id": "b1-09-t17",
+      "speaker": "B",
+      "text": "Have you drafted the email body yet, Nadine, or should I attach the file first?",
+      "translationAr": "هل كتبتِ مسودة البريد بعد يا نادين، أم أرفق الملف أولاً؟"
+    },
+    {
+      "id": "b1-09-t18",
+      "speaker": "C",
+      "text": "Attach it and let's review it once together—we've worked hard all week and earned a break!",
+      "translationAr": "أرفقه ولنراجعه مرة واحدة معاً—لقد عملنا بجد طوال الأسبوع واستحققنا استراحة!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Contrast finished results and counts with ongoing activity and duration, especially with state verbs.",
+    "roleAr": "تُستخدم للتفريق بين النتائج المكتملة والأعداد وبين النشاط المستمر ومدته مع أفعال الحالة.",
+    "topicEn": "Present Perfect Simple vs. Present Perfect Continuous",
+    "topicAr": "المضارع التام البسيط (النتيجة والكمية) مقابل المستمر (النشاط والمدة)",
+    "patternFormula": "Result / How many / State verbs: have/has + PP | Activity / How long / Temporary: have/has + been + verb-ing",
+    "explanationAr": "نستخدم المضارع التام البسيط (have/has + التصريف الثالث) للتركيز على النتيجة المكتملة أو العدد مع How many: I've fixed twelve bugs، وI've written eight summary pages، وHow many emails have you sent? كما يُستخدم إلزامياً مع أفعال الحالة التي ترفض الاستمرار مثل know وhave (للملكية): I've known him for five years، وwe've had this server since May (خطأ شائع: been knowing أو been having). أما المضارع التام المستمر (have/has + been + verb-ing) فيركز على استمرار النشاط ومدته مع How long / all morning / since: I've been debugging since nine، وI've been cleaning all afternoon. بعض الأفعال طويلة المدى مثل work وlive وstudy تقبل الصيغتين بفرق بسيط.",
+    "explanationEn": "Use Present Perfect Simple (have/has + past participle) for finished results, counts, and How many questions: I've fixed twelve bugs. You MUST also use Simple with state verbs like know and have (possession): I've known him for five years (NEVER been knowing). Use Present Perfect Continuous (have/has + been + verb-ing) to focus on the ongoing activity and How long / all day / since: I've been debugging since nine. Long-term verbs like work, live, and study can use either form with a small difference.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "how many tickets have you closed",
+        "noteAr": "مع How many والعدد المكتمل نستخدم المضارع التام البسيط.",
+        "noteEn": "Use Present Perfect Simple with How many and completed counts."
+      },
+      {
+        "segmentIndex": 1,
+        "highlight": "I've fixed twelve bugs ... I've been debugging",
+        "noteAr": "مقارنة مباشرة: النتيجة المكتملة (fixed twelve) مقابل النشاط المستمر (been debugging).",
+        "noteEn": "Direct contrast: finished result (fixed twelve) vs. ongoing activity (been debugging)."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "we've had this slow test server since May",
+        "noteAr": "الفعل have هنا للملكية (حالة)، فلا يأخذ صيغة الاستمرار been having.",
+        "noteEn": "Have shows possession (a state verb), so never say been having."
+      },
+      {
+        "segmentIndex": 5,
+        "highlight": "I've known the hosting engineer for five years",
+        "noteAr": "الفعل know فعل حالة يرفض -ing دائماً في المضارع التام.",
+        "noteEn": "Know is a state verb and never takes the continuous -ing form."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "sprint review",
+      "ipa": "/sprɪnt rɪˈvjuː/",
+      "meaningEn": "a short meeting checking work finished during a project week",
+      "meaningAr": "مراجعة تقدم المشروع الأسبوعية",
+      "wordType": "noun phrase",
+      "example": "The team held a sprint review before emailing the client."
+    },
+    {
+      "chunk": "close a ticket",
+      "ipa": "/kloʊz ə ˈtɪkɪt/",
+      "meaningEn": "mark a reported bug or task as completed",
+      "meaningAr": "يُغلق مهمة أو عطلاً",
+      "wordType": "verb phrase",
+      "example": "Walid closed twelve tickets this week."
+    },
+    {
+      "chunk": "checkout screen",
+      "ipa": "/ˈtʃekaʊt skriːn/",
+      "meaningEn": "the final page where customers pay online",
+      "meaningAr": "شاشة الدفع",
+      "wordType": "noun phrase",
+      "example": "He spent hours debugging the checkout screen."
+    },
+    {
+      "chunk": "analytics dashboard",
+      "ipa": "/ˌænəˈlɪtɪks ˈdæʃbɔːrd/",
+      "meaningEn": "a screen showing charts and numbers about performance",
+      "meaningAr": "لوحة التحليلات",
+      "wordType": "noun phrase",
+      "example": "Samer cleaned the analytics dashboard all afternoon."
+    },
+    {
+      "chunk": "timeout rule",
+      "ipa": "/ˈtaɪmaʊt ruːl/",
+      "meaningEn": "a setting that ends a request if it takes too long",
+      "meaningAr": "قاعدة انتهاء المهلة",
+      "wordType": "noun phrase",
+      "example": "He tested the new payment timeout rule for three hours."
+    },
+    {
+      "chunk": "hosting engineer",
+      "ipa": "/ˈhoʊstɪŋ ˌendʒɪˈnɪr/",
+      "meaningEn": "the specialist who maintains the servers running an app",
+      "meaningAr": "مهندس الاستضافة",
+      "wordType": "noun phrase",
+      "example": "Samer asked the hosting engineer to inspect the server."
+    },
+    {
+      "chunk": "release notes",
+      "ipa": "/rɪˈliːs noʊts/",
+      "meaningEn": "a summary of fixes and updates in a new version",
+      "meaningAr": "ملاحظات الإصدار",
+      "wordType": "noun phrase",
+      "example": "They prepared release notes for the client email."
+    },
+    {
+      "chunk": "conversion chart",
+      "ipa": "/kənˈvɜːrʒən tʃɑːrt/",
+      "meaningEn": "a graph showing how many visitors buy or sign up",
+      "meaningAr": "مخطط التحويل",
+      "wordType": "noun phrase",
+      "example": "Walid waited for Samer's final conversion chart."
+    },
+    {
+      "chunk": "raw numbers",
+      "ipa": "/rɔː ˈnʌmbərz/",
+      "meaningEn": "original figures before editing or summarizing",
+      "meaningAr": "الأرقام الخام",
+      "wordType": "noun phrase",
+      "example": "He double-checked the raw numbers for accuracy."
+    },
+    {
+      "chunk": "earned a break",
+      "ipa": "/ɜːrnd ə breɪk/",
+      "meaningEn": "deserve some rest after working very hard",
+      "meaningAr": "يستحق استراحة",
+      "wordType": "phrase",
+      "example": "After a busy week, the team earned a break."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b1-09-q1",
+      "questionEn": "How many bugs has Walid fixed so far this week?",
+      "questionAr": "كم عطلاً أصلحه وليد حتى الآن هذا الأسبوع؟",
+      "options": [
+        "Five bugs",
+        "Eight bugs",
+        "Twelve bugs",
+        "Fourteen bugs"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قال وليد إنه أصلح اثني عشر عطلاً حتى الآن هذا الأسبوع.",
+      "explanationEn": "Walid says he has fixed twelve bugs so far."
+    },
+    {
+      "id": "b1-09-q2",
+      "questionEn": "What problem do they catch with the exported chart?",
+      "questionAr": "ما المشكلة التي يكتشفونها في المخطط المصدَّر؟",
+      "options": [
+        "The server deleted every file",
+        "It only saved the January tab",
+        "The font was unreadable",
+        "It showed the wrong client name"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "لاحظ سامر أن ملف التصدير حفظ تبويب شهر يناير فقط وتجاهل الربع الثاني.",
+      "explanationEn": "Samer discovers the export only saved the January tab instead of all quarters."
+    },
+    {
+      "id": "b1-09-q3",
+      "questionEn": "Who says they have known the hosting engineer for five years?",
+      "questionAr": "من يقول إنه يعرف مهندس الاستضافة منذ خمس سنوات؟",
+      "options": [
+        "Nadine",
+        "Walid",
+        "Samer, the data analyst",
+        "The client"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "سامر محلل البيانات هو من يعرف مهندس الاستضافة منذ خمس سنوات وتواصل معه.",
+      "explanationEn": "Samer says he has known the hosting engineer for five years and asked him to check it."
+    },
+    {
+      "id": "b1-09-q4",
+      "questionEn": "How does the PDF page count change after Walid fixes the script?",
+      "questionAr": "كيف تغيّر عدد صفحات ملف PDF بعد أن أصلح وليد النص البرمجي؟",
+      "options": [
+        "From five to eight",
+        "From eight to fourteen",
+        "From ten to twelve",
+        "From twelve to sixteen"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال سامر إن عدد الصفحات قفز من ثمانٍ إلى أربع عشرة صفحة.",
+      "explanationEn": "Samer notes the page count jumped from eight to fourteen pages."
+    },
+    {
+      "id": "b1-09-q5",
+      "questionEn": "Choose the correct question asking about completed quantity:",
+      "questionAr": "اختر السؤال الصحيح للسؤال عن الكمية المكتملة:",
+      "options": [
+        "How many tickets have you been closing today?",
+        "How many tickets have you closed today?",
+        "How long have you closed tickets today?",
+        "How many tickets you closed been?"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "مع How many والتركيز على النتيجة المكتملة نستخدم المضارع التام البسيط.",
+      "explanationEn": "With How many and finished results, use Present Perfect Simple: have you closed.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-09-q6",
+      "questionEn": "Which sentence uses the state verb 'know' correctly?",
+      "questionAr": "أي جملة تستخدم فعل الحالة 'know' بشكل صحيح؟",
+      "options": [
+        "I've been knowing him for five years.",
+        "I've known him for five years.",
+        "I've been known him since five years.",
+        "I am knowing him for five years."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الفعل know فعل حالة يرفض الاستمرار (-ing)، فنقول I've known him.",
+      "explanationEn": "Know is a state verb and cannot be continuous, so say I've known him.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-09-q7",
+      "questionEn": "Complete the sentence focusing on ongoing duration: I ___ the checkout screen since nine.",
+      "questionAr": "أكمل الجملة مع التركيز على استمرار النشاط: I ___ the checkout screen since nine.",
+      "options": [
+        "have debug",
+        "have been debugging",
+        "had debug",
+        "am debugging since"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "عند التركيز على مدة النشاط المستمر مع since نستخدم have been debugging.",
+      "explanationEn": "Focus on an ongoing activity with since using have been debugging.",
+      "testsGrammar": true
+    }
+  ]
+}

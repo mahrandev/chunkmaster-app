@@ -1,0 +1,146 @@
+{
+  "bookId": "robinson_crusoe_a1",
+  "mode": "book",
+  "questions": [
+    {
+      "id": "robinson_crusoe_a1_q1",
+      "questionEn": "Why does Robinson Crusoe leave England?",
+      "questionAr": "لماذا يغادر روبنسون كروزو إنجلترا؟",
+      "options": [
+        "To see faraway places",
+        "To find his lost family",
+        "To sell clothes and food",
+        "To buy a new wooden ship"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "Robinson says he leaves home because he wants to see faraway places.",
+      "explanationAr": "يذكر روبنسون أنه يغادر موطنه لرغبته في رؤية أماكن بعيدة."
+    },
+    {
+      "id": "robinson_crusoe_a1_q2",
+      "questionEn": "What happens to the ship during the big storm?",
+      "questionAr": "ماذا يحدث للسفينة أثناء العاصفة الكبيرة؟",
+      "options": [
+        "It safely reaches a big city",
+        "It hits hard rocks and breaks apart",
+        "It turns back to England",
+        "It catches fire in the ocean"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The text explains that the ship hits rocks near a strange coast and breaks apart.",
+      "explanationAr": "يوضح النص أن السفينة تصطدم بصخور بالقرب من ساحل غريب وتتحطم."
+    },
+    {
+      "id": "robinson_crusoe_a1_q3",
+      "questionEn": "Where does Robinson sleep on his first night on the island?",
+      "questionAr": "أين ينام روبنسون في ليلته الأولى على الجزيرة؟",
+      "options": [
+        "In a dry cave",
+        "Inside the broken ship",
+        "In a tall tree",
+        "Under a wooden raft"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Robinson climbs into a tall tree before dark to stay safe from wild animals.",
+      "explanationAr": "يتسلق روبنسون شجرة طويلة قبل حلول الظلام ليبقى آمناً من الحيوانات البرية."
+    },
+    {
+      "id": "robinson_crusoe_a1_q4",
+      "questionEn": "How does Robinson bring food and tools from the broken ship?",
+      "questionAr": "كيف يجلب روبنسون الطعام والأدوات من السفينة المحطمة؟",
+      "options": [
+        "He builds a simple wooden raft",
+        "He swims while carrying them",
+        "He uses a small metal boat",
+        "He waits for other sailors to help"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "Robinson makes a simple wooden raft to paddle out and bring supplies to the beach.",
+      "explanationAr": "يصنع روبنسون طوفاً خشبياً بسيطاً ليعبر به ويجلب المؤن إلى الشاطئ."
+    },
+    {
+      "id": "robinson_crusoe_a1_q5",
+      "questionEn": "How does Robinson keep track of the passing days?",
+      "questionAr": "كيف يحسب روبنسون الأيام التي تمر؟",
+      "options": [
+        "He checks a gold watch",
+        "He writes numbers in a book",
+        "He cuts lines into a wooden post",
+        "He counts stones on the beach"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Robinson cuts one short line every morning into a wooden post on the beach.",
+      "explanationAr": "ينحت روبنسون خطاً قصيراً كل صباح في عمود خشبي على الشاطئ."
+    },
+    {
+      "id": "robinson_crusoe_a1_q6",
+      "questionEn": "What does Poll the parrot learn to say?",
+      "questionAr": "ماذا يتعلم الببغاء 'بول' أن يقول؟",
+      "options": [
+        "Hello, dear friend!",
+        "Poor Robin Crusoe!",
+        "Good morning, sailor!",
+        "Look at the big sea!"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The parrot learns to repeat the phrase, 'Poor Robin Crusoe!'",
+      "explanationAr": "يتعلم الببغاء أن يردد عبارة: 'مسكين روبن كروزو!'."
+    },
+    {
+      "id": "robinson_crusoe_a1_q7",
+      "questionEn": "What does Robinson learn to make for cooking warm soup?",
+      "questionAr": "ماذا يتعلم روبنسون أن يصنع لطهي الحساء الساخن؟",
+      "options": [
+        "Glass jars",
+        "Metal pans",
+        "Wooden boxes",
+        "Clay pots"
+      ],
+      "correctIndex": 3,
+      "explanationEn": "Robinson learns to shape and bake clay pots in a hot fire to make bowls for soup.",
+      "explanationAr": "يتعلم روبنسون تشكيل أوانٍ فخارية وحرقها في نار حامية ليحصل على أوعية للحساء."
+    },
+    {
+      "id": "robinson_crusoe_a1_q8",
+      "questionEn": "What surprising thing does Robinson find in the wet sand?",
+      "questionAr": "ما الشيء المفاجئ الذي يجده روبنسون في الرمال الرطبة؟",
+      "options": [
+        "A message in a bottle",
+        "A box of gold coins",
+        "An old wooden anchor",
+        "A clear human footprint"
+      ],
+      "correctIndex": 3,
+      "explanationEn": "Robinson walks down to the shore and is shocked to see a human footprint in the sand.",
+      "explanationAr": "ينزل روبنسون إلى الشاطئ ويصدم برؤية أثر قدم بشرية في الرمال."
+    },
+    {
+      "id": "robinson_crusoe_a1_q9",
+      "questionEn": "Why does Robinson name his new friend Friday?",
+      "questionAr": "لماذا يطلق روبنسون على صديقه الجديد اسم 'فرايداي'؟",
+      "options": [
+        "Because Friday is his favorite day",
+        "Because they meet on a Friday",
+        "Because the young man asks for it",
+        "Because it is an English food"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Robinson names the young man Friday because they meet on that day of the week.",
+      "explanationAr": "يسمي روبنسون الشاب 'فرايداي' (جمعة) لأنهما التقيا في ذلك اليوم من الأسبوع."
+    },
+    {
+      "id": "robinson_crusoe_a1_q10",
+      "questionEn": "How do Robinson and Friday finally return home?",
+      "questionAr": "كيف يعود روبنسون وفرايداي إلى الوطن في النهاية؟",
+      "options": [
+        "A friendly English ship takes them",
+        "They paddle a small canoe",
+        "They swim to a nearby town",
+        "They fly in a big balloon"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "A friendly English ship stops near the island and carries them home safely.",
+      "explanationAr": "تتوقف سفينة إنجليزية ودودة بالقرب من الجزيرة وتحملهما بأمان إلى موطنهما."
+    }
+  ]
+}

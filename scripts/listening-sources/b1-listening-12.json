@@ -1,0 +1,376 @@
+{
+  "id": "b1-listening-12",
+  "level": "B1",
+  "orderInLevel": 12,
+  "titleAr": "ملخص ما بعد اجتماع التفاوض مع العميل",
+  "titleEn": "Debriefing After a Client Negotiation",
+  "scenarioAr": "تراجع المستشارة دينا مع مدير الحسابات طارق والمحللة المالية هبة تفاصيل اجتماع التفاوض الذي انتهى للتو. ينقلون أسئلة العميل وتحويلات الوقت والمكان ونصائحه وتحذيراته قبل أن يعدّلوا عرض الأسعار لليوم التالي.",
+  "scenarioEn": "Senior consultant Dina debriefs account director Tarek and financial analyst Heba right after a client negotiation. They relay the client's Wh- questions, timeline shifts, warnings, and suggestions, and catch a pricing typo before resending the updated proposal.",
+  "shortScenarioAr": "تراجع دينا وطارق وهبة أسئلة العميل ونصائحه بعد اجتماع التفاوض.",
+  "shortScenarioEn": "Dina, Tarek, and Heba recap a client meeting, questions asked, and advice given.",
+  "topicAr": "الكلام المنقول المتقدم (أسئلة Wh- وتحويل الظروف وأفعال النقل المتنوعة)",
+  "shortTopicEn": "Reported Questions & Verbs",
+  "shortTopicAr": "الكلام المنقول وأفعال النقل",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dina",
+      "roleEn": "Senior Consultant",
+      "roleAr": "مستشارة أولى",
+      "voice": "aurora",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Tarek",
+      "roleEn": "Account Director",
+      "roleAr": "مدير حسابات",
+      "voice": "odysseus",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Heba",
+      "roleEn": "Financial Analyst",
+      "roleAr": "محللة مالية",
+      "voice": "pandora",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b1-12-t1",
+      "speaker": "A",
+      "text": "Thanks for joining quickly, everyone. The client called just before lunch, and I took careful notes.",
+      "translationAr": "شكراً لانضمامكما بسرعة. اتصل العميل قبل الغداء مباشرة، ودوّنت ملاحظات دقيقة."
+    },
+    {
+      "id": "b1-12-t2",
+      "speaker": "B",
+      "text": "How did it feel overall? First, what did she ask about our delivery schedule?",
+      "translationAr": "كيف بدا الاجتماع بشكل عام؟ أولاً، ماذا سألت عن جدول التسليم؟"
+    },
+    {
+      "id": "b1-12-t3",
+      "speaker": "A",
+      "text": "She asked where our regional warehouse was and when we could launch the first phase.",
+      "translationAr": "سألت أين يقع مستودعنا الإقليمي ومتى يمكننا إطلاق المرحلة الأولى."
+    },
+    {
+      "id": "b1-12-t4",
+      "speaker": "C",
+      "text": "Interesting! She also emailed me to ask how many training hours the package included.",
+      "translationAr": "مثير للاهتمام! وقد راسلتني أيضاً لتسأل كم ساعة تدريب تتضمنها الباقة."
+    },
+    {
+      "id": "b1-12-t5",
+      "speaker": "B",
+      "text": "And did she like the timeline? I told her the day before that drafts were already ready.",
+      "translationAr": "وهل أعجبها الجدول الزمني؟ لقد أخبرتها في اليوم السابق أن المسودات جاهزة بالفعل."
+    },
+    {
+      "id": "b1-12-t6",
+      "speaker": "A",
+      "text": "Yes, mostly—she suggested splitting the rollout into two smaller waves instead of one launch.",
+      "translationAr": "نعم غالباً—اقترحت تقسيم الإطلاق إلى موجتين أصغر بدلاً من إطلاق واحد."
+    },
+    {
+      "id": "b1-12-t7",
+      "speaker": "C",
+      "text": "That actually reduces risk! She also warned us not to underestimate customs delays there.",
+      "translationAr": "ذلك يقلل المخاطر فعلاً! وقد حذرتنا أيضاً من التقليل من شأن تأخيرات الجمارك هناك."
+    },
+    {
+      "id": "b1-12-t8",
+      "speaker": "B",
+      "text": "Smart warning. Wait—she apologized for delaying the deposit transfer until the next day.",
+      "translationAr": "تحذير ذكي. لحظة، لقد اعتذرت عن تأخير تحويل الدفعة المقدمة حتى اليوم التالي."
+    },
+    {
+      "id": "b1-12-t9",
+      "speaker": "A",
+      "text": "Right! And her finance director advised us to send the signed summary that day before five.",
+      "translationAr": "صحيح! ونصحنا مديرها المالي بإرسال الملخص الموقّع في ذلك اليوم قبل الخامسة."
+    },
+    {
+      "id": "b1-12-t10",
+      "speaker": "C",
+      "text": "Hold on—I just spotted a problem on page four! Our table lists twelve thousand instead of twenty thousand.",
+      "translationAr": "انتظرا—لقطت للتو مشكلة في الصفحة الرابعة! جدولنا يذكر اثني عشر ألفاً بدلاً من عشرين ألفاً."
+    },
+    {
+      "id": "b1-12-t11",
+      "speaker": "B",
+      "text": "Whoa, thank goodness you caught that! Did she ask why that figure looked lower earlier?",
+      "translationAr": "يا إلهي، الحمد لله أنكِ لاحظتِ ذلك! هل سألت لماذا بدا ذلك الرقم أقل سابقاً؟"
+    },
+    {
+      "id": "b1-12-t12",
+      "speaker": "A",
+      "text": "Yes—she asked why the logistics fee was missing from the revised sheet. I promised to double-check it.",
+      "translationAr": "نعم—سألت لماذا كانت رسوم الخدمات اللوجستية مفقودة من الورقة المعدّلة. ووعدتُ بإعادة مراجعتها."
+    },
+    {
+      "id": "b1-12-t13",
+      "speaker": "C",
+      "text": "I'll update the spreadsheet now, and I recommend adding a clear footnote for shipping taxes.",
+      "translationAr": "سأحدّث جدول البيانات الآن، وأوصي بإضافة حاشية واضحة لضرائب الشحن."
+    },
+    {
+      "id": "b1-12-t14",
+      "speaker": "B",
+      "text": "Good call. Wait—their lawyer refused to change the warranty clause, didn't he?",
+      "translationAr": "قرار جيد. لحظة، محاميهم رفض تغيير بند الضمان، أليس كذلك؟"
+    },
+    {
+      "id": "b1-12-t15",
+      "speaker": "A",
+      "text": "He refused to extend it beyond two years, yet he agreed to cover free software updates.",
+      "translationAr": "رفض تمديده لأكثر من عامين، لكنه وافق على تغطية تحديثات البرمجيات مجاناً."
+    },
+    {
+      "id": "b1-12-t16",
+      "speaker": "C",
+      "text": "That's a fair compromise. Look—the corrected PDF is ready, and I invited her deputy to review it.",
+      "translationAr": "هذا حل وسط عادل. انظرا، ملف PDF المصحح جاهز، وقد دعوت نائبها لمراجعته."
+    },
+    {
+      "id": "b1-12-t17",
+      "speaker": "B",
+      "text": "Awesome! She reminded us to keep the bilingual manual attached so local staff can read it.",
+      "translationAr": "رائع! ذكّرتنا بأن نُبقي الدليل ثنائي اللغة مرفقاً كي يقرأه الموظفون المحليون."
+    },
+    {
+      "id": "b1-12-t18",
+      "speaker": "A",
+      "text": "I'll attach both files right now—sending a clean answer the same day builds real trust.",
+      "translationAr": "سأرفق الملفين الآن—إرسال رد واضح في اليوم نفسه يبني ثقة حقيقية."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Report Wh- questions, shift time and place words, and use accurate reporting verb patterns.",
+    "roleAr": "تُستخدم لنقل أسئلة الاستفهام وتغيير ظروف الزمان والمكان واستعمال أفعال النقل الصحيحة.",
+    "topicEn": "Reported Speech Part 2: Wh- Questions, Backshift & Reporting Verbs",
+    "topicAr": "الكلام المنقول المتقدم (أسئلة Wh-، تحويل الظروف، وأفعال النقل)",
+    "patternFormula": "asked + (obj) + Wh- + Subject + Verb | suggest/recommend + -ing | advise/warn/remind/invite + obj + (not) to + verb | promise/refuse/agree + to + verb | apologize for + -ing",
+    "explanationAr": "عند نقل أسئلة Wh- نلغي ترتيب السؤال تماماً (لا نستخدم do/did ولا نقدم الفعل المساعد قبل الفاعل) ونعود خطوة للخلف في الزمن: She asked where our warehouse was (خطأ: where was our warehouse) وasked when we could launch. وتتحول ظروف الزمان والمكان: today ← that day، tomorrow ← the next day، yesterday ← the day before، here ← there. أما أفعال النقل فلها أنماط ثابتة: suggest / recommend + verb-ing (خطأ شهير: suggested us to split!)، وadvise / warn / remind / invite + person + (not) to + verb، وpromise / refuse / agree + to + verb، وapologize for + verb-ing.",
+    "explanationEn": "In reported Wh- questions, use statement word order (Subject + Verb) with NO do/did inversion: She asked where our warehouse was (NOT where was our warehouse). Time/place words shift back: today -> that day, tomorrow -> the next day, yesterday -> the day before, here -> there. Reporting verbs follow strict patterns: suggest/recommend + verb-ing (NEVER suggest someone to do); advise/warn/remind + person + (not) to + verb; promise/refuse/agree + to + verb; apologize for + verb-ing.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 2,
+        "highlight": "asked where our regional warehouse was and when we could launch",
+        "noteAr": "ترتيب جملة خبرية داخل السؤال المنقول (الفاعل قبل الفعل).",
+        "noteEn": "Statement word order inside both reported Wh- questions (subject before verb)."
+      },
+      {
+        "segmentIndex": 5,
+        "highlight": "suggested splitting",
+        "noteAr": "suggest يتبعها verb-ing مباشرة (ولا نقول suggested us to split).",
+        "noteEn": "Suggest is followed by verb-ing, never object + to + verb."
+      },
+      {
+        "segmentIndex": 6,
+        "highlight": "warned us not to underestimate",
+        "noteAr": "warn + مفعول + not to + المصدر.",
+        "noteEn": "Pattern: warn + object + not to + base verb."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "apologized for delaying ... the next day",
+        "noteAr": "apologize for + verb-ing مع تحويل tomorrow إلى the next day.",
+        "noteEn": "Apologize for takes -ing, and tomorrow shifts to the next day."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "delivery schedule",
+      "ipa": "/dɪˈlɪvəri ˈskedʒuːl/",
+      "meaningEn": "the planned dates when goods or phases arrive",
+      "meaningAr": "جدول التسليم",
+      "wordType": "noun phrase",
+      "example": "The client asked about our delivery schedule."
+    },
+    {
+      "chunk": "regional warehouse",
+      "ipa": "/ˈriːdʒənəl ˈwerhaʊs/",
+      "meaningEn": "a large storage building serving a specific area",
+      "meaningAr": "مستودع إقليمي",
+      "wordType": "noun phrase",
+      "example": "She asked where our regional warehouse was located."
+    },
+    {
+      "chunk": "split the rollout",
+      "ipa": "/splɪt ðə ˈroʊlaʊt/",
+      "meaningEn": "divide a product launch into smaller stages",
+      "meaningAr": "تقسيم الإطلاق لمراحل",
+      "wordType": "verb phrase",
+      "example": "She suggested splitting the rollout into two waves."
+    },
+    {
+      "chunk": "customs delays",
+      "ipa": "/ˈkʌstəmz dɪˈleɪz/",
+      "meaningEn": "extra waiting time when goods cross borders",
+      "meaningAr": "تأخيرات الجمارك",
+      "wordType": "noun phrase",
+      "example": "They warned us not to underestimate customs delays."
+    },
+    {
+      "chunk": "deposit transfer",
+      "ipa": "/dɪˈpɑːzɪt ˈtrænsfɜːr/",
+      "meaningEn": "sending the first partial payment by bank",
+      "meaningAr": "تحويل الدفعة المقدمة",
+      "wordType": "noun phrase",
+      "example": "She apologized for delaying the deposit transfer."
+    },
+    {
+      "chunk": "signed summary",
+      "ipa": "/saɪnd ˈsʌməri/",
+      "meaningEn": "the agreed meeting recap signed by a manager",
+      "meaningAr": "الملخص الموقّع",
+      "wordType": "noun phrase",
+      "example": "Send the signed summary before five o'clock."
+    },
+    {
+      "chunk": "logistics fee",
+      "ipa": "/ləˈdʒɪstɪks fiː/",
+      "meaningEn": "the charge for moving and storing goods",
+      "meaningAr": "رسوم الخدمات اللوجستية",
+      "wordType": "noun phrase",
+      "example": "The logistics fee was missing from page four."
+    },
+    {
+      "chunk": "shipping taxes",
+      "ipa": "/ˈʃɪpɪŋ ˈtæksɪz/",
+      "meaningEn": "government taxes added to delivery costs",
+      "meaningAr": "ضرائب الشحن",
+      "wordType": "noun phrase",
+      "example": "Heba added a footnote explaining shipping taxes."
+    },
+    {
+      "chunk": "warranty clause",
+      "ipa": "/ˈwɔːrənti klɔːz/",
+      "meaningEn": "the contract section covering repairs and guarantees",
+      "meaningAr": "بند الضمان",
+      "wordType": "noun phrase",
+      "example": "Their lawyer refused to extend the warranty clause."
+    },
+    {
+      "chunk": "fair compromise",
+      "ipa": "/fer ˈkɑːmprəmaɪz/",
+      "meaningEn": "an agreement where both sides give a little",
+      "meaningAr": "حل وسط عادل",
+      "wordType": "noun phrase",
+      "example": "Free updates for two years was a fair compromise."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b1-12-q1",
+      "questionEn": "How did the client suggest organizing the product rollout?",
+      "questionAr": "كيف اقترح العميل تنظيم إطلاق المشروع؟",
+      "options": [
+        "All at once this Friday",
+        "Split into two smaller waves",
+        "Cancel the first phase",
+        "Delay it by one year"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت دينا إن العميلة اقترحت تقسيم الإطلاق إلى موجتين أصغر.",
+      "explanationEn": "Dina reports that the client suggested splitting the rollout into two smaller waves."
+    },
+    {
+      "id": "b1-12-q2",
+      "questionEn": "What pricing error does Heba catch on page four?",
+      "questionAr": "ما خطأ التسعير الذي تكتشفه هبة في الصفحة الرابعة؟",
+      "options": [
+        "Training hours were doubled",
+        "The table listed twelve thousand instead of twenty thousand",
+        "The deposit was already paid",
+        "The bilingual manual was deleted"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "لاحظت هبة أن الجدول ذكر 12 ألفاً بدلاً من 20 ألفاً بسبب غياب رسوم اللوجستيات.",
+      "explanationEn": "Heba catches that the table lists twelve thousand instead of twenty thousand."
+    },
+    {
+      "id": "b1-12-q3",
+      "questionEn": "Who refused to extend the warranty clause beyond two years?",
+      "questionAr": "من رفض تمديد بند الضمان لأكثر من عامين؟",
+      "options": [
+        "Dina",
+        "Tarek",
+        "The client's lawyer",
+        "Heba"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قالت دينا إن محامي العميل رفض تمديد بند الضمان لأكثر من عامين.",
+      "explanationEn": "Dina says the client's lawyer refused to extend the warranty beyond two years."
+    },
+    {
+      "id": "b1-12-q4",
+      "questionEn": "What did the client remind the team to keep attached?",
+      "questionAr": "بماذا ذكّرتهم العميلة أن يبقوه مرفقاً؟",
+      "options": [
+        "The shipping invoice",
+        "The bilingual manual",
+        "Old warehouse photos",
+        "The lunch receipt"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "ذكّرتهم بإبقاء الدليل ثنائي اللغة مرفقاً ليقرأه الموظفون المحليون.",
+      "explanationEn": "Tarek says she reminded them to keep the bilingual manual attached."
+    },
+    {
+      "id": "b1-12-q5",
+      "questionEn": "Choose the correct reported Wh- question:",
+      "questionAr": "اختر سؤال Wh- المنقول الصحيح:",
+      "options": [
+        "She asked where was our warehouse.",
+        "She asked where our warehouse was.",
+        "She asked where did our warehouse be.",
+        "She asked our warehouse where was."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "في السؤال المنقول نستخدم ترتيب الجملة الخبرية (الفاعل ثم الفعل): where our warehouse was.",
+      "explanationEn": "Reported Wh- questions use statement order: where our warehouse was.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-12-q6",
+      "questionEn": "Which sentence uses 'suggest' correctly?",
+      "questionAr": "أي جملة تستخدم الفعل 'suggest' بشكل صحيح؟",
+      "options": [
+        "She suggested us to split the rollout.",
+        "She suggested splitting the rollout.",
+        "She suggested to split us the rollout.",
+        "She suggested split the rollout."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الفعل suggest يتبعه verb-ing مباشرةً (لا يأخذ مفعولاً + to).",
+      "explanationEn": "Use suggest + verb-ing: She suggested splitting the rollout.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-12-q7",
+      "questionEn": "Complete the sentence: She warned us ___ customs delays.",
+      "questionAr": "أكمل الجملة: She warned us ___ customs delays.",
+      "options": [
+        "to not underestimate",
+        "not to underestimate",
+        "don't underestimate",
+        "underestimating not"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "النمط الصحيح هو warn + مفعول + not to + المصدر.",
+      "explanationEn": "The negative infinitive pattern is warn + object + not to + base verb.",
+      "testsGrammar": true
+    }
+  ]
+}

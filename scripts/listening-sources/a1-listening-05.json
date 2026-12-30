@@ -1,0 +1,271 @@
+{
+  "id": "a1-listening-05",
+  "level": "A1",
+  "orderInLevel": 5,
+  "titleAr": "السؤال عن الاتجاهات ومواعيد المتاحف",
+  "titleEn": "Asking for Directions in the City",
+  "scenarioAr": "يسأل زائر موظفة الاستعلامات عن طريق محطة القطار وساعات العمل وأماكن الحافلات.",
+  "scenarioEn": "A visitor asks a city guide for directions to the train station and checks museum opening times.",
+  "shortScenarioAr": "يسأل زائر موظفة الاستعلامات عن طريق محطة القطار ومواعيد المتاحف.",
+  "shortScenarioEn": "A visitor asks a city guide for directions to the train station and museum times.",
+  "topicAr": "الاتجاهات وحروف الجر",
+  "shortTopicEn": "Prepositions & Imperatives",
+  "shortTopicAr": "حروف الجر وصيغة الأمر",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Zaid",
+      "roleEn": "Visitor",
+      "roleAr": "الزائر",
+      "voice": "hermes",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Hana",
+      "roleEn": "City Guide",
+      "roleAr": "مرشدة المدينة",
+      "voice": "aurora",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a1-05-t1",
+      "speaker": "A",
+      "text": "Excuse me! How do I get to the central train station from here?",
+      "translationAr": "عفواً! كيف أصل إلى محطة القطار المركزية من هنا؟"
+    },
+    {
+      "id": "a1-05-t2",
+      "speaker": "B",
+      "text": "It is easy to walk. Go straight ahead for two blocks, then turn left at the traffic light.",
+      "translationAr": "المشي إليها سهل. سر للأمام مباشرة مسافة شارعين، ثم انعطف يساراً عند إشارة المرور."
+    },
+    {
+      "id": "a1-05-t3",
+      "speaker": "A",
+      "text": "Go straight for two blocks, and turn left at the light?",
+      "translationAr": "أسير للأمام شارعين ثم أنعطف يساراً عند الإشارة؟"
+    },
+    {
+      "id": "a1-05-t4",
+      "speaker": "B",
+      "text": "Exactly! Walk past the post office, and the station is on your right.",
+      "translationAr": "بالضبط! اعبر من أمام مكتب البريد، وستكون المحطة على يمينك."
+    },
+    {
+      "id": "a1-05-t5",
+      "speaker": "A",
+      "text": "Thank you! Also, is the History Museum open on Mondays?",
+      "translationAr": "شكراً لكِ! وأيضاً، هل متحف التاريخ مفتوح أيام الاثنين؟"
+    },
+    {
+      "id": "a1-05-t6",
+      "speaker": "B",
+      "text": "No, it is closed on Mondays. It opens at nine in the morning from Tuesday to Sunday.",
+      "translationAr": "لا، إنه مغلق أيام الاثنين. يفتح في الساعة التاسعة صباحاً من الثلاثاء إلى الأحد."
+    },
+    {
+      "id": "a1-05-t7",
+      "speaker": "A",
+      "text": "Good to know. Where is the nearest bus stop for the museum?",
+      "translationAr": "جيد أنني عرفت. أين أقرب موقف حافلات للمتحف؟"
+    },
+    {
+      "id": "a1-05-t8",
+      "speaker": "B",
+      "text": "Stop at the corner over there, right in front of the green park.",
+      "translationAr": "توقف عند الزاوية هناك، أمام الحديقة الخضراء مباشرة."
+    },
+    {
+      "id": "a1-05-t9",
+      "speaker": "A",
+      "text": "Great. Are there many buses in the afternoon?",
+      "translationAr": "عظيم. هل توجد حافلات كثيرة بعد الظهر؟"
+    },
+    {
+      "id": "a1-05-t10",
+      "speaker": "B",
+      "text": "Yes, a bus comes every ten minutes. Do not forget to take a free map inside the station.",
+      "translationAr": "نعم، تأتي حافلة كل عشر دقائق. لا تنسَ أخذ خريطة مجانية من داخل المحطة."
+    },
+    {
+      "id": "a1-05-t11",
+      "speaker": "A",
+      "text": "I will grab one right away. Thanks so much for your help!",
+      "translationAr": "سآخذ واحدة فوراً. شكراً جزيلاً على مساعدتكِ!"
+    },
+    {
+      "id": "a1-05-t12",
+      "speaker": "B",
+      "text": "Have a wonderful trip around the city!",
+      "translationAr": "رحلة رائعة لك في أرجاء المدينة!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Give directions, state times and days, and tell someone what to do or not do.",
+    "roleAr": "تُستخدم لتحديد الأوقات والأيام وإعطاء الاتجاهات وتوجيه الأوامر أو النهي.",
+    "topicEn": "Prepositions (in / on / at) & Imperatives",
+    "topicAr": "حروف الجر للوقت والمكان (in / on / at) وصيغة الأمر للإرشاد",
+    "patternFormula": "at + clock time / at the corner | on + days / on the right or left | in + morning / afternoon | Go / Turn / Do not + base verb",
+    "explanationAr": "في الوقت نستخدم at للساعة الدقيقة (at nine)، و on للأيام (on Mondays)، و in لفترات اليوم (in the morning / afternoon). ولإعطاء الاتجاهات نبدأ بالفعل المصدري مباشرةً (Go straight / Turn left) أو بالنفي (Do not forget...).",
+    "explanationEn": "Use at for exact clock times (at nine), on for days (on Mondays), and in for parts of the day (in the morning / afternoon). Give directions using imperatives: Go straight, Turn left, or negative Do not forget.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "Go straight ahead for two blocks, then turn left at the traffic light",
+        "noteAr": "صيغة الأمر (Go / turn) لوصف الطريق + at لنقطة محددة.",
+        "noteEn": "Imperatives (Go, turn) give directions, with at for an exact point."
+      },
+      {
+        "segmentIndex": 5,
+        "highlight": "on Mondays. It opens at nine in the morning",
+        "noteAr": "الاجتماع الدقيق لحروف الوقت الثلاثة: on لليوم، at للساعة، و in للصباح.",
+        "noteEn": "All three time prepositions together: on (day), at (clock time), in (morning)."
+      },
+      {
+        "segmentIndex": 9,
+        "highlight": "Do not forget to take a free map",
+        "noteAr": "صيغة النهي (Do not + الفعل المصدري) للتذكير.",
+        "noteEn": "Negative imperative (Do not + base verb) gives a reminder."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "Go straight ahead",
+      "ipa": "/ɡoʊ streɪt əˈhɛd/",
+      "meaningEn": "continue walking directly forward without turning",
+      "meaningAr": "سِر للأمام مباشرة",
+      "wordType": "direction phrase",
+      "example": "Go straight ahead for two blocks."
+    },
+    {
+      "chunk": "turn left",
+      "ipa": "/tɜːrn lɛft/",
+      "meaningEn": "change direction toward the left side",
+      "meaningAr": "انعطف يساراً",
+      "wordType": "direction phrase",
+      "example": "Turn left at the traffic light."
+    },
+    {
+      "chunk": "traffic light",
+      "ipa": "/ˈtræfɪk laɪt/",
+      "meaningEn": "colored road signal controlling vehicles",
+      "meaningAr": "إشارة المرور",
+      "wordType": "noun",
+      "example": "Wait until the traffic light turns green."
+    },
+    {
+      "chunk": "on your right",
+      "ipa": "/ɒn jʊr raɪt/",
+      "meaningEn": "located to your right-hand side",
+      "meaningAr": "على يمينك",
+      "wordType": "prepositional phrase",
+      "example": "The train station is on your right."
+    },
+    {
+      "chunk": "Good to know",
+      "ipa": "/ɡʊd tuː noʊ/",
+      "meaningEn": "useful information that helps me plan",
+      "meaningAr": "من الجيد أنني عرفت",
+      "wordType": "expression",
+      "example": "The museum closes at six — good to know."
+    },
+    {
+      "chunk": "in front of",
+      "ipa": "/ɪn frʌnt ʌv/",
+      "meaningEn": "directly ahead of or facing something",
+      "meaningAr": "أمام",
+      "wordType": "preposition",
+      "example": "The bus stop is in front of the park."
+    },
+    {
+      "chunk": "every ten minutes",
+      "ipa": "/ˈɛvri tɛn ˈmɪnɪts/",
+      "meaningEn": "happening regularly with ten-minute intervals",
+      "meaningAr": "كل عشر دقائق",
+      "wordType": "time expression",
+      "example": "Buses arrive here every ten minutes."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a1-05-q1",
+      "questionEn": "Where should Zaid turn left to reach the train station?",
+      "questionAr": "أين يجب أن ينعطف زيد يساراً للوصول إلى محطة القطار؟",
+      "options": [
+        "At the traffic light after two blocks",
+        "Inside the History Museum",
+        "In front of the green park",
+        "Behind the bus station"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "أرشدته هناء أن يسير شارعين للأمام ثم ينعطف يساراً عند إشارة المرور.",
+      "explanationEn": "Hana tells him to go straight two blocks and turn left at the traffic light."
+    },
+    {
+      "id": "a1-05-q2",
+      "questionEn": "When is the History Museum closed?",
+      "questionAr": "متى يكون متحف التاريخ مغلقاً؟",
+      "options": [
+        "On Mondays",
+        "Every afternoon",
+        "From Tuesday to Sunday",
+        "At nine in the morning"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "قالت هناء: it is closed on Mondays.",
+      "explanationEn": "Hana says the History Museum is closed on Mondays."
+    },
+    {
+      "id": "a1-05-q3",
+      "questionEn": "Where can Zaid get a free city map?",
+      "questionAr": "من أين يمكن لزيد أخذ خريطة مجانية للمدينة؟",
+      "options": [
+        "Inside the train station",
+        "At the post office",
+        "From the bus driver",
+        "Across from the traffic light"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "قالت له ألا ينسى أخذ خريطة مجانية من داخل المحطة.",
+      "explanationEn": "She reminds him to take a free map inside the train station."
+    },
+    {
+      "id": "a1-05-q4",
+      "questionEn": "Which sentence uses in / on / at with time correctly?",
+      "questionAr": "أي جملة تستخدم حروف الجر الزمنية (in / on / at) بشكل صحيح؟",
+      "options": [
+        "The museum opens on Tuesday at nine in the morning.",
+        "The museum opens in Tuesday on nine at the morning.",
+        "The museum opens at Tuesday in nine on the morning.",
+        "The museum opens on nine at the afternoon."
+      ],
+      "correctIndex": 0,
+      "explanationAr": "نستخدم on للأيام، و at للساعة، و in لفترات اليوم.",
+      "explanationEn": "Use on for days, at for clock times, and in for parts of the day.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a1-05-q5",
+      "questionEn": "Choose the correct imperative directions:",
+      "questionAr": "اختر جملة الإرشاد الصحيحة بصيغة الأمر:",
+      "options": [
+        "Turn left at the corner and do not forget your map.",
+        "Turning left at the corner and not forget your map.",
+        "To turn left at the corner and do not forgets your map.",
+        "You turns left at the corner."
+      ],
+      "correctIndex": 0,
+      "explanationAr": "صيغة الأمر تبدأ بالفعل في المصدر (Turn) والنهي يكون بـ do not + المصدر (forget).",
+      "explanationEn": "Imperatives start with the base verb (Turn) and negatives use do not + base verb (forget).",
+      "testsGrammar": true
+    }
+  ]
+}

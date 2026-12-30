@@ -1,0 +1,251 @@
+{
+  "id": "a1-listening-12",
+  "level": "A1",
+  "orderInLevel": 12,
+  "titleAr": "ترتيب غرفة المذاكرة الجديدة",
+  "titleEn": "Setting Up a New Study Room",
+  "scenarioAr": "يرتب أخوان الأثاث والصناديق والكتب في غرفة المذاكرة الجديدة بين الأغراض القريبة والبعيدة.",
+  "scenarioEn": "Two brothers arrange boxes, lamps, shelves, and books while setting up their new study room.",
+  "shortScenarioAr": "يرتب أخوان الصناديق والمصابيح والكتب في غرفة المذاكرة الجديدة.",
+  "shortScenarioEn": "Two brothers arrange boxes, lamps, and books in their new study room.",
+  "topicAr": "أسماء الإشارة للقريب والبعيد والأسماء الجمع",
+  "shortTopicEn": "Demonstratives & Plural Nouns",
+  "shortTopicAr": "أسماء الإشارة والجمع",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Tarek",
+      "roleEn": "Older Brother",
+      "roleAr": "الأخ الأكبر",
+      "voice": "odysseus",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Ziad",
+      "roleEn": "Younger Brother",
+      "roleAr": "الأخ الأصغر",
+      "voice": "orpheus",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a1-12-t1",
+      "speaker": "A",
+      "text": "Alright Ziad, let's finish setting up this study room before dinner.",
+      "translationAr": "حسناً يا زياد، لننتهِ من ترتيب غرفة المذاكرة هذه قبل العشاء."
+    },
+    {
+      "id": "a1-12-t2",
+      "speaker": "B",
+      "text": "Great idea! Look at these boxes near the door. Are they full of your old books?",
+      "translationAr": "فكرة رائعة! انظر إلى هذه الصناديق قرب الباب. هل هي مليئة بكتبك القديمة؟"
+    },
+    {
+      "id": "a1-12-t3",
+      "speaker": "A",
+      "text": "Yes, these boxes have my dictionaries, notebooks, and two small watches from our trip.",
+      "translationAr": "نعم، هذه الصناديق فيها قواميسي، ودفاتري، وساعتان صغيرتان من رحلتنا."
+    },
+    {
+      "id": "a1-12-t4",
+      "speaker": "B",
+      "text": "Nice! What is that tall lamp in the corner, and what are those near the window?",
+      "translationAr": "جميل! ما ذلك المصباح الطويل في الزاوية، وما تلك التي عند النافذة؟"
+    },
+    {
+      "id": "a1-12-t5",
+      "speaker": "A",
+      "text": "That lamp is for this desk, and those are our new wooden shelves.",
+      "translationAr": "ذلك المصباح لهذا المكتب، وتلك هي رفوفنا الخشبية الجديدة."
+    },
+    {
+      "id": "a1-12-t6",
+      "speaker": "B",
+      "text": "Wait, those shelves are very heavy! Let's carry them together carefully.",
+      "translationAr": "انتظر، تلك الرفوف ثقيلة جداً! لنحملها معاً بحذر."
+    },
+    {
+      "id": "a1-12-t7",
+      "speaker": "A",
+      "text": "Good plan. Look at all these colorful stories for the kids. Our cousins' children love reading them.",
+      "translationAr": "خطة جيدة. انظر إلى كل هذه القصص الملونة للصغار. أطفال أبناء عمنا يحبون قراءتها."
+    },
+    {
+      "id": "a1-12-t8",
+      "speaker": "B",
+      "text": "True! Many people think paper books are better than tablets for young children.",
+      "translationAr": "صحيح! يعتقد كثير من الناس أن الكتب الورقية أفضل من الأجهزة اللوحية للأطفال الصغار."
+    },
+    {
+      "id": "a1-12-t9",
+      "speaker": "A",
+      "text": "I agree. Let's put these chairs around this big table, and place those dishes in the kitchen.",
+      "translationAr": "أتفق معك. لنضع هذه الكراسي حول هذه الطاولة الكبيرة، ولنضع تلك الأطباق في المطبخ."
+    },
+    {
+      "id": "a1-12-t10",
+      "speaker": "B",
+      "text": "Wait, two men are at the front gate! Maybe those guys are delivering our extra bookcase.",
+      "translationAr": "انتظر، هناك رجلان عند البوابة الأمامية! ربما هذان الشخصان يوصّلان خزانة الكتب الإضافية."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Point to things near or far and form regular and irregular plural nouns.",
+    "roleAr": "تُستخدم للإشارة إلى الأشياء القريبة والبعيدة وتكوين صيغ الجمع المختلفة.",
+    "topicEn": "Demonstratives (this / that / these / those) & Plural Nouns",
+    "topicAr": "أسماء الإشارة للقريب والبعيد والأسماء الجمع",
+    "patternFormula": "this / that + singular noun + is | these / those + plural noun + are | -s / -es / -ies / -ves / irregular plurals",
+    "explanationAr": "نستخدم this للمفرد القريب و that للمفرد البعيد مع الفعل المفرد is، بينما نستخدم these للجمع القريب و those للجمع البعيد مع الفعل الجمع are. يمكن استخدامها قبل الاسم (these boxes) أو بمفردها كضمير (What are those?). وفي جمع الأسماء نضيف -s في الغالب، و -es بعد s/sh/ch/x (boxes, watches, dishes)، ونحوّل ساكن + y إلى -ies (dictionaries, stories)، و f/fe إلى -ves (shelves)، ونحفظ أهم الجموع الشاذة مثل children و people و men و women بدون -s.",
+    "explanationEn": "Use this (near) and that (far) with singular nouns and is. Use these (near) and those (far) with plural nouns and are. Regular plurals add -s, -es after x/ch/sh (boxes, watches, dishes), -ies after consonant + y (stories), and -ves for words like shelf (shelves). Irregular plurals like children, people, and men do not take -s.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "these boxes ... Are they",
+        "noteAr": "استخدام these للإشارة إلى جمع قريب (الصناديق) مع مطابقة الضمير الجمع.",
+        "noteEn": "These points to plural boxes nearby and matches plural they."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "That lamp is ... those are our new wooden shelves",
+        "noteAr": "that للمفرد البعيد مع is، و those كضمير جمع بعيد مع are وجمع shelf إلى shelves.",
+        "noteEn": "That pairs with singular is; those pairs with plural are and shelves."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "Many people ... young children",
+        "noteAr": "أمثلة للجموع الشاذة (people, children) التي لا تُجمع بـ -s.",
+        "noteEn": "People and children are irregular plural nouns without -s."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "setting up",
+      "ipa": "/ˈsɛtɪŋ ʌp/",
+      "meaningEn": "arranging furniture or equipment so a room is ready to use",
+      "meaningAr": "تجهيز / ترتيب (غرفة أو جهاز)",
+      "wordType": "phrasal verb",
+      "example": "We are setting up a quiet desk in the bedroom."
+    },
+    {
+      "chunk": "full of",
+      "ipa": "/fʊl ʌv/",
+      "meaningEn": "containing as much or as many things as possible",
+      "meaningAr": "مليء بـ",
+      "wordType": "adjective phrase",
+      "example": "That shelf is full of English dictionaries."
+    },
+    {
+      "chunk": "in the corner",
+      "ipa": "/ɪn ðə ˈkɔːrnər/",
+      "meaningEn": "in the area inside a room where two walls meet",
+      "meaningAr": "في الزاوية / الركن",
+      "wordType": "prepositional phrase",
+      "example": "Put the tall floor lamp in the corner."
+    },
+    {
+      "chunk": "wooden shelves",
+      "ipa": "/ˈwʊdən ʃɛlvz/",
+      "meaningEn": "flat boards made of wood for holding books or items",
+      "meaningAr": "رفوف خشبية",
+      "wordType": "noun phrase",
+      "example": "Those wooden shelves hold over fifty books."
+    },
+    {
+      "chunk": "paper books",
+      "ipa": "/ˈpeɪpər bʊks/",
+      "meaningEn": "printed physical books instead of digital screens",
+      "meaningAr": "الكتب الورقية",
+      "wordType": "noun phrase",
+      "example": "Many learners still prefer paper books for reading."
+    },
+    {
+      "chunk": "front gate",
+      "ipa": "/frʌnt ɡeɪt/",
+      "meaningEn": "the main entrance door or gate to a house or yard",
+      "meaningAr": "البوابة الأمامية",
+      "wordType": "noun phrase",
+      "example": "Someone left a package near the front gate."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a1-12-q1",
+      "questionEn": "What is inside the boxes near the door?",
+      "questionAr": "ماذا يوجد داخل الصناديق القريبة من الباب؟",
+      "options": [
+        "Kitchen dishes and cups",
+        "Dictionaries, notebooks, and two watches",
+        "A tall floor lamp",
+        "Wooden shelves from the living room"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال طارق إن الصناديق تحتوي على قواميس ودفاتر وساعتين صغيرتين.",
+      "explanationEn": "Tarek says the boxes contain dictionaries, notebooks, and two small watches."
+    },
+    {
+      "id": "a1-12-q2",
+      "questionEn": "Why do the brothers carry the wooden shelves together?",
+      "questionAr": "لماذا يحمل الأخوان الرفوف الخشبية معاً؟",
+      "options": [
+        "Because they are very heavy",
+        "Because it is raining outside",
+        "Because they are broken",
+        "Because the kitchen is locked"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "قال زياد إن تلك الرفوف ثقيلة جداً (very heavy) واقترح حملها معاً بحذر.",
+      "explanationEn": "Ziad points out that the wooden shelves are very heavy."
+    },
+    {
+      "id": "a1-12-q3",
+      "questionEn": "Who might be standing at the front gate at the end?",
+      "questionAr": "من الذي قد يكون واقفاً عند البوابة الأمامية في نهاية الحوار؟",
+      "options": [
+        "Two delivery men with an extra bookcase",
+        "Their cousins' children",
+        "Neighbors asking for watches",
+        "A teacher with paper stories"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "رأى زياد رجلين عند البوابة ورجّح أنهما يوصّلان خزانة الكتب الإضافية.",
+      "explanationEn": "Ziad sees two men at the gate who might be delivering their bookcase."
+    },
+    {
+      "id": "a1-12-q4",
+      "questionEn": "Choose the grammatically correct sentence using demonstratives and plurals:",
+      "questionAr": "اختر الجملة الصحيحة نحوياً بأسماء الإشارة وصيغ الجمع:",
+      "options": [
+        "This boxes are heavy, and that chairs are old.",
+        "These boxes are heavy, and those shelves are wooden.",
+        "Those child are reading two storys now.",
+        "These lamp is bright on that desks."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "نستخدم these و those مع الجمع والفعل are، ونجمع box إلى boxes و shelf إلى shelves.",
+      "explanationEn": "These and those match plural nouns (boxes, shelves) and plural are.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a1-12-q5",
+      "questionEn": "Which group of plural nouns is spelled 100% correctly?",
+      "questionAr": "أي مجموعة من الأسماء الجمع مكتوبة بشكل صحيح تماماً؟",
+      "options": [
+        "watches, shelfs, childs, people",
+        "watchs, shelves, children, peoples",
+        "watches, shelves, children, men",
+        "boxes, storys, womans, dishes"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "الجمع الصحيح هو watches و shelves و children و men.",
+      "explanationEn": "Watches (-es), shelves (-ves), children, and men are all spelled correctly.",
+      "testsGrammar": true
+    }
+  ]
+}

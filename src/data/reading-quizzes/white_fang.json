@@ -1,0 +1,1807 @@
+{
+  "bookId": "white_fang",
+  "mode": "chapter",
+  "chapters": {
+    "0": [
+      {
+        "id": "white_fang_ch0_q1",
+        "questionEn": "What is inside the long, narrow box on the sled?",
+        "questionAr": "ما الذي يوجد داخل الصندوق الطويل والضيق على الزلاجة؟",
+        "options": [
+          "Extra food and supplies",
+          "A dead man",
+          "A captured wolf",
+          "Tools for building a fire"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The box contains a man who has been conquered by the Wild and has died.",
+        "explanationAr": "يحتوي الصندوق على رجل هزمه عالم البرية وتوفي."
+      },
+      {
+        "id": "white_fang_ch0_q2",
+        "questionEn": "How does the author describe the atmosphere of the Northland Wild?",
+        "questionAr": "كيف يصف المؤلف أجواء عالم البرية في الشمال؟",
+        "options": [
+          "Friendly and welcoming",
+          "Loud and chaotic",
+          "Silent, cold, and desolate",
+          "Warm and full of life"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The text depicts the land as a desolate, silent, and cold place that opposes life.",
+        "explanationAr": "يصور النص الأرض كمكان مقفر وصامت وبارد يعارض الحياة."
+      },
+      {
+        "id": "white_fang_ch0_q3",
+        "questionEn": "What do the men see circling their camp at night?",
+        "questionAr": "ما الذي يراه الرجلان يحيط بمخيمهما في الليل؟",
+        "options": [
+          "A group of other travelers",
+          "A pack of wild wolves",
+          "A pair of glowing eyes",
+          "A circle of mysterious lights"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The men are being watched by a circle of gleaming eyes belonging to predators.",
+        "explanationAr": "تتم مراقبة الرجلين من قبل دائرة من العيون المتوهجة التي تنتمي لمفترسات."
+      },
+      {
+        "id": "white_fang_ch0_q4",
+        "questionEn": "What happens to the dog named Fatty during the night?",
+        "questionAr": "ماذا حدث للكلب المسمى فاتي خلال الليل؟",
+        "options": [
+          "He runs away into the forest",
+          "He gets lost in the snow",
+          "He is eaten by the creatures in the dark",
+          "He dies from the extreme cold"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The men discover in the morning that Fatty is missing because he was eaten by the wild animals.",
+        "explanationAr": "يكتشف الرجلان في الصباح أن فاتي مفقود لأنه أُكل من قبل الحيوانات البرية."
+      },
+      {
+        "id": "white_fang_ch0_q5",
+        "questionEn": "Why do the two men travel without speaking?",
+        "questionAr": "لماذا يسافر الرجلان دون التحدث؟",
+        "options": [
+          "They are angry with each other",
+          "They want to save their breath for the hard work",
+          "They are afraid of making noise",
+          "They do not speak the same language"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The men remain silent to save their energy and breath for the physical struggle of the journey.",
+        "explanationAr": "يبقى الرجلان صامتين لتوفير طاقتهما وأنفاسهما من أجل المجهود البدني للرحلة."
+      }
+    ],
+    "1": [
+      {
+        "id": "white_fang_ch1_q1",
+        "questionEn": "What time did the short Arctic daylight fade completely into night?",
+        "questionAr": "في اي وقت تلاشى ضوء النهار القطبي القصير تماما ليتحول الى ليل؟",
+        "options": [
+          "Nine o'clock",
+          "Midday",
+          "Three o'clock",
+          "Five o'clock"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The text states that the grey light of day lasted until three o'clock before the Arctic night descended.",
+        "explanationAr": "ينص النص على أن ضوء النهار الرمادي استمر حتى الساعة الثالثة قبل أن ينزل الليل القطبي."
+      },
+      {
+        "id": "white_fang_ch1_q2",
+        "questionEn": "What animal sneaked into the camp and stole part of Bill's fish?",
+        "questionAr": "ما هو الحيوان الذي تسلل إلى المعسكر وسرق جزءاً من سمكة بيل؟",
+        "options": [
+          "A tame wolf",
+          "A stray dog",
+          "A fox",
+          "A moose"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "A dim form stole half of a sun-cured salmon, which Henry and Bill identified as a very tame wolf.",
+        "explanationAr": "سرق شكل خافت نصف سمكة سلمون، والذي حدده هنري وبيل على أنه ذئب أليف جداً."
+      },
+      {
+        "id": "white_fang_ch1_q3",
+        "questionEn": "Which of their dogs was missing in the morning, described as the strongest of the bunch?",
+        "questionAr": "أي من كلابهم كان مفقوداً في الصباح، ووصف بأنه الأقوى في المجموعة؟",
+        "options": [
+          "One-Eye",
+          "Frog",
+          "Bill",
+          "McGurry"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Bill discovered that Frog, the strongest and no fool dog of the bunch, had vanished.",
+        "explanationAr": "اكتشف بيل أن فروغ، أقوى كلب في المجموعة والذي لم يكن غبياً، قد اختفى."
+      },
+      {
+        "id": "white_fang_ch1_q4",
+        "questionEn": "Why did Bill fail to shoot the she-wolf?",
+        "questionAr": "لماذا فشل بيل في إطلاق النار على أنثى الذئب؟",
+        "options": [
+          "He ran out of ammunition",
+          "The gun jammed",
+          "The she-wolf jumped into the spruce trees before he could raise the gun",
+          "Henry stopped him"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The she-wolf leaped sidewise into the spruce trees just as Bill was bringing the gun to his shoulder.",
+        "explanationAr": "قفزت أنثى الذئب جانبياً إلى شجر التنوب تماماً عندما كان بيل يرفع البندقية إلى كتفه."
+      },
+      {
+        "id": "white_fang_ch1_q5",
+        "questionEn": "What did Bill compare the following wolves to while talking to Henry?",
+        "questionAr": "بماذا قارن بيل الذئبات التي تتبعهما أثناء حديثه مع هنري؟",
+        "options": [
+          "Land sharks",
+          "Angry bears",
+          "Wild ghost dogs",
+          "Winter winds"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Bill remarked that the wolves were like land sharks following a ship.",
+        "explanationAr": "لاحظ بيل أن الذئبات كانت مثل أسماك القرش البرية التي تتبع سفينة."
+      }
+    ],
+    "2": [
+      {
+        "id": "white_fang_ch2_q1",
+        "questionEn": "How did the she-wolf lure One Ear away from the human camp?",
+        "questionAr": "كيف استدرجت أنثى الذئب الكلب (وان إير) بعيداً عن المخيم البشري؟",
+        "options": [
+          "By barking loudly to scare him",
+          "By playing coyly and retreating step by step",
+          "By attacking him immediately",
+          "By stealing his food from the sled"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The she-wolf lured One Ear away by acting playful and retreating coyly every time he approached her.",
+        "explanationAr": "استدرجت أنثى الذئب الكلب بالتصرف بطريقة مرحة والتراجع بخجل في كل مرة يقترب فيها منها."
+      },
+      {
+        "id": "white_fang_ch2_q2",
+        "questionEn": "Why wasn't Bill able to shoot the she-wolf immediately when One Ear first approached her?",
+        "questionAr": "لماذا لم يستطع بيل إطلاق النار على أنثى الذئب فوراً عندما اقترب منها الكلب؟",
+        "options": [
+          "The rifle was jammed beneath the overturned sled.",
+          "He forgot where he put his ammunition.",
+          "Henry told him not to shoot the wolves.",
+          "The gun broke when he dropped it in the snow."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Bill's rifle was trapped under the overturned sled, delaying him until it was too late to take a safe shot.",
+        "explanationAr": "كان بندقية بيل محشورة تحت الزحافات المقلوبة، مما أخرها حتى فوات الأوان لإطلاق نار آمن."
+      },
+      {
+        "id": "white_fang_ch2_q3",
+        "questionEn": "What was Bill's intention when he grabbed his gun and plunged into the underbrush?",
+        "questionAr": "ما كانت نية بيل عندما أخذ بندقيته واقتحم الشجيرات؟",
+        "options": [
+          "To run away from the camp and escape the wolves",
+          "To hunt for more firewood in the forest",
+          "To intercept the wolves' circle and save the dog One Ear",
+          "To find Lord Alfred at the previous camp"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Bill wanted to intercept the wolves' path in advance to awe them with his rifle and save the dog.",
+        "explanationAr": "أراد بيل اعتراض طريق الذئب مسبقاً لإرهابها ببندقيته وإنقاذ الكلب."
+      },
+      {
+        "id": "white_fang_ch2_q4",
+        "questionEn": "What happened to Bill in the end, according to Henry's sleepy explanation to the rescuers?",
+        "questionAr": "ماذا حدث لبيل في النهاية، وفقاً لتفسير هنري النعسان للمنقذين؟",
+        "options": [
+          "He escaped safely and went back to civilization.",
+          "He got lost in the forest and froze to death.",
+          "He climbed a tree to hide from the wolf-pack.",
+          "He was eaten by the wolves after they ate the dogs."
+        ],
+        "correctIndex": 3,
+        "explanationEn": "Henry muttered to the rescuers that the wolves ate the dog-food, then the dogs, and finally Bill.",
+        "explanationAr": "تمتم هنري للمنقذين أن الذئب أكلت طعام الكلاب، ثم الكلاب، وأخيراً بيل."
+      },
+      {
+        "id": "white_fang_ch2_q5",
+        "questionEn": "Where was Lord Alfred when the rescue sleds finally arrived at the camp?",
+        "questionAr": "أين كان اللورد ألفريد عندما وصلت زحافات الإنقاذ أخيراً إلى المخيم؟",
+        "options": [
+          "He was resting in a tree at the last camp.",
+          "He was waiting at the river bed with fresh supplies.",
+          "He had already returned safely home.",
+          "He was helping Bill track the wolf-pack."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "When asked about Lord Alfred, Henry explained that he was 'roostin’ in a tree at the last camp.'",
+        "explanationAr": "عندما سُئل عن اللورد ألفريد، أوضح هنري أنه كان يجلس فوق شجرة في المخيم الأخير."
+      }
+    ],
+    "3": [
+      {
+        "id": "white_fang_ch3_q1",
+        "questionEn": "What caused the pack of wolves to stop hunting the man and follow the she-wolf instead?",
+        "questionAr": "ما الذي جعل قطيع الذئاب يتوقف عن مطاردة الرجل ويتبع الذئبة بدلاً منه؟",
+        "options": [
+          "The she-wolf signaled that they should follow her.",
+          "They grew tired of the fire and the cold.",
+          "The she-wolf heard the sound of sled-dogs and moved away first.",
+          "The man fought back and scared them away."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The she-wolf was the first to detect the sounds of men and sled-dogs, leading the pack to follow her trail.",
+        "explanationAr": "كانت الذئبة أول من لاحظ أصوات البشر وزلاجات الكلاب، مما دفع القطيع للحاق بها."
+      },
+      {
+        "id": "white_fang_ch3_q2",
+        "questionEn": "How did the she-wolf react when the two male wolves tried to crowd her while running?",
+        "questionAr": "كيف كانت ردة فعل الذئبة عندما حاول ذئبان ذكران مضايقتها أثناء الركض؟",
+        "explanationEn": "She used her teeth to snap at them and slash their shoulders to repel their unwanted attentions.",
+        "explanationAr": "استخدمت أسنانها للعض والنهش في أكتافهم لصد محاولاتهم غير المرغوب فيها للتقرب منها.",
+        "options": [
+          "She ignored them completely and kept running.",
+          "She bit them and showed aggression to push them away.",
+          "She slowed down to let them pass her.",
+          "She let them stay near her for protection."
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "white_fang_ch3_q3",
+        "questionEn": "Why did the male wolf (One Eye) drop the rabbit the first time he caught it?",
+        "questionAr": "لماذا أسقط الذئب (عين واحدة) الأرنب في المرة الأولى التي اصطاده فيها؟",
+        "options": [
+          "Because he was afraid of the bending spruce sapling above him.",
+          "Because the she-wolf took it from his mouth.",
+          "Because the rabbit was too heavy for him.",
+          "Because he heard the sound of men nearby."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The wolf was startled by the movement of the spruce sapling, which he mistook for a dangerous threat.",
+        "explanationAr": "فزع الذئب من حركة غصن شجرة التنوب الذي كان ينحني فوقه، ظناً منه أنه خطر يهدده."
+      },
+      {
+        "id": "white_fang_ch3_q4",
+        "questionEn": "How was the rabbit finally secured from the snare?",
+        "questionAr": "كيف تم الحصول على الأرنب من الفخ في النهاية؟",
+        "options": [
+          "The wolves cut the rope with their claws.",
+          "The she-wolf ate the rabbit's head, which caused the sapling to release the tension.",
+          "One Eye chased the rabbit until it fell to the ground.",
+          "The sapling broke and dropped the rabbit into the snow."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "By gnawing off the rabbit's head, the weight holding the sapling down was removed, allowing it to spring up and release the prey.",
+        "explanationAr": "من خلال قضم رأس الأرنب، زال الوزن الذي كان يسحب الغصن للأسفل، مما سمح له بالارتداد وتحرير الفريسة."
+      },
+      {
+        "id": "white_fang_ch3_q5",
+        "questionEn": "What did the wolves learn by the end of the chapter?",
+        "questionAr": "ما الذي تعلمته الذئاب بحلول نهاية الفصل؟",
+        "options": [
+          "How to hunt large animals in the snow.",
+          "How to avoid the traps set by humans.",
+          "How to rob the snares placed by men.",
+          "How to work together to defeat rival wolf packs."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The chapter concludes with the pair observing other runways and learning the method of stealing prey from human snares.",
+        "explanationAr": "ينتهي الفصل بمراقبة الزوجين لمسارات أخرى وتعلمهم طريقة سرقة الفرائس من أفخاخ البشر."
+      }
+    ],
+    "4": [
+      {
+        "id": "white_fang_ch4_q1",
+        "questionEn": "Why did One Eye and the she-wolf finally leave the Indian camp?",
+        "questionAr": "لماذا غادر ون آي وذئبته مخيم الهنود أخيراً؟",
+        "options": [
+          "A gunshot nearly hit One Eye",
+          "They ran out of food",
+          "Other wolves chased them away",
+          "The weather became too cold"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "A bullet from a rifle smashed against a tree close to One Eye's head, making them flee.",
+        "explanationAr": "اصطدمت رصاصة من بندقية بشجرة قريبة من رأس ون آي، مما جعلهما يهربان."
+      },
+      {
+        "id": "white_fang_ch4_q2",
+        "questionEn": "What was the she-wolf searching for so urgently?",
+        "questionAr": "عن ماذا كانت الذئبة تبحث بإلحاح شديد؟",
+        "options": [
+          "A safe cave to give birth",
+          "A frozen river to cross",
+          "A pack of other wolves",
+          "A large animal to hunt"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "She was heavy and searching for a secure place like a cave to bear her young.",
+        "explanationAr": "كانت ثقيلة الحامل وتبحث عن مكان آمن مثل الكهف لتلد صغارها."
+      },
+      {
+        "id": "white_fang_ch4_q3",
+        "questionEn": "How did the she-wolf react when One Eye approached her while she rested?",
+        "questionAr": "كيف كانت ردة فعل الذئبة عندما اقترب منها ون آي وهي تستريح؟",
+        "options": [
+          "She snapped at him fiercely with her teeth",
+          "She happily welcomed him into the cave",
+          "ఆమె ignored him completely",
+          "She shared her rabbit with him"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Her temper was short, and she snapped at him with quick fierceness when he touched her neck.",
+        "explanationAr": "كان مزاجها حاداً، فانقضت عليه بشراسة سريعة عندما لمس عنقها."
+      },
+      {
+        "id": "white_fang_ch4_q4",
+        "questionEn": "What animal did One Eye hunt after dealing with the porcupine?",
+        "questionAr": "ما هو الحيوان الذي اصطاده ون آي بعد تعامله مع القنفذ؟",
+        "options": [
+          "A ptarmigan",
+          "A rabbit",
+          "A caribou",
+          "A fox"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "One Eye remembered the ptarmigan he had left behind and went back to eat it.",
+        "explanationAr": "تذكر ون آي طائر الطعبة (البتارميغان) الذي تركه خلفه وعاد ليأكله."
+      },
+      {
+        "id": "white_fang_ch4_q5",
+        "questionEn": "How did the she-wolf show her approval when One Eye brought the food back?",
+        "questionAr": "كيف أظهرت الذئبة رضاها عندما أضطر ون آي إحضار الطعام؟",
+        "options": [
+          "She lightly licked him on the neck",
+          "She barked loudly in excitement",
+          "She shared the food immediately",
+          "She wagged her tail happily"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "She inspected the food, turned her muzzle to him, and lightly licked him on the neck.",
+        "explanationAr": "تفقدت الطعام، وأدارت خطمها إليه، ولعقت عنقه بخفة."
+      }
+    ],
+    "5": [
+      {
+        "id": "white_fang_ch5_q1",
+        "questionEn": "How did the grey cub physically differ from his brothers and sisters?",
+        "questionAr": "كيف اختلف الجرو الرمادي جسدياً عن إخوته وأخواته؟",
+        "options": [
+          "He was born blind while the others could see",
+          "He was the only one with two eyes",
+          "He inherited his father's grey fur instead of his mother's reddish hue",
+          "He was much smaller and weaker than the rest"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Unlike his siblings who inherited their mother's reddish hair, the grey cub took after his father and had grey fur.",
+        "explanationAr": "خلافاً لإخوته الذين ورثوا فرو أمهم المحمر، أخذ الجرو الرمادي صفات أبيه وكان له فرو رمادي."
+      },
+      {
+        "id": "white_fang_ch5_q2",
+        "questionEn": "What natural force drew the cubs toward the mouth of the cave?",
+        "questionAr": "ما هي القوة الطبيعية التي جذبت الجراء نحو فم الكهف؟",
+        "options": [
+          "The sound of running water",
+          "The smell of food",
+          "The light",
+          "Their mother's calls"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The light from the mouth of the cave drew the cubs toward it like plants turning toward the sun.",
+        "explanationAr": "جذب الضوء القادم من فم الكهف الجراء نحوه مثل النباتات التي تلتفت نحو الشمس."
+      },
+      {
+        "id": "white_fang_ch5_q3",
+        "questionEn": "Why did the food supply from the Indian camp stop for One Eye?",
+        "questionAr": "لماذا توقف إمداد الطعام من المعسكر الهندي بالنسبة لعو أيز (وان آي)؟",
+        "options": [
+          "The Indians killed One Eye",
+          "The snow melted and the Indian camp moved away",
+          "The rabbits all died of disease",
+          "The she-wolf scared the Indians away"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "With the melting of the snow and the opening of the streams, the Indian camp moved away.",
+        "explanationAr": "مع ذوبان الثلج وانفتاح الجداول، انتقل المعسكر الهندي بعيداً."
+      },
+      {
+        "id": "white_fang_ch5_q4",
+        "questionEn": "What happened to most of the grey cub's brothers and sisters during the famine?",
+        "questionAr": "ماذا حدث لمعظم إخوة وأخوات الجرو الرمادي خلال المجاعة؟",
+        "options": [
+          "They were adopted by a lynx",
+          "They wandered away and got lost",
+          "They were hunted by Indians",
+          "They died of hunger"
+        ],
+        "correctIndex": 3,
+        "explanationEn": "The food came too late for them, and they died of starvation during the famine.",
+        "explanationAr": "جاء الطعام متأخراً جداً بالنسبة لهم، وماتوا جوعاً خلال المجاعة."
+      },
+      {
+        "id": "white_fang_ch5_q5",
+        "questionEn": "What caused the death of the grey cub's father, One Eye?",
+        "questionAr": "ما الذي سبب موتاً لوالد الجرو الرمادي، عو أيز؟",
+        "options": [
+          "A fierce battle with a lynx",
+          "Starvation during the harsh winter",
+          "An encounter with hunters",
+          "Falling down a steep cliff"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The she-wolf followed One Eye's trail and found what remained of him after a battle with a lynx.",
+        "explanationAr": "تتبعت الأم أثر عو أيز ووجدت ما تبقى منه بعد معركة مع وشق."
+      }
+    ],
+    "6": [
+      {
+        "id": "white_fang_ch6_q1",
+        "questionEn": "How did the cub describe the entrance of the cave throughout most of this chapter?",
+        "questionAr": "كيف وصف الشبل مدخل الكهف خلال معظم هذا الفصل؟",
+        "options": [
+          "A dangerous trap",
+          "A white wall of light",
+          "A source of constant wind",
+          "A dark path to the forest"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The cub refers to the cave entrance as a white wall of light that he is forbidden to approach.",
+        "explanationAr": "يشير الشبل إلى مدخل الكهف على أنه جدار أبيض من الضوء يمنع من الاقتراب منه."
+      },
+      {
+        "id": "white_fang_ch6_q2",
+        "questionEn": "According to the text, what did the cub inherit from his ancestors?",
+        "questionAr": "وفقًا للنص، ما الذي ورثه الشبل من أسلافه؟",
+        "options": [
+          "The ability to hunt",
+          "Physical strength",
+          "The instinct of fear",
+          "A sense of curiosity"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Fear is described as a legacy from the Wild passed down through his ancestry.",
+        "explanationAr": "يتم وصف الخوف بأنه إرث من البرية تم نقله عبر أسلافه."
+      },
+      {
+        "id": "white_fang_ch6_q3",
+        "questionEn": "What happened when the cub encountered a young weasel outside the cave?",
+        "questionAr": "ماذا حدث عندما واجه الشبل ابن عرس صغيرًا خارج الكهف؟",
+        "options": [
+          "The weasel ran away immediately",
+          "The cub and the weasel became friends",
+          "The mother-weasel attacked the cub",
+          "The cub caught the weasel easily"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The mother-weasel attacked the cub to protect her young one and later returned to fight him.",
+        "explanationAr": "هاجمت أنثى ابن عرس الشبل لحماية صغيرها، ثم عادت لاحقًا لتهاجمه مرة أخرى."
+      },
+      {
+        "id": "white_fang_ch6_q4",
+        "questionEn": "Why did the cub eventually leave the safety of the cave?",
+        "questionAr": "لماذا غادر الشبل في النهاية أمان الكهف؟",
+        "explanationEn": "The force of growth inside the cub demanded he disobey his mother and seek the light.",
+        "explanationAr": "قوة النمو داخل الشبل دفعته إلى عصيان والدته والبحث عن الضوء.",
+        "options": [
+          "He was chased out by his mother",
+          "He was driven by the natural instinct of growth",
+          "He saw a prey he wanted to catch",
+          "He wanted to look for his father"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "white_fang_ch6_q5",
+        "questionEn": "How was the cub saved from the weasel?",
+        "questionAr": "كيف تم إنقاذ الشبل من ابن عرس؟",
+        "options": [
+          "The weasel got tired and stopped fighting",
+          "The cub managed to run back into the cave",
+          "The she-wolf returned and killed the weasel",
+          "The cub bit the weasel and scared it off"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The she-wolf arrived and killed the weasel, protecting her cub from its lethal bite.",
+        "explanationAr": "وصلت الأم وقتلت ابن عرس، مما حمى شبلها من عضته القاتلة."
+      }
+    ],
+    "7": [
+      {
+        "id": "white_fang_ch7_q1",
+        "questionEn": "What happened to the young weasel that the cub encountered on his trip?",
+        "questionAr": " ماذا حدث لابن العرس الصغير الذي واجهه الجرو في رحلته؟",
+        "options": [
+          "It became his friend and played with him.",
+          "It escaped safely up a tall tree.",
+          "It went the way of its mother.",
+          "It shared its food with him."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The text states that the cub made sure the young weasel went the way of its mother.",
+        "explanationAr": "ينص النص على أن الجرو تأكد من أن ابن العرس الصغير ذهب في نفس طريق أمه."
+      },
+      {
+        "id": "white_fang_ch7_q2",
+        "questionEn": "Why did the sight of a moose-bird almost always put the cub into a wild rage?",
+        "questionAr": "لماذا كان رؤية طائر الموظ يضع الجرو تقريبًا في غضب عارم؟",
+        "options": [
+          "Because it stole his meat.",
+          "Because he remembered a past peck on the nose from one.",
+          "Because it woke him up from his sleep.",
+          "Because it warned the squirrel."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The cub never forgot the peck on the nose he had received from the first moose-bird he encountered.",
+        "explanationAr": "لم ينس الجرو أبدًا نقرة الأنف التي تلقاها من أول طائر موظ واجهه."
+      },
+      {
+        "id": "white_fang_ch7_q3",
+        "questionEn": "How did the mother wolf discipline the growing cub as she grew less patient?",
+        "questionAr": "كيف عاقبت الأم الذئبة الجرو النامي عندما تقل صبرُها؟",
+        "options": [
+          "By abandoning him in the cave alone",
+          "Through the slash of her fangs and sharper paw admonishments",
+          "By hiding all the meat from him",
+          "By barking loudly at him"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "As she grew older and shorter-tempered, the reproving nudge of her nose gave place to the slash of her fangs and sharper paw admonishments.",
+        "explanationAr": "كلما تقدمت في السن وقل صبرها، حل محل دفع الأنف اللطيف قطع أنيابها وتوبيخ مخلبها الحاد."
+      },
+      {
+        "id": "white_fang_ch7_q4",
+        "questionEn": "What is the fundamental law of meat as learned by the cub?",
+        "questionAr": "ما هو القانون الأساسي اللحم كما تعلمه الجرو؟",
+        "options": [
+          "Share your food with your kind.",
+          "Never hunt birds in the air.",
+          "Eat or be eaten.",
+          "Always respect the hawk."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The ultimate law of meat discovered by the cub was simply to eat or be eaten.",
+        "explanationAr": "القانون النهائي للحم الذي اكتشفه الجرو كان ببساطة: كُل أو أُكل."
+      },
+      {
+        "id": "white_fang_ch7_q5",
+        "questionEn": "How did the cub generally feel about his hostile environment and life?",
+        "questionAr": "كيف كان شعور الجرو عمومًا تجاه بيئته العدائية وحياته؟",
+        "options": [
+          "He was miserable and wanted to escape.",
+          "He was very much alive, very happy, and proud of himself.",
+          "He was constantly depressed by the famine.",
+          "He was indifferent and slept all day."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Despite the hardships, the cub had no quarrel with his hostile environment and was very much alive, happy, and proud of himself.",
+        "explanationAr": "على الرغم من الصعوبات، لم يكن لدى الجرو أي مشكلة مع بيئته العدائية وكان حيًا وسعيدًا وفخورًا بنفسه."
+      }
+    ],
+    "8": [
+      {
+        "id": "white_fang_ch8_q1",
+        "questionEn": "How did the cub initially react when he first encountered the five men in the forest?",
+        "questionAr": "كيف تفاعل الجرو في البداية عندما واجه الرجال الخمسة في الغابة لأول مرة؟",
+        "options": [
+          "He immediately attacked them with wild fury.",
+          "He ran away as fast as he could back to the cave.",
+          "He cowered down in a paralysis of fear and awe.",
+          "He barked loudly to warn his mother Kiche."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Overwhelmed by a sense of weakness and an ancient instinct, the cub cowered in fear and submission.",
+        "explanationAr": "بسبب شعوره الساحق بالضعف وغريزة قديمة، انكمش الجرو خوفاً وخضوعاً."
+      },
+      {
+        "id": "white_fang_ch8_q2",
+        "questionEn": "What happened when the Indian man reached out his hand to touch the cub?",
+        "questionAr": "ماذا حدث عندما مد الرجل الهندي يده ليلسم الجرو؟",
+        "options": [
+          "The cub bit the man's hand and was then struck on the head.",
+          "The cub licked the man's hand gently to show friendship.",
+          "The man picked the cub up and carried him to the camp fire.",
+          "The cub escaped into the thick bushes before the hand touched him."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The cub experienced a battle of instincts, bit the man's hand, and received blows to his head in return.",
+        "explanationAr": "مر الجرو بصراع غرائز، فقرر عض يد الرجل وتلقى ضربات على رأسه بالمقابل."
+      },
+      {
+        "id": "white_fang_ch8_q3",
+        "questionEn": "What caused the worst physical hurt that White Fang had ever known in the camp?",
+        "questionAr": "ما الذي سبب أسوأ ألم جسدي عرفه وايت فانغ على الإطلاق في المخيم؟",
+        "options": [
+          "A severe beating from Grey Beaver for running away.",
+          "A vicious attack by the other camp dogs.",
+          "Falling down the steep rocks near the stream.",
+          "Burning his nose and tongue on the fire."
+        ],
+        "correctIndex": 3,
+        "explanationEn": "White Fang's nose and tongue were scorched by the live, sun-coloured fire created by Grey Beaver.",
+        "explanationAr": "احترق أنف ولسان وايت فانغ بسبب النار الحية ذات اللون الشمسي التي صنعها غراي بيفر."
+      },
+      {
+        "id": "white_fang_ch8_q4",
+        "questionEn": "Why did White Fang ultimately run away from the fire and hide with Kiche?",
+        "questionAr": "لماذا هرب وايت فانغ في النهاية من النار واختبأ مع كيتشي؟",
+        "options": [
+          "He fled to escape the burning pain of his scorched nose.",
+          "He fled from the deep emotional pain of the men laughing at him.",
+          "He wanted to lead Kiche back to attack the human camp.",
+          "He was ordered by Grey Beaver to go back to the woods."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "He turned and fled not from the physical burn, but from the deep shame of the men laughing at him.",
+        "explanationAr": "استدار وهرب ليس بسبب الحرق الجسدي، بل من العار العميق لضحك الرجال عليه."
+      },
+      {
+        "id": "white_fang_ch8_q5",
+        "questionEn": "How did White Fang ultimately perceive the man-animals in the camp?",
+        "questionAr": "كيف ينظر وايت فانغ في النهاية إلى حيوانات البشر في المخيم؟",
+        "options": [
+          "As dangerous wild beasts that needed to be hunted.",
+          "As weak creatures that could easily be dominated.",
+          "As superior creatures, wonder-workers, and gods who made fire.",
+          "As strange, confusing dogs of a different breed."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "White Fang looked upon the men as superior creatures, wonder-workers, and gods because they could make fire.",
+        "explanationAr": "نظر وايت فانغ إلى الرجال ككائنات متفوقة صانعة للمعجزات وآلهة لأنهم يستطيعون صنع النار."
+      }
+    ],
+    "9": [
+      {
+        "id": "white_fang_ch9_q1",
+        "questionEn": "How does White Fang view the 'man-animals' in this chapter?",
+        "questionAr": "كيف ينظر 'وايت فانج' إلى 'البشر' في هذا الفصل؟",
+        "options": [
+          "As enemies he must fight to survive",
+          "As powerful, god-like figures",
+          "As weak creatures that he should rule",
+          "As equals in his new forest home"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "White Fang sees the humans as superior gods who possess mysterious and inescapable power.",
+        "explanationAr": "يرى وايت فانج البشر كآلهة متفوقة تمتلك قوة غامضة لا يمكن الهروب منها."
+      },
+      {
+        "id": "white_fang_ch9_q2",
+        "questionEn": "Why does White Fang stay in the camp instead of running back to the Wild?",
+        "questionAr": "لماذا يبقى وايت فانج في المخيم بدلاً من العودة إلى البرية؟",
+        "options": [
+          "Because he enjoys being beaten by the humans",
+          "Because he is afraid of the other wolves",
+          "Because he hopes his mother, Kiche, will return",
+          "Because he has forgotten how to hunt in the wild"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "White Fang remains in the camp because he is waiting for his mother to come back.",
+        "explanationAr": "يبقى وايت فانج في المخيم لأنه ينتظر عودة أمه."
+      },
+      {
+        "id": "white_fang_ch9_q3",
+        "questionEn": "What lesson does White Fang learn regarding the 'right to punish'?",
+        "questionAr": "ما هو الدرس الذي تعلمه وايت فانج فيما يتعلق بـ 'حق العقاب'؟",
+        "options": [
+          "That all dogs have the right to punish weaker dogs",
+          "That he should never let anyone punish him",
+          "That only the gods have the right to punish others",
+          "That children are the ones who should punish the dogs"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "White Fang realizes that the humans reserve the right to punish, and he cannot do it himself.",
+        "explanationAr": "يدرك وايت فانج أن البشر يحتفظون بحق العقاب، وأنه لا يملك هذا الحق بنفسه."
+      },
+      {
+        "id": "white_fang_ch9_q4",
+        "questionEn": "According to the text, why is obedience beneficial for White Fang?",
+        "questionAr": "وفقاً للنص، لماذا تعتبر الطاعة مفيدة لوايت فانج؟",
+        "options": [
+          "It helps him become a leader of the other dogs",
+          "It removes the responsibility of his own existence",
+          "It makes the other dogs fear him",
+          "It allows him to return to the forest whenever he wants"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Submitting to humans shifts the burden of survival and responsibility to them, which makes life easier.",
+        "explanationAr": "الخضوع للبشر ينقل عبء البقاء والمسؤولية إليهم، مما يجعل الحياة أسهل."
+      },
+      {
+        "id": "white_fang_ch9_q5",
+        "questionEn": "How does Grey Beaver's behavior toward White Fang change over time?",
+        "questionAr": "كيف يتغير سلوك جراي بيفر تجاه وايت فانج بمرور الوقت؟",
+        "objective": "He starts to share his meat and defend White Fang from other dogs.",
+        "options": [
+          "He begins to pet and play with him constantly",
+          "He ignores him completely and never looks at him",
+          "He starts to share his meat and defend White Fang from other dogs",
+          "He stops feeding him to make him hunt for himself"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Despite his surly nature, Grey Beaver begins to feed and protect White Fang, forming an attachment.",
+        "explanationAr": "على الرغم من طبيعته القاسية، يبدأ جراي بيفر في إطعام وايت فانج وحمايته، مما يخلق رابطة بينهما."
+      }
+    ],
+    "10": [
+      {
+        "id": "white_fang_ch10_q1",
+        "questionEn": "How did the man-animals in the camp generally view White Fang?",
+        "questionAr": "كيف نظر البشر (رجال الحيوانات) في المخيم عموماً إلى وايت فانغ؟",
+        "options": [
+          "As a helpful hunter and protector of the camp",
+          "As a sneak, thief, and trouble-maker",
+          "As a valuable leader of the sled dogs",
+          "As a friendly pet that needed extra food"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The camp people saw White Fang only through his bad effects as a sneak, thief, and troublemaker.",
+        "explanationAr": "رأى أهل المخيم وايت فانغ فقط من خلال آثاره السيئة كمتسلل، ولص، ومثير للمشاكل."
+      },
+      {
+        "id": "white_fang_ch10_q2",
+        "questionEn": "What crucial skill did White Fang learn to ensure his survival during mass-dog fights?",
+        "questionAr": "ما هي المهارة الحاسمة التي تعلمها وايت فانغ لضمان بقائه أثناء قتال الكلاب الجماعي؟",
+        "options": [
+          "How to bark loudly for Grey Beaver's help",
+          "How to climb tall trees to escape the pack",
+          "How to stay on his feet with his legs underneath him",
+          "How to surrender quickly to stop the attacks"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "White Fang learned to stay on his feet and keep his legs downward to survive being thrown by the hostile mass.",
+        "explanationAr": "تعلم وايت فانغ كيفية الوقوف على قدميه وإبقائهما لأسفل للبقاء على قيد الحياة عند تعرضه للدفـع من الكتلة المعادية."
+      },
+      {
+        "id": "white_fang_ch10_q3",
+        "questionEn": "Why did White Fang omit the usual preliminaries, such as snarlings and stiff-legged struttings, when fighting?",
+        "questionAr": "لماذا كان وايت فانغ يتخطى المقدمات المعتادة، مثل الزمجرة والمشية الصلبة، عند القتال؟",
+        "options": [
+          "Because delaying would allow all the other young dogs to join in against him",
+          "Because he was too polite to show his teeth first",
+          "Because Grey Beaver punished him for making noise",
+          "Because he forgot how to act like a normal dog"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Delay meant that all the young dogs in camp would come running against him, so he had to attack without warning.",
+        "explanationAr": "التأخير يعني أن كل الكلاب الصغيرة في المخيم ستأتي للركض ضده، لذلك كان عليه الهجوم دون تحذير."
+      },
+      {
+        "id": "white_fang_ch10_q4",
+        "questionEn": "What was White Fang's favorite trick when the pack of dogs chased him through the woods?",
+        "questionAr": "ما هي حيلة وايت فانغ المفضلة عندما طاردته مجموعة الكلاب عبر الغابات؟",
+        "options": [
+          "Running back to Grey Beaver's teepee for protection",
+          "Climbing up steep rocky cliffs",
+          "Losing his trail in running water and hiding in a thicket",
+          "Calling his mother to fight the pack"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "A favorite trick of his was to lose his trail in running water and lie quietly in a nearby thicket.",
+        "explanationAr": "كانت إحدى حيله المفضلة هي إخفاء أثره في المياه الجارية والختباء بهدوء في أدغال قريبة."
+      },
+      {
+        "id": "white_fang_ch10_q5",
+        "questionEn": "What was the core code of conduct that White Fang learned from his harsh environment?",
+        "questionAr": "ما هي قواعد السلوك الأساسية التي تعلمها وايت فانغ من بيئته القاسية؟",
+        "options": [
+          "To love and protect all the other camp dogs",
+          "To obey the strong and oppress the weak",
+          "To share his food equally with the puppies",
+          "To trust mankind completely and without fear"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The code he learned through his rapid development was simply to obey the strong and oppress the weak.",
+        "explanationAr": "القواعد التي تعلمها من خلال تطوره السريع كانت ببساطة طاعة القوي واضطهاد الضعيف."
+      }
+    ],
+    "11": [
+      {
+        "id": "white_fang_ch11_q1",
+        "questionEn": "How did White Fang escape from the camp?",
+        "questionAr": "كيف هرب الأنياب البيضاء من المخيم؟",
+        "options": [
+          "He ran away while pulling a sled",
+          "He waited for the tribe to leave and deliberately hid in the woods",
+          "He fought Grey Beaver and ran past him",
+          "He escaped on one of the canoes"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "White Fang deliberately waited for his opportunity to slink out of camp and hide in the woods while the tribe was leaving.",
+        "explanationAr": "انتظر الأنياب البيضاء الفرصة عمداً للتسلل خارج المخيم والاختباء في الغابة أثناء رحيل القبيلة."
+      },
+      {
+        "id": "white_fang_ch11_q2",
+        "questionEn": "What made White Fang feel uncomfortable and afraid after he gained his freedom?",
+        "questionAr": "ما الذي جعل الأنياب البيضاء يشعر عدم الراحة والخوف بعد حصوله على حريته؟",
+        "options": [
+          "The hot weather",
+          "The loud noises of the other wild wolves",
+          "The silence, coldness, and loneliness of the forest",
+          "The lack of water in the stream"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "After playing for a while, White Fang felt lonely, cold, and disturbed by the threatening silence and inaction of the forest.",
+        "explanationAr": "بعد اللعب لفترة وجيزة، شعر الأنياب البيضاء بالوحدة والبرد والانزعاج بسبب صمت الغابة المهدد وجمودها."
+      },
+      {
+        "id": "white_fang_ch11_q3",
+        "questionEn": "Why had White Fang forgotten how to survive in the wild?",
+        "questionAr": "لماذا نسي الأنياب البيضاء كيفية البقاء على قيد الحياة في البرية؟",
+        "options": [
+          "His bondage and life with men had softened and weakened him",
+          "He had grown too old to hunt",
+          "He was injured in his paws",
+          "He only ate fish and never meat"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "His time in bondage and his accustomed reliance on the camp had softened him and weakened his ability to shift for himself.",
+        "explanationAr": "فترة أسره واعتماده المعتاد على المخيم أديّا إلى إضعافه وإضعاف قدرته على تدبير أموره بنفسه."
+      },
+      {
+        "id": "white_fang_ch11_q4",
+        "questionEn": "What event caused Grey Beaver's camp to stop nearby instead of moving completely away?",
+        "questionAr": "ما هو الحدث الذي جعل مخيم غراي بيفر يتوقف بالقرب بدلاً من الابتعاد تماماً؟",
+        "options": [
+          "A heavy snowstorm that broke their canoes",
+          "The killing of a moose by Grey Beaver",
+          "White Fang returning and calling for them",
+          "The loss of Mit-sah's equipment"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Grey Beaver killed a moose with a lucky shot after Kloo-kooch spotted it, forcing them to camp on the near side of the river.",
+        "explanationAr": "قتل غراي بيفر موزة برصاصة محظوظة بعد أن رصدتها كلو-كوتش، مما أجبرهم على التخييم على الجانب القريب من النهر."
+      },
+      {
+        "id": "white_fang_ch11_q5",
+        "questionEn": "How did Grey Beaver react when White Fang returned to the camp?",
+        "questionAr": "كيف كان رد فعل غراي بيفر عندما عاد الأنياب البيضاء إلى المخيم؟",
+        "options": [
+          "He beat him severely with a stick",
+          "He chased him away back into the forest",
+          "He did not give him any food",
+          "He did not punish him, but instead gave him tallow and meat"
+        ],
+        "correctIndex": 3,
+        "explanationEn": "Instead of striking him as White Fang expected, Grey Beaver shared his tallow and ordered meat to be brought for him.",
+        "explanationAr": "بدلاً من ضربه كما توقع الأنياب البيضاء، شاركه غراي بيفر شحم الحيوان وأمر بإحضار اللحم له."
+      }
+    ],
+    "12": [
+      {
+        "id": "white_fang_ch12_q1",
+        "questionEn": "Why was the fan-formation of the sled dogs considered a clever method by the humans?",
+        "questionAr": "لماذا اعتبر البشر طريقة ترتيب كلاب الزلاجات على شكل مروحة طريقة ذكية؟",
+        "options": [
+          "It made the sled travel faster and prevented dogs from attacking each other.",
+          "It allowed the dogs to hunt animals more efficiently during the trip.",
+          "It kept the dogs warmer by having them run closer together.",
+          "It made it easier for the dogs to turn the sled on narrow paths."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The fan-formation prevented rear dogs from attacking those in front because it forced them to run faster to catch up, inadvertently increasing the sled's speed.",
+        "explanationAr": "منع ترتيب المروحة الكلاب الخلفية من مهاجمة التي أمامها، حيث أجبرها ذلك على الركض بشكل أسرع للحاق بها، مما زاد من سرعة الزلاجة."
+      },
+      {
+        "id": "white_fang_ch12_q2",
+        "questionEn": "How did Mit-sah punish Lip-lip for his past behavior?",
+        "questionAr": "كيف عاقب ميت-ساه الكلب ليب-ليب على سلوكه السابق؟",
+        "options": [
+          "He beat him with a heavy stick every morning.",
+          "He put him at the end of the longest rope in the team.",
+          "He forced him to pull the heaviest load of food alone.",
+          "He left him behind at the camp without any food."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "By placing Lip-lip at the end of the longest rope, Mit-sah made him the leader, which actually caused the other dogs to turn against him.",
+        "explanationAr": "بوضع ليب-ليب في نهاية أطول حبل، جعله ميت-ساه القائد، مما تسبب في تحول الكلاب الأخرى ضده."
+      },
+      {
+        "id": "white_fang_ch12_q3",
+        "questionEn": "What did White Fang learn about protecting his master's property?",
+        "questionAr": "ماذا تعلم وايت فانغ حول حماية ممتلكات سيده؟",
+        "options": [
+          "He learned to bark loudly to alert Grey Beaver of thieves.",
+          "He learned that property was not worth fighting for against other dogs.",
+          "He learned to attack intruders directly to defend his master's belongings.",
+          "He learned to hide the belongings in the snow to keep them safe."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "White Fang learned that he was expected to defend his master's possessions by attacking any intruders who tried to steal them.",
+        "explanationAr": "تعلم وايت فانغ أن عليه الدفاع عن ممتلكات سيده من خلال مهاجمة أي دخلاء يحاولون سرقتها."
+      },
+      {
+        "id": "white_fang_ch12_q4",
+        "questionEn": "What did White Fang give up in exchange for the protection and food provided by man?",
+        "questionAr": "ما الذي تخلى عنه وايت فانغ مقابل الحماية والطعام الذي قدمه له الإنسان؟",
+        "options": [
+          "His ability to hunt in the wild.",
+          "His freedom.",
+          "His sense of smell.",
+          "His loyalty to other wolves."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The covenant between the wolf and man involved exchanging his natural liberty for the security of food, fire, and companionship.",
+        "explanationAr": "تضمن العهد بين الذئب والإنسان استبدال حريته الطبيعية بالأمان الذي يوفره الطعام والنار والرفقة."
+      },
+      {
+        "id": "white_fang_ch12_q5",
+        "questionEn": "How does White Fang feel about his 'gods' (the humans)?",
+        "questionAr": "ما هو شعور وايت فانغ تجاه 'آلهته' (البشر)؟",
+        "options": [
+          "He feels deep love and affection for them.",
+          "He feels a sense of duty and awe, but not love.",
+          "He feels complete hatred and wants to escape.",
+          "He feels pity because they are weak without him."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The text states that White Fang's service was built on duty and awe, noting that he had no experience or knowledge of what love was.",
+        "explanationAr": "ينص النص على أن خدمة وايت فانغ كانت مبنية على الواجب والرهبة، مشيراً إلى أنه لم يكن لديه تجربة أو معرفة بماهية الحب."
+      }
+    ],
+    "13": [
+      {
+        "id": "white_fang_ch13_q1",
+        "questionEn": "How old was White Fang when he returned to the home villages with Grey Beaver?",
+        "questionAr": "كم كان عمر الابيض ناب عندما عاد إلى القرى الأصلية مع جراي بيفر؟",
+        "options": [
+          "A few months old",
+          "A year old",
+          "Two years old",
+          "A full-grown adult"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The text states that it was April and White Fang was a year old when he pulled into the home villages.",
+        "explanationAr": "تذكر الرواية أنه كان شهر أبريل وكان عمر الابيض ناب سنة واحدة عندما وصل إلى القرى."
+      },
+      {
+        "id": "white_fang_ch13_q2",
+        "questionEn": "Which physical traits did White Fang inherit from his mother, Kiche?",
+        "questionAr": "ما هي الصفات الجسدية التي ورثها الابيض ناب من أمه كيتشي؟",
+        "options": [
+          "His wolf-grey coat color",
+          "Stature and strength",
+          "Mental make-up only, with no physical marks",
+          "A slender and rangy body"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The text notes that the quarter-strain of dog from Kiche left no mark on him physically, though it played a part in his mental make-up.",
+        "explanationAr": "توضح الرواية أن ربع سلالة الكلب الموروثة من كيتشي لم تترك أي أثر جسدي عليه، بل ساهمت في تكوينه العقلي فقط."
+      },
+      {
+        "id": "white_fang_ch13_q3",
+        "questionEn": "What happened during the confrontation with Baseek over the moose meat?",
+        "questionAr": "ماذا حدث أثناء المواجهة مع باسيك بسبب لحم الموظ؟",
+        "options": [
+          "Baseek easily defeated White Fang and took the meat.",
+          "White Fang backed away immediately without a fight.",
+          "White Fang attacked Baseek because of his greed for the meat.",
+          "They shared the meat peacefully."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Baseek greedily tried to take a bite of the meat, which caused White Fang to attack him.",
+        "explanationAr": "حاول باسيك بجشع أخذ قضم من اللحم، مما دفع الابيض ناب لمهاجمته."
+      },
+      {
+        "id": "white_fang_ch13_q4",
+        "questionEn": "How did White Fang react when he unexpectedly met Lip-lip in the woods?",
+        "questionAr": "كيف تفاعل الابيض ناب عندما التقى بـ ليب-ليب بشكل غير متوقع في الغابة؟",
+        "options": [
+          "He ran away in fear.",
+          "He ignored him completely.",
+          "He attacked and killed him.",
+          "They hunted together."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Despite being full and in good condition, White Fang automatically bristled, attacked, and killed Lip-lip in a death-struggle.",
+        "explanationAr": "على الرغم من أنه كان شبعان وفي حالة جيدة، إلا أن الابيض ناب هاجم ليب-ليب تلقائياً وقام بقتله في صراع مميت."
+      },
+      {
+        "id": "white_fang_ch13_q5",
+        "questionEn": "What did White Fang notice about the village when he returned at the end of the famine?",
+        "questionAr": "ما الذي لاحظه الابيض ناب بشأن القرية عندما عاد في نهاية المجاعة؟",
+        "options": [
+          "It was completely abandoned.",
+          "There was plenty of food and the famine was over.",
+          "Grey Beaver had a new tepee.",
+          "The dogs were more aggressive than before."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "White Fang heard contented sounds, the smell of fish, and realized that the famine was gone.",
+        "explanationAr": "سمع الابيض ناب أصوات رضا ورائحة سمك وأدرك أن المجاعة قد انتهت."
+      }
+    ],
+    "14": [
+      {
+        "id": "white_fang_ch14_q1",
+        "questionEn": "Why did the other sled dogs hate White Fang even more after he became the leader of the team?",
+        "questionAr": "لماذا كرهت كلاب الزلاجة الأخرى وايت فانغ أكثر بعد أن أصبح قائد الفريق؟",
+        "options": [
+          "He received extra meat and favors from Mit-sah, and constantly ran ahead of them",
+          "He refused to pull the sled and left all the heavy work to them",
+          "He stole their food every night while they were sleeping",
+          "He was smaller and weaker than the rest of the dogs in the pack"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The dogs hated him for the extra meat and favors Mit-sah gave him, as well as the frustrating sight of him always running ahead of them.",
+        "explanationAr": "كرهته الكلاب بسبب اللحم الإضافي والامتيازات التي منحه إياها ميت-ساه، وكذلك المشهد المثير للغيظ وهو يركض دائمًا أمامها."
+      },
+      {
+        "id": "white_fang_ch14_q2",
+        "questionEn": "Why did White Fang run away from the yelling pack instead of turning around to fight them during the day?",
+        "questionAr": "لماذا كان وايت فانغ يركض مبتعدًا عن القطيع الصارخ بدلاً من الالتفات لقتالهم خلال النهار؟",
+        "options": [
+          "He was afraid of being injured by the other dogs",
+          "He wanted to prove he was the fastest runner in the camp",
+          "If he turned on them, Mit-sah would strike him in the face with the whip",
+          "He had decided to become friendly and peaceful with the pack"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "White Fang had no choice but to run, because turning upon the other dogs meant Mit-sah would whip him in the face.",
+        "explanationAr": "لم يكن أمام وايت فانغ خيار سوى الركض، لأن الالتفات نحو الكلاب الأخرى كان يعني أن ميت-ساه سيضربه بالسوط على وجهه."
+      },
+      {
+        "id": "white_fang_ch14_q3",
+        "questionEn": "How did White Fang behave in camp at night compared to most other sled-leaders?",
+        "questionAr": "كيف تصرف وايت فانغ في المخيم ليلًا مقارنة بمعظم قادة الزلاجات الآخرين؟",
+        "options": [
+          "He stayed hidden in the forest until morning",
+          "He walked boldly around the camp and punished the dogs without seeking human protection",
+          "He huddled close to Mit-sah for safety from the angry pack",
+          "He slept tied up far away from the other dogs"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Unlike other leaders who huddled near the humans for safety, White Fang disdained protection and walked boldly about the camp to punish the pack.",
+        "explanationAr": "على عكس القادة الآخرين الذين يلتصقون بالبشر طلبًا للأمان، رفض وايت فانغ الحماية ومشى بجرأة في المخيم لمعاقبة القطيع."
+      },
+      {
+        "id": "white_fang_ch14_q4",
+        "questionEn": "Why did strange dogs coming ashore immediately rush to attack White Fang?",
+        "questionAr": "لماذا كانت الكلاب الغريبة التي تصل إلى الشاطئ تندفع فورًا لمهاجمة وايت فانغ؟",
+        "options": [
+          "Their masters ordered them to attack him on sight",
+          "They were hungry and wanted to take his food",
+          "They recognized him by instinct as a wolf representing the terrible Wild",
+          "White Fang barked loudly and chased them down the gang-plank"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "By inherited instinct, the strange dogs saw White Fang as the wolf and the terrible Wild that their ancestors had learned to fear and kill.",
+        "explanationAr": "بدافع الغريزة الموروثة، رأت الكلاب الغريبة في وايت فانغ الذئب والبرية المخيفة التي تعلم أسلافها الخوف منها وقتلها."
+      },
+      {
+        "id": "white_fang_ch14_q5",
+        "questionEn": "According to the end of the chapter, what might have made White Fang grow up to be more doglike and friendly?",
+        "questionAr": "وفقًا لنهاية الفصل، ما الذي كان يمكن أن يجعل وايت فانغ يكبر ليكون أكثر شبهًا بالكلاب وودية؟",
+        "options": [
+          "Living in the southern world with town-reared dogs",
+          "Having no Lip-lip to persecute him and receiving affection from Grey Beaver",
+          "Being trained by Mit-sah from the very day he was born",
+          "Never leaving his lonely lair in the Wild"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The narrator states that without Lip-lip's persecution and with love from Grey Beaver, White Fang would have developed kindly qualities and a liking for dogs.",
+        "explanationAr": "يذكر الراوي أنه لولا اضطهاد ليب-ليب ومع وجود الحب من غراي بيفر، لكان وايت فانغ قد طور صفات لطيفة وميلًا نحو الكلاب."
+      }
+    ],
+    "15": [
+      {
+        "id": "white_fang_ch15_q1",
+        "questionEn": "What was the main difference between 'Sour-doughs' and 'chechaquos' in Fort Yukon?",
+        "questionAr": "ما هو الفرق الرئيسي بين 'Sour-doughs' و 'chechaquos' في فورت يوكون؟",
+        "options": [
+          "The type of bread they made",
+          "The type of dogs they owned",
+          "The number of years they lived in the fort",
+          "The weapons they carried"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The text notes that Sour-doughs used sour-dough to make bread, while newcomers used baking-powder.",
+        "explanationAr": "يوضح النص أن 'Sour-doughs' يستخدمون العجين المخمر لصنع الخبز، بينما يستخدم القادمون الجدد مسحوق الخبز."
+      },
+      {
+        "id": "white_fang_ch15_q2",
+        "questionEn": "Why was the man known as 'Beauty' Smith given that specific nickname?",
+        "questionAr": "لماذا أُطلق على الرجل لقب 'بيوتي' (جميل) سميث؟",
+        "options": [
+          "Because he was the most handsome man in the fort",
+          "Because of the contrast with his actual unbeautiful appearance",
+          "Because he loved to groom and care for his dogs",
+          "Because his mother gave him the name as a child"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The name was an antithesis because Beauty Smith was actually described as being extremely unbeautiful.",
+        "explanationAr": "كان الاسم نقيضاً للواقع، حيث وُصف 'بيوتي' سميث بأنه يفتقر إلى الجمال تماماً."
+      },
+      {
+        "id": "white_fang_ch15_q3",
+        "questionEn": "How did White Fang escape from the fort the first time Beauty Smith captured him?",
+        "questionAr": "كيف هرب وايت فانغ من الحصن في المرة الأولى التي أسره فيها بيوتي سميث؟",
+        "explanationEn": "White Fang used his teeth and muscular exertion to gnaw through the wooden stick tied to his neck.",
+        "explanationAr": "استخدم وايت فانغ أسنانه ومجهوده العضلي لقضم العصا الخشبية المربوطة بعنقه.",
+        "options": [
+          "He broke the lock on the gate",
+          "He stole the keys from Beauty Smith",
+          "He gnawed through the stick tied to his neck",
+          "He frightened the guards and ran away"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "white_fang_ch15_q4",
+        "questionEn": "Why did White Fang return to Grey Beaver even after being betrayed twice?",
+        "questionAr": "لماذا عاد وايت فانغ إلى غراي بيفر حتى بعد أن خانه مرتين؟",
+        "options": [
+          "Because he was afraid of Beauty Smith",
+          "Because he was too weak to travel anywhere else",
+          "Because he was bound to him by deep faithfulness",
+          "Because Grey Beaver promised him food"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "White Fang felt a deep, unconditional bond of faithfulness toward his original master, Grey Beaver.",
+        "explanationAr": "شعر وايت فانغ برابطة ولاء عميقة وغير مشروطة تجاه سيده الأصلي، غراي بيفر."
+      },
+      {
+        "id": "white_fang_ch15_q5",
+        "questionEn": "How did White Fang perceive his new master, Beauty Smith?",
+        "questionAr": "كيف كان ينظر وايت فانغ إلى سيده الجديد، بيوتي سميث؟",
+        "options": [
+          "As a cruel human he had to escape",
+          "As a powerful, mad god he had to submit to",
+          "As a kind protector who rescued him",
+          "As a rival dog that he had to fight"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "White Fang viewed Beauty Smith as a 'mad god' and felt he had no choice but to obey his will.",
+        "explanationAr": "اعتبر وايت فانغ 'بيوتي' سميث إلهاً مجنوناً وشعر أنه لا خيار أمامه سوى الانصياع لإرادته."
+      }
+    ],
+    "16": [
+      {
+        "id": "white_fang_ch16_q1",
+        "questionEn": "Why did Beauty Smith laugh at White Fang after tricking him?",
+        "questionAr": "لماذا كان بيوتي سميث يضحك على وايت فانغ بعد خداعه؟",
+        "options": [
+          "He wanted to make White Fang feel happy and playful.",
+          "He discovered White Fang hated laughter and wanted to make him angry.",
+          "He was trying to train White Fang to do tricks for the men.",
+          "He was nervous and laughed out of fear of the large dog."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Beauty Smith discovered that White Fang was sensitive to laughter, so he laughed scornfully to drive him into a rage.",
+        "explanationAr": "اكتشف بيوتي سميث أن وايت فانغ حساس تجاه الضحك، لذا كان يضحك بسخرية لإثارة غضبه الشديد."
+      },
+      {
+        "id": "white_fang_ch16_q2",
+        "questionEn": "Why did White Fang defeat the huge mastiff so easily?",
+        "questionAr": "لماذا هزم وايت فانغ كلب الماستيف الضخم بهذه السهولة؟",
+        "options": [
+          "The mastiff was too slow and heavy compared to White Fang's speed.",
+          "White Fang was much heavier and taller than the mastiff.",
+          "Beauty Smith helped White Fang by hitting the mastiff with a club.",
+          "The mastiff was afraid of the crowd and refused to fight."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The mastiff was too ponderous and slow, while White Fang easily evaded him and slashed with his fangs.",
+        "explanationAr": "كان كلب الماستيف ثقيلاً وبطيئاً جداً، بينما كان وايت فانغ يتفاداه بسهولة ويهجم بأنيابه بسرعة."
+      },
+      {
+        "id": "white_fang_ch16_q3",
+        "questionEn": "What did men often do before a fight because of White Fang's immediate attack?",
+        "questionAr": "ماذا كان الرجال يفعلون غالباً قبل القتال بسبب هجوم وايت فانغ الفوري؟",
+        "options": [
+          "They tied White Fang's mouth shut for the first minute.",
+          "They let two dogs attack White Fang at the exact same time.",
+          "They held White Fang back until the other dog was ready and attacked first.",
+          "They shouted loudly to distract White Fang from the other dog."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "It became the custom to hold White Fang until the other dog finished its preliminaries and even made the first attack.",
+        "explanationAr": "أصبح من المعتاد الإمساك بوايت فانغ حتى ينتهي الكلب الآخر من استعداداته ويبادر بالهجوم الأول."
+      },
+      {
+        "id": "white_fang_ch16_q4",
+        "questionEn": "Which animal matched White Fang's speed and forced him to fight for his life?",
+        "questionAr": "أي حيوان عادل سرعة وايت فانغ وأجبره على القتال من أجل حياته؟",
+        "options": [
+          "A full-grown Eskimo dog",
+          "A fresh-caught wolf from the Wild",
+          "A huge mastiff",
+          "A full-grown female lynx"
+        ],
+        "correctIndex": 3,
+        "explanationEn": "The female lynx matched White Fang's quickness and ferocity, and fought with both sharp claws and fangs.",
+        "explanationAr": "عادلت أنثى الوشق سرعة وايت فانغ وشراسته، وقاتلت بمخالبها الحادة بالإضافة إلى أنيابها."
+      },
+      {
+        "id": "white_fang_ch16_q5",
+        "questionEn": "Who arrived in the spring and became the main topic of conversation for a week?",
+        "questionAr": "من الذي وصل في الربيع وأصبح الموضوع الرئيسي للحديث لمدة أسبوع؟",
+        "options": [
+          "A hunter with a pack of three fresh-caught wolves",
+          "Tim Keenan, a faro-dealer, with the first bull-dog in the Klondike",
+          "The original owner of the mastiff looking for revenge",
+          "A group of men who wanted to buy White Fang from Beauty Smith"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Tim Keenan arrived with the first bull-dog in the Klondike, and the anticipated fight with White Fang was talked about all week.",
+        "explanationAr": "وصل تيم كينان ومعه أول كلب بولدوغ يدخل كلوندايك، وأصبح القتال المرتقب مع وايت فانغ حديث المدينة طوال الأسبوع."
+      }
+    ],
+    "17": [
+      {
+        "id": "white_fang_ch17_q1",
+        "questionEn": "Why did White Fang not attack Cherokee immediately at the start of the fight?",
+        "questionAr": "لماذا لم يهاجم وايت فانغ شيروكي فورًا في بداية القتال؟",
+        "options": [
+          "He was afraid of Cherokee's large size",
+          "He was curious and had never seen a dog like Cherokee before",
+          "Beauty Smith was still holding his chain",
+          "The crowd's shouting confused him"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "White Fang stood still, alert and curious, because he had never seen a bulldog like Cherokee before.",
+        "explanationAr": "وقف وايت فانغ ساكنًا، منتبهًا وفضوليًا، لأنه لم يرَ كلبًا من فصيلة البولدوغ مثل شيروكي من قبل."
+      },
+      {
+        "id": "white_fang_ch17_q2",
+        "questionEn": "How did Tim Keenan encourage Cherokee to begin fighting?",
+        "questionAr": "كيف شجّع تيم كينان شيروكي على بدء القتال؟",
+        "options": [
+          "By hitting him with a stick",
+          "By shouting loudly in his ear",
+          "By rubbing his shoulders against the grain of his hair and pushing him forward",
+          "By throwing a piece of meat toward White Fang"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Tim Keenan rubbed Cherokee's shoulders against the hair with forward-pushing movements that irritated him into growling and running forward.",
+        "explanationAr": "قام تيم كينان بفرك كتفي شيروكي عكس اتجاه شعره مع حركات دفع للأمام أثارت غضبه وجعلته يزمجر ويندفع للأمام."
+      },
+      {
+        "id": "white_fang_ch17_q3",
+        "questionEn": "What puzzled White Fang about Cherokee during the fight?",
+        "questionAr": "ما الذي أربك وايت فانغ بشأن شيروكي أثناء القتال؟",
+        "options": [
+          "Cherokee ran much faster than White Fang",
+          "Cherokee had very thick fur that protected him from bites",
+          "Cherokee bled easily and took punishment silently without crying out",
+          "Cherokee refused to follow White Fang around the circle"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "White Fang was puzzled because Cherokee had no thick fur, bled easily, and took his punishment silently while steadily pursuing him.",
+        "explanationAr": "أُربك وايت فانغ لأن شيروكي لم يكن لديه فراء سميك، وكان ينزف بسهولة، ويتلقى الضربات بصمت بينما يلاحقه بثبات."
+      },
+      {
+        "id": "white_fang_ch17_q4",
+        "questionEn": "How much money did Weedon Scott pay Beauty Smith for White Fang?",
+        "questionAr": "كم دفع ويدون سكوت لبيوتي سميث مقابل وايت فانغ؟",
+        "options": [
+          "Three hundred dollars",
+          "One hundred and fifty dollars",
+          "Fifty dollars",
+          "Nothing; he took him for free"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "After Matt said a good sled-dog is worth three hundred dollars and a chewed-up one is worth half that, Scott paid Beauty Smith one hundred and fifty dollars.",
+        "explanationAr": "بعد أن قال مات إن كلب الزلاجة الجيد يساوي ثلاثمائة دولار والمجروح بشدة يساوي نصف ذلك، دفع سكوت لبيوتي سميث مائة وخمسين دولارًا."
+      },
+      {
+        "id": "white_fang_ch17_q5",
+        "questionEn": "Why did Beauty Smith finally agree to take the money and give up White Fang?",
+        "questionAr": "لماذا وافق بيوتي سميث في النهاية على أخذ المال والتخلي عن وايت فانغ؟",
+        "options": [
+          "He wanted to buy a stronger fighting dog",
+          "He felt sorry for White Fang's injuries",
+          "He was afraid Weedon Scott would hit him again",
+          "Tim Keenan ordered him to sell the dog"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Beauty Smith cowered and accepted the money out of fear when Scott raised his fist and threatened to hit him again.",
+        "explanationAr": "انكمش بيوتي سميث وقبل المال بدافع الخوف عندما رفع سكوت قبضته وهدده بضربه مرة أخرى."
+      }
+    ],
+    "18": [
+      {
+        "id": "white_fang_ch18_q1",
+        "questionEn": "What discovery does Matt make about White Fang’s past when looking at his chest?",
+        "questionAr": "ما الذي اكتشفه مات عن ماضي وايت فانغ عندما نظر إلى صدره؟",
+        "options": [
+          "He was once used as a sled-dog.",
+          "He was born in the wild mountains.",
+          "He had been injured by a bear.",
+          "He was a champion fighter in the city."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Matt notices marks on White Fang's chest, indicating that he had been broken to a harness as a sled-dog before being owned by Beauty Smith.",
+        "explanationAr": "لاحظ مات علامات على صدر وايت فانغ، مما يشير إلى أنه كان مدرباً على سحب الزلاجات قبل أن يمتلكه بيوتي سميث."
+      },
+      {
+        "id": "white_fang_ch18_q2",
+        "questionEn": "Why does Matt hold a club while unchaining White Fang?",
+        "questionAr": "لماذا يحمل مات عصا أثناء فك قيد وايت فانغ؟",
+        "options": [
+          "To beat White Fang immediately.",
+          "To protect himself by keeping the animal cautious.",
+          "To use it as a tool to throw food.",
+          "Because he enjoys scaring the dog."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Matt uses the club to keep White Fang at bay because the dog recognizes the weapon and respects its power.",
+        "explanationAr": "يستخدم مات العصا لإبقاء وايت فانغ على مسافة منه، لأن الكلب يتعرف على السلاح ويحترم قوته."
+      },
+      {
+        "id": "white_fang_ch18_q3",
+        "questionEn": "How does White Fang react when Weedon Scott first offers him meat?",
+        "questionAr": "كيف كانت رد فعل وايت فانغ عندما عرض عليه ويدون سكوت اللحم لأول مرة؟",
+        "options": [
+          "He eats it hungrily right away.",
+          "He ignores it and walks away.",
+          "He is suspicious and jumps away from it.",
+          "He attacks Weedon Scott immediately."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "White Fang does not trust the offer of food, suspecting it might be a trick or a trap by the gods.",
+        "explanationAr": "لم يثق وايت فانغ في عرض الطعام، مشتبهاً في أن الأمر قد يكون خدعة أو فخاً من الآلهة."
+      },
+      {
+        "id": "white_fang_ch18_q4",
+        "questionEn": "What happens when Weedon Scott tries to touch White Fang?",
+        "questionAr": "ماذا يحدث عندما يحاول ويدون سكوت لمس وايت فانغ؟",
+        "options": [
+          "White Fang bites Scott's hand.",
+          "White Fang runs away into the woods.",
+          "White Fang rolls over to be petted.",
+          "White Fang hides behind the cabin."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Because of his deep-seated fear and defensive instincts, White Fang bites Scott's hand when it descends towards him.",
+        "explanationAr": "بسبب خوفه العميق وغرائزه الدفاعية، يعض وايت فانغ يد سكوت عندما اقتربت منه."
+      },
+      {
+        "id": "white_fang_ch18_q5",
+        "questionEn": "What convinces Matt that White Fang should not be killed?",
+        "questionAr": "ما الذي يقنع مات بأن وايت فانغ لا يجب أن يُقتل؟",
+        "options": [
+          "Scott tells him it is illegal to kill dogs.",
+          "White Fang starts playing with the sled dogs.",
+          "White Fang shows he understands what a rifle is.",
+          "Matt decides he likes the dog as a pet."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "White Fang's intelligent reactions to the rifle—snarling at it and hiding from it—prove to Matt that the animal is highly intelligent.",
+        "explanationAr": "ردود فعل وايت فانغ الذكية تجاه البندقية -الزمجرة عليها والاختباء منها- أثبتت لمات أن الحيوان يتمتع بذكاء كبير."
+      }
+    ],
+    "19": [
+      {
+        "id": "white_fang_ch19_q1",
+        "questionEn": "Why was White Fang nervous when Weedon Scott approached him at the beginning of the chapter?",
+        "questionAr": "لماذا كان وايت فانغ متوتراً عندما اقترب منه ويدون سكوت في بداية الفصل؟",
+        "options": [
+          "He expected to be punished for biting Scott's hand",
+          "He was hungry and wanted to find food",
+          "He was afraid of the other gods in the cabin",
+          "He wanted to leave the cabin and go back to the wild"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "White Fang feared a delayed punishment because he had bitten the hand of his master.",
+        "explanationAr": "خاف وايت فانغ من عقاب مؤجل لأنه قام بعض يد سيده."
+      },
+      {
+        "id": "white_fang_ch19_q2",
+        "questionEn": "How did Weedon Scott gain White Fang's trust during their meeting?",
+        "questionAr": "كيف اكتسب ويدون سكوت ثقة وايت فانغ خلال لقائهما؟",
+        "options": [
+          "By chasing him with a stick",
+          "By talking to him gently and offering him food",
+          "By locking him in a cage",
+          "By ignoring him completely"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Scott spoke softly and offered meat to show he was not hostile.",
+        "explanationAr": "تحدث سكوت بنعومة وقدم له اللحم ليظهر أنه ليس عدائياً."
+      },
+      {
+        "id": "white_fang_ch19_q3",
+        "questionEn": "What does White Fang's behavior regarding his head represent to him?",
+        "questionAr": "ماذا يمثل سلوك وايت فانغ المتعلق برأسه بالنسبة له؟",
+        "explanationEn": "Allowing his head to be touched was an act of complete surrender and trust in his master.",
+        "explanationAr": "كان السماح بلمس رأسه فعلاً من الاستسلام الكامل والثقة بسيده.",
+        "options": [
+          "A desire to be left alone",
+          "An attempt to find a hidden trap",
+          "An act of perfect confidence and self-surrender",
+          "A sign of physical sickness"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "white_fang_ch19_q4",
+        "questionEn": "Who attacked White Fang's home, leading to a violent confrontation?",
+        "questionAr": "من الذي هاجم منزل وايت فانغ، مما أدى إلى مواجهة عنيفة؟",
+        "options": [
+          "A pack of wild wolves",
+          "A group of Indian hunters",
+          "Beauty Smith",
+          "A rival dog"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Beauty Smith tried to steal White Fang using a chain and club.",
+        "explanationAr": "حاول بيوتي سميث سرقة وايت فانغ باستخدام سلسلة وهراوة."
+      },
+      {
+        "id": "white_fang_ch19_q5",
+        "questionEn": "What items did Matt find in the snow after the fight?",
+        "questionAr": "ما هي الأشياء التي وجدها مات في الثلج بعد العراك؟",
+        "options": [
+          "A broken knife and some rope",
+          "A steel dog-chain and a club",
+          "A leather leash and a collar",
+          "A bag of meat and a lantern"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Matt found the tools Beauty Smith intended to use to capture White Fang.",
+        "explanationAr": "وجد مات الأدوات التي كان ينوي بيوتي سميث استخدامها للإمساك بوايت فانغ."
+      }
+    ],
+    "20": [
+      {
+        "id": "white_fang_ch20_q1",
+        "questionEn": "How did White Fang know that Weedon Scott was planning to leave?",
+        "questionAr": "كيف عرف وايت فانغ أن ويدون سكوت يخطط للرحيل؟",
+        "options": [
+          "He overheard Scott talking to his neighbors.",
+          "He saw the packing and felt the change in the cabin atmosphere.",
+          "The dog-musher told him directly.",
+          "He found a map on the floor."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "White Fang sensed the impending departure through changes in his master's behavior and the packing of belongings in the cabin.",
+        "explanationAr": "شعر وايت فانغ بالرحيل الوشيك من خلال التغيرات في سلوك سيده ورؤية عملية حزم الأمتعة داخل المقصورة."
+      },
+      {
+        "id": "white_fang_ch20_q2",
+        "questionEn": "What was Weedon Scott’s main worry about taking White Fang to California?",
+        "questionAr": "ما هو القلق الرئيسي لويدون سكوت بشأن اصطحاب وايت فانغ إلى كاليفورنيا؟",
+        "options": [
+          "He was afraid the wolf would run away.",
+          "He didn't have enough money for the boat ticket.",
+          "He feared the wolf would fight other dogs and face legal trouble.",
+          "He thought the wolf would not like the warmer weather."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Scott worried that the wolf would kill other dogs and that authorities would force him to put the animal down.",
+        "explanationAr": "كان سكوت يخشى أن يقتل الذئب كلاب الآخرين، مما سيؤدي إلى تدخل السلطات وإجباره على التخلص منه."
+      },
+      {
+        "id": "white_fang_ch20_q3",
+        "questionEn": "How did White Fang escape from the cabin to follow his master?",
+        "questionAr": "كيف هرب وايت فانغ من المقصورة للحاق بسيده؟",
+        "options": [
+          "He chewed through the front door.",
+          "He dug a tunnel under the floor.",
+          "He jumped through a window.",
+          "He forced the back door open with his paws."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Matt discovered that White Fang had broken through a cabin window, as evidenced by cuts on his body.",
+        "explanationAr": "اكتشف مات أن وايت فانغ قد قفز عبر نافذة المقصورة، وهو ما ظهر بوضوح من خلال الجروح الموجودة على جسده."
+      },
+      {
+        "id": "white_fang_ch20_q4",
+        "questionEn": "Why was the dog-musher surprised when he tried to catch White Fang on the boat?",
+        "questionAr": "لماذا تفاجأ سائق الكلاب عندما حاول الإمساك بوايت فانغ على متن القارب؟",
+        "options": [
+          "White Fang growled at him for the first time.",
+          "White Fang obeyed Scott immediately but ran away from Matt.",
+          "White Fang jumped overboard to swim back to shore.",
+          "White Fang could talk to them."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "White Fang refused to approach Matt but responded instantly to Weedon Scott's command, showing his deep loyalty.",
+        "explanationAr": "رفض وايت فانغ الاقتراب من مات لكنه استجاب فوراً لأمر ويدون سكوت، مما أظهر ولاءه العميق."
+      },
+      {
+        "id": "white_fang_ch20_q5",
+        "questionEn": "What did Weedon Scott decide at the end of the chapter?",
+        "questionAr": "ما الذي قرره ويدون سكوت في نهاية الفصل؟",
+        "explanationEn": "Weedon Scott changed his mind and decided to take White Fang with him to California after all.",
+        "explanationAr": "غير ويدون سكوت رأيه وقرر في النهاية اصطحاب وايت فانغ معه إلى كاليفورنيا.",
+        "options": [
+          "To leave the dog with Matt.",
+          "To give the dog to a new owner in the North.",
+          "To take the dog with him to California.",
+          "To set the dog free in the wild."
+        ],
+        "correctIndex": 2
+      }
+    ],
+    "21": [
+      {
+        "id": "white_fang_ch21_q1",
+        "questionEn": "How did White Fang feel about the city of San Francisco when he first arrived?",
+        "questionAr": "كيف كان شعور وايت فانغ تجاه مدينة سان فرانسيسكو عند وصوله لأول مرة؟",
+        "options": [
+          "He felt happy and excited.",
+          "He felt small, afraid, and overwhelmed.",
+          "He felt bored because it was too quiet.",
+          "He felt curious and wanted to explore alone."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "White Fang was awed and felt small and puny because of the tremendous noise and movement of the city.",
+        "explanationAr": "شعر وايت فانغ بالرهبة والضآلة بسبب الضجيج الهائل والحركة المستمرة في المدينة."
+      },
+      {
+        "id": "white_fang_ch21_q2",
+        "questionEn": "What was White Fang's job while he was in the baggage-car?",
+        "questionAr": "ما هي المهمة التي قام بها وايت فانغ أثناء تواجده في عربة الأمتعة؟",
+        "options": [
+          "He guarded his master's clothes-bags.",
+          "He slept the whole time.",
+          "He chased the other gods in the car.",
+          "He tried to escape through the window."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "He decided to mount guard over his master's canvas clothes-bags after thinking he had been deserted.",
+        "explanationAr": "قرر حراسة حقائب ملابس سيده بعد أن ظن أنه قد تُرِك وحيداً."
+      },
+      {
+        "id": "white_fang_ch21_q3",
+        "questionEn": "Why did White Fang attack the woman who hugged his master?",
+        "questionAr": "لماذا هاجم وايت فانغ المرأة التي عانقت سيده؟",
+        "options": [
+          "He was jealous of the woman.",
+          "He did not like her smell.",
+          "He thought she was trying to hurt his master.",
+          "He was playing a game."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "White Fang perceived the embrace as a hostile act and wanted to protect his master from injury.",
+        "explanationAr": "اعتبر وايت فانغ العناق عملاً عدائياً وأراد حماية سيده من الأذى."
+      },
+      {
+        "id": "white_fang_ch21_q4",
+        "questionEn": "What was the master's reaction when his father suggested letting the dogs fight?",
+        "questionAr": "ماذا كانت رد فعل السيد عندما اقترح والده ترك الكلاب تتشاجر؟",
+        "options": [
+          "He agreed that they should fight to settle things.",
+          "He was worried that White Fang would get hurt.",
+          "He thought it was a funny idea.",
+          "He warned that White Fang would kill the other dog."
+        ],
+        "correctIndex": 3,
+        "explanationEn": "The master warned that White Fang would kill Dick within a few minutes if they were allowed to fight.",
+        "explanationAr": "حذر السيد من أن وايت فانغ سيقتل الكلب ديك في غضون دقائق إذا سُمح لهما بالقتال."
+      },
+      {
+        "id": "white_fang_ch21_q5",
+        "questionEn": "How did White Fang behave once he was finally inside the house?",
+        "questionAr": "كيف تصرف وايت فانغ بمجرد دخوله إلى المنزل أخيراً؟",
+        "explanationEn": "He laid down at the master's feet but remained alert and ready to fight any hidden terrors.",
+        "explanationAr": "استلقى عند قدمي سيده لكنه بقي متيقظاً ومستعداً لمواجهة أي أخطار خفية.",
+        "options": [
+          "He immediately went to sleep deeply.",
+          "He started playing with the other dogs.",
+          "He lay at his master's feet but kept watching for potential danger.",
+          "He refused to enter the house."
+        ],
+        "correctIndex": 2
+      }
+    ],
+    "22": [
+      {
+        "id": "white_fang_ch22_q1",
+        "questionEn": "How did the other dogs at Sierra Vista react to White Fang after he entered the house?",
+        "questionAr": "كيف تفاعلت الكلاب الأخرى في سييرا فيستا مع وايت فانج بعد دخوله المنزل؟",
+        "options": [
+          "They constantly barked and attacked him.",
+          "They accepted his presence because the masters allowed it.",
+          "They tried to force him to leave the property.",
+          "They were afraid of him and ignored him completely."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The dogs recognized that because the masters sanctioned White Fang's presence, they had to accept him as well.",
+        "explanationAr": "أدركت الكلاب أنه بما أن الأسياد سمحوا بوجود وايت فانج، فعليهم قبوله أيضاً."
+      },
+      {
+        "id": "white_fang_ch22_q2",
+        "questionEn": "Why did Collie constantly annoy White Fang?",
+        "questionAr": "لماذا كانت كولي تزعج وايت فانج باستمرار؟",
+        "options": [
+          "She wanted to be his friend but did not know how.",
+          "She was trained by the masters to test his patience.",
+          "She held an old grudge because of his ancestors' history.",
+          "She was jealous of the attention he received from the judge."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Collie's behavior was driven by an ancient feud and the memory of White Fang's ancestors harming her kind.",
+        "explanationAr": "كان سلوك كولي مدفوعاً بضغينة قديمة وذكرى قيام أسلاف وايت فانج بإيذاء فصيلتها."
+      },
+      {
+        "id": "white_fang_ch22_q3",
+        "questionEn": "What did White Fang learn about his interaction with human boys throwing stones?",
+        "questionAr": "ماذا تعلم وايت فانج بشأن تفاعله مع الأولاد الذين يرمونه بالحجارة؟",
+        "explanationEn": "He learned that he was not allowed to attack them, but eventually, his master defended him by punishing the boys.",
+        "explanationAr": "تعلم أنه ليس مسموحاً له بمهاجمتهم، لكن في النهاية قام سيده بالدفاع عنه ومعاقبة الأولاد.",
+        "options": [
+          "He should fight back to protect himself immediately.",
+          "He should ignore them and run away as fast as possible.",
+          "He must follow the rules of civilization, but he is protected by his master.",
+          "He should bark loudly to warn the master of their presence."
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "white_fang_ch22_q4",
+        "questionEn": "What changed during the encounter with the three dogs at the saloon?",
+        "questionAr": "ما الذي تغير خلال المواجهة مع الكلاب الثلاثة عند الحانة؟",
+        "options": [
+          "The master finally gave White Fang permission to fight back.",
+          "The three dogs decided to become friends with White Fang.",
+          "White Fang ran away to avoid breaking the master's rules.",
+          "The master stopped the carriage and chased the dogs away himself."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The master commanded White Fang to attack the dogs, effectively ending their harassment permanently.",
+        "explanationAr": "أمر السيد وايت فانج بمهاجمة الكلاب، مما أدى إلى إنهاء مضايقاتهم بشكل دائم."
+      },
+      {
+        "id": "white_fang_ch22_q5",
+        "questionEn": "How did White Fang behave when Collie tried to provoke him?",
+        "questionAr": "كيف كان يتصرف وايت فانج عندما كانت كولي تحاول استفزازه؟",
+        "options": [
+          "He would fight her back until she stopped.",
+          "He ignored her and walked away with dignity.",
+          "He barked at the master for help.",
+          "He hid in the stable to avoid her."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "White Fang maintained a stately and bored expression, choosing to ignore her or walk away rather than attack.",
+        "explanationAr": "حافظ وايت فانج على تعبير وقور وملل، مفضلاً تجاهلها أو الابتعاد بدلاً من مهاجمتها."
+      }
+    ],
+    "23": [
+      {
+        "id": "white_fang_ch23_q1",
+        "questionEn": "Why did White Fang not make friends with the other dogs in the Southland?",
+        "questionAr": "لماذا لم يصادق وايت فانغ الكلاب الأخرى في أرض الجنوب؟",
+        "options": [
+          "Because he was too sick to play",
+          "Because he had learned to dislike dogs due to his past",
+          "Because he only wanted to hunt small animals",
+          "Because the master told him to be lonely"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "White Fang had a long history of being bullied by other dogs, which made him keep his distance from them.",
+        "explanationAr": "امتلك وايت فانغ تاريخاً طويلاً من التعرض للمضايقات من الكلاب الأخرى، مما جعله يبتعد عنها."
+      },
+      {
+        "id": "white_fang_ch23_q2",
+        "questionEn": "What was the main problem between White Fang and Collie?",
+        "questionAr": "ما هي المشكلة الرئيسية بين وايت فانغ وكولي؟",
+        "options": [
+          "Collie believed White Fang was a danger to the chickens",
+          "They fought over who would sleep in the house",
+          "White Fang always barked at her",
+          "Collie was jealous of the love-master"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Collie held a grudge against White Fang for a past incident where he killed a chicken.",
+        "explanationAr": "كانت كولي تحمل ضغينة تجاه وايت فانغ بسبب حادثة سابقة قام فيها بقتل دجاجة."
+      },
+      {
+        "id": "white_fang_ch23_q3",
+        "questionEn": "What did White Fang do when he realized the master was in trouble?",
+        "questionAr": "ماذا فعل وايت فانغ عندما أدرك أن سيده في ورطة؟",
+        "options": [
+          "He ran away to find help from the neighbors",
+          "He barked to get the family's attention",
+          "He attacked the judge for ignoring him",
+          "He hid under the master's bed"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "White Fang barked to communicate that something was wrong with the master.",
+        "explanationAr": "نبَح وايت فانغ ليُعلمهم بأن شيئاً سيئاً قد حدث للسيد."
+      },
+      {
+        "id": "white_fang_ch23_q4",
+        "questionEn": "How did White Fang's relationship with Collie change by his second winter?",
+        "questionAr": "كيف تغيرت علاقة وايت فانغ بكولي بحلول شتائه الثاني؟",
+        "options": [
+          "They stopped seeing each other completely",
+          "Collie started biting him harder than before",
+          "They began to play together in a gentle way",
+          "White Fang became the leader of her pack"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Collie became less aggressive and started playing with White Fang, leading to a new friendship.",
+        "explanationAr": "أصبحت كولي أقل عدوانية وبدأت باللعب مع وايت فانغ، مما أدى إلى صداقة جديدة بينهما."
+      },
+      {
+        "id": "white_fang_ch23_q5",
+        "questionEn": "What did White Fang choose to do instead of waiting for the master to ride?",
+        "questionAr": "ماذا اختار وايت فانغ أن يفعل بدلاً من انتظار السيد للذهاب في جولة؟",
+        "options": [
+          "He went to hunt in the backyard",
+          "He decided to nap in the sun",
+          "He followed Collie into the woods",
+          "He refused to leave the house"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "White Fang followed a natural instinct and chose to run with Collie in the woods instead of waiting for his master.",
+        "explanationAr": "تبع وايت فانغ غريزته الطبيعية واختار الركض مع كولي في الغابة بدلاً من انتظار سيده."
+      }
+    ],
+    "24": [
+      {
+        "id": "white_fang_ch24_q1",
+        "questionEn": "Why was prison punishment ineffective in changing Jim Hall's behavior?",
+        "questionAr": "لماذا كان العقاب في السجن غير فعال في تغيير سلوك جيم هال؟",
+        "options": [
+          "Because he was a wild animal that could not understand human rules.",
+          "Because harsh treatment only made him fiercer and more resistant.",
+          "Because the prison guards helped him escape repeatedly.",
+          "Because he was mentally ill and did not realize he was in prison."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The text states that the only effect of society's harshness was to make him fiercer.",
+        "explanationAr": "تذكر النص أن التأثير الوحيد لقسوة المجتمع كان جعله أكثر ضراوة ومقاومة."
+      },
+      {
+        "id": "white_fang_ch24_q2",
+        "questionEn": "What was the specific reason Jim Hall attacked the prison guard?",
+        "questionAr": "ما هو السبب المحدد الذي دفع جيم هال للهجوم على حراس السجن؟",
+        "options": [
+          "The guard accidentally dropped his key ring near the door.",
+          "The guard treated him unfairly and lied about him to the warden.",
+          "The guard refused to give him food for three years.",
+          "The guard tried to send him to a different, safer prison."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The guard treated Jim Hall unfairly, lied about him, and persecuted him, which led to the attack.",
+        "explanationAr": "عامَلَ الحارس جيم هال بشكل غير عادل وكذب عنه للمدير وطارده، مما أدى إلى الهجوم."
+      },
+      {
+        "id": "white_fang_ch24_q3",
+        "questionEn": "How did Jim Hall escape from the incorrigible cell?",
+        "questionAr": "كيف تمكّن جيم هال من الهروب من خلية العاجزين عن الإصلاح؟",
+        "options": [
+          "He bribed the guard with gold to open the door.",
+          "He killed the guard and other officers with his hands to stay quiet.",
+          "He dug a tunnel for weeks under the iron floor.",
+          "He waited until the officers fell asleep and walked out slowly."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "He killed the guards with his hands to avoid making noise while escaping to the outer walls.",
+        "explanationAr": "قتل الحراس بيديه لتجنب إصدار أي ضوضاء أثناء هروبه نحو الجدران الخارجية."
+      },
+      {
+        "id": "white_fang_ch24_q4",
+        "questionEn": "Why could White Fang not stand on his legs immediately after his casts were removed?",
+        "questionAr": "لماذا لم يستطع وايت فونغ الوقوف على قدميه فور إزالة الجبائر؟",
+        "options": [
+          "He was frightened by the crowd and the noise of the celebration.",
+          "His muscles had lost their strength and skill from lying down for so long.",
+          "He was injured again while trying to explore the stables.",
+          "He was too weak because he had not eaten for several days."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "White Fang's muscles had lost their 'cunning' and strength because he had lain down for too long.",
+        "explanationAr": "فقدت عضلات وايت فونغ قوتها ومهارتها لأنّه ظل مستلقياً لمدة طويلة جداً."
+      },
+      {
+        "id": "white_fang_ch24_q5",
+        "questionEn": "How did White Fang react when the puppy first touched his face?",
+        "questionAr": "كيف تفاعل وايت فونغ عندما لمست الجرو وجهه لأول مرة؟",
+        "options": [
+          "He growled and tried to bite the puppy to protect himself.",
+          "He ran away quickly to avoid the other puppies.",
+          "He licked the puppy's face instinctively, surprise by his own action.",
+          "He shouted to his master to remove the puppy immediately."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "White Fang licked the puppy's face without knowing why, which surprised him and the onlookers.",
+        "explanationAr": "لعق وايت فونغ وجه الجرو دون أن يعرف السبب، مما فاجأه ومن حوله."
+      }
+    ]
+  }
+}

@@ -1,0 +1,2 @@
+DROP TABLE IF EXISTS "AliasPlayer";
+DROP TABLE IF EXISTS "AliasRoom";

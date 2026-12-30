@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "introductions",
+    "number": 1,
+    "title": "Introducing Yourself & First Impressions",
+    "ar": "التعريف بالنفس والانطباع الأول",
+    "band": "A1–A2",
+    "questions": [
+      "Tell me a little about yourself — where are you from, and what do you do?",
+      "What do people usually notice about you the first time they meet you?",
+      "Are you more of a shy person or an outgoing person around new people?",
+      "What's one interesting fact about you that most people don't know?"
+    ],
+    "grammar": "to be vs. action verbs",
+    "grammarAr": "Verb to be (am/is/are) vs. Action Verbs — بنستخدم to be مع الاسم/الصفة/الوظيفة/العمر، ومبنحطوش أبداً قبل فعل في المضارع البسيط (I work مش I am work).",
+    "example": "I'm a software developer, and I live in Giza.",
+    "sound": "Natural Contractions (I'm, he's, what's)",
+    "soundAr": "الاختصارات الطبيعية (Natural Contractions) — دمج الفاعل مع to be عشان الكلام يبان طبيعي وسلس مش آلي.",
+    "drill": "I'm /aɪm/ • he's /hiːz/ • we're /wɪər/ • what's /wɒts/",
+    "before": "I am work in a bank and I have 25 years.",
+    "after": "I work at a bank, and I'm 25 years old.",
+    "mission": "Introduce yourself in one minute using I'm, I've and I'd. Ask your partner a follow-up question, then swap roles.",
+    "missionAr": "اتعرّفوا على بعض في دقيقة لكل واحد. استخدموا ٣ اختصارات وبدّلوا الأدوار.",
+    "phrases": [
+      [
+        "I'm originally from...",
+        "Say where you come from",
+        "أصلي من",
+        "I'm originally from Alexandria, though I live in Cairo now.",
+        "Phrase"
+      ],
+      [
+        "I work as a...",
+        "Name your job",
+        "أعمل في وظيفة",
+        "I work as a graphic designer for a small studio.",
+        "Phrase"
+      ],
+      [
+        "People usually say I'm...",
+        "Describe a first impression",
+        "عادةً يقول الناس إنني",
+        "People usually say I'm calm and easy to talk to.",
+        "Phrase"
+      ]
+    ],
+    "solo": "Introduce yourself in one minute. Use I'm for your name, I've for an experience and I'd like to for a goal.",
+    "soloAr": "عرّف نفسك في دقيقة. استخدم I'm مع اسمك، وI've مع تجربة مرّيت بيها، وI'd like to مع هدف نفسك تحققه.",
+    "mistakes": [
+      {
+        "before": "I am work in a bank and I have 25 years.",
+        "after": "I work at a bank, and I'm 25 years old.",
+        "noteAr": "لا نضع am قبل الفعل العادي، ونستخدم to be مع العمر وليس have.",
+        "noteEn": "Don't use 'am' before an action verb, and use 'be' (not 'have') for age."
+      },
+      {
+        "before": "I am from the Egypt and I live in Cairo since three years.",
+        "after": "I'm from Egypt, and I've lived in Cairo for three years.",
+        "noteAr": "اسم Egypt لا يأخذ the، ومع مدة مستمرة نستخدم المضارع التام وfor.",
+        "noteEn": "Drop 'the' before Egypt, and use Present Perfect + 'for' for duration."
+      },
+      {
+        "before": "I am shy person when I meet a new peoples.",
+        "after": "I'm a shy person when I meet new people.",
+        "noteAr": "الصفة + الاسم المفرد يحتاجان a، وكلمة people جمع أصلاً بدون s.",
+        "noteEn": "Use 'a' before a singular countable noun phrase, and 'people' never takes '-s'."
+      },
+      {
+        "before": "People notice first time my smile and that I am very friendly.",
+        "after": "The first thing people usually notice about me is my smile and how friendly I am.",
+        "noteAr": "ترتيب الجملة الطبيعية في الإنجليزية يبدأ بالفاعل/الموضوع بوضوح ثم الخبر.",
+        "noteEn": "Keep the subject clear and natural using 'The first thing people notice is...'."
+      },
+      {
+        "before": "One interesting fact is I like play chess alone.",
+        "after": "One interesting fact about me is that I like playing chess alone.",
+        "noteAr": "نضيف about me وthat للربط الطبيعي، ونستخدم -ing بعد like.",
+        "noteEn": "Add 'about me is that' for smooth framing, and use V-ing or 'to + V' after 'like'."
+      }
+    ]
+  },
+  {
+    "id": "routine",
+    "number": 2,
+    "title": "My Daily Routine & Habits",
+    "ar": "روتيني اليومي وعاداتي",
+    "band": "A1–A2",
+    "questions": [
+      "What does a typical weekday look like for you from morning to night?",
+      "Are you a morning person or a night owl? Why?",
+      "What's one small habit that improves your day?",
+      "Is there a bad habit you usually try to avoid?"
+    ],
+    "grammar": "Present Simple + Adverbs of Frequency",
+    "grammarAr": "Present Simple + Adverbs of Frequency (always, usually, often, sometimes, hardly ever, never) — الظرف بيجي قبل الفعل العادي، وبعد to be؛ ومننساش -s مع he/she/it.",
+    "example": "My brother usually wakes up at six, but I'm rarely awake before eight.",
+    "sound": "Final -s / -es (/s/, /z/, /ɪz/)",
+    "soundAr": "نطق نهاية -s / -es — ليها 3 أصوات حسب آخر حرف في الكلمة: /s/ (بعد p, t, k, f)، /z/ (بعد الأصوات المجهورة وحروف العلة)، /ɪz/ (بعد s, sh, ch, z, x).",
+    "drill": "works /wɜːrks/ • goes /ɡoʊz/ • reads /riːdz/ • watches /ˈwɒtʃɪz/",
+    "before": "He wake up always late.",
+    "after": "He always wakes up late.",
+    "mission": "Describe two real habits and one invented habit. Guess which is invented.",
+    "missionAr": "احكي عادتين حقيقيتين وواحدة من خيالك. خلّي زميلك يخمّن العادة اللي اخترعتها.",
+    "phrases": [
+      [
+        "On a typical day, I...",
+        "Describe an ordinary day",
+        "في يوم عادي",
+        "On a typical day, I grab a coffee and check my emails before nine.",
+        "Phrase"
+      ],
+      [
+        "The first thing I do is...",
+        "Start a sequence of actions",
+        "أول شيء أفعله هو",
+        "The first thing I do is stretch and drink a glass of water.",
+        "Phrase"
+      ],
+      [
+        "I hardly ever...",
+        "Say something is very rare",
+        "نادرًا جدًا ما",
+        "I hardly ever eat fast food during the week.",
+        "Phrase"
+      ]
+    ],
+    "solo": "Describe a friend's morning in three sentences. Listen for the endings in gets, goes and watches.",
+    "soloAr": "احكي صباح صاحبك في ٣ جمل. ركّز على نطق آخر gets وgoes وwatches.",
+    "mistakes": [
+      {
+        "before": "He wake up always late.",
+        "after": "He always wakes up late.",
+        "noteAr": "نضيف -s مع he/she/it، وظرف التكرار يأتي قبل الفعل الأساسي.",
+        "noteEn": "Add '-s' for he/she/it, and place frequency adverbs before the main verb."
+      },
+      {
+        "before": "Usually I am drink coffee in the morning.",
+        "after": "I usually drink coffee in the morning.",
+        "noteAr": "لا نجمع am مع فعل مضارع بسيط؛ الصحيح I usually drink.",
+        "noteEn": "Don't put 'am' before a Present Simple action verb."
+      },
+      {
+        "before": "I am a morning person because I feel always active early.",
+        "after": "I'm a morning person because I always feel active early.",
+        "noteAr": "ظرف التكرار always يأتي قبل الفعل العادي feel.",
+        "noteEn": "Frequency adverbs like 'always' go before action verbs like 'feel'."
+      },
+      {
+        "before": "My sister don't watches TV before sleep.",
+        "after": "My sister doesn't watch TV before bed.",
+        "noteAr": "مع المفرد نستخدم doesn't ونعيد الفعل للمصدر بدون -es.",
+        "noteEn": "Use 'doesn't' with he/she/it and keep the base verb without '-es'."
+      },
+      {
+        "before": "I try avoid to check my phone late night.",
+        "after": "I try to avoid checking my phone late at night.",
+        "noteAr": "try تاخد to، وavoid تاخد -ing، ونقول late at night.",
+        "noteEn": "Use 'try to + V', 'avoid + V-ing', and the preposition 'at' in 'late at night'."
+      }
+    ]
+  },
+  {
+    "id": "family",
+    "number": 3,
+    "title": "Family, Friends & Relationships",
+    "ar": "العائلة والأصدقاء والعلاقات",
+    "band": "A1–A2",
+    "questions": [
+      "Who are you closest to in your family, and what makes your bond special?",
+      "How did you meet your best friend?",
+      "What qualities do you value most in a good friend?",
+      "Do you look more like your mother or your father — in looks or personality?"
+    ],
+    "grammar": "Have/Has & Possessive 's",
+    "grammarAr": "Have / Has & Possessive 's — بنستخدم 's للملكية مع الأشخاص بدل of (my brother's friend مش the friend of my brother).",
+    "example": "My best friend's family has a small café near my house.",
+    "sound": "/p/ vs. /b/ Aspiration",
+    "soundAr": "الفرق بين /p/ و/b/ (Aspiration) — الـ /p/ بيطلع معاها دفقة هوا خفيفة (تقدر تختبرها بورقة قدام فمك)، أما الـ /b/ ففيها اهتزاز في الحنجرة ومفيش دفقة هوا قوية.",
+    "drill": "people /ˈpiːpəl/ • parent /ˈpeərənt/ • best /best/ • brother /ˈbrʌðər/ • part vs. Bart • park vs. bark",
+    "before": "The wife of my brother is very kind.",
+    "after": "My brother's wife is very kind.",
+    "mission": "Describe a family member using two words with /p/ and two with /b/.",
+    "missionAr": "اوصف حد من عيلتك بكلمتين فيهم /p/ وكلمتين فيهم /b/. خلّي زميلك يحدّد الكلمات.",
+    "phrases": [
+      [
+        "I'm really close to...",
+        "Describe a strong relationship",
+        "أنا قريب جدًا من",
+        "I'm really close to my older sister because we share everything.",
+        "Phrase"
+      ],
+      [
+        "We get along because...",
+        "Explain why you have a good relationship",
+        "نتفاهم لأن",
+        "We get along because we have the same sense of humor.",
+        "Phrase"
+      ],
+      [
+        "One thing I appreciate about him/her is...",
+        "Name a quality you value in someone",
+        "شيء أقدّره فيه أو فيها هو",
+        "One thing I appreciate about him is how patient he always is.",
+        "Phrase"
+      ]
+    ],
+    "solo": "Describe someone close to you using people, patient, busy and best. Hear the difference between /p/ and /b/.",
+    "soloAr": "اوصف حد قريب منك باستخدام people وpatient وbusy وbest. ركّز على الفرق بين /p/ و/b/.",
+    "mistakes": [
+      {
+        "before": "The wife of my brother is very kind.",
+        "after": "My brother's wife is very kind.",
+        "noteAr": "مع الأشخاص نستخدم ملكية 's بدل التركيب الحرفي the ... of.",
+        "noteEn": "Use possessive 's for people instead of 'the ... of ...'."
+      },
+      {
+        "before": "I am very close from my mother.",
+        "after": "I'm really close to my mother.",
+        "noteAr": "حرف الجر الصحيح مع close (بمعنى قريب عاطفياً) هو to وليس from.",
+        "noteEn": "Use 'close to' (not 'close from') for relationships."
+      },
+      {
+        "before": "We met each other when we was in the university.",
+        "after": "We met when we were at university.",
+        "noteAr": "الضمير we يأخذ were، وعبارة at university لا تحتاج the.",
+        "noteEn": "Use 'were' with 'we', and say 'at university' without 'the'."
+      },
+      {
+        "before": "My best friend have a good heart and he never lie.",
+        "after": "My best friend has a good heart, and he never lies.",
+        "noteAr": "المفرد الغائب يحتاج has وlies مع -s المضارع البسيط.",
+        "noteEn": "Use third-person singular 'has' and 'lies' in Present Simple."
+      },
+      {
+        "before": "I look like my father more in the personality.",
+        "after": "I'm more like my father in personality.",
+        "noteAr": "للشخصية نستخدم be like، وللشكل نستخدم look like.",
+        "noteEn": "Use 'be like' for personality; 'look like' is usually for appearance."
+      }
+    ]
+  },
+  {
+    "id": "neighborhood",
+    "number": 4,
+    "title": "Home, Neighborhood & Living Space",
+    "ar": "البيت والحي ومكان السكن",
+    "band": "A1–A2",
+    "questions": [
+      "Can you describe your neighborhood in three words? What's it like?",
+      "What's your favorite spot in your home, and why do you like it?",
+      "What places are near your house (cafés, parks, supermarkets, metro)?",
+      "What would you change about your area if you could?"
+    ],
+    "grammar": "There is / There are + Prepositions of Place",
+    "grammarAr": "There is / There are + Prepositions of Place (next to, across from, behind, between, nearby) — نستخدم There is للمفرد وغير المعدود، وThere are للجمع (بدل ترجمة \"في\" بـ have).",
+    "example": "There's a quiet park across from my building, and there are three cafés next to it.",
+    "sound": "Voiced /ð/ vs. Voiceless /θ/",
+    "soundAr": "نطق th: المجهور /ð/ مقابل المهموس /θ/ — طرف اللسان يطلع بره الأسنان في الحالتين (مش /s/ ولا /z/ ولا /d/): /ð/ مع اهتزاز، /θ/ هوا فقط.",
+    "drill": "there /ðeər/ • this /ðɪs/ • they /ðeɪ/ vs. think /θɪŋk/ • three /θriː/ • bathroom /ˈbæθruːm/",
+    "before": "In my street have many shops.",
+    "after": "There are many shops on my street.",
+    "mission": "Describe your room in 60 seconds. Ask a partner to sketch the layout.",
+    "missionAr": "اوصف أوضتك في دقيقة وخلّي زميلك يرسم أماكن الحاجات من وصفك.",
+    "phrases": [
+      [
+        "I live in a... neighborhood.",
+        "Describe the area where you live",
+        "أسكن في حيّ",
+        "I live in a quiet, tree-lined neighborhood near the park.",
+        "Phrase"
+      ],
+      [
+        "Right across from my place, there's...",
+        "Locate something opposite your home",
+        "مقابل بيتي مباشرة يوجد",
+        "Right across from my place, there's a cozy bakery.",
+        "Phrase"
+      ],
+      [
+        "What I love most about it is...",
+        "Point out your favourite feature",
+        "أكثر ما أحبه فيه هو",
+        "What I love most about it is that everything is within walking distance.",
+        "Phrase"
+      ]
+    ],
+    "solo": "Describe where three things are in your room. Close your eyes and repeat their positions.",
+    "soloAr": "حدّد مكان ٣ حاجات في أوضتك بالإنجليزي، واقفل عينيك وكرر وصفك.",
+    "mistakes": [
+      {
+        "before": "In my street have many shops.",
+        "after": "There are many shops on my street.",
+        "noteAr": "للتعبير عن وجود أشياء نستخدم There is/are وليس have، ومع الشارع نستخدم on.",
+        "noteEn": "Use 'There is/are' (not 'have') to say things exist, and 'on my street'."
+      },
+      {
+        "before": "My neighborhood is calm and there is a lot of trees.",
+        "after": "My neighborhood is calm, and there are a lot of trees.",
+        "noteAr": "الاسم الجمع trees يأخذ There are وليس There is.",
+        "noteEn": "Use 'There are' before plural nouns like 'trees'."
+      },
+      {
+        "before": "My favorite spot is the balcony because next to a garden.",
+        "after": "My favorite spot is the balcony because it's next to a garden.",
+        "noteAr": "لا ننسى الفاعل والفعل المساعد it's في الجملة الثانوية.",
+        "noteEn": "Always include the subject and verb ('it's') in the clause."
+      },
+      {
+        "before": "There is a supermarket in front the metro station.",
+        "after": "There's a supermarket in front of the metro station.",
+        "noteAr": "التعبير الكامل هو in front of وليس in front بدون of.",
+        "noteEn": "Include 'of' in the phrase 'in front of'."
+      },
+      {
+        "before": "If I can change something, I will add more parks.",
+        "after": "If I could change something, I'd add more parks.",
+        "noteAr": "للتخيل والتمني غير الواقعي نستخدم الماضي البسيط مع could وwould.",
+        "noteEn": "Use Second Conditional ('If I could..., I'd...') for hypothetical changes."
+      }
+    ]
+  },
+  {
+    "id": "dining",
+    "number": 5,
+    "title": "Food, Cafés & Eating Out",
+    "ar": "الأكل والكافيهات والأكل بره",
+    "band": "A1–A2",
+    "questions": [
+      "What's your ultimate comfort food, and how often do you eat it?",
+      "Do you prefer home-cooked meals or eating out at restaurants? Why?",
+      "How would you order your favorite drink and snack at a café?",
+      "Is there any food you'd never try or really dislike?"
+    ],
+    "grammar": "Countable vs. Uncountable + Polite Ordering",
+    "grammarAr": "Countable vs. Uncountable (some/any/a lot of) + Polite Ordering (I'd like / Could I have...?) — نبعد عن Give me أو I want في المطاعم، ونعرف إن bread, rice, coffee, advice غير معدودة.",
+    "example": "Could I have some sparkling water and a few napkins, please? I don't need any sugar.",
+    "sound": "Short /ɪ/ vs. Long /iː/",
+    "soundAr": "الحركة القصيرة /ɪ/ مقابل الطويلة /iː/ — الفرق مش بس في الطول، في وضع الفم كمان: /iː/ الفم مفرود ومشدود، /ɪ/ الفم مسترخي وأوسع شوية.",
+    "drill": "sit /sɪt/ vs. seat /siːt/ • chip /tʃɪp/ vs. cheap /tʃiːp/ • it /ɪt/ vs. eat /iːt/ • sweet /swiːt/",
+    "before": "I want two breads and give me coffee.",
+    "after": "I'd like two slices of bread and a coffee, please.",
+    "mission": "Play a waiter and a guest. Order a meal and a drink politely.",
+    "missionAr": "واحد منكم يمثّل دور الجرسون والتاني يطلب أكلة ومشروب بأدب. بدّلوا الأدوار.",
+    "phrases": [
+      [
+        "I'm a big fan of...",
+        "Say you really like something",
+        "أنا من محبّي",
+        "I'm a big fan of spicy street food, especially on weekends.",
+        "Phrase"
+      ],
+      [
+        "Could I please have...?",
+        "Order something politely",
+        "هل يمكنني أن أطلب",
+        "Could I please have an iced latte with oat milk?",
+        "Phrase"
+      ],
+      [
+        "Nothing beats homemade...",
+        "Say homemade food is the best",
+        "لا شيء يضاهي ما يُحضّر في البيت",
+        "Nothing beats homemade soup when you're feeling tired.",
+        "Phrase"
+      ]
+    ],
+    "solo": "Order a meal and a drink aloud. Ask politely about one ingredient.",
+    "soloAr": "اطلب أكلة ومشروب بصوت عالي واسأل بأدب عن مكوّن في الأكلة.",
+    "mistakes": [
+      {
+        "before": "I want two breads and give me coffee.",
+        "after": "I'd like two slices of bread and a coffee, please.",
+        "noteAr": "كلمة bread غير معدودة (slices of bread)، ونستخدم I'd like للطلب بأدب.",
+        "noteEn": "'Bread' is uncountable ('slices of bread'); use 'I'd like' to order politely."
+      },
+      {
+        "before": "I prefer eating at home than eating in restaurants.",
+        "after": "I prefer eating at home to eating out at restaurants.",
+        "noteAr": "حرف الجر الصحيح مع prefer هو to وليس than.",
+        "noteEn": "Use 'prefer X to Y' (not 'than')."
+      },
+      {
+        "before": "Can I have some informations about the ingredients?",
+        "after": "Could I have some information about the ingredients?",
+        "noteAr": "كلمة information غير معدودة فلا تُجمع بـ -s.",
+        "noteEn": "'Information' is uncountable and never takes a plural '-s'."
+      },
+      {
+        "before": "I don't drink much coffees, only one cup every day.",
+        "after": "I don't drink much coffee, just one cup a day.",
+        "noteAr": "نقول much coffee بدون -s عند الحديث عن المشروب عامةً.",
+        "noteEn": "Use uncountable 'coffee' with 'much' when talking about it generally."
+      },
+      {
+        "before": "I am not liking seafood because its smell is too strong.",
+        "after": "I don't like seafood because the smell is too strong.",
+        "noteAr": "فعل like من أفعال الحالة ولا يُستخدم عادةً في المضارع المستمر.",
+        "noteEn": "'Like' is a stative verb and shouldn't be used in the continuous form."
+      }
+    ]
+  },
+  {
+    "id": "hobbies",
+    "number": 6,
+    "title": "Free Time, Hobbies & Weekends",
+    "ar": "وقت الفراغ والهوايات والويك إند",
+    "band": "A1–A2",
+    "questions": [
+      "How do you usually spend your weekends when you have zero obligations?",
+      "What hobbies do you genuinely enjoy, and which ones can't you stand?",
+      "Have you picked up any new hobby recently, or is there one you want to try?",
+      "Do you prefer relaxing alone or going out with friends to recharge?"
+    ],
+    "grammar": "Like / Love / Enjoy / Can't stand + V-ing",
+    "grammarAr": "Like / Love / Enjoy / Hate / Can't stand + V-ing — بعد أفعال التفضيل دي بنستخدم المصدر مضاف له -ing (مش الفعل العادي)، خصوصاً مع enjoy اللي مبتاخدش to أبداً.",
+    "example": "I enjoy cooking on Fridays, but I can't stand washing the dishes afterwards.",
+    "sound": "Final -ing (/ŋ/)",
+    "soundAr": "صوت -ing النهائي /ŋ/ — الصوت بيطلع من الأنف (من مؤخرة اللسان)، ومننطقش حرف g ناشف في الآخر (reading مش readin-G).",
+    "drill": "swimming /ˈswɪmɪŋ/ • cooking /ˈkʊkɪŋ/ • reading /ˈriːdɪŋ/ • hanging out /ˈhæŋɪŋ aʊt/",
+    "before": "I enjoy to watch football with my friends.",
+    "after": "I enjoy watching football with my friends.",
+    "mission": "Speak for 45 seconds about a hobby using three verbs ending in -ing.",
+    "missionAr": "احكي عن هوايتك في ٤٥ ثانية. خلي زميلك يلاحظ نطق آخر ٣ أفعال بتنتهي بـ -ing.",
+    "phrases": [
+      [
+        "In my free time, I'm really into...",
+        "Talk about a favourite hobby",
+        "في وقت فراغي أحب جدًا",
+        "In my free time, I'm really into baking sourdough bread.",
+        "Phrase"
+      ],
+      [
+        "I can't stand...",
+        "Say you strongly dislike something",
+        "لا أطيق",
+        "I can't stand waiting in long lines on a Saturday afternoon.",
+        "Phrase"
+      ],
+      [
+        "It helps me unwind after a long week.",
+        "Explain how an activity helps you relax",
+        "يساعدني على الاسترخاء بعد أسبوع طويل",
+        "It helps me unwind after a long week at the office.",
+        "Phrase"
+      ]
+    ],
+    "solo": "Talk for 45 seconds about your weekend. Use three verbs ending in -ing.",
+    "soloAr": "اتكلم ٤٥ ثانية عن الويك إند مستخدمًا ٣ أفعال بتنتهي بـ -ing.",
+    "mistakes": [
+      {
+        "before": "I enjoy to watch football with my friends.",
+        "after": "I enjoy watching football with my friends.",
+        "noteAr": "فعل enjoy يتبعه الفعل مضافاً إليه -ing وليس to + المصدر.",
+        "noteEn": "Always follow 'enjoy' with a gerund (V-ing), never 'to + verb'."
+      },
+      {
+        "before": "In the weekend, I usually stay in home and read.",
+        "after": "On the weekend, I usually stay at home and read.",
+        "noteAr": "مع weekend نستخدم on/at، ومع home نستخدم at وليس in.",
+        "noteEn": "Use 'on/at the weekend' and 'stay at home'."
+      },
+      {
+        "before": "I can't stand to wake up early on my day off.",
+        "after": "I can't stand waking up early on my day off.",
+        "noteAr": "تعبير can't stand يتبعه -ing في الكلام الطبيعي.",
+        "noteEn": "Follow 'can't stand' with a gerund (V-ing)."
+      },
+      {
+        "before": "Recently I picked a new hobby: to draw portraits.",
+        "after": "Recently I picked up a new hobby: drawing portraits.",
+        "noteAr": "الفعل المركب بمعنى يبدأ هواية هو pick up وليس pick.",
+        "noteEn": "Use the phrasal verb 'pick up' for starting a new hobby."
+      },
+      {
+        "before": "I am prefer relaxing alone for recharging my energy.",
+        "after": "I prefer relaxing alone to recharge my energy.",
+        "noteAr": "لا نضع am قبل prefer، وللغرض نستخدم to + المصدر.",
+        "noteEn": "Drop 'am' before 'prefer', and use 'to + verb' to express purpose."
+      }
+    ]
+  },
+  {
+    "id": "projects",
+    "number": 7,
+    "title": "Right Now & Current Projects",
+    "ar": "اللي بيحصل دلوقتي ومشاريعك الحالية",
+    "band": "A1–A2",
+    "questions": [
+      "What's something new you're working on or learning these days?",
+      "How is your life this month different from your normal routine?",
+      "What are you doing right now to improve your English?",
+      "Are you currently feeling stressed, motivated, or somewhere in between?"
+    ],
+    "grammar": "Present Simple vs. Present Continuous",
+    "grammarAr": "Present Simple vs. Present Continuous — المضارع البسيط للروتين الثابت، والمستمر للّي بيحصل دلوقتي أو لفترة مؤقتة (these days, this month)، مع التذكير إن أفعال الحالة (know, want, like, believe) مبتاخدش -ing.",
+    "example": "I usually take the bus, but this week I'm driving because my friend lent me his car.",
+    "sound": "The Schwa Sound /ə/",
+    "soundAr": "صوت الشوا /ə/ (Schwa) — أهم صوت في الإنجليزية! صوت خفيف ومسترخي جداً بييجي في المقاطع غير المشددة عشان الجملة تبقى طبيعية ومش متقطعة.",
+    "drill": "about /əˈbaʊt/ • today /təˈdeɪ/ • problem /ˈprɒbləm/ • support /səˈpɔːrt/",
+    "before": "I'm knowing him very well, and I read a great book these days.",
+    "after": "I know him very well, and I'm reading a great book these days.",
+    "mission": "Compare your usual routine with two things you are doing this week.",
+    "missionAr": "قارن روتينك بحاجتين بتعملهم الأسبوع ده. اسأل زميلك إيه اللي اتغيّر في أسبوعه.",
+    "phrases": [
+      [
+        "Normally I..., but right now I'm...",
+        "Contrast a habit with a temporary action",
+        "عادةً أفعل كذا لكنني الآن",
+        "Normally I cook dinner, but right now I'm ordering takeout while packing.",
+        "Phrase"
+      ],
+      [
+        "These days, I'm focusing on...",
+        "Describe your current priority",
+        "هذه الأيام أركز على",
+        "These days, I'm focusing on building a steady morning habit.",
+        "Phrase"
+      ],
+      [
+        "I'm currently working on...",
+        "Name a project in progress",
+        "أعمل حاليًا على",
+        "I'm currently working on a small website for my uncle's shop.",
+        "Phrase"
+      ]
+    ],
+    "solo": "Say what you normally do, then name two things you’re doing differently this week.",
+    "soloAr": "قول بتعمل إيه عادةً، وبعدها احكي عن حاجتين بتعملهم بشكل مختلف الأسبوع ده.",
+    "mistakes": [
+      {
+        "before": "I'm knowing him very well, and I read a great book these days.",
+        "after": "I know him very well, and I'm reading a great book these days.",
+        "noteAr": "know فعل حالة لا يأخذ -ing، ومع these days نستخدم المضارع المستمر.",
+        "noteEn": "'Know' is stative (no -ing), and 'these days' calls for Present Continuous."
+      },
+      {
+        "before": "This month I take an English course to improve my speaking.",
+        "after": "This month I'm taking an English course to improve my speaking.",
+        "noteAr": "الأنشطة المؤقتة في الفترة الحالية (this month) تأخذ المضارع المستمر.",
+        "noteEn": "Use Present Continuous for temporary activities happening this month."
+      },
+      {
+        "before": "I'm usually waking up at seven, even on Fridays.",
+        "after": "I usually wake up at seven, even on Fridays.",
+        "noteAr": "الروتين الثابت مع usually يحتاج مضارعاً بسيطاً وليس مستمراً.",
+        "noteEn": "Use Present Simple for fixed habits and routines."
+      },
+      {
+        "before": "Right now I am wanting to change my job soon.",
+        "after": "Right now I want to change my job soon.",
+        "noteAr": "فعل want من أفعال الحالة ولا يُستخدم في المستمر.",
+        "noteEn": "'Want' is a stative verb and stays in the Present Simple."
+      },
+      {
+        "before": "I feel little stressed because I prepare for exams.",
+        "after": "I'm feeling a little stressed because I'm preparing for exams.",
+        "noteAr": "نقول a little stressed ونستخدم المستمر للفعل الجاري هذه الأيام.",
+        "noteEn": "Say 'a little stressed' and use continuous for ongoing temporary preparation."
+      }
+    ]
+  },
+  {
+    "id": "budget",
+    "number": 8,
+    "title": "Shopping, Money & Smart Choices",
+    "ar": "التسوق والفلوس والاختيارات الذكية",
+    "band": "A1–A2",
+    "questions": [
+      "Are you a spender or a saver? Give me a real example.",
+      "Do you prefer shopping online or in physical stores? Why?",
+      "What's the best value purchase you've made recently?",
+      "How do you compare two products before deciding to buy one?"
+    ],
+    "grammar": "Comparatives & Superlatives",
+    "grammarAr": "Comparatives & Superlatives — الصفات القصيرة تاخد -er / the -est، والطويلة تاخد more / the most، ومنحطش more مع -er أبداً؛ ونراجع الشواذ (better/best, worse/worst).",
+    "example": "Online shopping is faster and more convenient, but local stores are often the best choice for clothes.",
+    "sound": "Word Stress (2- & 3-Syllable Words)",
+    "soundAr": "النبر في الكلمات (Word Stress — مقطعين و3 مقاطع) — كل كلمة ليها مقطع واحد \"بياخد البطولة\" (أعلى وأطول وأوضح)، وده اللي بيخلي الأجنبي يفهمك فوراً.",
+    "drill": "exPENsive /ɪkˈspensɪv/ • COMfortable /ˈkʌmfətəbəl/ • deCIDE /dɪˈsaɪd/ • BARgain /ˈbɑːrɡɪn/",
+    "before": "This phone is more better and more cheaper than the old one.",
+    "after": "This phone is better and cheaper than the old one.",
+    "mission": "Compare two products and justify your choice with three comparisons.",
+    "missionAr": "قارن بين منتجين وحاول تقنع زميلك باختيارك باستخدام ٣ مقارنات.",
+    "phrases": [
+      [
+        "Compared to..., it's...",
+        "Compare two things",
+        "بالمقارنة مع",
+        "Compared to last year's model, it's much lighter and faster.",
+        "Phrase"
+      ],
+      [
+        "I'd say I'm more of a...",
+        "Describe your personal preference",
+        "أرى أنني أميل أكثر إلى",
+        "I'd say I'm more of a saver than a spender.",
+        "Phrase"
+      ],
+      [
+        "It's definitely worth the price because...",
+        "Explain why something is good value",
+        "إنه بالتأكيد يستحق ثمنه لأن",
+        "It's definitely worth the price because the battery lasts two full days.",
+        "Phrase"
+      ]
+    ],
+    "solo": "Compare two phones on price, weight and battery life. Say which one you’d buy and why.",
+    "soloAr": "قارن موبايلين في السعر والوزن والبطارية. قول هتشتري أنهي واحد وليه.",
+    "mistakes": [
+      {
+        "before": "This phone is more better and more cheaper than the old one.",
+        "after": "This phone is better and cheaper than the old one.",
+        "noteAr": "لا نجمع more مع صيغ المقارنة القصيرة أو الشاذة مثل better وcheaper.",
+        "noteEn": "Never combine 'more' with '-er' comparatives or irregular 'better'."
+      },
+      {
+        "before": "Shopping online is more easy than go to the mall.",
+        "after": "Shopping online is easier than going to the mall.",
+        "noteAr": "مقارنة easy هي easier، وبعد than نستخدم صيغة -ing للتوازي.",
+        "noteEn": "Use 'easier' (not 'more easy') and parallel '-ing' form after 'than'."
+      },
+      {
+        "before": "That laptop is the most cheapest option in the store.",
+        "after": "That laptop is the cheapest option in the store.",
+        "noteAr": "الصفة القصيرة تأخذ the -est فقط بدون most.",
+        "noteEn": "Don't add 'most' before a superlative ending in '-est'."
+      },
+      {
+        "before": "Before buy anything, I always check the reviews.",
+        "after": "Before buying anything, I always check the reviews.",
+        "noteAr": "بعد حرف الجر before نستخدم الفعل + -ing.",
+        "noteEn": "Use a gerund (V-ing) after the preposition 'before'."
+      },
+      {
+        "before": "It's worst than I expected, so I returned it.",
+        "after": "It was worse than I expected, so I returned it.",
+        "noteAr": "المقارنة مع than هي worse، أما worst فللتفضيل المطلق.",
+        "noteEn": "Use 'worse' for comparing two things; 'worst' is the superlative."
+      }
+    ]
+  },
+  {
+    "id": "stories",
+    "number": 9,
+    "title": "A Memorable Day & Weekend Stories",
+    "ar": "يوم لا يُنسى وحكايات الويك إند",
+    "band": "A1–A2",
+    "questions": [
+      "What did you do last weekend? Did everything go as planned?",
+      "Can you tell me about a day you'll never forget?",
+      "When was the last time you tried something completely new?",
+      "Did anything funny or surprising happen to you last week?"
+    ],
+    "grammar": "Past Simple (Regular & Irregular)",
+    "grammarAr": "Past Simple (Regular -ed, Irregular verbs, Did / didn't) — لما نستخدم did أو didn't بنرجّع الفعل للأصل (بدون ماضي)!",
+    "example": "I planned to stay home, but my friends called me, so we went out and didn't get back until midnight.",
+    "sound": "Final -ed (/t/, /d/, /ɪd/)",
+    "soundAr": "نطق نهاية -ed — 3 أصوات: /ɪd/ فقط بعد t وd، و/t/ بعد الأصوات المهموسة (p, k, f, s, sh, ch)، و/d/ بعد باقي الأصوات المجهورة.",
+    "drill": "wanted /ˈwɒntɪd/ • decided /dɪˈsaɪdɪd/ • worked /wɜːrkt/ • laughed /læft/ • called /kɔːld/",
+    "before": "I didn't went because I was work-ed late.",
+    "after": "I didn't go because I worked late.",
+    "mission": "Sort six past verbs by their final sound. Use three in a weekend story.",
+    "missionAr": "اختاروا ٦ أفعال ماضية وصنّفوها حسب نطق النهاية. احكي عن الويك إند بثلاثة منهم.",
+    "phrases": [
+      [
+        "Last weekend, I ended up...",
+        "Describe an unplanned result",
+        "في نهاية الأسبوع الماضي انتهى بي الأمر إلى",
+        "Last weekend, I ended up taking a spontaneous road trip to the coast.",
+        "Phrase"
+      ],
+      [
+        "What made it special was...",
+        "Explain why a memory stands out",
+        "ما جعله مميزًا هو",
+        "What made it special was seeing all my old school friends together.",
+        "Phrase"
+      ],
+      [
+        "I didn't expect it, but...",
+        "Introduce a surprise",
+        "لم أتوقع ذلك لكن",
+        "I didn't expect it, but the surprise dinner made my whole week.",
+        "Phrase"
+      ]
+    ],
+    "solo": "Group worked, played, wanted, watched, called and needed by their final sound. Use three in a story.",
+    "soloAr": "صنّف worked وplayed وwanted وwatched وcalled وneeded حسب نطق آخرها. احكي قصة بثلاثة منهم.",
+    "mistakes": [
+      {
+        "before": "I didn't went because I was work-ed late.",
+        "after": "I didn't go because I worked late.",
+        "noteAr": "بعد didn't يعود الفعل للمصدر go، ونقول worked بدون was.",
+        "noteEn": "Use the base verb after 'didn't' and simple past 'worked' without 'was'."
+      },
+      {
+        "before": "Last weekend I meeted my friends and we eat pizza.",
+        "after": "Last weekend I met my friends, and we ate pizza.",
+        "noteAr": "الفعلان meet وeat غير منتظمين: الماضي met وate.",
+        "noteEn": "'Meet' and 'eat' are irregular verbs: 'met' and 'ate'."
+      },
+      {
+        "before": "Did you went to the cinema on Friday?",
+        "after": "Did you go to the cinema on Friday?",
+        "noteAr": "في السؤال بـ Did يعود الفعل الأساسي للمصدر go.",
+        "noteEn": "Always use the base verb after 'Did' in questions."
+      },
+      {
+        "before": "It was happened suddenly while we were laughing.",
+        "after": "It happened suddenly while we were laughing.",
+        "noteAr": "فعل happen لازم ولا يُبنى للمجهول بـ was.",
+        "noteEn": "'Happen' is intransitive and never takes 'was' in active stories."
+      },
+      {
+        "before": "I never will forget that day in the beach.",
+        "after": "I'll never forget that day at the beach.",
+        "noteAr": "ظرف never يأتي بعد الفعل المساعد will، ومع beach نستخدم at/on.",
+        "noteEn": "Place 'never' after 'will', and say 'at/on the beach'."
+      }
+    ]
+  },
+  {
+    "id": "plans",
+    "number": 10,
+    "title": "Future Plans & Goals",
+    "ar": "خطط المستقبل والأهداف",
+    "band": "A1–A2",
+    "questions": [
+      "What are your top two goals for the next six months?",
+      "What are you going to do this coming weekend?",
+      "If I ask you for a coffee right now, will you say yes or make a plan for later?",
+      "Where do you see yourself in three years?"
+    ],
+    "grammar": "Be going to vs. Will",
+    "grammarAr": "Be going to vs. Will — going to للخطة أو النية المسبقة (أنت مقررها فعلاً)، وwill للقرار السريع وقت الكلام أو الوعد أو التوقع الشخصي.",
+    "example": "I'm going to start a gym routine on Sunday. Wait — you need a ride? I'll pick you up!",
+    "sound": "Natural Reductions (gonna / wanna)",
+    "soundAr": "الاختزالات الطبيعية (Natural Reductions) — في الكلام السريع (مش الكتابة الرسمية!) going to بتتخفف لـ gonna /ˈɡənə/ وwant to بتتخفف لـ wanna /ˈwɒnə/ عشان الإيقاع يبقى سلس.",
+    "drill": "I'm gonna start... • Are you gonna join? • I wanna improve... • don't wanna miss...",
+    "before": "I'm going start on Sunday.",
+    "after": "I'm going to start on Sunday.",
+    "mission": "Respond to a sudden problem with will. Then describe a plan using going to.",
+    "missionAr": "خلّي زميلك يفاجئك بمشكلة وردّ بـ will. بعدها احكي له عن خطة جاهزة بـ going to.",
+    "phrases": [
+      [
+        "I'm going to...",
+        "Describe an existing plan",
+        "أنوي أن",
+        "I'm going to repaint my bedroom sometime next month.",
+        "Phrase"
+      ],
+      [
+        "I think I'll...",
+        "Make a decision as you speak",
+        "أعتقد أنني سأفعل",
+        "I think I'll stay in tonight and get some extra rest.",
+        "Phrase"
+      ],
+      [
+        "My plan is to...",
+        "State your intention",
+        "خطتي هي أن",
+        "My plan is to finish this course before the end of summer.",
+        "Phrase"
+      ]
+    ],
+    "solo": "Your phone just died. Say what you’ll do now, then describe a weekend plan using going to.",
+    "soloAr": "موبايلك فصل فجأة. ردّ باستخدام will، وبعدها احكي عن خطة الويك إند باستخدام going to.",
+    "mistakes": [
+      {
+        "before": "I'm going start on Sunday.",
+        "after": "I'm going to start on Sunday.",
+        "noteAr": "صيغة المستقبل للخطط لا بد أن تحتوي على to بين going والفعل.",
+        "noteEn": "Include 'to' in the structure 'be going to + verb'."
+      },
+      {
+        "before": "Wait, you forgot your wallet? I'm going to lend you some money.",
+        "after": "Wait, you forgot your wallet? I'll lend you some money.",
+        "noteAr": "للعرض أو القرار السريع لحظة الكلام نستخدم will وليس going to.",
+        "noteEn": "Use 'will' (not 'going to') for spontaneous offers and decisions."
+      },
+      {
+        "before": "I will visit my grandma tomorrow — we already planned it last week.",
+        "after": "I'm going to visit my grandma tomorrow — we planned it last week.",
+        "noteAr": "للخطة المقررة مسبقاً نستخدم be going to.",
+        "noteEn": "Use 'be going to' for plans already decided before speaking."
+      },
+      {
+        "before": "In three years, I see myself to lead a small team.",
+        "after": "In three years, I see myself leading a small team.",
+        "noteAr": "التعبير الثابت هو see myself + V-ing.",
+        "noteEn": "Use the pattern 'see myself + V-ing'."
+      },
+      {
+        "before": "I'm going to going to the gym three times a week.",
+        "after": "I'm going to go to the gym three times a week.",
+        "noteAr": "بعد going to يأتي المصدر go، وليس going.",
+        "noteEn": "Follow 'going to' with the base verb 'go' (or simply say 'I'm going to the gym')."
+      }
+    ]
+  },
+  {
+    "id": "travel",
+    "number": 11,
+    "title": "Travel, Trips & Cultural Experiences",
+    "ar": "السفر والرحلات وتجارب جديدة",
+    "band": "A2–B1",
+    "questions": [
+      "Have you ever visited a place that completely surprised you?",
+      "What's the best trip you've taken so far, and when did you go?",
+      "Which country or city haven't you visited yet, but would love to see?",
+      "Do you prefer planning every detail of a trip or going with the flow?"
+    ],
+    "grammar": "Present Perfect vs. Past Simple",
+    "grammarAr": "Present Perfect vs. Past Simple — نستخدم المضارع التام للسؤال عن تجربة عامة بدون وقت محدد (Have you ever...? / already / yet)، وأول ما نحدد وقت (in 2023 / last summer) نتحول فوراً للماضي البسيط!",
+    "example": "I've been to Alex many times. I went there last August with my cousins.",
+    "sound": "Weak Forms (have / has / been)",
+    "soundAr": "الأشكال الضعيفة لـ have / has / been (Weak Forms) — في الجمل الطبيعية مبنضغطش على الأفعال المساعدة، فبتطلع خفيفة وسريعة.",
+    "drill": "have /əv/ (Have you ever...) • has /əz/ (He's already...) • been /bɪn/ (مش /biːn/ الطويلة)",
+    "before": "I have visited Istanbul last year.",
+    "after": "I visited Istanbul last year.",
+    "mission": "Find a shared travel experience. Ask when and where it happened.",
+    "missionAr": "دوروا على تجربة سفر مشتركة واسألوا بعض حصلت فين وإمتى.",
+    "phrases": [
+      [
+        "I've never..., but I'd love to...",
+        "Talk about a new experience you would like to try",
+        "لم أجرب ذلك من قبل لكنني أود",
+        "I've never seen snow in real life, but I'd love to try skiing.",
+        "Phrase"
+      ],
+      [
+        "I've already...",
+        "Mention something completed",
+        "سبق لي بالفعل",
+        "I've already booked our train tickets for Friday morning.",
+        "Phrase"
+      ],
+      [
+        "The highlight of the trip was...",
+        "Describe the best part of a journey",
+        "أجمل ما في الرحلة كان",
+        "The highlight of the trip was watching the sunrise from the rooftop.",
+        "Phrase"
+      ]
+    ],
+    "solo": "Say one thing you’ve done on a trip. Then say when and where you did it.",
+    "soloAr": "احكي عن تجربة سفر بـ I've، وبعد كده قول حصلت فين وإمتى بالماضي البسيط.",
+    "mistakes": [
+      {
+        "before": "I have visited Istanbul last year.",
+        "after": "I visited Istanbul last year.",
+        "noteAr": "وجود زمن محدد مثل last year يفرض الماضي البسيط وليس المضارع التام.",
+        "noteEn": "A finished past time ('last year') requires Past Simple, not Present Perfect."
+      },
+      {
+        "before": "Did you ever go to Luxor before?",
+        "after": "Have you ever been to Luxor?",
+        "noteAr": "للسؤال عن تجربة عامة طوال العمر نستخدم Have you ever been to...؟",
+        "noteEn": "Use Present Perfect ('Have you ever been to...?') for life experiences."
+      },
+      {
+        "before": "I didn't visit Japan yet, but it's on my list.",
+        "after": "I haven't visited Japan yet, but it's on my list.",
+        "noteAr": "كلمة yet تأتي عادةً مع المضارع التام المنفي.",
+        "noteEn": "Pair 'yet' with Present Perfect negative ('haven't visited')."
+      },
+      {
+        "before": "My friend has gone to Paris twice and loved it.",
+        "after": "My friend has been to Paris twice and loved it.",
+        "noteAr": "للتعبير عن الذهاب والعودة نستخدم been to وليس gone to.",
+        "noteEn": "Use 'been to' for a completed visit; 'gone to' means still there."
+      },
+      {
+        "before": "When we arrived to the airport, we were already late.",
+        "after": "When we arrived at the airport, we were already late.",
+        "noteAr": "الفعل arrive يأخذ at مع المباني والأماكن الصغيرة وin مع المدن والدول.",
+        "noteEn": "Use 'arrive at' (not 'arrive to') for specific places like an airport."
+      }
+    ]
+  },
+  {
+    "id": "health",
+    "number": 12,
+    "title": "Health, Fitness & Energy",
+    "ar": "الصحة والرياضة والنشاط",
+    "band": "A2–B1",
+    "questions": [
+      "What do you do to stay healthy and keep your energy up?",
+      "What advice should people follow if they sit at a desk all day?",
+      "What's one health rule you have to follow, and one thing you think people don't have to worry about too much?",
+      "How does your sleep affect your mood the next day?"
+    ],
+    "grammar": "Modals (should, have to, don't have to, mustn't)",
+    "grammarAr": "Modals of Advice & Obligation (should, have to, don't have to, mustn't) — فرق جوهري: don't have to معناها \"مش مضطر (براحتك)\"، أما mustn't معناها \"ممنوع/خطر\".",
+    "example": "You don't have to run a marathon to stay fit, but you shouldn't skip sleep.",
+    "sound": "Silent Letters",
+    "soundAr": "الحروف الصامتة (Silent Letters) — حروف بتتكتب ومبتتنطقش خالص في كلمات صحة ورياضة مشهورة جداً.",
+    "drill": "should /ʃʊd/ (الـ l ساكتة) • walk /wɔːk/ • talk /tɔːk/ • listen /ˈlɪsən/ • muscle /ˈmʌsəl/ • knee /niː/",
+    "before": "You mustn't pay for this gym today; it's free!",
+    "after": "You don't have to pay today; it's free!",
+    "mission": "Play coach and client. Ask about sleep habits and practise advice and obligation.",
+    "missionAr": "اسأل زميلك عن عادات النوم وقدّم نصيحة. بعدها بدّلوا الأدوار.",
+    "phrases": [
+      [
+        "If you ask me, you should...",
+        "Offer advice",
+        "في رأيي عليك أن",
+        "If you ask me, you should take a short screen break every hour.",
+        "Phrase"
+      ],
+      [
+        "You really don't have to...",
+        "Explain that something is optional",
+        "حقًا لا يلزمك أن",
+        "You really don't have to join a gym just to stay active.",
+        "Phrase"
+      ],
+      [
+        "What keeps me energized is...",
+        "Say what gives you energy",
+        "ما يحافظ على نشاطي هو",
+        "What keeps me energized is getting eight hours of solid sleep.",
+        "Phrase"
+      ]
+    ],
+    "solo": "Imagine you’re tired after a late night. Give yourself advice using should, have to and don’t have to.",
+    "soloAr": "تخيّل إنك مرهق بعد سهرة. انصح نفسك باستخدام should وhave to وdon’t have to.",
+    "mistakes": [
+      {
+        "before": "You mustn't pay for this gym today; it's free!",
+        "after": "You don't have to pay today; it's free!",
+        "noteAr": "don't have to تعني لست مضطراً، أما mustn't فتعني ممنوع.",
+        "noteEn": "Use 'don't have to' for no obligation; 'mustn't' means forbidden."
+      },
+      {
+        "before": "You should to drink more water during the day.",
+        "after": "You should drink more water during the day.",
+        "noteAr": "الأفعال الناقصة مثل should يتبعها المصدر مباشرة بدون to.",
+        "noteEn": "Modal verbs like 'should' take the bare infinitive without 'to'."
+      },
+      {
+        "before": "People who sit all day must stretching every hour.",
+        "after": "People who sit all day should stretch every hour.",
+        "noteAr": "بعد must/should يأتي الفعل مجرداً بدون -ing.",
+        "noteEn": "Follow modal verbs with the base verb, never '-ing'."
+      },
+      {
+        "before": "Good sleep affects on my mood the next day.",
+        "after": "Good sleep affects my mood the next day.",
+        "noteAr": "الفعل affect متعدٍّ ولا يأخذ حرف الجر on.",
+        "noteEn": "'Affect' takes a direct object without 'on'."
+      },
+      {
+        "before": "I mustn't forget that I have to doing exercise today.",
+        "after": "I mustn't forget that I have to exercise today.",
+        "noteAr": "بعد have to يأتي المصدر مباشرةً وليس -ing.",
+        "noteEn": "Use the base verb after 'have to', never '-ing'."
+      }
+    ]
+  },
+  {
+    "id": "career",
+    "number": 13,
+    "title": "Work, Study & Career Path",
+    "ar": "الشغل والدراسة والمسار المهني",
+    "band": "A2–B1",
+    "questions": [
+      "How long have you been working in your field or studying your major?",
+      "What's the most challenging part of your daily work or studies?",
+      "What skills have you been trying to develop lately?",
+      "Do you prefer working independently or as part of a team?"
+    ],
+    "grammar": "Present Perfect Continuous + for / since",
+    "grammarAr": "Present Perfect Continuous + for / since — للتأكيد على استمرار فعل بدأ في الماضي ولسه مكمل لحد دلوقتي: for للمدة الكاملة (for three years)، وsince لبداية الوقت (since 2022).",
+    "example": "I've been learning English for six months, and I've been practicing speaking since October.",
+    "sound": "/v/ vs. /f/ Voicing",
+    "soundAr": "التمييز بين /v/ و/f/ (Voicing) — في الاتنين الأسنان العلوية تلمس الشفة السفلية؛ الفرق إن /v/ فيه اهتزاز صوتي واضح في الحنجرة (عشان مننطقش very زي fery).",
+    "drill": "very /ˈveri/ • live /lɪv/ vs. life /laɪf/ • have /hæv/ • love /lʌv/ • save /seɪv/ vs. safe /seɪf/",
+    "before": "I am working here since two years.",
+    "after": "I've been working here for two years.",
+    "mission": "Choose for or since for five time expressions and describe your current work.",
+    "missionAr": "اختبروا بعض في for وsince بخمس تعبيرات زمنية واحكوا عن شغلكم الحالي.",
+    "phrases": [
+      [
+        "I've been doing... for...",
+        "Describe how long an activity has continued",
+        "أمارس هذا منذ مدة",
+        "I've been doing freelance design for nearly four years.",
+        "Phrase"
+      ],
+      [
+        "Ever since..., I've been...",
+        "Connect a starting point with the present",
+        "منذ ذلك الوقت وأنا",
+        "Ever since I switched teams, I've been learning something new every week.",
+        "Phrase"
+      ],
+      [
+        "The toughest part is..., but I love...",
+        "Contrast a challenge and a reward",
+        "أصعب جزء هو لكنني أحب",
+        "The toughest part is the deadlines, but I love solving tricky problems.",
+        "Phrase"
+      ]
+    ],
+    "solo": "Choose for or since with Monday, two weeks, 2020, an hour and yesterday. Use two in sentences.",
+    "soloAr": "اختار for أو since مع Monday وtwo weeks و2020 وan hour وyesterday. استخدم اتنين في جمل.",
+    "mistakes": [
+      {
+        "before": "I am working here since two years.",
+        "after": "I've been working here for two years.",
+        "noteAr": "لعمل مستمر من الماضي نستخدم المضارع التام المستمر، ومع المدة نستخدم for.",
+        "noteEn": "Use Present Perfect Continuous with 'for' (not 'since') for a duration."
+      },
+      {
+        "before": "I've been studying engineering for 2022.",
+        "after": "I've been studying engineering since 2022.",
+        "noteAr": "نقطة بداية الزمن المحددة (2022) تأخذ since وليس for.",
+        "noteEn": "Use 'since' with a specific starting point like '2022'."
+      },
+      {
+        "before": "I prefer work in a team more than alone.",
+        "after": "I prefer working in a team to working alone.",
+        "noteAr": "مع prefer نستخدم صيغتين متوازيتين وبينهما to.",
+        "noteEn": "Use 'prefer V-ing to V-ing' for balanced comparisons."
+      },
+      {
+        "before": "Lately I am trying to improve my presentation skill.",
+        "after": "Lately I've been trying to improve my presentation skills.",
+        "noteAr": "مع lately نفضل المضارع التام المستمر، وskills تأتي جمعاً هنا.",
+        "noteEn": "Use Present Perfect Continuous with 'lately' and plural 'presentation skills'."
+      },
+      {
+        "before": "The most challenging part in my job are tight deadlines.",
+        "after": "The most challenging part of my job is the tight deadlines.",
+        "noteAr": "الفاعل المفرد part يحتاج الفعل is، ونقول part of my job.",
+        "noteEn": "Match singular subject 'part' with 'is', and use 'part of'."
+      }
+    ]
+  },
+  {
+    "id": "unexpected",
+    "number": 14,
+    "title": "Storytelling: An Unexpected Situation",
+    "ar": "حكي موقف غير متوقع",
+    "band": "A2–B1",
+    "questions": [
+      "Tell me about a time something unexpected happened while you were doing something normal.",
+      "What were you doing when you received some really good (or bad) news?",
+      "Have you ever missed a flight, bus, or important deadline? What happened?",
+      "How did you react in the moment, and what did you do next?"
+    ],
+    "grammar": "Past Continuous + Past Simple (when / while)",
+    "grammarAr": "Past Continuous + Past Simple (when / while) — الماضي المستمر (was/were + -ing) بيرسم \"خلفية المشهد\"، والماضي البسيط بيقطع المشهد ده بالحدث المفاجئ.",
+    "example": "While I was walking to the meeting, my phone slipped and fell into a puddle!",
+    "sound": "Consonant-to-Vowel Linking",
+    "soundAr": "ربط الساكن بالمتحرك (Consonant-to-Vowel Linking) — لما كلمة تنتهي بحرف ساكن واللي بعدها تبدأ بمتحرك، بنشبكهم في النفس كأنهم كلمة واحدة!",
+    "drill": "picked_it_up /pɪktɪˈdʌp/ • turned_off /tɜːrnˈdɒf/ • walked_in /wɔːktˈɪn/ • look_at_it",
+    "before": "When I walked home, I was seeing an accident.",
+    "after": "While I was walking home, I saw an accident.",
+    "mission": "Tell a one-minute story in three sentences using while and when.",
+    "missionAr": "احكي لزميلك قصة دقيقة في ٣ جمل فيها while وwhen، واسأله عن اللي حصل فجأة.",
+    "phrases": [
+      [
+        "So, there I was...",
+        "Set the scene for a story",
+        "كنت هناك حين",
+        "So, there I was, standing at the station with the wrong suitcase.",
+        "Phrase"
+      ],
+      [
+        "Out of nowhere,...",
+        "Introduce a sudden event",
+        "فجأة ومن حيث لا أدري",
+        "Out of nowhere, it started pouring rain without a single cloud earlier.",
+        "Phrase"
+      ],
+      [
+        "Luckily, in the end...",
+        "Describe a fortunate outcome",
+        "لحسن الحظ في النهاية",
+        "Luckily, in the end, a kind driver gave us a lift to the hotel.",
+        "Phrase"
+      ]
+    ],
+    "solo": "Tell a one-minute story in three sentences. Use while for the background and when for the interruption.",
+    "soloAr": "احكي قصة في دقيقة من ٣ جمل. استخدم while لوصف اللي كان بيحصل وwhen للحاجة اللي قاطعته.",
+    "mistakes": [
+      {
+        "before": "When I walked home, I was seeing an accident.",
+        "after": "While I was walking home, I saw an accident.",
+        "noteAr": "الحدث الخلفي الطويل يأخذ ماضياً مستمراً (while)، والمفاجئ ماضياً بسيطاً.",
+        "noteEn": "Use Past Continuous for the background action and Past Simple for the sudden event."
+      },
+      {
+        "before": "I was having shower when my phone rang.",
+        "after": "I was taking a shower when my phone rang.",
+        "noteAr": "نضيف أداة النكرة a في take/have a shower.",
+        "noteEn": "Include the article 'a' in 'taking/having a shower'."
+      },
+      {
+        "before": "While I was drive to work, the tire broke.",
+        "after": "While I was driving to work, I got a flat tire.",
+        "noteAr": "بعد was نستخدم -ing، ولثقب الإطار نقول got a flat tire.",
+        "noteEn": "Use '-ing' after 'was', and say 'got a flat tire' for a punctured tire."
+      },
+      {
+        "before": "I felt very shocking when I heard the news.",
+        "after": "I felt really shocked when I heard the news.",
+        "noteAr": "الصفة المنتهية بـ -ed تصف شعور الشخص، أما -ing فتصف مسبب الشعور.",
+        "noteEn": "Use '-ed' for how you feel ('shocked'); '-ing' describes the news."
+      },
+      {
+        "before": "I lost my bus because I woke up late.",
+        "after": "I missed my bus because I woke up late.",
+        "noteAr": "مع المواصلات والمواعيد نستخدم miss وليس lose.",
+        "noteEn": "Use 'miss' (not 'lose') for buses, flights, and deadlines."
+      }
+    ]
+  },
+  {
+    "id": "technology",
+    "number": 15,
+    "title": "Technology, Phones & Social Media",
+    "ar": "التكنولوجيا والموبايل والسوشيال ميديا",
+    "band": "A2–B1",
+    "questions": [
+      "Do you think you spend too much time on your phone? What's your screen time like?",
+      "Which app is so useful that you couldn't live without it?",
+      "Are social media platforms doing enough to protect users' time and privacy?",
+      "Has technology made real-life communication better or worse?"
+    ],
+    "grammar": "Too / Enough & So / Such",
+    "grammarAr": "Too / Enough & So / Such — too بتعطي معنى سلبي (\"زيادة عن اللزوم\")، وenough بتيجي بعد الصفة وقبل الاسم (fast enough / enough time)، وso + صفة مقابل such + (a/an) صفة + اسم.",
+    "example": "My phone is such a distraction when I'm studying, and I'm not disciplined enough to turn it off.",
+    "sound": "American Flap T (/ɾ/)",
+    "soundAr": "American Flap T /ɾ/ — لما حرف T يقع بين صوتين متحركين (والمقطع التاني مش مشدد)، بيتنطق خبطة خفيفة وسريعة باللسان أقرب لـ d خفيفة أو راء مفردة سريعة.",
+    "drill": "water /ˈwɔːɾər/ • better /ˈbeɾər/ • data /ˈdeɪɾə/ • little /ˈlɪɾəl/ • get_it /ˈɡeɾɪt/",
+    "before": "This app is enough good and so useful tool.",
+    "after": "This app is good enough, and it's such a useful tool.",
+    "mission": "Suggest a digital detox rule and explain why a tool is too distracting.",
+    "missionAr": "اقترح قاعدة لتقليل وقت الموبايل واشرح لزميلك ليه تطبيق معين بيشتّتك.",
+    "phrases": [
+      [
+        "It's way too easy to...",
+        "Describe something that happens too easily",
+        "من السهل جدًا أن",
+        "It's way too easy to lose an hour scrolling before bed.",
+        "Phrase"
+      ],
+      [
+        "It's such a helpful tool for...",
+        "Explain why a tool is useful",
+        "إنها أداة مفيدة جدًا من أجل",
+        "It's such a helpful tool for organizing my daily study notes.",
+        "Phrase"
+      ],
+      [
+        "I don't think we're careful enough about...",
+        "Express concern about a risk",
+        "لا أعتقد أننا حذرون بما يكفي بشأن",
+        "I don't think we're careful enough about what we share online.",
+        "Phrase"
+      ]
+    ],
+    "solo": "Describe one app that takes too much time. Suggest a limit you can stick to.",
+    "soloAr": "اوصف تطبيق بياخد وقت كبير منك باستخدام too. اقترح حد تقدر تلتزم بيه.",
+    "mistakes": [
+      {
+        "before": "This app is enough good and so useful tool.",
+        "after": "This app is good enough, and it's such a useful tool.",
+        "noteAr": "enough تأتي بعد الصفة (good enough)، وsuch تأتي قبل صفة + اسم مفرد.",
+        "noteEn": "Put 'enough' after adjectives, and use 'such a + adj + singular noun'."
+      },
+      {
+        "before": "I spend too much hours on social media every day.",
+        "after": "I spend too many hours on social media every day.",
+        "noteAr": "الاسم المعدود الجمع hours يأخذ too many وليس too much.",
+        "noteEn": "Use 'too many' before countable plural nouns like 'hours'."
+      },
+      {
+        "before": "Notifications are such distracting when I study.",
+        "after": "Notifications are so distracting when I study.",
+        "noteAr": "نستخدم so قبل الصفة المفردة بدون اسم بعدها.",
+        "noteEn": "Use 'so' before an adjective alone (without a noun)."
+      },
+      {
+        "before": "We don't have time enough to read everything carefully.",
+        "after": "We don't have enough time to read everything carefully.",
+        "noteAr": "كلمة enough تأتي قبل الاسم (enough time).",
+        "noteEn": "Place 'enough' before nouns ('enough time')."
+      },
+      {
+        "before": "My phone is very heavy to use it with one hand.",
+        "after": "My phone is too heavy to use with one hand.",
+        "noteAr": "للدلالة على مشكلة تمنع الفعل نستخدم too ... to ونحذف الضمير it.",
+        "noteEn": "Use 'too + adj + to + verb' (without 'it') to express an excess."
+      }
+    ]
+  },
+  {
+    "id": "childhood",
+    "number": 16,
+    "title": "Childhood Memories & Growing Up",
+    "ar": "ذكريات الطفولة والفرق بين زمان ودلوقتي",
+    "band": "A2–B1",
+    "questions": [
+      "What did you use to do after school when you were a kid?",
+      "How are kids today different from your generation growing up?",
+      "What's a rule your parents used to enforce that you appreciate now?",
+      "Is there a change in your life that took you a while to get used to?"
+    ],
+    "grammar": "Used to vs. Be used to + -ing",
+    "grammarAr": "Used to + V vs. Be used to + V-ing — used to معناها \"كنت متعود زمان (وبطلت)\"، أما be/get used to + -ing معناها \"متعود حالياً / اتأقلمت على\".",
+    "example": "I used to hate waking up early, but now I'm completely used to starting my day at six.",
+    "sound": "Assimilation in used to (/ˈjuːstə/)",
+    "soundAr": "الإدغام في used to (Assimilation) — في الكلام الطبيعي used to بتتنطق /ˈjuːstə/ (مش you-zed too)، وكلمة didn't use to بنفس النطق تقريباً.",
+    "drill": "used to /ˈjuːstə/ • I used to play • She used to live • We didn't use to have",
+    "before": "I'm used to go to school by bus when I was young.",
+    "after": "I used to go to school by bus when I was young.",
+    "mission": "Describe two old habits and one change you are used to now.",
+    "missionAr": "احكوا لبعض عن عادتين قديمتين وحاجة اتعودتوا عليها مؤخرًا.",
+    "phrases": [
+      [
+        "Back when I was a kid, I used to...",
+        "Describe a past habit",
+        "في طفولتي اعتدت أن",
+        "Back when I was a kid, I used to ride my bike until sunset.",
+        "Phrase"
+      ],
+      [
+        "I didn't use to like..., but now...",
+        "Contrast an old preference with a new one",
+        "لم أكن أحب لكنني الآن",
+        "I didn't use to like reading, but now I finish two books a month.",
+        "Phrase"
+      ],
+      [
+        "At first it was hard, now I'm used to...",
+        "Describe something that now feels normal",
+        "في البداية كان صعبًا والآن اعتدت على",
+        "At first it was hard, now I'm used to working early shifts.",
+        "Phrase"
+      ]
+    ],
+    "solo": "Say two things you used to do and one change you’re used to now.",
+    "soloAr": "قول حاجتين كنت بتعملهم زمان بـ used to، وحاجة اتعودت عليها دلوقتي بـ be used to.",
+    "mistakes": [
+      {
+        "before": "I'm used to go to school by bus when I was young.",
+        "after": "I used to go to school by bus when I was young.",
+        "noteAr": "لعادة ماضية انتهت نستخدم used to + المصدر بدون am.",
+        "noteEn": "Use 'used to + base verb' (no 'am') for past habits."
+      },
+      {
+        "before": "I didn't used to eat vegetables when I was a child.",
+        "after": "I didn't use to eat vegetables when I was a child.",
+        "noteAr": "بعد didn't نُرجع used إلى use بدون d.",
+        "noteEn": "Drop the '-d' after 'didn't': write 'didn't use to'."
+      },
+      {
+        "before": "Now I am used to wake up at six every morning.",
+        "after": "Now I'm used to waking up at six every morning.",
+        "noteAr": "تعبير be used to (متعود حالياً) يتبعه V-ing.",
+        "noteEn": "Follow 'be used to' with a gerund (V-ing), not the base verb."
+      },
+      {
+        "before": "It took me months to get used with the cold weather.",
+        "after": "It took me months to get used to the cold weather.",
+        "noteAr": "حرف الجر الصحيح مع get used هو to وليس with.",
+        "noteEn": "Always say 'get used to' (never 'get used with')."
+      },
+      {
+        "before": "Kids today are more busy than we were in the past.",
+        "after": "Kids today are busier than we were in the past.",
+        "noteAr": "الصفة القصيرة busy تصير busier في المقارنة.",
+        "noteEn": "Use 'busier' (not 'more busy') for the comparative of 'busy'."
+      }
+    ]
+  },
+  {
+    "id": "media",
+    "number": 17,
+    "title": "Movies, Books & Podcasts",
+    "ar": "الأفلام والكتب والبودكاست",
+    "band": "A2–B1",
+    "questions": [
+      "Can you recommend a movie, book, or podcast that really stuck with you?",
+      "Who's a character or creator you find genuinely inspiring?",
+      "Do you prefer stories that keep you guessing or ones that feel cozy and familiar?",
+      "Where's your favorite place to read, listen, or watch something great?"
+    ],
+    "grammar": "Relative Clauses (who, which, that, where)",
+    "grammarAr": "Relative Clauses (who, which, that, where) — لربط جملتين في جملة واحدة احترافية من غير ما نكرر الاسم: who للعاقل، which/that لغير العاقل، where للمكان.",
+    "example": "It's a podcast that explains psychology tricks, hosted by a guy who makes complex ideas super simple.",
+    "sound": "Question Intonation (↗ / ↘)",
+    "soundAr": "نغمة الأسئلة (Question Intonation) — أسئلة Yes/No غالباً نبرتها بتعلى في الآخر ↗، أما أسئلة Wh- نبرتها بتنزل في الآخر ↘!",
+    "drill": "Do you LIKE sci-fi? ↗ • Have you SEEN it? ↗ vs. What's your FAVORITE book? ↘ • Who's the MAIN character? ↘",
+    "before": "I watched a movie who was very exciting.",
+    "after": "I watched a movie that was really exciting.",
+    "mission": "Recommend a story in 30 seconds without saying its title. Let a partner guess.",
+    "missionAr": "رشّح قصة من غير ما تقول اسمها في ٣٠ ثانية وخلّي زميلك يخمّنها.",
+    "phrases": [
+      [
+        "It's about a person who...",
+        "Introduce a main character",
+        "تدور القصة حول شخص",
+        "It's about a person who moves to a new city and starts over.",
+        "Phrase"
+      ],
+      [
+        "One show that I keep coming back to is...",
+        "Describe a series you revisit",
+        "برنامج أعود لمشاهدته دائمًا هو",
+        "One show that I keep coming back to is a classic comedy from the 90s.",
+        "Phrase"
+      ],
+      [
+        "It's the kind of book where...",
+        "Explain what makes a book distinctive",
+        "إنه من نوع الكتب التي",
+        "It's the kind of book where every chapter ends on a cliffhanger.",
+        "Phrase"
+      ]
+    ],
+    "solo": "Describe a favourite story in 30 seconds without its title. Use who for a character and that for an event.",
+    "soloAr": "اوصف قصة بتحبها في ٣٠ ثانية من غير اسمها. استخدم who لشخصية وthat لحدث.",
+    "mistakes": [
+      {
+        "before": "I watched a movie who was very exciting.",
+        "after": "I watched a movie that was really exciting.",
+        "noteAr": "ضمير الوصل who للعاقل فقط؛ لغير العاقل نستخدم which أو that.",
+        "noteEn": "Use 'which' or 'that' (not 'who') for things like movies."
+      },
+      {
+        "before": "He's the director which made my favorite documentary.",
+        "after": "He's the director who made my favorite documentary.",
+        "noteAr": "مع الأشخاص نستخدم who أو that وليس which.",
+        "noteEn": "Use 'who' (not 'which') when referring to people."
+      },
+      {
+        "before": "It's a quiet café where I like to read in it.",
+        "after": "It's a quiet café where I like to read.",
+        "noteAr": "عند استخدام where لا نكرر حرف الجر والضمير (in it) في آخر الجملة.",
+        "noteEn": "Don't repeat 'in it' when using the relative adverb 'where'."
+      },
+      {
+        "before": "The book that I read it last week changed my mind.",
+        "after": "The book that I read last week changed my mind.",
+        "noteAr": "لا نكرر المفعول به it بعد جملة الوصل.",
+        "noteEn": "Remove the extra pronoun 'it' inside the relative clause."
+      },
+      {
+        "before": "I feel boring when a film doesn't have a clear plot.",
+        "after": "I feel bored when a film doesn't have a clear plot.",
+        "noteAr": "bored تصف شعور المشاهد، أما boring فتصف الفيلم الممل.",
+        "noteEn": "Use 'bored' for how you feel and 'boring' for the film itself."
+      }
+    ]
+  },
+  {
+    "id": "productivity",
+    "number": 18,
+    "title": "Time Management & Productivity",
+    "ar": "إدارة الوقت والإنتاجية والتسويف",
+    "band": "A2–B1",
+    "questions": [
+      "What usually happens when you leave an important task until the last minute?",
+      "If you had two extra free hours every day, how would you make sure you actually used them well?",
+      "What's the biggest time-waster in your routine right now?",
+      "What helps you stay focused when you don't feel motivated?"
+    ],
+    "grammar": "First Conditional",
+    "grammarAr": "First Conditional (If + Present Simple, will / can / might + V) — للتكلم عن نتائج واقعية ومحتملة في المستقبل؛ ممنوع نحط will بعد if.",
+    "example": "If I don't write a to-do list at night, I'll waste the whole morning checking notifications.",
+    "sound": "Vowel Reduction in Function Words",
+    "soundAr": "تخفيف كلمات الربط والجر (Vowel Reduction in Function Words) — كلمات زي to, for, of, and مبتتنطقش كاملة في الجملة؛ بنختصرها بسرعة ليركز المستمع على الكلمات المهمة.",
+    "drill": "to → /tə/ • for → /fər/ • of → /əv/ • and → /ən/ (list_of_things, time_for_a_break)",
+    "before": "If I will sleep early, I will feel better.",
+    "after": "If I sleep early, I'll feel better.",
+    "mission": "Build a chain of if sentences using the last result as the next condition.",
+    "missionAr": "كل واحد يبدأ جملة شرطية بنتيجة الجملة اللي زميله قالها.",
+    "phrases": [
+      [
+        "If I don't..., I'll probably...",
+        "Predict a result if something does not happen",
+        "إذا لم أفعل فسوف على الأرجح",
+        "If I don't set a deadline, I'll probably keep pushing it back.",
+        "Phrase"
+      ],
+      [
+        "As long as I..., I can...",
+        "State a condition for success",
+        "طالما أنني أستطيع",
+        "As long as I finish the main task first, I can relax in the evening.",
+        "Phrase"
+      ],
+      [
+        "My biggest distraction is...",
+        "Identify what breaks your concentration",
+        "أكبر ما يشتتني هو",
+        "My biggest distraction is checking group chats every ten minutes.",
+        "Phrase"
+      ]
+    ],
+    "solo": "Finish “If I turn off notifications…” and use your result to start the next if sentence. Repeat twice.",
+    "soloAr": "كمّل جملة If I turn off notifications… وابدأ الجملة الشرطية اللي بعدها بالنتيجة. كررها مرتين.",
+    "mistakes": [
+      {
+        "before": "If I will sleep early, I will feel better.",
+        "after": "If I sleep early, I'll feel better.",
+        "noteAr": "في الشرط الأول لا نضع will بعد if؛ نضع مضارعاً بسيطاً.",
+        "noteEn": "Use Present Simple (not 'will') in the 'if' clause of First Conditional."
+      },
+      {
+        "before": "When I leave a task to the last minute, I feel a stress.",
+        "after": "When I leave a task until the last minute, I feel stressed.",
+        "noteAr": "stress غير معدودة (بلا a)، والأدق هنا الصفة stressed.",
+        "noteEn": "Use the adjective 'stressed' (and 'stress' is uncountable, never 'a stress')."
+      },
+      {
+        "before": "If I don't make a list, I forget everything tomorrow.",
+        "after": "If I don't make a list, I'll forget everything tomorrow.",
+        "noteAr": "لنتيجة مستقبلية محددة (tomorrow) نستخدم will في جواب الشرط.",
+        "noteEn": "Use 'will' in the result clause for a specific future outcome."
+      },
+      {
+        "before": "I would save more time if I stop scrolling right now.",
+        "after": "I'll save more time if I stop scrolling right now.",
+        "noteAr": "للشرط الواقعي المحتمل نستخدم will + مضارع بسيط.",
+        "noteEn": "Match real present condition ('if I stop') with 'will', not 'would'."
+      },
+      {
+        "before": "I'll finish early unless I don't get distracted.",
+        "after": "I'll finish early unless I get distracted.",
+        "noteAr": "كلمة unless تعني أصلاً if not، فلا نضع معها نفياً ثانياً.",
+        "noteEn": "'Unless' already means 'if not', so don't add a double negative."
+      }
+    ]
+  },
+  {
+    "id": "service",
+    "number": 19,
+    "title": "Solving Everyday Problems & Customer Service",
+    "ar": "حل المشاكل اليومية وخدمة العملاء",
+    "band": "A2–B1",
+    "questions": [
+      "How do you politely ask a stranger for help when you're lost or confused?",
+      "Tell me about a time a product or service disappointed you. How did you handle it?",
+      "What's the difference between sounding direct and sounding polite in English?",
+      "How would you ask a manager if you can get a refund or exchange?"
+    ],
+    "grammar": "Indirect & Polite Questions",
+    "grammarAr": "Indirect & Polite Questions (Could you tell me...?, Do you know...?, I was wondering if...) — بعد البداية المؤدبة الجملة بترجع ترتيب عادي (فاعل ثم فعل، مش ترتيب سؤال!).",
+    "example": "Could you tell me where the refund desk is?",
+    "sound": "Held / Glottal T",
+    "soundAr": "Held / Glottal T — في آخر الكلمة أو قبل حرف n في الإنجليزية الأمريكية، اللسان بيحبس الهوا عند الـ t من غير ما يفرقعها بصوت قوي (t مكتومة أو وقفة خفيفة).",
+    "drill": "important /ɪmˈpɔːrtənt/ • button /ˈbʌʔən/ • right /raɪt̚/ • can't /kænt̚/",
+    "before": "Can you tell me what time does the store close?",
+    "after": "Could you tell me what time the store closes?",
+    "mission": "Act out a wrong delivery. Request a solution using two indirect questions.",
+    "missionAr": "مثّلوا مكالمة عن طلب غلط بين عميل وخدمة العملاء. استخدموا سؤالين غير مباشرين.",
+    "phrases": [
+      [
+        "Excuse me, I was wondering if...",
+        "Begin a request politely",
+        "عفوًا كنت أتساءل إن كان",
+        "Excuse me, I was wondering if I could exchange this jacket.",
+        "Phrase"
+      ],
+      [
+        "Could you let me know when...?",
+        "Ask indirectly about timing",
+        "هل يمكنك إخباري متى",
+        "Could you let me know when my order will be ready?",
+        "Phrase"
+      ],
+      [
+        "I'd really appreciate it if you could...",
+        "Ask for help courteously",
+        "سأكون ممتنًا جدًا لو استطعت",
+        "I'd really appreciate it if you could look into this issue.",
+        "Phrase"
+      ]
+    ],
+    "solo": "You got the wrong order. Ask for help using “Could you tell me…” and “Do you know…”.",
+    "soloAr": "الأوردر وصلك غلط. اطلب المساعدة بسؤالين يبدأوا بـ Could you tell me وDo you know.",
+    "mistakes": [
+      {
+        "before": "Can you tell me what time does the store close?",
+        "after": "Could you tell me what time the store closes?",
+        "noteAr": "في السؤال غير المباشر نرجع لترتيب الجملة العادي (الفاعل ثم الفعل) بدون does.",
+        "noteEn": "Use statement word order (subject + verb) inside indirect questions."
+      },
+      {
+        "before": "Do you know where is the nearest subway station?",
+        "after": "Do you know where the nearest subway station is?",
+        "noteAr": "الفعل المساعد is يأتي بعد الفاعل في آخر السؤال غير المباشر.",
+        "noteEn": "Place 'is' at the end of the embedded question."
+      },
+      {
+        "before": "I was wondering can I get a refund for this.",
+        "after": "I was wondering if I could get a refund for this.",
+        "noteAr": "نربط بـ if ونحول can إلى could ليكون الطلب أكثر تهذيباً وطبيعية.",
+        "noteEn": "Add 'if' and use statement order ('if I could') for polite requests."
+      },
+      {
+        "before": "Please give me another size, this one is too small.",
+        "after": "Could I exchange this for another size? It's a bit too small.",
+        "noteAr": "في الإنجليزية نستخدم Could I...? بدلاً من صيغة الأمر المباشر give me.",
+        "noteEn": "Soften direct imperatives with 'Could I...?' to sound polite."
+      },
+      {
+        "before": "Could you explain me why the delivery was late?",
+        "after": "Could you explain to me why the delivery was late?",
+        "noteAr": "الفعل explain يحتاج حرف الجر to قبل الشخص (explain to me).",
+        "noteEn": "Use 'explain to me' — 'explain' always requires 'to' before a person."
+      }
+    ]
+  },
+  {
+    "id": "languages",
+    "number": 20,
+    "title": "Learning Languages & Self-Improvement",
+    "ar": "تعلم اللغات وتطوير الذات",
+    "band": "A2–B1",
+    "questions": [
+      "What mistakes do you try to avoid when practicing English?",
+      "Why did you decide to focus on speaking instead of just memorizing grammar rules?",
+      "What's something you stopped doing because it wasn't helping you learn?",
+      "What keeps you motivated when progress feels slow?"
+    ],
+    "grammar": "Gerund (-ing) vs. Infinitive (to + verb)",
+    "grammarAr": "Gerund (-ing) vs. Infinitive (to + V) — بعض الأفعال تاخد -ing (avoid, enjoy, keep, finish)، وغيرها ياخد to (decide, hope, plan, promise)، وبعضها يتغير معناها تماماً (stop smoking = يبطل تدخين vs. stop to smoke = يقف عشان يدخن).",
+    "example": "I stopped translating in my head and decided to keep practicing ten minutes a day.",
+    "sound": "Consonant Clusters",
+    "soundAr": "التجمعات الساكنة (Consonant Clusters) — عدم إضافة حرف متحرك (كسرة/همزة) قبل أو بين السواكن المتتالية (نقول speak مش es-peak).",
+    "drill": "speak /spiːk/ • street /striːt/ • months /mʌnθs/ • texts /teksts/ • practice /ˈpræktɪs/",
+    "before": "I avoided to speak because I kept to make mistakes.",
+    "after": "I avoided speaking because I kept making mistakes.",
+    "mission": "Explain your study plan in three sentences using decide, avoid and keep.",
+    "missionAr": "اشرح لزميلك خطتك في ٣ جمل باستخدام decide وavoid وkeep.",
+    "phrases": [
+      [
+        "I decided to...",
+        "Describe a choice you made",
+        "قررت أن",
+        "I decided to read one short article out loud every morning.",
+        "Phrase"
+      ],
+      [
+        "I try to avoid...",
+        "Describe an action you try not to do",
+        "أحاول تجنب",
+        "I try to avoid translating every single word in my head.",
+        "Phrase"
+      ],
+      [
+        "I keep reminding myself that...",
+        "Name a thought you return to",
+        "أذكّر نفسي دائمًا بأن",
+        "I keep reminding myself that fluency grows a little each day.",
+        "Phrase"
+      ]
+    ],
+    "solo": "Describe your study plan in three sentences with decide to, avoid doing and keep practising.",
+    "soloAr": "احكي خطتك في ٣ جمل باستخدام decide to وavoid doing وkeep practising.",
+    "mistakes": [
+      {
+        "before": "I avoided to speak because I kept to make mistakes.",
+        "after": "I avoided speaking because I kept making mistakes.",
+        "noteAr": "الفعلان avoid وkeep يتبعهما -ing وليس to + المصدر.",
+        "noteEn": "Both 'avoid' and 'keep' require a gerund (V-ing), not 'to + verb'."
+      },
+      {
+        "before": "I decided focusing on listening before speaking.",
+        "after": "I decided to focus on listening before speaking.",
+        "noteAr": "الفعل decide يأخذ to + المصدر دائماً.",
+        "noteEn": "Follow 'decide' with an infinitive ('to + verb')."
+      },
+      {
+        "before": "I stopped to memorize long lists because it didn't work.",
+        "after": "I stopped memorizing long lists because it didn't work.",
+        "noteAr": "التوقف عن عادة نستخدم فيه stop + V-ing، أما stop to فتعني يقف لكي يفعل شيئاً.",
+        "noteEn": "Use 'stop + V-ing' to mean quitting an activity."
+      },
+      {
+        "before": "I hope improving my accent before my next interview.",
+        "after": "I hope to improve my accent before my next interview.",
+        "noteAr": "الفعل hope يأخذ to + المصدر وليس -ing.",
+        "noteEn": "Use 'hope to + verb', never 'hope + V-ing'."
+      },
+      {
+        "before": "Memorizing rules without to practice doesn't help much.",
+        "after": "Memorizing rules without practicing doesn't help much.",
+        "noteAr": "بعد حرف الجر without يأتي الفعل + -ing.",
+        "noteEn": "Always use a gerund (V-ing) after prepositions like 'without'."
+      }
+    ]
+  },
+  {
+    "id": "dreams",
+    "number": 21,
+    "title": "Dream Life & Hypothetical Scenarios",
+    "ar": "السيناريوهات الافتراضية وحياة الأحلام",
+    "band": "B1–B2",
+    "questions": [
+      "If you could live in any city in the world for a year, where would you go?",
+      "What would you do differently if money weren't an issue?",
+      "If you could instantly master one skill tomorrow, which would you pick?",
+      "Would you take a dream job if it meant moving far away from your family?"
+    ],
+    "grammar": "Second Conditional",
+    "grammarAr": "Second Conditional (If + Past Simple, would / could / might + V) — للتخيل والافتراض غير الحقيقي حالياً (ومع be بنستخدم were غالباً مع كل الضمائر: If I were you).",
+    "example": "If I had more time, I'd travel slowly across Japan instead of rushing through cities.",
+    "sound": "Palatal Linking (would you → /wʊdʒə/)",
+    "soundAr": "الربط الحنكي (Palatal Linking) — لما d أو t يقابلوا y، الصوتين بيندمجوا بشكل طبيعي: would you تطلع /wʊdʒə/ وcould you تطلع /kʊdʒə/.",
+    "drill": "would you /ˈwʊdʒə/ • could you /ˈkʊdʒə/ • did you /ˈdɪdʒə/ • I'd /aɪd/",
+    "before": "If I would have a million dollars, I will buy a house.",
+    "after": "If I had a million dollars, I'd buy a house.",
+    "mission": "Choose between three imaginary situations and explain each choice with if.",
+    "missionAr": "اختاروا ٣ مواقف خيالية. كل واحد يبرّر اختياره بجملة شرطية.",
+    "phrases": [
+      [
+        "If I could..., I'd probably...",
+        "Imagine what you would do",
+        "لو استطعت لربما",
+        "If I could work from anywhere, I'd probably try living by the sea.",
+        "Phrase"
+      ],
+      [
+        "If I were in your shoes, I'd...",
+        "Give advice from another perspective",
+        "لو كنت مكانك لفعلت",
+        "If I were in your shoes, I'd take the chance while you're still flexible.",
+        "Phrase"
+      ],
+      [
+        "I might consider..., but...",
+        "Consider an option with reservations",
+        "قد أفكر في ذلك لكن",
+        "I might consider moving abroad, but being far from family would be tough.",
+        "Phrase"
+      ]
+    ],
+    "solo": "If you could live anywhere, where would you go? Give two reasons using I’d.",
+    "soloAr": "لو تقدر تعيش في أي مكان هتختار فين؟ قول سببين باستخدام I’d.",
+    "mistakes": [
+      {
+        "before": "If I would have a million dollars, I will buy a house.",
+        "after": "If I had a million dollars, I'd buy a house.",
+        "noteAr": "في الشرط الثاني: If + ماضي بسيط، والنتيجة would + المصدر.",
+        "noteEn": "Second Conditional uses Past Simple after 'if' and 'would' in the result."
+      },
+      {
+        "before": "If I was you, I would take that dream job.",
+        "after": "If I were you, I'd take that dream job.",
+        "noteAr": "في المواقف الافتراضية يُفضّل استخدام were مع كل الضمائر (If I were you).",
+        "noteEn": "Use 'If I were you' in standard Second Conditional advice."
+      },
+      {
+        "before": "What will you do if money wasn't an issue?",
+        "after": "What would you do if money weren't an issue?",
+        "noteAr": "نوحّد الزمن الافتراضي باستخدام would في السؤال مع الماضي في جملة if.",
+        "noteEn": "Use 'would' (not 'will') to match the hypothetical 'if' clause."
+      },
+      {
+        "before": "If I could master one skill, I choose playing the piano.",
+        "after": "If I could master one skill, I'd choose playing the piano.",
+        "noteAr": "جواب الشرط الافتراضي يحتاج would (I'd) قبل الفعل.",
+        "noteEn": "Include 'would' ('I'd') in the main clause of an imaginary scenario."
+      },
+      {
+        "before": "I would take the job even if it meant to move far away.",
+        "after": "I'd take the job even if it meant moving far away.",
+        "noteAr": "فعل mean بمعنى يتطلب/يعني تضحية يتبعه V-ing.",
+        "noteEn": "Use 'mean + V-ing' when talking about consequences or requirements."
+      }
+    ]
+  },
+  {
+    "id": "networking",
+    "number": 22,
+    "title": "Communication, Networking & Small Talk",
+    "ar": "التواصل وبناء العلاقات وفتح الكلام",
+    "band": "B1–B2",
+    "questions": [
+      "How do you usually start a conversation with someone you don't know?",
+      "Do you enjoy small talk, or do you prefer jumping into deeper topics?",
+      "What makes someone a great listener in your opinion?",
+      "This topic is pretty useful for real life, isn't it? Why?"
+    ],
+    "grammar": "Question Tags",
+    "grammarAr": "Question Tags — سؤال قصير في آخر الجملة عشان نأكد أو نفتح حوار: الجملة الموجبة تاخد تاج منفي، والمنفية تاخد موجب (وبنفس الفعل المساعد!).",
+    "example": "We've met before, haven't we? You don't mind if I join you, do you?",
+    "sound": "Intonation in Question Tags",
+    "soundAr": "نغمة Question Tags — لو متأكد وعايز توافق المستمع النبرة بتنزل ↘ (\"Nice weather, isn't it? ↘\"). لو مش متأكد وبتسأل فعلاً النبرة بتعلى ↗ (\"You're coming tomorrow, aren't you? ↗\").",
+    "drill": "isn't it? • don't you? • haven't we? • wasn't that?",
+    "before": "You like coffee, isn't it?",
+    "after": "You like coffee, don't you?",
+    "mission": "Start a two-minute conversation with your partner. Use two question tags.",
+    "missionAr": "ابدأ حوار تعارف لمدة دقيقتين مع زميلك واستخدم سؤالين قصيرين في آخر الجملة.",
+    "phrases": [
+      [
+        "That's a great point, isn't it?",
+        "Invite agreement",
+        "هذه نقطة رائعة أليس كذلك",
+        "That's a great point, isn't it?",
+        "Phrase"
+      ],
+      [
+        "You didn't happen to..., did you?",
+        "Check a possibility gently",
+        "لم يحدث أن فعلت ذلك أليس كذلك",
+        "You didn't happen to catch the speaker's name, did you?",
+        "Phrase"
+      ],
+      [
+        "By the way, how do you know...?",
+        "Change the subject and ask about a connection",
+        "بالمناسبة كيف تعرف",
+        "By the way, how do you know the event organizer?",
+        "Phrase"
+      ]
+    ],
+    "solo": "Say “It’s your first day, isn’t it?” once to check a fact and once to ask a real question. Change your intonation.",
+    "soloAr": "قول It’s your first day, isn’t it? مرة للتأكيد ومرة كسؤال حقيقي. غيّر نبرة صوتك.",
+    "mistakes": [
+      {
+        "before": "You like coffee, isn't it?",
+        "after": "You like coffee, don't you?",
+        "noteAr": "السؤال المذيّل يستخدم نفس الفعل المساعد للجملة؛ والمضارع البسيط يأخذ don't.",
+        "noteEn": "Match the question tag auxiliary to the main verb ('like' → 'don't you?')."
+      },
+      {
+        "before": "She doesn't work here anymore, doesn't she?",
+        "after": "She doesn't work here anymore, does she?",
+        "noteAr": "الجملة المنفية تأخذ سؤالاً مذيلاً موجباً وليس منفياً.",
+        "noteEn": "A negative statement takes a positive question tag."
+      },
+      {
+        "before": "You've met Omar before, didn't you?",
+        "after": "You've met Omar before, haven't you?",
+        "noteAr": "الجملة تبدأ بـ You've إذن السؤال المذيل يستخدم haven't you؟",
+        "noteEn": "Reuse the auxiliary 'have' in the tag: 'haven't you?'."
+      },
+      {
+        "before": "I'm a bit late today, amn't I?",
+        "after": "I'm a bit late today, aren't I?",
+        "noteAr": "الاستثناء القياسي مع I am في السؤال المذيل هو aren't I؟",
+        "noteEn": "The standard negative question tag for 'I am' is 'aren't I?'."
+      },
+      {
+        "before": "I prefer jumping to deep topics instead small talk.",
+        "after": "I prefer jumping into deeper topics instead of small talk.",
+        "noteAr": "نقول instead of وليس instead بدون of.",
+        "noteEn": "Include 'of' in 'instead of', and use 'jump into' for topics."
+      }
+    ]
+  },
+  {
+    "id": "news",
+    "number": 23,
+    "title": "News, Media & Describing Events",
+    "ar": "الأخبار والإعلام ووصف الأحداث",
+    "band": "B1–B2",
+    "questions": [
+      "Where do you usually get your news, and how do you know if a source is reliable?",
+      "Can you tell me about a recent event or major change in your city?",
+      "Why do some stories get covered everywhere while bigger issues are ignored?",
+      "Do you think headlines today are written to inform people or just grab clicks?"
+    ],
+    "grammar": "Passive Voice in Real Speech",
+    "grammarAr": "Passive Voice in Real Speech (be + V3 أو get + V3 للمواقف اليومية) — بنستخدم المبني للمجهول لما الحدث أو النتيجة أهم من مين اللي عمله، أو منعرفوش.",
+    "example": "The new bridge was built in six months, and the old road is being repaired right now. My flight got canceled too.",
+    "sound": "English /r/ vs. Rolled R",
+    "soundAr": "صوت الراء الإنجليزي /r/ مقابل الراء العربية المكررة — اللسان في الإنجليزي مبيلمسش سقف الفم ومبيرفرفش؛ بيترجع لورا شوية ومعلق في الهوا مع تدوير خفيف للشفاه.",
+    "drill": "right /raɪt/ • around /əˈraʊnd/ • really /ˈrɪəli/ • report /rɪˈpɔːrt/",
+    "before": "The match canceled because the rain.",
+    "after": "The match was canceled (or got canceled) because of the rain.",
+    "mission": "Report a short news story in 45 seconds using three passive sentences.",
+    "missionAr": "قدّم خبر في ٤٥ ثانية بـ٣ جمل مبنية للمجهول وخلي زميلك يلخّص الخبر.",
+    "phrases": [
+      [
+        "It was announced that...",
+        "Report an announcement",
+        "أُعلن أن",
+        "It was announced that the new metro line will open in autumn.",
+        "Phrase"
+      ],
+      [
+        "It's being updated right now.",
+        "Describe a change in progress",
+        "يجري تحديثه الآن",
+        "It's being updated right now, so the service may be slow.",
+        "Phrase"
+      ],
+      [
+        "A lot of people got affected by...",
+        "Explain the impact of an event",
+        "تأثر كثير من الناس بسبب",
+        "A lot of people got affected by the sudden change in schedule.",
+        "Phrase"
+      ]
+    ],
+    "solo": "Report a local event in 45 seconds. Use the passive voice in three sentences.",
+    "soloAr": "قدّم خبر محلي في ٤٥ ثانية مستخدمًا المبني للمجهول في ٣ جمل.",
+    "mistakes": [
+      {
+        "before": "The match canceled because the rain.",
+        "after": "The match was canceled (or got canceled) because of the rain.",
+        "noteAr": "نحتاج للمبني للمجهول (was canceled)، والاسم rain يأخذ because of.",
+        "noteEn": "Use passive 'was canceled' and 'because of' before a noun."
+      },
+      {
+        "before": "A new bridge is building near my neighborhood right now.",
+        "after": "A new bridge is being built near my neighborhood right now.",
+        "noteAr": "المبني للمجهول في المضارع المستمر تركيبه is being + التصريف الثالث.",
+        "noteEn": "Present Continuous passive is 'is/are being + past participle'."
+      },
+      {
+        "before": "That story was happened in our city last week.",
+        "after": "That story happened in our city last week.",
+        "noteAr": "فعل happen لا يُبنى للمجهول أبداً.",
+        "noteEn": "'Happen' is intransitive and can never be passive."
+      },
+      {
+        "before": "Headlines are writing just to make people clicking.",
+        "after": "Headlines are written just to get people to click.",
+        "noteAr": "المبني للمجهول يأخذ التصريف الثالث written، وبعد make نستخدم المصدر المجرد.",
+        "noteEn": "Use past participle 'written' for passive, and 'to click' after 'get people'."
+      },
+      {
+        "before": "I got the news from a site who everyone trusts.",
+        "after": "I got the news from a site that everyone trusts.",
+        "noteAr": "مع المواقع والأشياء نستخدم that أو which وليس who.",
+        "noteEn": "Use 'that' or 'which' (not 'who') for websites and sources."
+      }
+    ]
+  },
+  {
+    "id": "debate",
+    "number": 24,
+    "title": "Opinions, Debates & Disagreeing Politely",
+    "ar": "إبداء الرأي والاختلاف بأدب",
+    "band": "B1–B2",
+    "questions": [
+      "Is remote work better than working from an office? What's your take?",
+      "Should university degrees still matter as much as practical skills?",
+      "How do you respectfully disagree with a friend or manager?",
+      "What's a popular opinion that you actually disagree with?"
+    ],
+    "grammar": "Contrast Linkers & Discourse Markers",
+    "grammarAr": "Contrast Linkers & Discourse Markers (Although / Even though + جملة كاملة، Despite / In spite of + اسم أو -ing، However / On the other hand).",
+    "example": "Even though remote work saves time, I still prefer meeting the team in person. Despite the commute, it builds better trust.",
+    "sound": "Sentence Stress & Contrastive Emphasis",
+    "soundAr": "نبر الجملة والتوكيد التبايني (Sentence Stress & Contrastive Emphasis) — الكلمة اللي بتضغط عليها بتغير معنى الجملة كلها!",
+    "drill": "I didn’t say he lied. • I didn’t say HE lied. • It’s YOUR turn.",
+    "before": "Despite it was raining, we went out.",
+    "after": "Although it was raining, we went out.",
+    "mission": "Debate remote work for two minutes. Acknowledge one point before disagreeing.",
+    "missionAr": "ناقشوا الشغل عن بُعد لدقيقتين. اعترف بنقطة في رأي زميلك قبل ما تختلف معاه.",
+    "phrases": [
+      [
+        "I see where you're coming from, however...",
+        "Acknowledge a view before disagreeing",
+        "أتفهم وجهة نظرك ولكن",
+        "I see where you're coming from, however I think hybrid work is more balanced.",
+        "Phrase"
+      ],
+      [
+        "Even though..., I still feel...",
+        "Maintain an opinion despite a fact",
+        "على الرغم من ذلك ما زلت أشعر",
+        "Even though exams test memory, I still feel practical projects tell us more.",
+        "Phrase"
+      ],
+      [
+        "On the other hand,...",
+        "Introduce a different perspective",
+        "من ناحية أخرى",
+        "On the other hand, living in the city center gives you far more opportunities.",
+        "Phrase"
+      ]
+    ],
+    "solo": "Give one reason for remote work. Acknowledge it, then argue for the office.",
+    "soloAr": "قول ميزة للشغل من البيت، اعترف بيها وبعدها اشرح رأي مؤيد للشغل من المكتب.",
+    "mistakes": [
+      {
+        "before": "Despite it was raining, we went out.",
+        "after": "Although it was raining, we went out.",
+        "noteAr": "although تتبعها جملة كاملة، أما despite فيتبعها اسم أو -ing.",
+        "noteEn": "Use 'although' before a full clause; 'despite' takes a noun or V-ing."
+      },
+      {
+        "before": "Although the high cost, many people still buy it.",
+        "after": "Despite the high cost, many people still buy it.",
+        "noteAr": "الاسم the high cost يحتاج despite أو in spite of وليس although.",
+        "noteEn": "Use 'despite' or 'in spite of' before a noun phrase."
+      },
+      {
+        "before": "Even though remote work saves time, but I miss the office.",
+        "after": "Even though remote work saves time, I still miss the office.",
+        "noteAr": "لا نجمع even though مع but في نفس الجملة.",
+        "noteEn": "Never use 'but' after 'even though' or 'although' in the same sentence."
+      },
+      {
+        "before": "I am completely disagree with that opinion.",
+        "after": "I completely disagree with that opinion.",
+        "noteAr": "disagree فعل أساسي فلا يأخذ am قبله.",
+        "noteEn": "'Disagree' is a verb — never write 'I am disagree'."
+      },
+      {
+        "before": "On the other side, practical skills matter much more.",
+        "after": "On the other hand, practical skills matter much more.",
+        "noteAr": "التعبير الطبيعي لمقابلة الآراء هو on the other hand.",
+        "noteEn": "The idiomatic transition is 'on the other hand', not 'on the other side'."
+      }
+    ]
+  },
+  {
+    "id": "reporting",
+    "number": 25,
+    "title": "Gossip, Interviews & Reporting What People Said",
+    "ar": "نقل الكلام والمقابلات",
+    "band": "B1–B2",
+    "questions": [
+      "What's the best piece of advice someone has ever told you?",
+      "Tell me about an interesting interview or conversation you had recently.",
+      "How do you summarize what your boss or teacher asked you to do?",
+      "Why do stories often change when people repeat them to others?"
+    ],
+    "grammar": "Reported Speech",
+    "grammarAr": "Reported Speech (told me that..., asked if..., advised me to...) — نلاحظ الفرق بين say (من غير شخص بعدها) وtell (لازم بعدها شخص)، وتغيير الزمن والضمائر للخلف عند النقل عن الماضي.",
+    "example": "My mentor told me that consistency beats talent, and she asked if I had a daily practice plan.",
+    "sound": "/tʃ/ vs. /ʃ/",
+    "soundAr": "التمييز بين /tʃ/ و/ʃ/ — صوت ch بيبدأ بحبس خفيف ثم انفجار هوا (/tʃ/)، أما sh فانسياب مستمر للهوا (/ʃ/).",
+    "drill": "chair /tʃeər/ vs. share /ʃeər/ • watch /wɒtʃ/ vs. wash /wɒʃ/ • cheap /tʃiːp/ vs. sheep /ʃiːp/",
+    "before": "He told to me that he will come yesterday.",
+    "after": "He told me that he would come.",
+    "mission": "Say three things to a partner. Ask them to report your words to a third person.",
+    "missionAr": "قول لزميلك ٣ جمل وخلّيه ينقل كلامك كأنه بيحكيه لحد تالت.",
+    "phrases": [
+      [
+        "She mentioned that...",
+        "Report what someone said",
+        "ذكرت أن",
+        "She mentioned that the team might reschedule the launch.",
+        "Phrase"
+      ],
+      [
+        "He asked me whether I...",
+        "Report a yes or no question",
+        "سألني عما إذا كنت",
+        "He asked me whether I had any questions about the contract.",
+        "Phrase"
+      ],
+      [
+        "They advised me to...",
+        "Report a recommendation",
+        "نصحوني بأن",
+        "They advised me to start small and stay consistent.",
+        "Phrase"
+      ]
+    ],
+    "solo": "Say “I work here” and “Are you busy?” Then report both using she said and she asked.",
+    "soloAr": "قول I work here وAre you busy? وبعدها انقل الكلام باستخدام she said وshe asked.",
+    "mistakes": [
+      {
+        "before": "He told to me that he will come yesterday.",
+        "after": "He told me that he would come.",
+        "noteAr": "tell لا تأخذ to قبل المفعول (told me)، ونرجع الزمن للخلف (would).",
+        "noteEn": "Drop 'to' after 'tell', and backshift 'will' to 'would' in reported speech."
+      },
+      {
+        "before": "She said me that she was busy.",
+        "after": "She told me that she was busy.",
+        "noteAr": "عندما نذكر الشخص المخاطَب مباشرةً نستخدم told me أو said to me.",
+        "noteEn": "Use 'told me' (or 'said to me'), never 'said me'."
+      },
+      {
+        "before": "My boss asked me do I finish the report.",
+        "after": "My boss asked me if I had finished the report.",
+        "noteAr": "في نقل سؤال نعم/لا نستخدم if/whether وترتيب جملة عادية مع تراجع الزمن.",
+        "noteEn": "Use 'if/whether' with statement order and backshift the tense."
+      },
+      {
+        "before": "They advised me don't rush the decision.",
+        "after": "They advised me not to rush the decision.",
+        "noteAr": "عند نقل النصيحة المنفية نستخدم not to + المصدر.",
+        "noteEn": "Report negative advice with 'not to + verb'."
+      },
+      {
+        "before": "He gave me a very useful advice during the interview.",
+        "after": "He gave me a very useful piece of advice during the interview.",
+        "noteAr": "كلمة advice غير معدودة ولا تقبل أداة النكرة a قبلها.",
+        "noteEn": "'Advice' is uncountable — say 'some advice' or 'a piece of advice'."
+      }
+    ]
+  },
+  {
+    "id": "mysteries",
+    "number": 26,
+    "title": "Mysteries, Assumptions & Reading Between the Lines",
+    "ar": "التخمين والاستنتاج وتحليل المواقف",
+    "band": "B1–B2",
+    "questions": [
+      "If a close friend suddenly stops replying to messages for three days, what do you assume?",
+      "How can you tell when someone is stressed even if they say they're fine?",
+      "Think of a historical mystery or plot twist — what do you think must have happened?",
+      "Why do people sometimes jump to the wrong conclusion?"
+    ],
+    "grammar": "Modals of Deduction (must / might / can't)",
+    "grammarAr": "Modals of Deduction — في الحاضر: must be (متأكد إيجابي) / might be (احتمال) / can't be (مستحيل). في الماضي: نضيف have + V3 (must have forgotten, can't have seen).",
+    "example": "He must be stuck in traffic — he can't have forgotten our meeting. Actually, his phone might have died.",
+    "sound": "Weak have in Past Modals (must've)",
+    "soundAr": "تخفيف have في الماضي الشرطي (Weak have → /əv/) — في الكلام الطبيعي محدش بينطق must HAVE كاملة؛ بنشبكها وتطلع /ˈmʌstəv/ (مش must of في الكتابة طبعاً!).",
+    "drill": "must've /ˈmʌstəv/ • should've /ˈʃʊdəv/ • could've /ˈkʊdəv/ • might've /ˈmaɪtəv/",
+    "before": "He mustn't be at home; his car isn't here.",
+    "after": "He can't be at home; his car isn't here.",
+    "mission": "Discuss a mysterious empty office. Offer three explanations with different levels of certainty.",
+    "missionAr": "قارنوا ٣ تفسيرات لمكتب فاضي فيه قهوة دافية. وضّح درجة تأكدك من كل تفسير.",
+    "phrases": [
+      [
+        "That can't be right because...",
+        "Reject an explanation with a reason",
+        "لا يمكن أن يكون ذلك صحيحًا لأن",
+        "That can't be right because the doors were locked from the inside.",
+        "Phrase"
+      ],
+      [
+        "He might have just...",
+        "Suggest a possible explanation",
+        "ربما يكون قد فعل للتو",
+        "He might have just stepped out to grab a quick lunch.",
+        "Phrase"
+      ],
+      [
+        "Looking at the clues, they must have...",
+        "Draw a confident conclusion from evidence",
+        "بالنظر إلى الأدلة لا بد أنهم",
+        "Looking at the clues, they must have left in a real hurry.",
+        "Phrase"
+      ]
+    ],
+    "solo": "An office is empty but the coffee is warm. Explain what must have, might have and can’t have happened.",
+    "soloAr": "مكتب فاضي والقهوة لسه دافية. اقترح ٣ تفسيرات باستخدام must have وmight have وcan’t have.",
+    "mistakes": [
+      {
+        "before": "He mustn't be at home; his car isn't here.",
+        "after": "He can't be at home; his car isn't here.",
+        "noteAr": "للاستنتاج المنفي المؤكد (مستحيل) نستخدم can't be وليس mustn't be.",
+        "noteEn": "Use 'can't be' (not 'mustn't be') for negative logical deduction."
+      },
+      {
+        "before": "He must forgot our meeting today.",
+        "after": "He must have forgotten our meeting today.",
+        "noteAr": "للاستنتاج في الماضي نستخدم must have + التصريف الثالث.",
+        "noteEn": "Past deduction requires 'must have + past participle'."
+      },
+      {
+        "before": "She might went home early because of a headache.",
+        "after": "She might have gone home early because of a headache.",
+        "noteAr": "الاحتمال الماضي يُصاغ بـ might have + التصريف الثالث.",
+        "noteEn": "Use 'might have + past participle' for past possibilities."
+      },
+      {
+        "before": "They can't seen the message yet — their phone is off.",
+        "after": "They can't have seen the message yet — their phone is off.",
+        "noteAr": "لا نحذف have في صيغة الاستنتاج الماضي can't have + V3.",
+        "noteEn": "Keep 'have' in past deductions: 'can't have seen'."
+      },
+      {
+        "before": "He must of missed the train again.",
+        "after": "He must have missed the train again.",
+        "noteAr": "رغم أن must've تُنطق قريبة من must of، الكتابة الصحيحة دائماً must have.",
+        "noteEn": "Always write 'must have' (or 'must've'), never 'must of'."
+      }
+    ]
+  },
+  {
+    "id": "regrets",
+    "number": 27,
+    "title": "Regrets, Lessons Learned & Turning Points",
+    "ar": "الدروس المستفادة والقرارات المصيرية",
+    "band": "B1–B2",
+    "questions": [
+      "Looking back, is there a decision you wish you had made differently?",
+      "What's a turning point in your life that shaped who you are today?",
+      "If you had known five years ago what you know now, what would you have changed?",
+      "Do you think mistakes are failures or necessary lessons?"
+    ],
+    "grammar": "Third Conditional & I wish / If only",
+    "grammarAr": "Third Conditional & I wish / If only + Past Perfect — للندم أو تخيل ماضٍ مختلف: If + had + V3, would have + V3.",
+    "example": "If I had started speaking earlier, I would have gained confidence years ago. Sometimes I wish I hadn't hesitated.",
+    "sound": "Noun vs. Verb Stress Shifts",
+    "soundAr": "تغيّر النبر بين الاسم والفعل (Noun vs. Verb Stress Shifts) — نفس الكلمة بالضبط! لما تبقى اسم النبر على المقطع الأول، ولما تبقى فعل النبر على المقطع التاني.",
+    "drill": "a REcord vs. to reCORD • PROgress vs. to proGRESS • a PREsent vs. to preSENT • an OBject vs. to obJECT",
+    "before": "If I would have known, I would told you.",
+    "after": "If I had known, I would have told you.",
+    "mission": "Say record, progress and present as nouns and verbs. Describe a decision you would change.",
+    "missionAr": "جرّبوا نطق record وprogress وpresent كأسماء وأفعال وناقشوا قرار كنتوا هتغيروه.",
+    "phrases": [
+      [
+        "Looking back, if I'd..., I would've...",
+        "Imagine a different past result",
+        "عند استرجاع الماضي لو كنت لفعلت",
+        "Looking back, if I'd saved earlier, I would've had much more freedom.",
+        "Phrase"
+      ],
+      [
+        "I wish I had paid more attention to...",
+        "Express regret about an oversight",
+        "ليتني انتبهت أكثر إلى",
+        "I wish I had paid more attention to my mentor's feedback.",
+        "Phrase"
+      ],
+      [
+        "It taught me to...",
+        "Describe a lesson you learned",
+        "علّمني ذلك أن",
+        "It taught me to double-check every contract before signing.",
+        "Phrase"
+      ]
+    ],
+    "solo": "Say record, progress and present as nouns and verbs. Then describe one decision you’d change.",
+    "soloAr": "انطق record وprogress وpresent كأسماء وبعدها كأفعال. احكي عن قرار كنت هتغيّره.",
+    "mistakes": [
+      {
+        "before": "If I would have known, I would told you.",
+        "after": "If I had known, I would have told you.",
+        "noteAr": "الشرط الثالث: If + had + V3، وفي النتيجة would have + V3.",
+        "noteEn": "Third Conditional: 'If + had + V3, would have + V3'."
+      },
+      {
+        "before": "I wish I didn't buy that car last year.",
+        "after": "I wish I hadn't bought that car last year.",
+        "noteAr": "للندم على حدث ماضٍ نستخدم الماضي التام (hadn't bought).",
+        "noteEn": "Use Past Perfect ('hadn't bought') after 'I wish' for past regrets."
+      },
+      {
+        "before": "If only I studied harder for that exam in 2020.",
+        "after": "If only I had studied harder for that exam in 2020.",
+        "noteAr": "مع If only عن الماضي نستخدم had + التصريف الثالث.",
+        "noteEn": "Follow 'If only' with Past Perfect when talking about the past."
+      },
+      {
+        "before": "I wouldn't make that mistake if you had warned me.",
+        "after": "I wouldn't have made that mistake if you had warned me.",
+        "noteAr": "النتيجة في الماضي التخيلي تحتاج wouldn't have + V3.",
+        "noteEn": "Match 'if + had warned' with 'wouldn't have made'."
+      },
+      {
+        "before": "Mistakes are necessary lessons, aren't it?",
+        "after": "Mistakes are necessary lessons, aren't they?",
+        "noteAr": "الفاعل الجمع mistakes يأخذ الضمير they وليس it.",
+        "noteEn": "Match plural 'mistakes' with 'they' in the question tag."
+      }
+    ]
+  },
+  {
+    "id": "phrasal",
+    "number": 28,
+    "title": "Everyday Phrasal Verbs in Real Life",
+    "ar": "الأفعال المركبة اليومية",
+    "band": "B1–B2",
+    "questions": [
+      "When you run into a tough problem, how do you usually figure it out?",
+      "What's one task you always put off until the very last moment?",
+      "What event or plan are you really looking forward to right now?",
+      "Who's someone you really look up to, and why?"
+    ],
+    "grammar": "Separable vs. Inseparable Phrasal Verbs",
+    "grammarAr": "Separable vs. Inseparable Phrasal Verbs — الأفعال المنفصلة (turn off, figure out, put off) لو المفعول ضمير لازم يتحط في النص (figure it out مش figure out it)! أما غير المنفصلة (run into, look forward to) فتفضل لازقة في بعض.",
+    "example": "I put the report off yesterday, so I have to figure it out today before I run into my manager.",
+    "sound": "Phrasal Verb vs. Compound Noun Stress",
+    "soundAr": "النبر في الفعل المركب مقابل الاسم المركب — في الفعل المركب النبر على الكلمة التانية (work OUT, turn OFF, set UP)، وفي الاسم المركب النبر على الكلمة الأولى (a WORKout, a SETup, a CHECKin).",
+    "drill": "work OUT vs. a WORKout • set UP vs. a SETup • log IN vs. a LOGin • break DOWN vs. a BREAKdown",
+    "before": "This puzzle is hard, I can't figure out it.",
+    "after": "This puzzle is hard, I can't figure it out.",
+    "mission": "Rewrite four formal sentences with phrasal verbs. Try using pronouns.",
+    "missionAr": "اختاروا ٤ جمل رسمية وبدّلوا الأفعال بأفعال مركبة. جرّبوا تستخدموا ضمائر.",
+    "phrases": [
+      [
+        "I always end up putting off...",
+        "Describe a habit of delaying something",
+        "ينتهي بي الأمر دائمًا بتأجيل",
+        "I always end up putting off boring paperwork until Friday afternoon.",
+        "Phrase"
+      ],
+      [
+        "Eventually, I managed to figure it out.",
+        "Say you finally solved something",
+        "في النهاية تمكنت من فهم الأمر",
+        "Eventually, I managed to figure it out after reading the manual twice.",
+        "Phrase"
+      ],
+      [
+        "I'm really looking forward to...",
+        "Express excitement about a future event",
+        "أتطلع بشدة إلى",
+        "I'm really looking forward to catching up with everyone next week.",
+        "Phrase"
+      ]
+    ],
+    "solo": "Say “I postponed it” and “I solved it” again using put off and figure out. Where does it go?",
+    "soloAr": "أعد صياغة I postponed it وI solved it باستخدام put off وfigure out. ركّز على مكان it.",
+    "mistakes": [
+      {
+        "before": "This puzzle is hard, I can't figure out it.",
+        "after": "This puzzle is hard, I can't figure it out.",
+        "noteAr": "مع الأفعال المركبة المنفصلة، الضمير (it) يوضع بين الفعل وحرف الجر.",
+        "noteEn": "Place object pronouns between a separable phrasal verb and its particle."
+      },
+      {
+        "before": "I'm really looking forward to meet you in person.",
+        "after": "I'm really looking forward to meeting you in person.",
+        "noteAr": "كلمة to هنا حرف جر، لذا يتبعها V-ing دائماً.",
+        "noteEn": "'To' in 'look forward to' is a preposition — follow it with V-ing."
+      },
+      {
+        "before": "Don't forget to put off the lights before you leave.",
+        "after": "Don't forget to turn off the lights before you leave.",
+        "noteAr": "put off تعني يؤجّل، أما إطفاء الأنوار فهو turn off.",
+        "noteEn": "'Put off' means postpone; use 'turn off' for lights."
+      },
+      {
+        "before": "I ran an old friend into at the supermarket yesterday.",
+        "after": "I ran into an old friend at the supermarket yesterday.",
+        "noteAr": "run into فعل غير منفصل؛ لا نفصل بين run وinto.",
+        "noteEn": "'Run into' is inseparable — keep 'run into' together."
+      },
+      {
+        "before": "He gave up it after only one week of training.",
+        "after": "He gave it up after only one week of training.",
+        "noteAr": "مع الضمير it في الفعل المنفصل give up نقول gave it up.",
+        "noteEn": "Put the pronoun 'it' in the middle: 'gave it up'."
+      }
+    ]
+  },
+  {
+    "id": "balance",
+    "number": 29,
+    "title": "Stress, Burnout & Work-Life Balance",
+    "ar": "الضغط النفسي والتوازن بين الشغل والحياة",
+    "band": "B1–B2",
+    "questions": [
+      "What are your personal signs that you're getting close to burnout?",
+      "What tasks do you prefer to get done by someone else instead of doing yourself?",
+      "What makes you feel calm again after a stressful week?",
+      "Should companies let employees disconnect completely after working hours?"
+    ],
+    "grammar": "Causative Have/Get done & Make / Let / Help",
+    "grammarAr": "Causative (Have/Get something done) & Make / Let / Help — بنستخدم have/get + الشيء + V3 لما حد تاني يعمل الخدمة عشاننا (I got my car fixed). وmake/let بياخدوا الفعل بدون to.",
+    "example": "My manager let me leave early so I could get my car checked, and that really made me feel supported.",
+    "sound": "Thought Groups & Natural Pausing",
+    "soundAr": "تقسيم الجمل لـ Thought Groups والوقفات الطبيعية — بدل ما تتكلم نفس واحد سريع أو تقف في أماكن غلط، قسّم الجملة لـ \"وحدات معنى\" صغيرة مع وقفة خفيفة / بينها.",
+    "drill": "Whenever I feel overwhelmed / I step away from my screen / take a short walk / and reset.",
+    "before": "My boss made me to work late and I repaired my hair.",
+    "after": "My boss made me work late, and I got my haircut.",
+    "mission": "Mark natural pauses in three sentences and read them aloud in thought groups.",
+    "missionAr": "حدّدوا وقفات طبيعية في ٣ جمل واقروها لبعض بصوت واضح.",
+    "phrases": [
+      [
+        "What really helps me reset is...",
+        "Describe what restores your energy",
+        "ما يساعدني فعلًا على استعادة نشاطي هو",
+        "What really helps me reset is taking a long walk without my phone.",
+        "Phrase"
+      ],
+      [
+        "I need to get my... done.",
+        "Describe a service you need",
+        "أحتاج إلى أن يُنجز لي",
+        "I need to get my laptop fixed before the presentation on Monday.",
+        "Phrase"
+      ],
+      [
+        "It lets me focus without feeling pressured.",
+        "Explain a benefit without added pressure",
+        "يتيح لي التركيز دون الشعور بالضغط",
+        "It lets me focus without feeling pressured to reply immediately.",
+        "Phrase"
+      ]
+    ],
+    "solo": "Describe a stressful day in three sentences. Pause between ideas, then repeat at a steady pace.",
+    "soloAr": "اوصف يوم مرهق في ٣ جمل. قف بين الأفكار، وكرر الكلام بإيقاع هادي.",
+    "mistakes": [
+      {
+        "before": "My boss made me to work late and I repaired my hair.",
+        "after": "My boss made me work late, and I got my haircut.",
+        "noteAr": "make يتبعها مصدر بدون to، وللخدمة التي يؤديها غيرنا نستخدم get + الشيء + V3.",
+        "noteEn": "Use bare infinitive after 'make', and causative 'get/have something done'."
+      },
+      {
+        "before": "Companies should let employees to disconnect after work.",
+        "after": "Companies should let employees disconnect after work.",
+        "noteAr": "الفعل let يتبعه المفعول ثم المصدر مباشرة بدون to.",
+        "noteEn": "Never use 'to' after 'let + person' — write 'let employees disconnect'."
+      },
+      {
+        "before": "I got fixed my car by a local mechanic yesterday.",
+        "after": "I got my car fixed by a local mechanic yesterday.",
+        "noteAr": "الترتيب السببي الصحيح: get + الشيء + التصريف الثالث.",
+        "noteEn": "Keep causative word order: 'get + object + past participle'."
+      },
+      {
+        "before": "Working too many hours makes me to feel exhausted.",
+        "after": "Working too many hours makes me feel exhausted.",
+        "noteAr": "الفعل make في المبني للمعلوم يأخذ المصدر بدون to.",
+        "noteEn": "Omit 'to' in active 'make someone do something'."
+      },
+      {
+        "before": "After a stressful week, walking makes me calm myself.",
+        "after": "After a stressful week, taking a walk helps me feel calm again.",
+        "noteAr": "الصياغة الطبيعية لوصف ما يهدئك هي helps me feel calm أو helps me reset.",
+        "noteEn": "Use natural 'helps me feel calm again' rather than 'makes me calm myself'."
+      }
+    ]
+  },
+  {
+    "id": "future",
+    "number": 30,
+    "title": "Future of AI, Society & Big Ideas",
+    "ar": "مستقبل الذكاء الاصطناعي والأفكار الكبيرة",
+    "band": "B1–B2",
+    "questions": [
+      "Five years from now, how will people be using AI in their everyday jobs?",
+      "By 2035, what skills will have become the most valuable for humans?",
+      "Are you more optimistic or cautious about how fast technology is moving?",
+      "How has learning to express big ideas in English changed your confidence over these 30 topics?"
+    ],
+    "grammar": "Future Continuous & Future Perfect",
+    "grammarAr": "Future Continuous (will be + -ing) & Future Perfect (will have + V3) — الأول لوصف حدث هيكون شغال في لحظة مستقبلية، والتاني لوصف إنجاز هيكون خلص فعلاً قبل نقطة في المستقبل (by 2035).",
+    "example": "By the end of this decade, AI will have transformed most offices, and we'll all be working alongside smart tools.",
+    "sound": "Elision & Stress-Timed Rhythm",
+    "soundAr": "إتقان الكلام المتصل (Elision & Stress-Timed Rhythm) — الإنجليزية لغة \"مضبوطة على النبر\" (الوقت بين الكلمات المشددة متقارب)، وأحياناً أصوات زي t أو d بتسقط بين ساكنين عشان الكلام يجري طبيعي.",
+    "drill": "next year /neksˈjɪər/ • kind of /ˈkaɪnə/ • last night /læsˈnaɪt/ • I don't know /aɪ dəˈnoʊ/",
+    "before": "By 2030, many jobs will change completely.",
+    "after": "By 2030, many jobs will have changed completely.",
+    "mission": "Give a two-minute talk on your field in five years. Use both future forms and clear pauses.",
+    "missionAr": "اعرض رؤيتك لمجالك بعد ٥ سنين في دقيقتين. استخدم صيغتي المستقبل واسأل زميلك عن رأيه.",
+    "phrases": [
+      [
+        "Ten years from now, we'll probably be...",
+        "Predict an activity in progress in the future",
+        "بعد عشر سنوات غالبًا سنكون",
+        "Ten years from now, we'll probably be relying on smart assistants every day.",
+        "Phrase"
+      ],
+      [
+        "By the time..., we'll have...",
+        "Predict a completed future action",
+        "بحلول ذلك الوقت سنكون قد",
+        "By the time I'm thirty, we'll have seen huge shifts in remote work.",
+        "Phrase"
+      ],
+      [
+        "What concerns/excites me most is...",
+        "Identify your biggest concern or source of excitement",
+        "أكثر ما يقلقني أو يحمسني هو",
+        "What excites me most is how quickly new tools help people learn.",
+        "Phrase"
+      ]
+    ],
+    "solo": "Speak for two minutes about your field in five years. Include “I’ll be working…” and “I’ll have learned…”.",
+    "soloAr": "اتكلم دقيقتين عن مجالك بعد ٥ سنين. استخدم I’ll be working وI’ll have learned وراعي الوقفات.",
+    "mistakes": [
+      {
+        "before": "By 2030, many jobs will change completely.",
+        "after": "By 2030, many jobs will have changed completely.",
+        "noteAr": "للتأكيد على اكتمال التغيير قبل موعد مستقبلي (by 2030) نستخدم Future Perfect.",
+        "noteEn": "Use Future Perfect ('will have changed') for actions completed before a future date."
+      },
+      {
+        "before": "This time next year, I will work in a new office.",
+        "after": "This time next year, I'll be working in a new office.",
+        "noteAr": "لوصف حدث مستمر في لحظة محددة بالمستقبل نستخدم Future Continuous.",
+        "noteEn": "Use Future Continuous ('will be working') for actions in progress at a future point."
+      },
+      {
+        "before": "By the time he will arrive, we'll have finished.",
+        "after": "By the time he arrives, we'll have finished.",
+        "noteAr": "بعد by the time نستخدم المضارع البسيط وليس will.",
+        "noteEn": "Use Present Simple (not 'will') in a 'by the time' clause."
+      },
+      {
+        "before": "By 2035, AI will has replaced a lot of repetitive tasks.",
+        "after": "By 2035, AI will have replaced a lot of repetitive tasks.",
+        "noteAr": "بعد will نستخدم المصدر have دائماً وليس has.",
+        "noteEn": "Always use 'have' (never 'has') after the modal 'will'."
+      },
+      {
+        "before": "I am optimistic about how fast is technology moving.",
+        "after": "I'm optimistic about how fast technology is moving.",
+        "noteAr": "في الجملة الاسمية المدمجة نضع الفاعل technology قبل الفعل is moving.",
+        "noteEn": "Use statement word order ('how fast technology is moving')."
+      }
+    ]
+  }
+]

@@ -1,0 +1,376 @@
+{
+  "id": "a2-listening-14",
+  "level": "A2",
+  "orderInLevel": 14,
+  "titleAr": "اختيار حصة رياضية مسائية",
+  "titleEn": "Choosing an Evening Fitness Class",
+  "scenarioAr": "بعد العمل، تقف نادية وكريم عند مكتب استقبال نادٍ رياضي لمقارنة حصتين مسائيتين: اللياقة الشاملة والملاكمة الإيقاعية. تساعدهما موظفة الاستقبال دينا في مقارنة السعر والمسافة ومستوى الضوضاء وجودة القاعات، حتى يختارا الحصة الأنسب لهما.",
+  "scenarioEn": "After work, Nadia and Karim stand at the front desk of a fitness studio to compare two evening classes: full-body conditioning and rhythm boxing. Receptionist Dina helps them compare price, distance, noise level, and room quality before they pick the best option.",
+  "shortScenarioAr": "تقارن نادية وكريم بين حصتين رياضيتين مسائيتين بمساعدة دينا في الاستقبال.",
+  "shortScenarioEn": "Nadia and Karim compare two evening fitness classes with front-desk receptionist Dina.",
+  "topicAr": "فروق المقارنة الدقيقة (not as...as / less...than / better / worse / further)",
+  "shortTopicEn": "Comparative Nuances",
+  "shortTopicAr": "فروق المقارنة الدقيقة",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Nadia",
+      "roleEn": "Software Developer",
+      "roleAr": "مطورة برمجيات",
+      "voice": "thalia",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Karim",
+      "roleEn": "Graphic Designer",
+      "roleAr": "مصمم جرافيك",
+      "voice": "atlas",
+      "provider": "cloudflare",
+      "ageGroup": "young",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Dina",
+      "roleEn": "Front Desk Receptionist",
+      "roleAr": "موظفة الاستقبال",
+      "voice": "helena",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a2-14-t1",
+      "speaker": "A",
+      "text": "Hi Dina, we want to join an evening class, either conditioning or rhythm boxing.",
+      "translationAr": "مرحباً يا دينا، نريد الاشتراك في حصة مسائية، إما اللياقة الشاملة أو الملاكمة الإيقاعية."
+    },
+    {
+      "id": "a2-14-t2",
+      "speaker": "C",
+      "text": "Welcome! Both classes are great, though the Tuesday schedule is different from Thursday's.",
+      "translationAr": "أهلاً بكما! كلتا الحصتين رائعتان، رغم أن جدول الثلاثاء مختلف عن جدول الخميس."
+    },
+    {
+      "id": "a2-14-t3",
+      "speaker": "B",
+      "text": "Is rhythm boxing as expensive as the conditioning class?",
+      "translationAr": "هل الملاكمة الإيقاعية بنفس غلاء حصة اللياقة الشاملة؟"
+    },
+    {
+      "id": "a2-14-t4",
+      "speaker": "C",
+      "text": "Actually, the monthly price is the same as conditioning, forty dollars each.",
+      "translationAr": "في الواقع، السعر الشهري هو نفسه سعر اللياقة الشاملة، أربعون دولاراً لكل منهما."
+    },
+    {
+      "id": "a2-14-t5",
+      "speaker": "A",
+      "text": "That's helpful. I tried boxing last winter, and my timing was worse than I expected.",
+      "translationAr": "هذا مفيد. جربت الملاكمة في الشتاء الماضي، وكان توقيتي أسوأ مما توقعت."
+    },
+    {
+      "id": "a2-14-t6",
+      "speaker": "B",
+      "text": "Oh, come on, Nadia! Everyone's first week feels like the worst day ever.",
+      "translationAr": "هيا يا نادية! أول أسبوع لكل شخص يبدو كأسوأ يوم على الإطلاق."
+    },
+    {
+      "id": "a2-14-t7",
+      "speaker": "A",
+      "text": "True, but this studio is less crowded than my old gym, which helps a lot.",
+      "translationAr": "صحيح، لكن هذا الاستوديو أقل ازدحاماً من صالتي القديمة، وهذا يساعد كثيراً."
+    },
+    {
+      "id": "a2-14-t8",
+      "speaker": "C",
+      "text": "Wait—one important thing. Room B for boxing is not as quiet as Room A.",
+      "translationAr": "لحظة، هناك شيء مهم. القاعة ب للملاكمة ليست بنفس هدوء القاعة أ."
+    },
+    {
+      "id": "a2-14-t9",
+      "speaker": "B",
+      "text": "Because of the loud music? My ears definitely don't need worse noise after work.",
+      "translationAr": "بسبب الموسيقى العالية؟ أذناي بالتأكيد لا تحتاجان إلى ضوضاء أسوأ بعد العمل."
+    },
+    {
+      "id": "a2-14-t10",
+      "speaker": "C",
+      "text": "No, mostly the gloves hitting the bags. Also, the downtown branch is further from here than I thought.",
+      "translationAr": "لا، غالباً صوت القفازات وهي تضرب الأكياس. وأيضاً فرع وسط المدينة أبعد من هنا مما ظننت."
+    },
+    {
+      "id": "a2-14-t11",
+      "speaker": "A",
+      "text": "Oh, let's skip downtown. That bus route is the furthest option from my apartment.",
+      "translationAr": "أوه، لنتجاوز فرع وسط المدينة. ذلك المسار بالحافلة هو أبعد خيار عن شقتي."
+    },
+    {
+      "id": "a2-14-t12",
+      "speaker": "B",
+      "text": "Good call. Wait, is this conditioning class similar to yoga or stretching?",
+      "translationAr": "قرار جيد. لحظة، هل حصة اللياقة الشاملة هذه مشابهة لليوجا أو الإطالة؟"
+    },
+    {
+      "id": "a2-14-t13",
+      "speaker": "C",
+      "text": "It's similar to circuit training, with lighter weights and steady movement.",
+      "translationAr": "إنها مشابهة للتدريب الدائري، بأوزان أخف وحركة ثابتة."
+    },
+    {
+      "id": "a2-14-t14",
+      "speaker": "A",
+      "text": "That sounds better for my tired shoulders! Plus, it starts as early as six o'clock.",
+      "translationAr": "هذا يبدو أفضل لكتفيّ المتعبتين! كما أنها تبدأ باكراً في السادسة تماماً."
+    },
+    {
+      "id": "a2-14-t15",
+      "speaker": "B",
+      "text": "Six works for me. Is the warm-up in Room A as hard as the boxing warm-up?",
+      "translationAr": "السادسة مناسبة لي. هل الإحماء في القاعة أ بنفس صعوبة إحماء الملاكمة؟"
+    },
+    {
+      "id": "a2-14-t16",
+      "speaker": "C",
+      "text": "It's not as fast as boxing, so beginners usually think it's the best class to start with.",
+      "translationAr": "ليس بنفس سرعة الملاكمة، لذا يرى المبتدئون عادة أنها أفضل حصة للبدء بها."
+    },
+    {
+      "id": "a2-14-t17",
+      "speaker": "A",
+      "text": "Then conditioning wins! Let's book two spots for Tuesday and Thursday.",
+      "translationAr": "إذن اللياقة الشاملة تفوز! لنحجز مكانين ليومي الثلاثاء والخميس."
+    },
+    {
+      "id": "a2-14-t18",
+      "speaker": "B",
+      "text": "Agreed! Maybe next month we'll feel brave enough to try something different from our routine.",
+      "translationAr": "موافق! ربما في الشهر القادم نشعر بالشجاعة الكافية لتجربة شيء مختلف عن روتيننا."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Make fine comparisons of equality, lesser degree, and irregular forms like better and worse.",
+    "roleAr": "تُستخدم لإجراء مقارنات دقيقة للتساوي والنقصان والصفات الشاذة.",
+    "topicEn": "Comparative Nuances: (not) as...as, less...than & Irregulars",
+    "topicAr": "فروق المقارنة الدقيقة (not as...as / less...than / better / worse / further)",
+    "patternFormula": "as + adj/adv + as (equal) | not as + adj/adv + as (less than) | less + adj + than | Irregular: good→better→the best, bad→worse→the worst, far→further/farther→the furthest/farthest | the same as / different from / similar to",
+    "explanationAr": "نستخدم as + صفة/ظرف أساسي + as للتساوي: Is rhythm boxing as expensive as conditioning?، وnot as + صفة + as لبيان أن الأول أقل من الثاني: Room B is not as quiet as Room A. ونستخدم less + صفة + than مع الصفات الطويلة: less crowded than my old gym. كما نستخدم المقارنات الشاذة بدون -er أو more: good → better → the best، وbad → worse → the worst، وfar → further → the furthest. وأخيراً نتذكر حروف الجر الثابتة: the same as، وdifferent from، وsimilar to.",
+    "explanationEn": "Use as + base adjective/adverb + as to show two things are equal, like as expensive as. Use not as + base adjective + as to show one thing is less than another: Room B is not as quiet as Room A. Never put -er inside as...as. Use less + adjective + than for lower degree: less crowded than. Learn the irregular forms: good, better, the best; bad, worse, the worst; far, further, the furthest. Also remember the fixed prepositions: the same as, different from, and similar to.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "different from",
+        "noteAr": "نستخدم حرف الجر from مع different، وليس with.",
+        "noteEn": "We always pair different with from, not with."
+      },
+      {
+        "segmentIndex": 6,
+        "highlight": "less crowded than my old gym",
+        "noteAr": "نستخدم less + صفة طويلة + than للتعبير عن درجة أقل.",
+        "noteEn": "Use less plus an adjective plus than to show a smaller amount or degree."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "not as quiet as Room A",
+        "noteAr": "الصفة quiet تبقى في صورتها الأساسية داخل تركيب not as...as.",
+        "noteEn": "Keep the adjective quiet in its base form inside not as...as."
+      },
+      {
+        "segmentIndex": 10,
+        "highlight": "the furthest option",
+        "noteAr": "the furthest هي صيغة التفضيل غير المنتظمة من الصفة far.",
+        "noteEn": "The furthest is the irregular superlative form of far."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "evening class",
+      "ipa": "/ˈiːvnɪŋ klæs/",
+      "meaningEn": "a lesson or workout held in the evening",
+      "meaningAr": "حصة مسائية",
+      "wordType": "noun phrase",
+      "example": "We want to join an evening class after work."
+    },
+    {
+      "chunk": "monthly price",
+      "ipa": "/ˈmʌnθli praɪs/",
+      "meaningEn": "the amount you pay each month",
+      "meaningAr": "السعر الشهري",
+      "wordType": "noun phrase",
+      "example": "The monthly price is forty dollars."
+    },
+    {
+      "chunk": "less crowded",
+      "ipa": "/les ˈkraʊdɪd/",
+      "meaningEn": "with fewer people inside",
+      "meaningAr": "أقل ازدحاماً",
+      "wordType": "adjective phrase",
+      "example": "This studio is less crowded than my old gym."
+    },
+    {
+      "chunk": "bus route",
+      "ipa": "/ˈbʌs ruːt/",
+      "meaningEn": "the regular path a bus takes",
+      "meaningAr": "مسار الحافلة",
+      "wordType": "noun phrase",
+      "example": "That bus route takes a long time in traffic."
+    },
+    {
+      "chunk": "good call",
+      "ipa": "/ɡʊd kɔːl/",
+      "meaningEn": "a smart or sensible decision",
+      "meaningAr": "قرار صائب",
+      "wordType": "phrase",
+      "example": "Skipping the far branch was a good call."
+    },
+    {
+      "chunk": "similar to",
+      "ipa": "/ˈsɪmələr tuː/",
+      "meaningEn": "almost the same as something else",
+      "meaningAr": "مشابه لـ",
+      "wordType": "adjective phrase",
+      "example": "This class is similar to circuit training."
+    },
+    {
+      "chunk": "warm-up",
+      "ipa": "/ˈwɔːrm ʌp/",
+      "meaningEn": "light exercise before the main workout",
+      "meaningAr": "تمارين الإحماء",
+      "wordType": "noun",
+      "example": "The warm-up takes ten minutes."
+    },
+    {
+      "chunk": "lighter weights",
+      "ipa": "/ˈlaɪtər weɪts/",
+      "meaningEn": "smaller, less heavy exercise weights",
+      "meaningAr": "أوزان أخف",
+      "wordType": "noun phrase",
+      "example": "Beginners start with lighter weights."
+    },
+    {
+      "chunk": "book two spots",
+      "ipa": "/bʊk tuː spɑːts/",
+      "meaningEn": "reserve two places in a class or event",
+      "meaningAr": "حجز مكانين",
+      "wordType": "phrase",
+      "example": "Let's book two spots for Tuesday evening."
+    },
+    {
+      "chunk": "different from",
+      "ipa": "/ˈdɪfərənt frʌm/",
+      "meaningEn": "not the same as something else",
+      "meaningAr": "مختلف عن",
+      "wordType": "adjective phrase",
+      "example": "Tuesday's schedule is different from Thursday's."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a2-14-q1",
+      "questionEn": "How does the price of rhythm boxing compare to conditioning?",
+      "questionAr": "كيف يُقارن سعر الملاكمة الإيقاعية بحصة اللياقة الشاملة؟",
+      "options": [
+        "Boxing is twice as expensive",
+        "Both classes cost forty dollars a month",
+        "Conditioning is free on Tuesdays",
+        "Boxing is ten dollars cheaper"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت دينا إن السعر الشهري لحصة الملاكمة هو نفسه سعر اللياقة الشاملة: أربعون دولاراً.",
+      "explanationEn": "Dina says the monthly price of both classes is the same, forty dollars each."
+    },
+    {
+      "id": "a2-14-q2",
+      "questionEn": "Why do Nadia and Karim decide not to visit the downtown branch?",
+      "questionAr": "لماذا قررت نادية وكريم عدم الذهاب إلى فرع وسط المدينة؟",
+      "options": [
+        "It is closed on Tuesdays",
+        "It has no conditioning classes",
+        "It is the furthest option from Nadia's apartment",
+        "Its music is too soft"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قالت نادية إن مسار الحافلة إلى وسط المدينة هو أبعد خيار عن شقتها.",
+      "explanationEn": "Nadia says the downtown bus route is the furthest option from her apartment."
+    },
+    {
+      "id": "a2-14-q3",
+      "questionEn": "Who warns them that Room B is noisier than Room A?",
+      "questionAr": "من يحذرهما من أن القاعة ب أكثر ضجيجاً من القاعة أ؟",
+      "options": [
+        "Dina, the receptionist",
+        "Karim, the graphic designer",
+        "Nadia, the software developer",
+        "The boxing coach"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "دينا موظفة الاستقبال هي التي ذكرت أن القاعة ب ليست بنفس هدوء القاعة أ.",
+      "explanationEn": "Dina, the receptionist, tells them that Room B is not as quiet as Room A."
+    },
+    {
+      "id": "a2-14-q4",
+      "questionEn": "Which class do Nadia and Karim book at the end?",
+      "questionAr": "أي حصة تحجزها نادية وكريم في النهاية؟",
+      "options": [
+        "Rhythm boxing on Friday",
+        "Conditioning on Tuesday and Thursday",
+        "Yoga at the downtown branch",
+        "Stretching on Saturday morning"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "اختارا حصة اللياقة الشاملة وحجزا مكانين ليومي الثلاثاء والخميس.",
+      "explanationEn": "They choose the conditioning class and book two spots for Tuesday and Thursday."
+    },
+    {
+      "id": "a2-14-q5",
+      "questionEn": "Which sentence has the same meaning as \"Room A is quieter than Room B\"?",
+      "questionAr": "أي جملة تحمل نفس معنى: Room A is quieter than Room B؟",
+      "options": [
+        "Room B is not as quieter as Room A.",
+        "Room B is not as quiet as Room A.",
+        "Room B is as quiet as Room A.",
+        "Room B is quietest than Room A."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "نستخدم الصفة الأساسية quiet بين not as و as دون إضافة -er.",
+      "explanationEn": "Use the base adjective quiet between not as and as, without adding -er.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-14-q6",
+      "questionEn": "Choose the correct sentence:",
+      "questionAr": "اختر الجملة الصحيحة:",
+      "options": [
+        "My timing was badder than I expected.",
+        "My timing was more worse than I expected.",
+        "My timing was worse than I expected.",
+        "My timing was the worse than I expected."
+      ],
+      "correctIndex": 2,
+      "explanationAr": "worse هي صيغة المقارنة الشاذة الصحيحة من bad، ولا نجمعها مع more أو نضيف لها -er.",
+      "explanationEn": "Worse is the correct irregular comparative of bad. Do not use badder or more worse.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-14-q7",
+      "questionEn": "Complete the sentence: The Tuesday schedule is different ___ Thursday's.",
+      "questionAr": "أكمل الجملة: The Tuesday schedule is different ___ Thursday's.",
+      "options": [
+        "with",
+        "from",
+        "as",
+        "at"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الصفة different تأخذ حرف الجر from، وليس with أو as.",
+      "explanationEn": "The adjective different takes the preposition from, not with or as.",
+      "testsGrammar": true
+    }
+  ]
+}

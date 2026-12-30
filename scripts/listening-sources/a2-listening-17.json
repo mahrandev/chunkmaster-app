@@ -1,0 +1,376 @@
+{
+  "id": "a2-listening-17",
+  "level": "A2",
+  "orderInLevel": 17,
+  "titleAr": "اللحاق بآخر حافلة من المسار الجبلي",
+  "titleEn": "Catching the Last Mountain Shuttle",
+  "scenarioAr": "بعد عاصفة مطر مفاجئة عند نهاية مسار جبلي، يحكي بلال وريم للسائق حاتم كيف استطاعا عبور الجسر والوصول إلى آخر حافلة في اللحظة الأخيرة. يناقشون بعد ذلك احتمالات طقس الغد وما إذا كان الطريق سيُفتح مجدداً صباحاً لالتقاط صور الشروق.",
+  "scenarioEn": "After a sudden rainstorm at a mountain trailhead, Bilal and Reem tell shuttle driver Hatem how they managed to cross the wet footbridge and catch the last bus. They then discuss tomorrow's weather possibilities and whether the morning trail could reopen for sunrise photos.",
+  "shortScenarioAr": "عند محطة جبلية ممطرة، يتحدث بلال وريم والسائق حاتم عن الحافلة وطقس الغد.",
+  "shortScenarioEn": "At a rainy trailhead, Bilal, Reem, and driver Hatem talk about the bus and weather.",
+  "topicAr": "أفعال الاحتمال (may / might / could) والاستطاعة في الماضي (could / was able to)",
+  "shortTopicEn": "Possibility & Past Ability",
+  "shortTopicAr": "الاحتمال والاستطاعة في الماضي",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Bilal",
+      "roleEn": "Outdoor Photographer",
+      "roleAr": "مصور طبيعة",
+      "voice": "atlas",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Reem",
+      "roleEn": "Travel Writer",
+      "roleAr": "كاتبة رحلات",
+      "voice": "aurora",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Hatem",
+      "roleEn": "Bus Driver",
+      "roleAr": "سائق الحافلة",
+      "voice": "odysseus",
+      "provider": "cloudflare",
+      "ageGroup": "senior",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a2-17-t1",
+      "speaker": "C",
+      "text": "Hop inside quickly! You two just made the last mountain shuttle before I closed the doors.",
+      "translationAr": "اصعدا بسرعة! لقد لحقتما بآخر حافلة جبلية قبل أن أغلق الأبواب مباشرة."
+    },
+    {
+      "id": "a2-17-t2",
+      "speaker": "A",
+      "text": "Thank you so much, Hatem! The trail got so muddy that we couldn't run down.",
+      "translationAr": "شكراً جزيلاً يا حاتم! أصبح المسار موحلاً جداً لدرجة أننا لم نستطع الجري للأسفل."
+    },
+    {
+      "id": "a2-17-t3",
+      "speaker": "B",
+      "text": "Thankfully, we were able to cross the wooden bridge before the water rose higher.",
+      "translationAr": "لحسن الحظ، تمكّنا من عبور الجسر الخشبي قبل أن يرتفع الماء أكثر."
+    },
+    {
+      "id": "a2-17-t4",
+      "speaker": "C",
+      "text": "That bridge gets slippery fast. I'm glad you were able to get back safely.",
+      "translationAr": "ذلك الجسر يصبح زلقاً بسرعة. أنا سعيد أنكما تمكنتما من العودة بأمان."
+    },
+    {
+      "id": "a2-17-t5",
+      "speaker": "A",
+      "text": "When I was younger, I could hike five hours in rain like this without stopping.",
+      "translationAr": "عندما كنت أصغر سناً، كنت أستطيع المشي خمس ساعات في مطر كهذا دون توقف."
+    },
+    {
+      "id": "a2-17-t6",
+      "speaker": "B",
+      "text": "And today I couldn't even open my backpack zipper because my hands were freezing!",
+      "translationAr": "واليوم لم أستطع حتى فتح سحّاب حقيبة ظهري لأن يديّ كانتا متجمدتين!"
+    },
+    {
+      "id": "a2-17-t7",
+      "speaker": "A",
+      "text": "At least I was able to save my camera inside a dry plastic bag.",
+      "translationAr": "على الأقل تمكنت من حفظ الكاميرا داخل كيس بلاستيكي جاف."
+    },
+    {
+      "id": "a2-17-t8",
+      "speaker": "B",
+      "text": "Smart move! Do you think the rain might stop before sunrise tomorrow?",
+      "translationAr": "حركة ذكية! هل تعتقد أن المطر قد يتوقف قبل شروق الشمس غداً؟"
+    },
+    {
+      "id": "a2-17-t9",
+      "speaker": "C",
+      "text": "Hard to tell. The sky might clear up by morning, or thick fog could cover the ridge.",
+      "translationAr": "صعب التوقع. قد تصفو السماء بحلول الصباح، أو قد يغطي ضباب كثيف القمة."
+    },
+    {
+      "id": "a2-17-t10",
+      "speaker": "A",
+      "text": "If there's morning fog, the views may actually look dramatic for my photo story.",
+      "translationAr": "إذا كان هناك ضباب صباحي، فقد تبدو المشاهد درامية جداً لتقريري المصوّر."
+    },
+    {
+      "id": "a2-17-t11",
+      "speaker": "B",
+      "text": "Maybe, though the park office may keep the upper trail closed if the wind stays strong.",
+      "translationAr": "ربما، رغم أن مكتب الحديقة قد يُبقي المسار العلوي مغلقاً إذا ظلت الرياح قوية."
+    },
+    {
+      "id": "a2-17-t12",
+      "speaker": "C",
+      "text": "True. They could open the lower lake path instead—it's much safer after a storm.",
+      "translationAr": "صحيح. قد يفتحون مسار البحيرة السفلي بدلاً منه، فهو أكثر أماناً بكثير بعد العاصفة."
+    },
+    {
+      "id": "a2-17-t13",
+      "speaker": "A",
+      "text": "Oh, I like that idea! When we visited last spring, I could hear birds all around the lake.",
+      "translationAr": "أوه، تعجبني هذه الفكرة! عندما زرنا المكان الربيع الماضي، كنت أسمع الطيور حول البحيرة كلها."
+    },
+    {
+      "id": "a2-17-t14",
+      "speaker": "B",
+      "text": "My cousin Sara may join us at seven if her early train arrives on time.",
+      "translationAr": "قد تنضم إلينا ابنة عمي سارة في السابعة إذا وصل قطارها المبكر في موعده."
+    },
+    {
+      "id": "a2-17-t15",
+      "speaker": "A",
+      "text": "Wait—if it rains again, she might skip the hike and wait at the lodge.",
+      "translationAr": "لحظة، إذا أمطرت مجدداً، فقد تتخلى عن المسار وتنتظر في النُّزل."
+    },
+    {
+      "id": "a2-17-t16",
+      "speaker": "B",
+      "text": "Good point. I'll text her now so she can pack a warm jacket just in case.",
+      "translationAr": "ملاحظة جيدة. سأرسل لها رسالة الآن كي تحزم سترة دافئة احتياطاً."
+    },
+    {
+      "id": "a2-17-t17",
+      "speaker": "C",
+      "text": "And here's my card—call the shuttle desk tomorrow morning if you need an earlier ride.",
+      "translationAr": "وها هي بطاقتي؛ اتصلا بمكتب الحافلات صباح الغد إذا احتجتما إلى توصيلة أبكر."
+    },
+    {
+      "id": "a2-17-t18",
+      "speaker": "A",
+      "text": "Thanks again, Hatem! Hopefully we'll be able to see a clear sunrise over the lake.",
+      "translationAr": "شكراً مجدداً يا حاتم! نأمل أن نتمكن من رؤية شروق صافٍ فوق البحيرة."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Talk about present or future possibilities and distinguish general past ability from one specific success.",
+    "roleAr": "تُستخدم للتعبير عن الاحتمال في الحاضر أو المستقبل والتفريق بين القدرة الماضية العامة والنجاح في موقف محدد.",
+    "topicEn": "Modals of Possibility (may / might / could) & Past Ability (could / was able to)",
+    "topicAr": "أفعال الاحتمال (may / might / could) والاستطاعة في الماضي (could / was able to)",
+    "patternFormula": "Possibility: Subject + may / might / could + base verb (NO to) | General past ability: could + base verb | Single past success: was/were able to + base verb | Negative past (both): couldn't + base verb",
+    "explanationAr": "نستخدم may وmight وcould مع الفعل المصدري المجرد (بدون to) للتعبير عن احتمالات غير مؤكدة في الحاضر أو المستقبل: The sky might clear up، وthick fog could cover the ridge، وSara may join us. أما في الماضي فنميّز بين: could للقدرة العامة المتكررة (When I was younger, I could hike five hours)، وwas/were able to للنجاح في موقف محدد صعب لمرة واحدة (We were able to cross the bridge، وI was able to save my camera). وفي النفي تصلح couldn't للحالتين معاً (I couldn't open my zipper).",
+    "explanationEn": "Use may, might, or could + base verb (never with to) to talk about something possible now or in the future: The sky might clear up, or fog could cover the ridge. In the past, use could for general ability over time (I could hike five hours when I was younger). Use was/were able to for one specific success in a difficult situation: We were able to cross the bridge. In negative sentences, couldn't works for both general and specific past situations.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 2,
+        "highlight": "we were able to cross",
+        "noteAr": "إنجاز موقف محدد وصعب في الماضي، لذا نستخدم were able to لا could.",
+        "noteEn": "This is one specific past success, so we use were able to, not could."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "I could hike five hours",
+        "noteAr": "قدرة عامة متكررة في الماضي (عندما كنت أصغر)، فنستخدم could.",
+        "noteEn": "This describes a general past ability, so could is correct here."
+      },
+      {
+        "segmentIndex": 5,
+        "highlight": "I couldn't even open",
+        "noteAr": "في النفي بالماضي تصلح couldn't للحالات العامة والمحددة.",
+        "noteEn": "In negative past sentences, couldn't works for both general and specific events."
+      },
+      {
+        "segmentIndex": 8,
+        "highlight": "might clear up ... could cover",
+        "noteAr": "might وcould + المصدر المجرد (بدون to) للتعبير عن احتمالات الغد.",
+        "noteEn": "Use might and could plus the base verb (no to) for tomorrow's possibilities."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "hop inside",
+      "ipa": "/hɑːp ɪnˈsaɪd/",
+      "meaningEn": "get inside a car or bus quickly",
+      "meaningAr": "اصعد بسرعة",
+      "wordType": "phrasal verb",
+      "example": "Hop inside before the rain gets heavier."
+    },
+    {
+      "chunk": "mountain shuttle",
+      "ipa": "/ˈmaʊntən ˈʃʌtəl/",
+      "meaningEn": "a small bus that takes visitors to or from a mountain area",
+      "meaningAr": "حافلة جبلية",
+      "wordType": "noun phrase",
+      "example": "We caught the last mountain shuttle back to town."
+    },
+    {
+      "chunk": "muddy",
+      "ipa": "/ˈmʌdi/",
+      "meaningEn": "covered with soft, wet dirt",
+      "meaningAr": "موحل",
+      "wordType": "adjective",
+      "example": "The path became muddy after the storm."
+    },
+    {
+      "chunk": "wooden bridge",
+      "ipa": "/ˈwʊdən brɪdʒ/",
+      "meaningEn": "a bridge built from wood",
+      "meaningAr": "جسر خشبي",
+      "wordType": "noun phrase",
+      "example": "They crossed the wooden bridge before the water rose."
+    },
+    {
+      "chunk": "slippery",
+      "ipa": "/ˈslɪpəri/",
+      "meaningEn": "wet and smooth so it is easy to fall",
+      "meaningAr": "زلِق",
+      "wordType": "adjective",
+      "example": "Be careful because the steps are slippery."
+    },
+    {
+      "chunk": "clear up",
+      "ipa": "/klɪr ʌp/",
+      "meaningEn": "become bright and free of clouds or rain",
+      "meaningAr": "تصفو السماء",
+      "wordType": "phrasal verb",
+      "example": "The sky might clear up by morning."
+    },
+    {
+      "chunk": "thick fog",
+      "ipa": "/θɪk fɑːɡ/",
+      "meaningEn": "heavy mist that makes it hard to see far",
+      "meaningAr": "ضباب كثيف",
+      "wordType": "noun phrase",
+      "example": "Thick fog could cover the mountain ridge."
+    },
+    {
+      "chunk": "photo story",
+      "ipa": "/ˈfoʊtoʊ ˈstɔːri/",
+      "meaningEn": "a series of pictures that tell a story",
+      "meaningAr": "تقرير مصوّر",
+      "wordType": "noun phrase",
+      "example": "He is taking shots for a travel photo story."
+    },
+    {
+      "chunk": "lower lake path",
+      "ipa": "/ˈloʊər leɪk pæθ/",
+      "meaningEn": "the lower walking trail beside the lake",
+      "meaningAr": "مسار البحيرة السفلي",
+      "wordType": "noun phrase",
+      "example": "The lower lake path is safer after rain."
+    },
+    {
+      "chunk": "just in case",
+      "ipa": "/dʒʌst ɪn keɪs/",
+      "meaningEn": "to be ready if something happens",
+      "meaningAr": "احتياطاً",
+      "wordType": "phrase",
+      "example": "Pack a warm jacket just in case it rains again."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a2-17-q1",
+      "questionEn": "Why couldn't Bilal and Reem run down the trail?",
+      "questionAr": "لماذا لم يستطع بلال وريم الجري على المسار؟",
+      "options": [
+        "It was too dark to see",
+        "The trail became very muddy",
+        "Bilal lost his boots",
+        "The park gate was locked"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال بلال إن المسار أصبح موحلاً جداً فلم يستطيعا الجري.",
+      "explanationEn": "Bilal says the trail got so muddy that they couldn't run down."
+    },
+    {
+      "id": "a2-17-q2",
+      "questionEn": "How did Bilal protect his camera from the storm?",
+      "questionAr": "كيف حمى بلال كاميرته من العاصفة؟",
+      "options": [
+        "He left it on the bus",
+        "He put it inside a dry plastic bag",
+        "He gave it to Hatem",
+        "He hid it under the bridge"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال بلال إنه تمكن من حفظ الكاميرا داخل كيس بلاستيكي جاف.",
+      "explanationEn": "Bilal says he was able to save his camera inside a dry plastic bag."
+    },
+    {
+      "id": "a2-17-q3",
+      "questionEn": "Who suggests the lower lake path as a safer option after a storm?",
+      "questionAr": "من يقترح مسار البحيرة السفلي كخيار أكثر أماناً بعد العاصفة؟",
+      "options": [
+        "Bilal",
+        "Reem",
+        "Hatem, the bus driver",
+        "Reem's cousin Sara"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "حاتم سائق الحافلة قال إنهم قد يفتحون مسار البحيرة السفلي لأنه أكثر أماناً.",
+      "explanationEn": "Hatem, the bus driver, suggests the lower lake path is much safer after a storm."
+    },
+    {
+      "id": "a2-17-q4",
+      "questionEn": "What will Reem tell her cousin Sara to bring just in case?",
+      "questionAr": "بماذا ستخبر ريم ابنة عمها سارة أن تحضره احتياطاً؟",
+      "options": [
+        "A dry camera bag",
+        "A warm jacket",
+        "A flashlight",
+        "Extra food"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت ريم إنها سترسل لها رسالة لتحزم سترة دافئة احتياطاً.",
+      "explanationEn": "Reem says she will text Sara so she can pack a warm jacket just in case."
+    },
+    {
+      "id": "a2-17-q5",
+      "questionEn": "Which sentence best describes one specific success in the past?",
+      "questionAr": "أي جملة تصف نجاحاً محدداً لمرة واحدة في الماضي بأفضل شكل؟",
+      "options": [
+        "Yesterday we could cross the flooded bridge.",
+        "Yesterday we were able to cross the wooden bridge.",
+        "Yesterday we might cross the wooden bridge.",
+        "Yesterday we are able to cross the bridge."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "لإنجاز موقف محدد لمرة واحدة في الماضي نستخدم was/were able to، وليس could.",
+      "explanationEn": "For one specific past success, we use was/were able to, not could.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-17-q6",
+      "questionEn": "Choose the correct sentence about tomorrow's weather:",
+      "questionAr": "اختر الجملة الصحيحة عن طقس الغد:",
+      "options": [
+        "The sky might to clear up by morning.",
+        "The sky might clear up by morning.",
+        "The sky might clears up by morning.",
+        "The sky might clearing up by morning."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "بعد might (وmay وcould) نضع الفعل في المصدر المجرد بدون to أو -s أو -ing.",
+      "explanationEn": "After might, may, and could, use the base verb with no to, -s, or -ing.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-17-q7",
+      "questionEn": "Complete the sentence: When I was younger, I ___ hike five hours without stopping.",
+      "questionAr": "أكمل الجملة: When I was younger, I ___ hike five hours without stopping.",
+      "options": [
+        "may",
+        "could",
+        "am able to",
+        "might"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "عند الحديث عن قدرة عامة في الماضي نستخدم could.",
+      "explanationEn": "When talking about a general past ability, we use could.",
+      "testsGrammar": true
+    }
+  ]
+}

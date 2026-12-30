@@ -1,0 +1,398 @@
+{
+  "id": "b1-listening-21",
+  "level": "B1",
+  "orderInLevel": 21,
+  "titleAr": "مناقشة قواعد التدريب الجديدة في المختبر",
+  "titleEn": "Discussing New Lab Training Policies",
+  "scenarioAr": "يناقش المتدرب وائل وفنية المختبر داليا والعالم د. فريد ومنسقة السلامة أميرة قواعد التدريب الجديدة في مختبر التقنية الحيوية. يستعرضون ما سمحت به الإدارة، وما أجبرهم المشرف على إعادته، وتحديث القاعدة الخاصة بتأخير الإشعارات.",
+  "scenarioEn": "Lab intern Wael, lab technician Dalia, senior scientist Dr. Farid, and safety coordinator Amira discuss updated biotech training rules. They compare what management allows interns to skip with tasks they are made to repeat, and soften a strict locker rule after hearing Wael's feedback.",
+  "shortScenarioAr": "يراجع وائل وداليا ود. فريد وأميرة قواعد التدريب المحدّثة بالمختبر.",
+  "shortScenarioEn": "Wael, Dalia, Dr. Farid, and Amira review updated lab training policies.",
+  "topicAr": "أفعال السببية والإذن والإلزام (make / let / help مقابل allow / force وbe made to)",
+  "shortTopicEn": "Make, Let, Help & Allow",
+  "shortTopicAr": "أفعال السببية والإذن والإلزام",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Wael",
+      "roleEn": "Lab Intern",
+      "roleAr": "متدرب مختبر",
+      "voice": "hermes",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Dalia",
+      "roleEn": "Lab Technician",
+      "roleAr": "فنية مختبر",
+      "voice": "iris",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Dr. Farid",
+      "roleEn": "Senior Scientist",
+      "roleAr": "عالم أول",
+      "voice": "zeus",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    },
+    {
+      "id": "D",
+      "name": "Amira",
+      "roleEn": "Safety Coordinator",
+      "roleAr": "منسقة سلامة",
+      "voice": "juno",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b1-21-t1",
+      "speaker": "A",
+      "text": "Good morning, everyone. Did the new handbook really change our morning bench checks?",
+      "translationAr": "صباح الخير جميعاً. هل غيّر الدليل الجديد فعلاً فحوصات طاولة المختبر الصباحية؟"
+    },
+    {
+      "id": "b1-21-t2",
+      "speaker": "B",
+      "text": "Yes, Wael—yesterday Dr. Farid made us measure every pipette twice before logging results.",
+      "translationAr": "نعم يا وائل—أمس أجبرنا د. فريد على قياس كل ماصة مرتين قبل تسجيل النتائج."
+    },
+    {
+      "id": "b1-21-t3",
+      "speaker": "C",
+      "text": "I know it felt strict, though I let trainees use the fast digital scale once calibration passes.",
+      "translationAr": "أعلم أن ذلك بدا صارماً، لكنني أسمح للمتدربين باستخدام الميزان الرقمي السريع بمجرد نجاح المعايرة."
+    },
+    {
+      "id": "b1-21-t4",
+      "speaker": "D",
+      "text": "And remember, management now allows second-week interns to run basic pH tests alone.",
+      "translationAr": "وتذكروا، تسمح الإدارة الآن لمتدربي الأسبوع الثاني بإجراء اختبارات الأس الهيدروجيني الأساسية بمفردهم."
+    },
+    {
+      "id": "b1-21-t5",
+      "speaker": "A",
+      "text": "Oh, that's great news! Last Monday we were made to wait an hour just for a supervisor signature.",
+      "translationAr": "أوه، هذا خبر رائع! يوم الإثنين الماضي أُجبرنا على الانتظار ساعة كاملة فقط للحصول على توقيع المشرف."
+    },
+    {
+      "id": "b1-21-t6",
+      "speaker": "B",
+      "text": "Ha, tell me about it—and the old locker policy forced us to carry heavy bags up three stairs!",
+      "translationAr": "آه، حدثني عن ذلك—وسياسة الخزائن القديمة أجبرتنا على حمل الحقائب الثقيلة صعوداً لثلاثة طوابق!"
+    },
+    {
+      "id": "b1-21-t7",
+      "speaker": "C",
+      "text": "Fair point. Wait—Amira, are interns allowed to store laptops in the downstairs hallway lockers now?",
+      "translationAr": "نقطة عادلة. لحظة—أميرة، هل يُسمح للمتدربين بتخزين حواسيبهم في خزائن الممر السفلي الآن؟"
+    },
+    {
+      "id": "b1-21-t8",
+      "speaker": "D",
+      "text": "Yes, starting today! Please help Wael update his badge access after our briefing.",
+      "translationAr": "نعم، ابتداءً من اليوم! من فضلكِ ساعدي وائل في تحديث صلاحية بطاقته بعد اجتماعنا."
+    },
+    {
+      "id": "b1-21-t9",
+      "speaker": "A",
+      "text": "Thanks! Also, Dr. Farid encouraged me to present my sample graph at Thursday's team huddle.",
+      "translationAr": "شكراً! كما شجعني د. فريد على عرض رسمي البياني للعينات في لقاء الفريق يوم الخميس."
+    },
+    {
+      "id": "b1-21-t10",
+      "speaker": "B",
+      "text": "Nice! Let me check your slide colors later so the labels stay crystal clear on the projector.",
+      "translationAr": "رائع! دعني أفحص ألوان شرائحك لاحقاً كي تبقى العناوين واضحة تماماً على جهاز العرض."
+    },
+    {
+      "id": "b1-21-t11",
+      "speaker": "C",
+      "text": "One firm reminder, though: we never permit guests to enter sterile rooms without lab coats.",
+      "translationAr": "تذكير حازم واحد رغم ذلك: لا نسمح للضيوف أبداً بدخول الغرف المعقمة بدون معاطف مختبر."
+    },
+    {
+      "id": "b1-21-t12",
+      "speaker": "D",
+      "text": "Right—and even staff were made to repeat safety orientation if they missed the summer quiz.",
+      "translationAr": "صحيح—وحتى الموظفون أُجبروا على إعادة دورة السلامة التوجيهية إذا فاتهم اختبار الصيف."
+    },
+    {
+      "id": "b1-21-t13",
+      "speaker": "A",
+      "text": "Wait, does that rule help new interns learn faster, or does it just slow down sample prep?",
+      "translationAr": "انتظروا، هل تساعد هذه القاعدة المتدربين الجدد على التعلم أسرع أم أنها تبطئ تحضير العينات فقط؟"
+    },
+    {
+      "id": "b1-21-t14",
+      "speaker": "C",
+      "text": "Actually, repeating clean habits forces everyone to spot contamination before wasting expensive kits.",
+      "translationAr": "في الواقع، تكرار العادات الدقيقة يجبر الجميع على اكتشاف التلوث قبل إهدار الأدوات المكلفة."
+    },
+    {
+      "id": "b1-21-t15",
+      "speaker": "D",
+      "text": "And I'll remind the front desk to email locker updates a full week early next cohort.",
+      "translationAr": "وسأذكّر مكتب الاستقبال بإرسال تحديثات الخزائن قبل أسبوع كامل للدفعة القادمة."
+    },
+    {
+      "id": "b1-21-t16",
+      "speaker": "B",
+      "text": "Thank you, Amira! Also, could we let trainees borrow spare goggles instead of ordering new sets?",
+      "translationAr": "شكراً يا أميرة! وأيضاً، هل يمكننا السماح للمتدربين باستعارة نظارات احتياطية بدلاً من طلب أطقم جديدة؟"
+    },
+    {
+      "id": "b1-21-t17",
+      "speaker": "D",
+      "text": "Sure, as long as everyone logs the pair number on the clipboard before signing out.",
+      "translationAr": "بالطبع، طالما يدوّن كل شخص رقم النظارة في اللوحة قبل تسجيل الخروج."
+    },
+    {
+      "id": "b1-21-t18",
+      "speaker": "A",
+      "text": "Awesome—I'll help Dalia sort the goggle cabinet right before lunch.",
+      "translationAr": "ممتاز—سأساعد داليا في ترتيب خزانة النظارات قبل الغداء مباشرة."
+    },
+    {
+      "id": "b1-21-t19",
+      "speaker": "C",
+      "text": "Great attitude, Wael. Clear rules make our whole lab run smoother without slowing curiosity.",
+      "translationAr": "موقف رائع يا وائل. القواعد الواضحة تجعل مختبرنا كله يعمل بسلاسة دون إبطاء الفضول العلمي."
+    },
+    {
+      "id": "b1-21-t20",
+      "speaker": "B",
+      "text": "Let's head downstairs now and test that new badge reader before your first pH run!",
+      "translationAr": "لنتجه للأسفل الآن ونختبر قارئ البطاقات الجديد قبل أول اختبار أس هيدروجيني لك!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Control when to include or drop 'to' after make, let, help, allow, force, and passive 'be made to'.",
+    "roleAr": "تُستخدم لضبط حذف أو إثبات to بعد أفعال السببية والإذن والإلزام والمبني للمجهول.",
+    "topicEn": "Make / Let / Help vs. Allow / Force & Passive be made to",
+    "topicAr": "أفعال السببية والإذن والإلزام (make / let / help مقابل allow / force وbe made to)",
+    "patternFormula": "Active NO 'to': make / let + obj + base verb | Optional 'to': help + obj + (to) + verb | MUST use 'to': allow / force / encourage / permit + obj + TO + verb | Passive: be made TO + verb / be allowed TO + verb",
+    "explanationAr": "قاعدة حاسمة يقع فيها المتعلم العربي كثيراً: (1) في المبني للمعلوم يُحذف to وجوباً بعد make وlet: made us measure / let trainees use / Let me check (خطأ شائع: made us to measure أو Let me to check!). (2) الفعل help يقبل الحذف أو الإثبات (help Wael update / to update). (3) الأفعال allow / permit / force / encourage / remind تلزم وجود to: allows interns TO run / forced us TO carry / encouraged me TO present. (4) عند التحويل للمبني للمجهول تعود to وجوباً مع make: we were made TO wait / staff were made TO repeat، وتستبدل let عادةً بـ be allowed to.",
+    "explanationEn": "Master when 'to' is banned vs. required: (1) Active 'make' and 'let' take the BARE verb with NO 'to' (made us measure, let trainees use). (2) 'help' allows either form (help Wael update / to update). (3) 'allow / permit / force / encourage / remind' MUST use 'to' (allows interns TO run, forced us TO carry). (4) In the PASSIVE, 'to' RETURNS with 'make' (we were made TO wait), and 'let' becomes 'be allowed to'.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "made us measure",
+        "noteAr": "في المبني للمعلوم يُحذف to وجوباً بعد make + المفعول.",
+        "noteEn": "Active 'make' + object takes the base verb with NO 'to'."
+      },
+      {
+        "segmentIndex": 3,
+        "highlight": "allows second-week interns to run",
+        "noteAr": "الفعل allow يتطلب to قبل المصدر دائماً.",
+        "noteEn": "Allow always requires 'to' before the following verb."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "were made to wait",
+        "noteAr": "في المبني للمجهول تعود to وجوباً مع be made to.",
+        "noteEn": "In the passive voice, 'to' returns: be made TO + verb."
+      },
+      {
+        "segmentIndex": 9,
+        "highlight": "Let me check",
+        "noteAr": "بعد let + المفعول يُمنع وضع to (خطأ: Let me to check).",
+        "noteEn": "Let + object takes the bare verb directly with NO 'to'."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "bench checks",
+      "ipa": "/bentʃ tʃeks/",
+      "meaningEn": "routine morning inspections of lab worktables and tools",
+      "meaningAr": "فحوصات طاولة المختبر",
+      "wordType": "noun phrase",
+      "example": "Bench checks happen first thing every morning."
+    },
+    {
+      "chunk": "logging results",
+      "ipa": "/ˈlɔːɡɪŋ rɪˈzʌlts/",
+      "meaningEn": "writing measurements officially into a lab record",
+      "meaningAr": "تسجيل النتائج",
+      "wordType": "verb phrase",
+      "example": "Verify equipment before logging results."
+    },
+    {
+      "chunk": "digital scale",
+      "ipa": "/ˈdɪdʒɪtəl skeɪl/",
+      "meaningEn": "an electronic balance showing exact sample weights",
+      "meaningAr": "ميزان رقمي",
+      "wordType": "noun phrase",
+      "example": "Trainees may use the digital scale after calibration."
+    },
+    {
+      "chunk": "locker policy",
+      "ipa": "/ˈlɑːkər ˈpɑːləsi/",
+      "meaningEn": "the workplace rule about where staff store personal items",
+      "meaningAr": "سياسة الخزائن",
+      "wordType": "noun phrase",
+      "example": "The updated locker policy saves interns heavy trips."
+    },
+    {
+      "chunk": "badge access",
+      "ipa": "/bædʒ ˈækses/",
+      "meaningEn": "door permissions stored on an employee ID card",
+      "meaningAr": "صلاحية بطاقة الدخول",
+      "wordType": "noun phrase",
+      "example": "Wael needs updated badge access for the lockers."
+    },
+    {
+      "chunk": "team huddle",
+      "ipa": "/tiːm ˈhʌdəl/",
+      "meaningEn": "a short standing meeting to share quick updates",
+      "meaningAr": "اجتماع فريق سريع",
+      "wordType": "noun phrase",
+      "example": "He will show his graph at Thursday's team huddle."
+    },
+    {
+      "chunk": "sterile rooms",
+      "ipa": "/ˈsterəl ruːmz/",
+      "meaningEn": "ultra-clean lab rooms kept free of germs and dust",
+      "meaningAr": "غرف معقمة",
+      "wordType": "noun phrase",
+      "example": "Guests cannot enter sterile rooms without coats."
+    },
+    {
+      "chunk": "safety orientation",
+      "ipa": "/ˈseɪfti ˌɔːriənˈteɪʃən/",
+      "meaningEn": "an introductory briefing covering lab rules and hazards",
+      "meaningAr": "دورة السلامة التوجيهية",
+      "wordType": "noun phrase",
+      "example": "Anyone who misses the quiz repeats safety orientation."
+    },
+    {
+      "chunk": "contamination",
+      "ipa": "/kənˌtæməˈneɪʃən/",
+      "meaningEn": "unwanted germs or dirt spoiling a clean sample",
+      "meaningAr": "تلوث العينات",
+      "wordType": "noun",
+      "example": "Strict habits help staff spot contamination early."
+    },
+    {
+      "chunk": "spare goggles",
+      "ipa": "/sper ˈɡɑːɡəlz/",
+      "meaningEn": "extra protective eye glasses kept for visitors or trainees",
+      "meaningAr": "نظارات واقية احتياطية",
+      "wordType": "noun phrase",
+      "example": "Interns can borrow spare goggles if they log them."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b1-21-q1",
+      "questionEn": "What can second-week interns now do alone under the new rules?",
+      "questionAr": "ماذا يمكن لمتدربي الأسبوع الثاني فعله بمفردهم وفق القواعد الجديدة؟",
+      "options": [
+        "Enter sterile rooms without coats",
+        "Run basic pH tests alone",
+        "Order new goggles online",
+        "Skip safety orientation"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "ذكرت أميرة أن الإدارة تسمح الآن لمتدربي الأسبوع الثاني بإجراء اختبارات الأس الهيدروجيني الأساسية بمفردهم.",
+      "explanationEn": "Amira says management allows second-week interns to run basic pH tests alone."
+    },
+    {
+      "id": "b1-21-q2",
+      "questionEn": "Who asks whether interns can store laptops in the downstairs hallway lockers?",
+      "questionAr": "من يسأل إن كان يُسمح للمتدربين بتخزين حواسيبهم في خزائن الممر السفلي؟",
+      "options": [
+        "Wael",
+        "Dalia",
+        "Dr. Farid, the senior scientist",
+        "Amira"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "د. فريد هو الذي سأل أميرة إن كانت خزائن الممر السفلي أصبحت متاحة للحواسيب المحمولة.",
+      "explanationEn": "Dr. Farid asks Amira whether interns are allowed to use the downstairs hallway lockers."
+    },
+    {
+      "id": "b1-21-q3",
+      "questionEn": "Why does Dr. Farid defend repeating careful bench habits?",
+      "questionAr": "لماذا يدافع د. فريد عن تكرار عادات الفحص الدقيقة؟",
+      "options": [
+        "It helps spot contamination before wasting expensive kits",
+        "It makes meetings longer",
+        "It replaces the digital scale",
+        "It stops trainees from giving talks"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "قال د. فريد إن التكرار يساعد الجميع على رصد التلوث قبل إهدار الأدوات المكلفة.",
+      "explanationEn": "He explains it helps everyone catch contamination before wasting expensive kits."
+    },
+    {
+      "id": "b1-21-q4",
+      "questionEn": "What must trainees do before borrowing spare goggles?",
+      "questionAr": "ماذا يجب على المتدربين فعله قبل استعارة نظارات واقية احتياطية؟",
+      "options": [
+        "Pay a deposit",
+        "Get a dean's letter",
+        "Log the pair number on the clipboard",
+        "Email the front desk"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "أوضحت أميرة أنه يجب تسجيل رقم النظارة في اللوحة قبل تسجيل الخروج.",
+      "explanationEn": "Amira says they must log the pair number on the clipboard before signing out."
+    },
+    {
+      "id": "b1-21-q5",
+      "questionEn": "Choose the grammatically correct sentence with 'make':",
+      "questionAr": "اختر الجملة الصحيحة مع الفعل make:",
+      "options": [
+        "Dr. Farid made us to measure every pipette twice.",
+        "Dr. Farid made us measure every pipette twice.",
+        "Dr. Farid made us measuring every pipette twice.",
+        "We were made wait an hour."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "في المبني للمعلوم نستخدم make + المفعول + المصدر المجرد بدون to.",
+      "explanationEn": "Active 'make' + object takes the bare infinitive with NO 'to'.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-21-q6",
+      "questionEn": "Choose the correct passive form:",
+      "questionAr": "اختر صيغة المبني للمجهول الصحيحة:",
+      "options": [
+        "Last Monday we were made wait an hour.",
+        "Last Monday we were made to wait an hour.",
+        "Last Monday we made to wait an hour.",
+        "Last Monday we were let wait an hour."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "عند تحويل make للمبني للمجهول تعود to وجوباً: were made TO wait.",
+      "explanationEn": "In the passive voice, 'to' must be included: were made TO wait.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-21-q7",
+      "questionEn": "Complete the sentence: Management allows interns ___ basic pH tests alone.",
+      "questionAr": "أكمل الجملة: Management allows interns ___ basic pH tests alone.",
+      "options": [
+        "run",
+        "running",
+        "to run",
+        "for run"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "الفعل allow يتبعه مفعول + to + المصدر المجرد (allows interns to run).",
+      "explanationEn": "Allow + object always requires 'to' + base verb: allows interns to run.",
+      "testsGrammar": true
+    }
+  ]
+}

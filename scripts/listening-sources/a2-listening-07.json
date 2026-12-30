@@ -1,0 +1,377 @@
+{
+  "id": "a2-listening-07",
+  "level": "A2",
+  "orderInLevel": 7,
+  "titleAr": "تصفّح صور الحي القديمة مع الجد",
+  "titleEn": "Looking Through Old Neighborhood Photos",
+  "scenarioAr": "يجلس فريد وحفيدته الصغيرة جنى مع الجد كريم يتصفحون ألبوم صور الحي القديمة. يحكي الجد كيف كانت الشوارع والترام وطرق تعلم الإنجليزية قديماً مستخدماً used to و didn't use to.",
+  "scenarioEn": "Grandson Farid and young granddaughter Jana sit with retired Grandpa Kareem looking through old neighborhood photos. Grandpa describes how the avenue, trams, and language study used to look using used to and didn't use to.",
+  "shortScenarioAr": "يتصفح فريد وجنى مع الجد كريم صور الحي القديمة ومقارنتها باليوم.",
+  "shortScenarioEn": "Farid and Jana browse old neighborhood photos with Grandpa Kareem.",
+  "topicAr": "العادات الماضية المنقطعة (used to / didn't use to)",
+  "shortTopicEn": "Used to",
+  "shortTopicAr": "التعبير عن العادات الماضية",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Farid",
+      "roleEn": "Grandson",
+      "roleAr": "الحفيد",
+      "voice": "apollo",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Grandpa Kareem",
+      "roleEn": "Retired Grandfather",
+      "roleAr": "الجد المتقاعد",
+      "voice": "zeus",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Jana",
+      "roleEn": "Young Granddaughter",
+      "roleAr": "الحفيدة الصغيرة",
+      "voice": "en-US-AnaNeural",
+      "provider": "edge",
+      "ageGroup": "child",
+      "gender": "female",
+      "rate": "-5%"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a2-07-t1",
+      "speaker": "C",
+      "text": "Grandpa, look at this black-and-white photo! Is that really our main street?",
+      "translationAr": "جدي، انظر إلى هذه الصورة بالأبيض والأسود! هل هذا فعلاً شارعنا الرئيسي؟"
+    },
+    {
+      "id": "a2-07-t2",
+      "speaker": "B",
+      "text": "Yes, Jana! There used to be tall palm trees and small bookshops along both sides.",
+      "translationAr": "نعم يا جنى! كانت هناك أشجار نخيل طويلة ومكتبات صغيرة على كلا الجانبين."
+    },
+    {
+      "id": "a2-07-t3",
+      "speaker": "A",
+      "text": "Wow, our main avenue looks so modern now! Were there many cars back then?",
+      "translationAr": "واو، شارعنا الرئيسي يبدو عصرياً جداً الآن! هل كانت هناك سيارات كثيرة وقتها؟"
+    },
+    {
+      "id": "a2-07-t4",
+      "speaker": "B",
+      "text": "Not at all! Families used to walk everywhere, and children didn't use to worry about heavy traffic.",
+      "translationAr": "على الإطلاق! كانت العائلات تمشي لكل مكان، ولم يكن الأطفال يقلقون من الزحام المروري."
+    },
+    {
+      "id": "a2-07-t5",
+      "speaker": "C",
+      "text": "Did you ride a blue tram to school every morning, Grandpa?",
+      "translationAr": "هل كنت تركب تراماً أزرق إلى المدرسة كل صباح يا جدي؟"
+    },
+    {
+      "id": "a2-07-t6",
+      "speaker": "B",
+      "text": "I sure did! I used to sit near the open window and watch the bakery trucks.",
+      "translationAr": "بالتأكيد! كنت أجلس قرب النافذة المفتوحة وأشاهد شاحنات المخبز."
+    },
+    {
+      "id": "a2-07-t7",
+      "speaker": "A",
+      "text": "How did you use to learn English words before phones and apps existed?",
+      "translationAr": "كيف كنت معتاداً على تعلم كلمات الإنجليزية قبل وجود الهواتف والتطبيقات؟"
+    },
+    {
+      "id": "a2-07-t8",
+      "speaker": "B",
+      "text": "I used to carry a tiny pocket notebook and review five sentences on the tram.",
+      "translationAr": "كنت أحمل دفتر جيب صغيراً وأراجع خمس جمل في الترام."
+    },
+    {
+      "id": "a2-07-t9",
+      "speaker": "C",
+      "text": "Five sentences every day? Did you use to listen to English stories too?",
+      "translationAr": "خمس جمل كل يوم؟ وهل كنت تستمع إلى قصص إنجليزية أيضاً؟"
+    },
+    {
+      "id": "a2-07-t10",
+      "speaker": "B",
+      "text": "Yes, every evening! I used to sit beside my wooden radio with warm mint tea.",
+      "translationAr": "نعم، كل مساء! كنت أجلس بجانب مذياعي الخشبي مع شاي النعناع الدافئ."
+    },
+    {
+      "id": "a2-07-t11",
+      "speaker": "A",
+      "text": "Honestly, I didn't use to write notes by hand until I tried listening drills.",
+      "translationAr": "بصراحة، لم أكن أكتب ملاحظات باليد حتى جربت تدريبات الاستماع."
+    },
+    {
+      "id": "a2-07-t12",
+      "speaker": "C",
+      "text": "Look! There's a little girl holding a bicycle in this photo. Who is she?",
+      "translationAr": "انظرا! هناك طفلة صغيرة تمسك دراجة في هذه الصورة. من هي؟"
+    },
+    {
+      "id": "a2-07-t13",
+      "speaker": "A",
+      "text": "That's your Aunt Salma! She used to race down the park lane every Friday morning.",
+      "translationAr": "تلك عمتكما سلمى! كانت تتسابق في ممر الحديقة كل صباح جمعة."
+    },
+    {
+      "id": "a2-07-t14",
+      "speaker": "C",
+      "text": "Wait, I didn't know Aunt Salma loved cycling! Did there use to be a park fence?",
+      "translationAr": "انتظر، لم أكن أعلم أن عمتي سلمى تحب ركوب الدراجة! هل كان للحديقة سور قديم؟"
+    },
+    {
+      "id": "a2-07-t15",
+      "speaker": "B",
+      "text": "No, just low green bushes and wooden benches where neighbors chatted after work.",
+      "translationAr": "لا، فقط شجيرات خضراء منخفضة ومقاعد خشبية حيث يتحدث الجيران بعد العمل."
+    },
+    {
+      "id": "a2-07-t16",
+      "speaker": "A",
+      "text": "I'll pick up a blank pocket notebook beside the bookstore tomorrow so you can draw new words!",
+      "translationAr": "سأحضر دفتر جيب فارغاً من المكتبة غداً حتى ترسمي الكلمات الجديدة!"
+    },
+    {
+      "id": "a2-07-t17",
+      "speaker": "C",
+      "text": "Really? Thank you, Farid! Can I keep it inside my school bag every day?",
+      "translationAr": "حقاً؟ شكراً يا فريد! هل أستطيع أن أحتفظ به داخل حقيبة المدرسة كل يوم؟"
+    },
+    {
+      "id": "a2-07-t18",
+      "speaker": "B",
+      "text": "Good habits never really disappear—they simply use newer tools in each generation.",
+      "translationAr": "العادات الجيدة لا تختفي أبداً — إنها فقط تستعمل أدوات أحدث في كل جيل."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Describe past habits and states that are no longer true today.",
+    "roleAr": "تُستخدم لوصف العادات والأوضاع الماضية التي لم تعد صحيحة اليوم.",
+    "topicEn": "Used to (Past Habits & States)",
+    "topicAr": "التعبير عن العادات والأوضاع الماضية بـ used to",
+    "patternFormula": "used to + base verb (affirmative) | didn't use to + base verb | Did ... use to + base verb?",
+    "explanationAr": "نستخدم used to + الفعل في المصدر للحديث عن عادة أو وضع استمر في الماضي ثم تغيّر الآن (There used to be / I used to carry). انتبه جيداً: في النفي والسؤال نحذف حرف d من used فتصبح didn't use to و Did you use to؟",
+    "explanationEn": "Use used to plus the base verb to talk about past habits or states that are no longer true today (There used to be / I used to carry). In negatives and questions, drop the letter d: didn't use to and Did you use to...?",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "There used to be tall palm trees",
+        "noteAr": "وصف وضع قديم في الحي لم يعد موجوداً بنفس الشكل.",
+        "noteEn": "Describes a past state in the neighborhood that changed over time."
+      },
+      {
+        "segmentIndex": 3,
+        "highlight": "didn't use to worry about heavy traffic",
+        "noteAr": "صيغة النفي الصحيحة didn't use to بدون حرف d.",
+        "noteEn": "Correct negative form: didn't use to (without the letter d)."
+      },
+      {
+        "segmentIndex": 6,
+        "highlight": "How did you use to learn English words",
+        "noteAr": "صيغة السؤال الصحيحة did ... use to بدون d.",
+        "noteEn": "Correct question form: did + subject + use to (without d)."
+      },
+      {
+        "segmentIndex": 12,
+        "highlight": "She used to race down the park lane",
+        "noteAr": "عادة متكررة في الماضي (used to + المصدر).",
+        "noteEn": "A repeated past habit using used to plus the base verb."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "black-and-white photo",
+      "ipa": "/ˌblæk ən ˈwaɪt ˈfoʊtoʊ/",
+      "meaningEn": "an old-style picture with only gray, black, and white tones",
+      "meaningAr": "صورة بالأبيض والأسود",
+      "wordType": "noun phrase",
+      "example": "Look at this black-and-white photo of our street."
+    },
+    {
+      "chunk": "both sides",
+      "ipa": "/boʊθ saɪdz/",
+      "meaningEn": "on the left and right edges of a street",
+      "meaningAr": "على كلا الجانبين",
+      "wordType": "noun phrase",
+      "example": "Small bookshops stood along both sides of the avenue."
+    },
+    {
+      "chunk": "back then",
+      "ipa": "/bæk ðen/",
+      "meaningEn": "at that earlier time in the past",
+      "meaningAr": "في ذلك الزمن",
+      "wordType": "time phrase",
+      "example": "Were there many cars back then?"
+    },
+    {
+      "chunk": "heavy traffic",
+      "ipa": "/ˈhevi ˈtræfɪk/",
+      "meaningEn": "many crowded vehicles moving slowly",
+      "meaningAr": "ازدحام مروري كثيف",
+      "wordType": "noun phrase",
+      "example": "Children didn't use to worry about heavy traffic."
+    },
+    {
+      "chunk": "pocket notebook",
+      "ipa": "/ˈpɑːkɪt ˈnoʊtbʊk/",
+      "meaningEn": "a tiny notebook easy to carry everywhere",
+      "meaningAr": "دفتر جيب صغير",
+      "wordType": "noun phrase",
+      "example": "He carried a tiny pocket notebook on the tram."
+    },
+    {
+      "chunk": "wooden radio",
+      "ipa": "/ˈwʊdən ˈreɪdioʊ/",
+      "meaningEn": "a classic radio set inside a wood frame",
+      "meaningAr": "مذياع خشبي قديم",
+      "wordType": "noun phrase",
+      "example": "Grandpa sat beside his wooden radio every evening."
+    },
+    {
+      "chunk": "by hand",
+      "ipa": "/baɪ hænd/",
+      "meaningEn": "written using a pen rather than a phone or keyboard",
+      "meaningAr": "يدوياً / باليد",
+      "wordType": "phrase",
+      "example": "I didn't use to write notes by hand."
+    },
+    {
+      "chunk": "park lane",
+      "ipa": "/pɑːrk leɪn/",
+      "meaningEn": "a narrow path running through a public park",
+      "meaningAr": "ممر الحديقة",
+      "wordType": "noun phrase",
+      "example": "She used to race down the park lane."
+    },
+    {
+      "chunk": "wooden benches",
+      "ipa": "/ˈwʊdən ˈbentʃɪz/",
+      "meaningEn": "long wood seats found in parks",
+      "meaningAr": "مقاعد خشبية",
+      "wordType": "noun phrase",
+      "example": "Neighbors chatted on wooden benches after work."
+    },
+    {
+      "chunk": "good habits",
+      "ipa": "/ɡʊd ˈhæbɪts/",
+      "meaningEn": "positive daily routines repeated regularly",
+      "meaningAr": "العادات الجيدة",
+      "wordType": "noun phrase",
+      "example": "Good habits simply use newer tools today."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a2-07-q1",
+      "questionEn": "What used to stand along both sides of the main street?",
+      "questionAr": "ماذا كان يمتد على جانبي الشارع الرئيسي قديماً؟",
+      "options": [
+        "High-rise malls",
+        "Tall palm trees and small bookshops",
+        "Parking garages",
+        "Bus depots"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال الجد: There used to be tall palm trees and small bookshops along both sides.",
+      "explanationEn": "Grandpa says tall palm trees and small bookshops lined both sides."
+    },
+    {
+      "id": "a2-07-q2",
+      "questionEn": "Where did Grandpa Kareem review his five English sentences?",
+      "questionAr": "أين كان الجد كريم يراجع جمله الإنجليزية الخمس؟",
+      "options": [
+        "Inside a taxi",
+        "On the tram",
+        "At a bookstore",
+        "In the park"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "كان يراجع خمس جمل في الترام صباحاً.",
+      "explanationEn": "He reviewed five sentences on the tram."
+    },
+    {
+      "id": "a2-07-q3",
+      "questionEn": "Who is the little girl holding a bicycle in the old photo?",
+      "questionAr": "من هي الطفلة الصغيرة التي تمسك دراجة في الصورة؟",
+      "options": [
+        "Jana",
+        "Aunt Salma",
+        "Neighbor Nadia",
+        "A school teacher"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "أخبرهما الجد أنها عمتهما سلمى.",
+      "explanationEn": "Grandpa says the girl is Aunt Salma."
+    },
+    {
+      "id": "a2-07-q4",
+      "questionEn": "What does Jana want to use to draw new English words?",
+      "questionAr": "ماذا تريد جنى أن تستخدم لرسم الكلمات الجديدة؟",
+      "options": [
+        "A wooden radio",
+        "A small pocket notebook",
+        "A phone app",
+        "A photo album"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "طلبت جنى دفتر جيب صغيراً لترسم فيه الكلمات الجديدة.",
+      "explanationEn": "Jana asks for a small pocket notebook so she can draw new words."
+    },
+    {
+      "id": "a2-07-q5",
+      "questionEn": "Which negative form of 'used to' is grammatically correct?",
+      "questionAr": "أي صيغة نفي لـ used to صحيحة نحوياً؟",
+      "options": [
+        "Did you used to walk to school?",
+        "Children didn't used to carry phones.",
+        "I didn't use to write notes by hand.",
+        "There use to be a bakery here."
+      ],
+      "correctIndex": 2,
+      "explanationAr": "في النفي مع didn't نحذف حرف d: didn't use to.",
+      "explanationEn": "Drop the d after didn't: didn't use to.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-07-q6",
+      "questionEn": "Choose the accurate question form:",
+      "questionAr": "اختر صيغة السؤال الصحيحة:",
+      "options": [
+        "Did you used to listen to stories?",
+        "Did you use to listen to stories?",
+        "Were you use to listen to stories?",
+        "Do you used to listen to stories?"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "السؤال يأخذ Did + الفاعل + use to (بدون حرف d).",
+      "explanationEn": "Questions use Did + subject + use to (without d).",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-07-q7",
+      "questionEn": "Complete the affirmative sentence: 'There ___ be tall palm trees here.'",
+      "questionAr": "أكمل الجملة المثبتة: 'There ___ be tall palm trees here.'",
+      "options": [
+        "use to",
+        "used to",
+        "using to",
+        "didn't used to"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "في الجملة المثبتة نكتب used to بحرف d.",
+      "explanationEn": "In positive sentences, keep the d: used to.",
+      "testsGrammar": true
+    }
+  ]
+}

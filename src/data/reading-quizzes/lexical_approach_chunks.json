@@ -1,0 +1,146 @@
+{
+  "bookId": "lexical_approach_chunks",
+  "mode": "book",
+  "questions": [
+    {
+      "id": "lexical_approach_chunks_q1",
+      "questionEn": "What is a common problem for students who only learn grammar rules and single words?",
+      "questionAr": "ما هي المشكلة الشائعة لدى الطلاب الذين يتعلمون قواعد النحو والكلمات المفردة فقط؟",
+      "options": [
+        "They find it easy to pass vocabulary tests.",
+        "They struggle to speak quickly and naturally.",
+        "They are unable to write long essays.",
+        "They forget all the vocabulary they learned."
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The text explains that students often freeze or hesitate when trying to speak because they cannot construct sentences in real-time.",
+      "explanationAr": "يوضح النص أن الطلاب غالبًا ما يتجمدون أو يترددون عند محاولة التحدث لأنهم لا يستطيعون بناء الجمل في الوقت الفعلي."
+    },
+    {
+      "id": "lexical_approach_chunks_q2",
+      "questionEn": "What was the main idea proposed by Michael Lewis in 1993?",
+      "questionAr": "ما هي الفكرة الرئيسية التي اقترحها مايكل لويس في عام 1993؟",
+      "options": [
+        "Language is made of grammar rules first.",
+        "Language is composed of pre-fabricated multi-word blocks.",
+        "Vocabulary must always be learned in alphabetical lists.",
+        "Native speakers build sentences word-by-word."
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Lewis argued that language consists of 'grammaticalized lexis,' meaning it is made of multi-word blocks.",
+      "explanationAr": "جادل لويس بأن اللغة تتكون من وحدات لغوية مدمجة، مما يعني أنها تتكون من كتل متعددة الكلمات."
+    },
+    {
+      "id": "lexical_approach_chunks_q3",
+      "questionEn": "Which of these is an example of a collocation mentioned in the text?",
+      "questionAr": "أي مما يلي يعد مثالاً على المتلازمات اللفظية المذكورة في النص؟",
+      "options": [
+        "Heavy rain",
+        "Happy dog",
+        "Fast car",
+        "Big house"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "The text identifies 'heavy rain' as a typical example of words that naturally co-occur.",
+      "explanationAr": "يحدد النص 'heavy rain' كمثال نموذجي للكلمات التي تتلازم مع بعضها بشكل طبيعي."
+    },
+    {
+      "id": "lexical_approach_chunks_q4",
+      "questionEn": "What is the 'Idiom Principle' described by John Sinclair?",
+      "questionAr": "ما هو 'مبدأ التعبيرات' الذي وصفه جون سينكلير؟",
+      "options": [
+        "The ability to translate idioms into other languages.",
+        "Building sentences one word at a time.",
+        "The use of pre-assembled phrases retrieved as single units.",
+        "Learning grammar through translation exercises."
+      ],
+      "correctIndex": 2,
+      "explanationEn": "The Idiom Principle explains how users access a store of pre-assembled phrases instead of building sentences from scratch.",
+      "explanationAr": "يشرح مبدأ التعبيرات كيف يصل المستخدمون إلى مخزون من العبارات الجاهزة بدلاً من بناء الجمل من الصفر."
+    },
+    {
+      "id": "lexical_approach_chunks_q5",
+      "questionEn": "How does Cognitive Load Theory relate to learning chunks?",
+      "questionAr": "كيف ترتبط نظرية الحمل المعرفي بتعلم الكتل اللغوية؟",
+      "explanationEn": "Using chunks reduces cognitive load because the brain retrieves a single unit instead of assembling individual words.",
+      "explanationAr": "استخدام الكتل اللغوية يقلل من الحمل المعرفي لأن الدماغ يسترجع وحدة واحدة بدلاً من تجميع الكلمات الفردية.",
+      "options": [
+        "It makes the brain work harder to learn new words.",
+        "It forces the brain to memorize more grammatical rules.",
+        "It helps the brain avoid overloading by retrieving pre-assembled units.",
+        "It slows down the process of reading and comprehension."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "lexical_approach_chunks_q6",
+      "questionEn": "Why is 'commit a crime' better than 'make a crime' according to the text?",
+      "questionAr": "لماذا تعد عبارة 'commit a crime' أفضل من 'make a crime' وفقاً للنص؟",
+      "options": [
+        "Because it is a natural collocation that native speakers use.",
+        "Because 'make' is a grammatically incorrect verb.",
+        "Because 'commit' is easier to pronounce.",
+        "Because it follows a specific syntax rule."
+      ],
+      "correctIndex": 0,
+      "explanationEn": "The text uses this example to show that chunks represent the authentic way English is spoken.",
+      "explanationAr": "يستخدم النص هذا المثال ليبين أن الكتل اللغوية تمثل الطريقة الأصلية للتحدث باللغة الإنجليزية."
+    },
+    {
+      "id": "lexical_approach_chunks_q7",
+      "questionEn": "What happens when you learn a chunk like 'at the end of the day'?",
+      "questionAr": "ماذا يحدث عندما تتعلم كتلة لغوية مثل 'at the end of the day'؟",
+      "options": [
+        "You have to memorize the grammar rules for each word.",
+        "You store the correct grammatical usage implicitly.",
+        "You slow down your reading speed significantly.",
+        "You confuse the meaning with other similar phrases."
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Learning chunks allows you to store correct grammar usage implicitly without needing to memorize individual rules.",
+      "explanationAr": "تعلم الكتل اللغوية يسمح لك بتخزين الاستخدام النحوي الصحيح بشكل ضمني دون الحاجة إلى حفظ القواعد الفردية."
+    },
+    {
+      "id": "lexical_approach_chunks_q8",
+      "questionEn": "What strategy does the text suggest for studying vocabulary?",
+      "questionAr": "ما الاستراتيجية التي يقترحها النص لدراسة المفردات؟",
+      "options": [
+        "Focusing on single words in isolation.",
+        "Translating every word into your native language.",
+        "Saving phrases and collocations instead of isolated words.",
+        "Ignoring chunks and focusing only on complex grammar."
+      ],
+      "correctIndex": 2,
+      "explanationEn": "The text recommends shifting focus from single words to context-based collocations.",
+      "explanationAr": "يوصي النص بتحويل التركيز من الكلمات المفردة إلى المتلازمات اللغوية القائمة على السياق."
+    },
+    {
+      "id": "lexical_approach_chunks_q9",
+      "questionEn": "According to the text, how does the brain process chunks compared to new phrases?",
+      "questionAr": "وفقاً للنص، كيف يعالج الدماغ الكتل اللغوية مقارنة بالعبارات الجديدة؟",
+      "options": [
+        "Chunks are processed faster as single lexical items.",
+        "Chunks take longer to process than individual words.",
+        "The brain ignores chunks and focuses only on syntax.",
+        "There is no difference in how the brain processes them."
+      ],
+      "correctIndex": 0,
+      "explanationEn": "Research confirms that chunks are read and processed faster because the brain treats them as single items.",
+      "explanationAr": "تؤكد الأبحاث أن الكتل اللغوية تُقرأ وتُعالج بشكل أسرع لأن الدماغ يعاملها كعناصر مفردة."
+    },
+    {
+      "id": "lexical_approach_chunks_q10",
+      "questionEn": "What is the main goal of the ChunkMaster platform?",
+      "questionAr": "ما هو الهدف الرئيسي لمنصة ChunkMaster؟",
+      "options": [
+        "To teach grammar rules through isolated vocabulary lists.",
+        "To help users achieve natural fluency by mastering chunks.",
+        "To replace all human teachers with automated software.",
+        "To test students on their ability to translate single words."
+      ],
+      "correctIndex": 1,
+      "explanationEn": "ChunkMaster aligns with the Lexical Approach by encouraging users to store complete phrases to achieve natural fluency.",
+      "explanationAr": "تتوافق منصة ChunkMaster مع النهج اللغوي من خلال تشجيع المستخدمين على تخزين عبارات كاملة لتحقيق الطلاقة الطبيعية."
+    }
+  ]
+}

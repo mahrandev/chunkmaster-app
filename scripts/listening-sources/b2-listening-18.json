@@ -1,0 +1,376 @@
+{
+  "id": "b2-listening-18",
+  "level": "B2",
+  "orderInLevel": 18,
+  "titleAr": "صياغة ضوابط الشفافية لمنحة مجتمعية",
+  "titleEn": "Drafting Governance Rules for a Community Grant",
+  "scenarioAr": "تراجع أستاذة الاقتصاد بروف سلوى ومنسق الجمعية الخيرية حاتم والمحاسبة زينب توصيات المدقق المستقل لإطلاق منحة مجتمعية جديدة. يصوغون بنود الشفافية والحياد بأسلوب رسمي صارم يضمن وصول التمويل لمستحقيه وحماية ملفات المتقدمين.",
+  "scenarioEn": "Economics professor Prof. Salwa, charity coordinator Hatem, and tax accountant Zainab draft governance rules for a new neighborhood grant. Using formal mandative subjunctive clauses, they lock down audit deadlines, reviewer impartiality, and data-privacy safeguards before publishing the call for proposals.",
+  "shortScenarioAr": "تصيغ سلوى وحاتم وزينب ضوابط الشفافية لمنحة مجتمعية جديدة.",
+  "shortScenarioEn": "Prof. Salwa, Hatem, and Zainab draft strict governance rules for a new grant.",
+  "topicAr": "الصيغة الافتراضية الرسمية (Subjunctive: insist/essential that + S + base verb)",
+  "shortTopicEn": "Subjunctive & Mandative Clauses",
+  "shortTopicAr": "الصيغة الافتراضية الرسمية",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Prof. Salwa",
+      "roleEn": "Economics Professor",
+      "roleAr": "أستاذة اقتصاد",
+      "voice": "ophelia",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Hatem",
+      "roleEn": "Charity Coordinator",
+      "roleAr": "منسق خيري",
+      "voice": "draco",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Zainab",
+      "roleEn": "Tax Accountant",
+      "roleAr": "محاسبة ضريبية",
+      "voice": "thalia",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b2-18-t1",
+      "speaker": "A",
+      "text": "Good morning! Before we announce our community grant, the board recommended that every applicant submit an itemized budget.",
+      "translationAr": "صباح الخير! قبل إعلان منحتنا المجتمعية، أوصى المجلس بأن يقدم كل متقدم ميزانية مفصّلة."
+    },
+    {
+      "id": "b2-18-t2",
+      "speaker": "B",
+      "text": "Agreed, Prof. Salwa. It's also essential that each scoring panelist be completely independent from local applicants.",
+      "translationAr": "متفق يا بروف سلوى. ومن الضروري أيضاً أن يكون كل محكّم مستقلاً تماماً عن المتقدمين المحليين."
+    },
+    {
+      "id": "b2-18-t3",
+      "speaker": "C",
+      "text": "Exactly! The external auditor insisted that no single committee member approve funds above five thousand dollars.",
+      "translationAr": "بالضبط! أصرّ المدقق الخارجي على ألا يعتمد عضو لجنة واحد وحده أموالاً تتجاوز خمسة آلاف دولار."
+    },
+    {
+      "id": "b2-18-t4",
+      "speaker": "A",
+      "text": "Good safeguard. I'd also propose that the treasurer publish quarterly receipts online within ten business days.",
+      "translationAr": "ضمانة جيدة. وأقترح أيضاً أن ينشر أمين الصندوق الإيصالات الربع سنوية عبر الإنترنت خلال عشرة أيام عمل."
+    },
+    {
+      "id": "b2-18-t5",
+      "speaker": "B",
+      "text": "Wait—if I were you, I'd keep personal home addresses blurred before posting any supplier invoice publicly.",
+      "translationAr": "انتظرا—لو كنت مكانك، لحجبتُ العناوين المنزلية الشخصية قبل نشر أي فاتورة مورد للعموم."
+    },
+    {
+      "id": "b2-18-t6",
+      "speaker": "C",
+      "text": "Crucial point, Hatem! In fact, it is imperative that raw bank numbers not be shared outside the audit folder.",
+      "translationAr": "نقطة حاسمة يا حاتم! في الواقع، من الحتمي ألا تُشارك أرقام الحسابات البنكية الخام خارج مجلد التدقيق."
+    },
+    {
+      "id": "b2-18-t7",
+      "speaker": "A",
+      "text": "Right—and legal counsel demanded that every finalist sign a conflict-of-interest form before interviews start.",
+      "translationAr": "صحيح—وطلب المستشار القانوني أن يوقّع كل متأهل إقرار تضارب مصالح قبل بدء المقابلات."
+    },
+    {
+      "id": "b2-18-t8",
+      "speaker": "B",
+      "text": "Wait, does that rule apply to tiny youth clubs too? Some volunteers worry formal forms feel intimidating.",
+      "translationAr": "لحظة، هل تنطبق هذه القاعدة على أندية الشباب الصغيرة أيضاً؟ يقلق بعض المتطوعين من أن النماذج الرسمية تبدو مخيفة."
+    },
+    {
+      "id": "b2-18-t9",
+      "speaker": "C",
+      "text": "Be that as it may, transparency protects small clubs most—we can simply attach a one-page plain guide.",
+      "translationAr": "ومهما يكن الأمر، فالشفافية تحمي الأندية الصغيرة أولاً—يمكننا ببساطة إرفاق دليل مبسط من صفحة واحدة."
+    },
+    {
+      "id": "b2-18-t10",
+      "speaker": "A",
+      "text": "Smart compromise! Also, the charter advises that every winner be notified by email and phone simultaneously.",
+      "translationAr": "حل وسط ذكي! كما ينصح الميثاق بأن يُبلغ كل فائز بالبريد الإلكتروني والهاتف في وقت واحد."
+    },
+    {
+      "id": "b2-18-t11",
+      "speaker": "B",
+      "text": "What if a winning neighborhood group asks to move approved funds from books to laptop rentals?",
+      "translationAr": "ماذا لو طلبت مجموعة حي فائزة نقل الأموال المعتمدة من الكتب إلى استئجار الحواسيب؟"
+    },
+    {
+      "id": "b2-18-t12",
+      "speaker": "C",
+      "text": "Then our rule requires that the project lead submit a short variance request before spending a cent.",
+      "translationAr": "عندها تتطلب قاعدتنا أن يقدّم قائد المشروع طلب تعديل مختصر قبل إنفاق قرش واحد."
+    },
+    {
+      "id": "b2-18-t13",
+      "speaker": "A",
+      "text": "And in less formal emails, you can say applicants should keep receipts for three years—either wording works.",
+      "translationAr": "وفي الرسائل الأقل رسمية يمكنكم القول إن على المتقدمين الاحتفاظ بالإيصالات ثلاث سنوات—كلتا الصياغتين صحيحتان."
+    },
+    {
+      "id": "b2-18-t14",
+      "speaker": "B",
+      "text": "Got it! Also, it's vital that our website not bury the deadline behind three confusing menu clicks.",
+      "translationAr": "فهمت! ومن الحيوي أيضاً ألا يدفن موقعنا الموعد النهائي خلف ثلاث نقرات قوائم مربكة."
+    },
+    {
+      "id": "b2-18-t15",
+      "speaker": "C",
+      "text": "Amen to that! And the accountant recommended that the reserve fund remain untouched during year one.",
+      "translationAr": "أؤيد ذلك تماماً! وأوصى المحاسب بأن يبقى الصندوق الاحتياطي دون مساس خلال السنة الأولى."
+    },
+    {
+      "id": "b2-18-t16",
+      "speaker": "A",
+      "text": "Finally, suppose a panelist misses two review sessions—I suggest that she or he step down gracefully.",
+      "translationAr": "وأخيراً، لنفترض أن محكّماً غاب عن جلستي مراجعة—أقترح أن يتنحى بلطف."
+    },
+    {
+      "id": "b2-18-t17",
+      "speaker": "B",
+      "text": "Completely fair. I'll send the clean charter draft tonight and request that our web team pin the link upstairs.",
+      "translationAr": "عادل تماماً. سأرسل مسودة الميثاق النظيفة الليلة وأطلب أن يثبّت فريق الموقع الرابط في الأعلى."
+    },
+    {
+      "id": "b2-18-t18",
+      "speaker": "C",
+      "text": "Excellent teamwork—strong rules guarantee every grant dollar genuinely serves the neighborhood!",
+      "translationAr": "عمل جماعي ممتاز—القواعد القوية تضمن أن يخدم كل دولار في المنحة الحي حقاً!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "State formal demands, proposals, and urgent rules using the base verb regardless of subject or tense.",
+    "roleAr": "تُستخدم لصياغة الطلبات والتوصيات والضوابط الرسمية بالمصدر المجرد مهما كان الفاعل أو الزمن.",
+    "topicEn": "Subjunctive Mood & Mandative Clauses",
+    "topicAr": "الصيغة الافتراضية الرسمية (Subjunctive: insist/essential that + S + base verb)",
+    "patternFormula": "insist / recommend / demand / propose / request / require + that + S + (not) + BASE VERB | It is essential / vital / imperative + that + S + (not) + be / base verb | Fixed: If I were you / Be that as it may",
+    "explanationAr": "في الصيغة الافتراضية الرسمية (Mandative Subjunctive) بعد أفعال وصفـات الإلزام والتوصية (recommend, insist, demand, propose, advise, request, require / essential, vital, imperative): نستخدم **المصدر المجرد دائماً بدون -s ولا -ed ولا is/are** مع كل الضمائر والأزمنة! أمثلة: recommended that every applicant **submit** (وليس submits!) / essential that each panelist **be** (وليس is!) / imperative that numbers **not be shared** (وليس don't be shared). وتصح أيضاً صيغة should الأقل رسمية في الإنجليزية البريطانية (applicants should keep). وتحفظ تراكيب ثابتة مثل If I were you وBe that as it may.",
+    "explanationEn": "After urgency/proposal verbs (recommend, insist, demand, propose, request, require) or adjectives (essential, vital, imperative), formal English uses the BASE VERB with NO -s, NO -ed, and NO is/are: recommended that every applicant SUBMIT (never 'submits'), essential that each panelist BE (never 'is'). Negatives use 'NOT + base verb / be' (not be shared, not bury). Less formally, 'should + verb' works too.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "recommended that every applicant submit",
+        "noteAr": "مع أن الفاعل مفرد (every applicant) نستخدم المصدر المجرد submit بدون -s.",
+        "noteEn": "Even with singular 'every applicant', use bare 'submit' (never 'submits')."
+      },
+      {
+        "segmentIndex": 1,
+        "highlight": "essential that each scoring panelist be",
+        "noteAr": "فعل الكينونة في الصيغة الافتراضية هو be دائماً (وليس is أو are).",
+        "noteEn": "Verb 'to be' in the subjunctive is always 'be' (never 'is')."
+      },
+      {
+        "segmentIndex": 5,
+        "highlight": "imperative that raw bank numbers not be shared",
+        "noteAr": "نفي الصيغة الافتراضية يكون بـ not مباشرة قبل الفعل المصدري أو be (بدون do/don't).",
+        "noteEn": "Negate the subjunctive with 'not' directly before 'be' or the base verb."
+      },
+      {
+        "segmentIndex": 8,
+        "highlight": "Be that as it may",
+        "noteAr": "تعبير افتراضي ثابت بمعنى 'ومهما يكن الأمر / ومع ذلك'.",
+        "noteEn": "A classic fixed subjunctive idiom meaning 'even so / regardless'."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "itemized budget",
+      "ipa": "/ˈaɪtəmaɪzd ˈbʌdʒɪt/",
+      "meaningEn": "a spending plan broken down into individual costs",
+      "meaningAr": "ميزانية مفصّلة بالبنود",
+      "wordType": "noun phrase",
+      "example": "Every applicant must submit an itemized budget."
+    },
+    {
+      "chunk": "scoring panelist",
+      "ipa": "/ˈskɔːrɪŋ ˈpænəlɪst/",
+      "meaningEn": "a judge evaluating and grading submitted proposals",
+      "meaningAr": "عضو لجنة التحكيم والتقييم",
+      "wordType": "noun phrase",
+      "example": "Each scoring panelist must stay independent."
+    },
+    {
+      "chunk": "quarterly receipts",
+      "ipa": "/ˈkwɔːrtərli rɪˈsiːts/",
+      "meaningEn": "official proof-of-purchase records grouped every three months",
+      "meaningAr": "الإيصالات الربع سنوية",
+      "wordType": "noun phrase",
+      "example": "The treasurer publishes quarterly receipts online."
+    },
+    {
+      "chunk": "supplier invoice",
+      "ipa": "/səˈplaɪər ˈɪnvɔɪs/",
+      "meaningEn": "a bill sent by a vendor supplying goods or services",
+      "meaningAr": "فاتورة المورد",
+      "wordType": "noun phrase",
+      "example": "Blur personal addresses on every supplier invoice."
+    },
+    {
+      "chunk": "conflict-of-interest form",
+      "ipa": "/ˌkɑːnflɪkt əv ˈɪntrəst fɔːrm/",
+      "meaningEn": "a signed promise disclosing any personal ties to applicants",
+      "meaningAr": "إقرار تضارب المصالح",
+      "wordType": "noun phrase",
+      "example": "Finalists sign a conflict-of-interest form early."
+    },
+    {
+      "chunk": "be that as it may",
+      "ipa": "/biː ðæt æz ɪt meɪ/",
+      "meaningEn": "even though that point is true, the main fact still stands",
+      "meaningAr": "ومهما يكن الأمر",
+      "wordType": "idiom",
+      "example": "Be that as it may, transparency protects small clubs."
+    },
+    {
+      "chunk": "variance request",
+      "ipa": "/ˈveriəns rɪˈkwest/",
+      "meaningEn": "a formal ask to shift budget money between approved lines",
+      "meaningAr": "طلب تعديل بنود الميزانية",
+      "wordType": "noun phrase",
+      "example": "Submit a variance request before switching costs."
+    },
+    {
+      "chunk": "reserve fund",
+      "ipa": "/rɪˈzɜːrv fʌnd/",
+      "meaningEn": "backup savings held safely for true emergencies",
+      "meaningAr": "الصندوق الاحتياطي",
+      "wordType": "noun phrase",
+      "example": "The reserve fund remains untouched during year one."
+    },
+    {
+      "chunk": "step down gracefully",
+      "ipa": "/step daʊn ˈɡreɪsfəli/",
+      "meaningEn": "resign politely and professionally from a role",
+      "meaningAr": "يتنحى بلطف ومهنية",
+      "wordType": "verb phrase",
+      "example": "Members missing sessions should step down gracefully."
+    },
+    {
+      "chunk": "community grant",
+      "ipa": "/kəˈmjuːnəti ɡrænt/",
+      "meaningEn": "non-repayable funding awarded to local neighborhood projects",
+      "meaningAr": "منحة مجتمعية",
+      "wordType": "noun phrase",
+      "example": "Clear rules keep every community grant trustworthy."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b2-18-q1",
+      "questionEn": "What dollar limit prevents a single committee member from approving funds alone?",
+      "questionAr": "ما الحد المالي الذي يمنع عضو لجنة واحد من اعتماد الأموال بمفرده؟",
+      "options": [
+        "One thousand dollars",
+        "Five thousand dollars",
+        "Ten thousand dollars",
+        "Fifty thousand dollars"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت زينب إن المدقق أصر على ألا يعتمد عضو واحد أموالاً تتجاوز خمسة آلاف دولار.",
+      "explanationEn": "Zainab says no single member may approve funds above five thousand dollars."
+    },
+    {
+      "id": "b2-18-q2",
+      "questionEn": "Who advises blurring personal home addresses on supplier invoices before posting them?",
+      "questionAr": "من ينصح بحجب العناوين المنزلية الشخصية من فواتير الموردين قبل نشرها؟",
+      "options": [
+        "Prof. Salwa",
+        "Hatem, the charity coordinator",
+        "Zainab",
+        "The external auditor"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "حاتم هو من نصح بحجب العناوين المنزلية الشخصية قبل نشر أي فاتورة مورد للعموم.",
+      "explanationEn": "Hatem suggests blurring personal home addresses before posting invoices publicly."
+    },
+    {
+      "id": "b2-18-q3",
+      "questionEn": "What must a winning group submit before shifting money from books to laptop rentals?",
+      "questionAr": "ماذا يجب أن تقدم المجموعة الفائزة قبل تحويل الأموال من الكتب لاستئجار الحواسيب؟",
+      "options": [
+        "A new grant application",
+        "A short variance request",
+        "A bank loan receipt",
+        "A newspaper apology"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "ذكرت زينب ضرورة تقديم طلب تعديل مختصر (variance request) قبل إنفاق أي مبلغ.",
+      "explanationEn": "Zainab says they must submit a short variance request before spending a cent."
+    },
+    {
+      "id": "b2-18-q4",
+      "questionEn": "How long should applicants keep their receipts, according to Prof. Salwa?",
+      "questionAr": "كم سنة ينبغي للمتقدمين الاحتفاظ بالإيصالات وفق بروف سلوى؟",
+      "options": [
+        "Six months",
+        "One year",
+        "Three years",
+        "Ten years"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "ذكرت بروف سلوى الاحتفاظ بالإيصالات لمدة ثلاث سنوات.",
+      "explanationEn": "Prof. Salwa mentions applicants should keep receipts for three years."
+    },
+    {
+      "id": "b2-18-q5",
+      "questionEn": "Choose the grammatically correct formal subjunctive sentence:",
+      "questionAr": "اختر الجملة الرسمية الصحيحة في الصيغة الافتراضية:",
+      "options": [
+        "The board recommended that every applicant submits a budget.",
+        "The board recommended that every applicant submit a budget.",
+        "The board recommended that every applicant submitted a budget.",
+        "The board recommended that every applicant submitting a budget."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "في الصيغة الافتراضية الرسمية نستخدم المصدر المجرد (submit) بلا -s حتى مع الفاعل المفرد.",
+      "explanationEn": "The mandative subjunctive uses the bare verb (submit) even for singular subjects.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-18-q6",
+      "questionEn": "Complete the passive subjunctive: It is imperative that bank numbers ___ outside the folder.",
+      "questionAr": "أكمل الصيغة الافتراضية المجهولة المنفية: It is imperative that bank numbers ___ outside the folder.",
+      "options": [
+        "are not shared",
+        "not be shared",
+        "don't be shared",
+        "not being shared"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "النفي في الصيغة الافتراضية يكون بـ not + be + التصريف الثالث (not be shared).",
+      "explanationEn": "Negative passive subjunctive uses 'not be + past participle': not be shared.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-18-q7",
+      "questionEn": "Choose the correct form of 'be': It is essential that each panelist ___ independent.",
+      "questionAr": "اختر التصريف الصحيح لفعل الكينونة: It is essential that each panelist ___ independent.",
+      "options": [
+        "is",
+        "are",
+        "be",
+        "being"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "بعد It is essential that نستخدم الفعل المجرد be مع جميع الضمائر.",
+      "explanationEn": "Use bare 'be' after 'It is essential that' regardless of the subject.",
+      "testsGrammar": true
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "id": "a1-listening-14",
+  "level": "A1",
+  "orderInLevel": 14,
+  "titleAr": "التسجيل في النادي الرياضي",
+  "titleEn": "Joining a Community Sports Club",
+  "scenarioAr": "تجري منسقة النادي الرياضي مقابلة تسجيل قصيرة مع مشترك جديد مستخدمة أدوات الاستفهام الأساسية.",
+  "scenarioEn": "A sports club coordinator asks a new member registration questions using Wh- and How question words.",
+  "shortScenarioAr": "تسأل منسقة النادي الرياضي عضواً جديداً أسئلة التسجيل.",
+  "shortScenarioEn": "A sports club coordinator asks a new member registration questions.",
+  "topicAr": "أدوات الاستفهام الأساسية وترتيب السؤال الإنجليزي",
+  "shortTopicEn": "Wh- Questions & Word Order",
+  "shortTopicAr": "أدوات الاستفهام وترتيب السؤال",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Lina",
+      "roleEn": "Club Coordinator",
+      "roleAr": "منسقة النادي",
+      "voice": "ophelia",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Youssef",
+      "roleEn": "New Member",
+      "roleAr": "المشترك الجديد",
+      "voice": "jupiter",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a1-14-t1",
+      "speaker": "A",
+      "text": "Welcome to Sunrise Sports Club! What is your full name, please?",
+      "translationAr": "أهلاً بك في نادي شروق الرياضي! ما اسمك الكامل، من فضلك؟"
+    },
+    {
+      "id": "a1-14-t2",
+      "speaker": "B",
+      "text": "Thank you! My name is Youssef Nabil. Where do I sign the new member form?",
+      "translationAr": "شكراً لكِ! اسمي يوسف نبيل. أين أوقّع استمارة العضو الجديد؟"
+    },
+    {
+      "id": "a1-14-t3",
+      "speaker": "A",
+      "text": "Right here on the tablet. How old are you, and where do you live?",
+      "translationAr": "هنا على الجهاز اللوحي. كم عمرك، وأين تسكن؟"
+    },
+    {
+      "id": "a1-14-t4",
+      "speaker": "B",
+      "text": "I am twenty-four years old, and I live near the central park.",
+      "translationAr": "عمري أربعة وعشرون عاماً، وأسكن بالقرب من الحديقة المركزية."
+    },
+    {
+      "id": "a1-14-t5",
+      "speaker": "A",
+      "text": "Oh, how far is your home from our club? Do you walk or take the bus?",
+      "translationAr": "أوه، كم يبعد منزلك عن نادينا؟ هل تمشي أم تستقل الحافلة؟"
+    },
+    {
+      "id": "a1-14-t6",
+      "speaker": "B",
+      "text": "It is only ten minutes on foot. Why do you ask about my address?",
+      "translationAr": "يبعد عشر دقائق فقط سيراً على الأقدام. لماذا تسألين عن عنواني؟"
+    },
+    {
+      "id": "a1-14-t7",
+      "speaker": "A",
+      "text": "Because morning classes start early! Which sport do you prefer: swimming or tennis?",
+      "translationAr": "لأن الحصص الصباحية تبدأ مبكراً! أي رياضة تفضل: السباحة أم التنس؟"
+    },
+    {
+      "id": "a1-14-t8",
+      "speaker": "B",
+      "text": "I love swimming! How often do the pool sessions run, and how long is each class?",
+      "translationAr": "أحب السباحة! كم مرة تُقام حصص المسبح، وكم مدة كل حصة؟"
+    },
+    {
+      "id": "a1-14-t9",
+      "speaker": "A",
+      "text": "They run three times a week, and each session is fifty minutes. Who is your emergency contact, and when can you start?",
+      "translationAr": "تُقام ثلاث مرات في الأسبوع، وكل حصة خمسون دقيقة. من هو جهة اتصال الطوارئ لديك، ومتى يمكنك البدء؟"
+    },
+    {
+      "id": "a1-14-t10",
+      "speaker": "B",
+      "text": "My brother Tarek is my contact, and I can start tomorrow! Wait, whose sports bag is by the door, and where is the pool?",
+      "translationAr": "أخي طارق هو جهة الاتصال، ويمكنني البدء غداً! انتظري، لمن هذه الحقيبة الرياضية بجانب الباب، وأين المسبح؟"
+    },
+    {
+      "id": "a1-14-t11",
+      "speaker": "A",
+      "text": "Oh, that bag belongs to our coach. And the pool is right behind the main gym!",
+      "translationAr": "أوه، تلك الحقيبة تخص مدربنا. والمسبح يقع مباشرة خلف الصالة الرئيسية!"
+    },
+    {
+      "id": "a1-14-t12",
+      "speaker": "B",
+      "text": "Awesome, thank you so much! See you tomorrow morning.",
+      "translationAr": "رائع، شكراً جزيلاً لكِ! أراكِ صباح الغد."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Ask clear information questions about people, places, times, reasons, and choices.",
+    "roleAr": "تُستخدم لطرح أسئلة معلوماتية واضحة عن الأشخاص والأماكن والأوقات والأسباب والخيارات.",
+    "topicEn": "Wh- Question Words & Basic Question Word Order",
+    "topicAr": "أدوات الاستفهام الأساسية وترتيب السؤال الإنجليزي",
+    "patternFormula": "Wh-word + do/does/am/is/are/can + Subject + (Base Verb)...?",
+    "explanationAr": "للسؤال بمعلومات محددة نبدأ بأداة الاستفهام (What للشيء، Where للمكان، When للوقت، Who للشخص، Why للسبب ونجيب بـ Because، Which للاختيار، Whose للملكية)، أو بعائلة How (How old للعمر، How far للمسافة، How often للتكرار، How long للمدة). الترتيب الصارم بعد أداة الاستفهام هو: الفعل المساعد (do/does/can) ثم الفاعل ثم الفعل في المصدر، أما مع فعل الكينونة (am/is/are) فنقدّمه مباشرة قبل الفاعل بدون do/does (مثل: Where is the pool?).",
+    "explanationEn": "Start information questions with a question word (What, Where, When, Who, Why, Which, Whose, or How old/far/often/long). Follow the strict order: Question word + helper verb (do, does, can) + subject + base verb. With be (am, is, are), put be right after the question word without do or does.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 2,
+        "highlight": "How old are you ... where do you live",
+        "noteAr": "مع be نضع are قبل الفاعل (How old are you?)، ومع الفعل العادي نستخدم do قبل الفاعل (where do you live?).",
+        "noteEn": "Use are before you with age, and do before you with live."
+      },
+      {
+        "segmentIndex": 6,
+        "highlight": "Because ... Which sport do you prefer",
+        "noteAr": "الرد على سؤال Why يبدأ بـ Because، واستخدام Which للاختيار بين خيارات محددة.",
+        "noteEn": "Because answers Why, and Which asks about a small choice."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "How often do ... how long is",
+        "noteAr": "التمييز بين How often لعدد المرات و How long للمدة الزمنية.",
+        "noteEn": "How often asks about frequency; how long asks about length of time."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "full name",
+      "ipa": "/fʊl neɪm/",
+      "meaningEn": "a person's first name and family name together",
+      "meaningAr": "الاسم الكامل",
+      "wordType": "noun phrase",
+      "example": "Please write your full name at the top of the form."
+    },
+    {
+      "chunk": "on foot",
+      "ipa": "/ɑːn fʊt/",
+      "meaningEn": "walking rather than taking transport",
+      "meaningAr": "سيراً على الأقدام",
+      "wordType": "prepositional phrase",
+      "example": "The library is ten minutes away on foot."
+    },
+    {
+      "chunk": "three times a week",
+      "ipa": "/θriː taɪmz ə wiːk/",
+      "meaningEn": "happening on three separate days each week",
+      "meaningAr": "ثلاث مرات في الأسبوع",
+      "wordType": "time expression",
+      "example": "I practice listening three times a week."
+    },
+    {
+      "chunk": "emergency contact",
+      "ipa": "/ɪˈmɜːrdʒənsi ˈkɑːntækt/",
+      "meaningEn": "the person a club or office calls if there is an urgent problem",
+      "meaningAr": "جهة الاتصال في الطوارئ",
+      "wordType": "noun phrase",
+      "example": "I listed my brother as my emergency contact."
+    },
+    {
+      "chunk": "belongs to",
+      "ipa": "/bɪˈlɔːŋz tuː/",
+      "meaningEn": "is owned by someone",
+      "meaningAr": "يخص / ينتمي إلى",
+      "wordType": "verb phrase",
+      "example": "That blue water bottle belongs to our coach."
+    },
+    {
+      "chunk": "how often",
+      "ipa": "/haʊ ˈɔːfən/",
+      "meaningEn": "question phrase asking about frequency",
+      "meaningAr": "كم مرة",
+      "wordType": "question phrase",
+      "example": "How often do you visit the sports club?"
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a1-14-q1",
+      "questionEn": "How does Youssef usually plan to travel to the sports club?",
+      "questionAr": "كيف يصل يوسف إلى النادي الرياضي؟",
+      "options": [
+        "By city bus",
+        "On foot in ten minutes",
+        "By train from downtown",
+        "By car with his brother"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال يوسف إن منزله يبعد عشر دقائق فقط سيراً على الأقدام (on foot).",
+      "explanationEn": "Youssef says his home is only ten minutes away on foot."
+    },
+    {
+      "id": "a1-14-q2",
+      "questionEn": "How long is each swimming session?",
+      "questionAr": "كم مدة كل حصة سباحة؟",
+      "options": [
+        "Twenty-four minutes",
+        "Thirty minutes",
+        "Fifty minutes",
+        "An hour and a half"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قالت لينا: each session is fifty minutes.",
+      "explanationEn": "Lina says each pool session lasts fifty minutes."
+    },
+    {
+      "id": "a1-14-q3",
+      "questionEn": "Who owns the sports bag near the door?",
+      "questionAr": "لمن تعود الحقيبة الرياضية التي بجانب الباب؟",
+      "options": [
+        "Youssef",
+        "Lina",
+        "The club coach",
+        "Tarek"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "أوضحت لينا أن الحقيبة تخص مدرب النادي (belongs to our coach).",
+      "explanationEn": "Lina explains that the bag belongs to their coach."
+    },
+    {
+      "id": "a1-14-q4",
+      "questionEn": "Which question follows the correct English word order?",
+      "questionAr": "أي سؤال يتبع الترتيب الصحيح للسؤال في الإنجليزية؟",
+      "options": [
+        "Where you live in the city?",
+        "Where do you are right now?",
+        "How often do the pool sessions run?",
+        "Who sports bag is this?"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "الترتيب الصحيح هو أداة الاستفهام + الفعل المساعد do + الفاعل + الفعل في المصدر.",
+      "explanationEn": "How often + do + subject + run is the correct question word order.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a1-14-q5",
+      "questionEn": "Complete the question: '____ do you get up early?' — 'Because my class starts at seven.'",
+      "questionAr": "أكمل السؤال: '... تستيقظ مبكراً؟' — 'لأن حصتي تبدأ الساعة السابعة.'",
+      "options": [
+        "Whose",
+        "How far",
+        "Which",
+        "Why"
+      ],
+      "correctIndex": 3,
+      "explanationAr": "بما أن الإجابة تبدأ بـ Because وتوضح السبب، فأداة الاستفهام المناسبة هي Why.",
+      "explanationEn": "Use Why to ask for a reason when the answer starts with Because.",
+      "testsGrammar": true
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "id": "b2-listening-12",
+  "level": "B2",
+  "orderInLevel": 12,
+  "titleAr": "تحديث إجراءات العمل المتقادمة في الفريق",
+  "titleEn": "Updating Outdated Team Workflows",
+  "scenarioAr": "يناقش مدير التحرير فادي والمحررة هدى والمذيعة المخضرمة مارغريت فوضى جداول البيانات التي تتسبب في أخطاء النشر. يتفقون على أن الوقت حان لتغيير النظام، ويوضحون تفضيلاتهم الشخصية حول توزيع المهام والتعديلات قبل طباعة العدد.",
+  "scenarioEn": "Managing editor Fady, copy editor Huda, and senior broadcaster Margaret tackle an outdated spreadsheet workflow that keeps delaying publication. They agree it is high time the newsroom adopted one central dashboard and express candid preferences about late edits and handover etiquette.",
+  "shortScenarioAr": "يتفق فادي وهدى ومارغريت على تحديث إجراءات النشر وتوزيع المهام.",
+  "shortScenarioEn": "Fady, Huda, and Margaret replace outdated workflows with a cleaner newsroom system.",
+  "topicAr": "تراكيب الماضي غير الحقيقي (It's high time / would rather / as if / as though)",
+  "shortTopicEn": "Unreal Past Structures",
+  "shortTopicAr": "تراكيب الماضي غير الحقيقي",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Fady",
+      "roleEn": "Managing Editor",
+      "roleAr": "مدير تحرير",
+      "voice": "orion",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Huda",
+      "roleEn": "Copy Editor",
+      "roleAr": "محررة لغوية",
+      "voice": "luna",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Margaret",
+      "roleEn": "Senior Broadcaster",
+      "roleAr": "مذيعة أولى",
+      "voice": "ophelia",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b2-12-t1",
+      "speaker": "A",
+      "text": "Honestly, it's high time we retired those clunky spreadsheets and moved onto one shared editorial board.",
+      "translationAr": "بصراحة، لقد حان الوقت لتقاعد جداول البيانات المرهقة تلك والانتقال إلى لوحة تحرير واحدة مشتركة."
+    },
+    {
+      "id": "b2-12-t2",
+      "speaker": "B",
+      "text": "Tell me about it! Yesterday three writers acted as if deadlines didn't apply to podcast scripts.",
+      "translationAr": "حدثني عن ذلك! أمس تصرّف ثلاثة كتّاب وكأن المواعيد النهائية لا تنطبق على نصوص البودكاست."
+    },
+    {
+      "id": "b2-12-t3",
+      "speaker": "C",
+      "text": "Well, I'd rather they didn't send raw voice drafts straight to recording before fact-checking finishes.",
+      "translationAr": "حسناً، أفضل ألا يرسلوا مسودات الصوت الخام مباشرة للتسجيل قبل انتهاء تدقيق الحقائق."
+    },
+    {
+      "id": "b2-12-t4",
+      "speaker": "A",
+      "text": "Fair enough, Margaret. Personally, I'd rather wait an extra hour than air a misspelled name on live radio.",
+      "translationAr": "عادل تماماً يا مارغريت. شخصياً، أفضل أن أنتظر ساعة إضافية بدلاً من بث اسم مكتوب خطأً على الهواء."
+    },
+    {
+      "id": "b2-12-t5",
+      "speaker": "B",
+      "text": "Wait—didn't the design desk promise icons last week? It's about time they uploaded the finished templates!",
+      "translationAr": "انتظرا—ألم يعد قسم التصميم بالأيقونات الأسبوع الماضي؟ آن الأوان أن يرفعوا القوالب الجاهزة!"
+    },
+    {
+      "id": "b2-12-t6",
+      "speaker": "C",
+      "text": "Right, and I'd rather you hadn't promised Friday's sponsors a preview link until those templates arrived.",
+      "translationAr": "صحيح، وأفضل لو أنك لم تعد رعاة الجمعة برابط معاينة قبل وصول تلك القوالب."
+    },
+    {
+      "id": "b2-12-t7",
+      "speaker": "A",
+      "text": "You're right—I jumped the gun there. I spoke as though the whole redesign had already been approved.",
+      "translationAr": "معكِ حق—تسرعتُ هناك. تحدثتُ وكأن إعادة التصميم بأكملها قد اعتُمدت بالفعل."
+    },
+    {
+      "id": "b2-12-t8",
+      "speaker": "B",
+      "text": "No harm done, Fady! Still, would you rather we kept a backup weekly checklist while learning the new board?",
+      "translationAr": "لا ضرر يا فادي! ومع ذلك، هل تفضّل أن نحتفظ بقائمة أسبوعية احتياطية أثناء تعلم اللوحة الجديدة؟"
+    },
+    {
+      "id": "b2-12-t9",
+      "speaker": "A",
+      "text": "Yes, smart safety net. Honestly, I'd sooner pause new side series than burn out our copy editors.",
+      "translationAr": "نعم، شبكة أمان ذكية. بصراحة، أفضل إيقاف السلاسل الجانبية الجديدة على أن نُنهك محررينا."
+    },
+    {
+      "id": "b2-12-t10",
+      "speaker": "C",
+      "text": "Hear, hear! One freelance host treats last-minute script swaps as if he owned the entire sound booth.",
+      "translationAr": "أوافقك تماماً! أحد المذيعين المستقلين يتعامل مع تغييرات النص الأخيرة وكأنه يملك غرفة الصوت بأكملها."
+    },
+    {
+      "id": "b2-12-t11",
+      "speaker": "B",
+      "text": "Haha, we all know who! It's high time we enforced a hard lock two hours before every broadcast.",
+      "translationAr": "كلنا نعرف من! لقد حان الوقت لفرض قفل صارم قبل كل بث بساعتين."
+    },
+    {
+      "id": "b2-12-t12",
+      "speaker": "A",
+      "text": "Done. And for Monday's handover, I'd rather Huda ran the morning stand-up while I meet with ad sales.",
+      "translationAr": "تم. وبالنسبة لتسليم يوم الإثنين، أفضل أن تدير هدى اللقاء الصباحي بينما أجتمع بقسم المبيعات الإعلانية."
+    },
+    {
+      "id": "b2-12-t13",
+      "speaker": "B",
+      "text": "Happy to! Wait—Margaret, do you wish I had warned you earlier about yesterday's guest swap?",
+      "translationAr": "يسعدني ذلك! لحظة—مارغريت، هل تمنيتِ لو أنني حذرتكِ مبكراً من تبديل ضيف أمس؟"
+    },
+    {
+      "id": "b2-12-t14",
+      "speaker": "C",
+      "text": "A quick text would have helped—I felt as though I had walked onstage blind for the first minute!",
+      "translationAr": "كانت رسالة سريعة ستساعد—شعرتُ وكأنني صعدتُ على المسرح معصوبة العينين في الدقيقة الأولى!"
+    },
+    {
+      "id": "b2-12-t15",
+      "speaker": "B",
+      "text": "Fair criticism, I'll never do that again. From now on, every guest swap triggers an instant studio ping.",
+      "translationAr": "نقد عادل، لن أفعل ذلك مجدداً. من الآن فصاعداً، كل تبديل ضيف يرسل تنبيهاً فورياً للاستوديو."
+    },
+    {
+      "id": "b2-12-t16",
+      "speaker": "A",
+      "text": "That's the teamwork we needed! It's about time this newsroom stopped relying on luck and midnight emails.",
+      "translationAr": "هذا هو العمل الجماعي الذي احتجناه! آن الأوان أن تتوقف غرفة الأخبار هذه عن الاعتماد على الحظ ورسائل منتصف الليل."
+    },
+    {
+      "id": "b2-12-t17",
+      "speaker": "C",
+      "text": "And I'd rather our readers received fewer, sharper stories than rushed daily blurbs.",
+      "translationAr": "وأفضل أن يتلقى قراؤنا قصصاً أقل وأكثر دقة بدلاً من مقتطفات يومية متسرعة."
+    },
+    {
+      "id": "b2-12-t18",
+      "speaker": "B",
+      "text": "Well said! I'll archive the old spreadsheet tonight and invite everyone to the new board by nine a.m.",
+      "translationAr": "أحسنتِ قولاً! سأؤرشف جدول البيانات القديم الليلة وأدعو الجميع إلى اللوحة الجديدة قبل التاسعة صباحاً."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Express overdue changes, preferences about someone else's actions, and unreal comparisons using past verb forms.",
+    "roleAr": "تُستخدم للتعبير عن تغييرات متأخرة وتفضيلات تجاه أفعال الآخرين وتشبيهات خيالية بصيغة الماضي.",
+    "topicEn": "Unreal Past Structures (It's high time / would rather / as if)",
+    "topicAr": "تراكيب الماضي غير الحقيقي (It's high time / would rather / as if / as though)",
+    "patternFormula": "It's (high/about) time + S + Past Simple | would rather + SAME S -> base verb | would rather + NEW S + Past Simple (present) / Past Perfect (past) | as if / as though + Past / Past Perfect",
+    "explanationAr": "استخدام صيغة الماضي للإشارة إلى الحاضر أو غير الواقع في B2: (1) It's (high/about) time + فاعل + ماضٍ بسيط (It's high time we retired... / It's about time they uploaded... — معناها 'كان يجب أن نفعل هذا منذ زمن!'، ويُمنع المضارع أو will هنا). (2) would rather / would sooner: إذا كان الفاعل واحداً نستخدم المصدر المجرد (I'd rather wait / I'd sooner pause)، أما مع فاعل ثانٍ فنستخدم **ماضياً بسيطاً للحاضر** (I'd rather they didn't send / I'd rather Huda ran) أو **ماضياً تاماً للندم على الماضي** (I'd rather you hadn't promised). (3) as if / as though للتشبيه الخيالي (as if he owned / as though it had already been approved).",
+    "explanationEn": "Use past verb forms with PRESENT or unreal meaning: (1) 'It's (high/about) time' + subject + PAST SIMPLE says something is overdue right now (It's high time we retired...). (2) 'would rather / sooner': SAME subject takes the base verb (I'd rather wait); a DIFFERENT subject takes PAST SIMPLE for now (I'd rather you didn't send) or PAST PERFECT for past regret (I'd rather you hadn't promised). (3) 'as if / as though' + past shows an unreal comparison (as if he owned).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "it's high time we retired",
+        "noteAr": "بعد It's high time + فاعل نستخدم الماضي البسيط (retired) بمعنى حان الوقت الآن.",
+        "noteEn": "'It's high time' + subject + past simple expresses an overdue present change."
+      },
+      {
+        "segmentIndex": 2,
+        "highlight": "I'd rather they didn't send",
+        "noteAr": "وجود فاعل ثانٍ (they) بعد would rather يستدعي الماضي البسيط المنفي للحاضر.",
+        "noteEn": "Different subject after 'would rather' triggers past simple (didn't send)."
+      },
+      {
+        "segmentIndex": 3,
+        "highlight": "I'd rather wait",
+        "noteAr": "عندما يكون الفاعل واحداً نستخدم المصدر المجرد مباشرة (wait).",
+        "noteEn": "Same subject after 'would rather' takes the base verb directly (wait)."
+      },
+      {
+        "segmentIndex": 5,
+        "highlight": "I'd rather you hadn't promised",
+        "noteAr": "مع فاعل ثانٍ للعتاب على حدث ماضٍ نستخدم الماضي التام (hadn't promised).",
+        "noteEn": "Past regret about someone else's action uses past perfect (hadn't promised)."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "clunky spreadsheets",
+      "ipa": "/ˈklʌŋki ˈspredʃiːts/",
+      "meaningEn": "awkward, outdated data sheets that are slow to use",
+      "meaningAr": "جداول بيانات مرهقة وقديمة",
+      "wordType": "noun phrase",
+      "example": "Clunky spreadsheets slowed down every deadline."
+    },
+    {
+      "chunk": "editorial board",
+      "ipa": "/ˌedɪˈtɔːriəl bɔːrd/",
+      "meaningEn": "a shared planning screen tracking stories and due dates",
+      "meaningAr": "لوحة تحرير مشتركة",
+      "wordType": "noun phrase",
+      "example": "Everyone moved onto one shared editorial board."
+    },
+    {
+      "chunk": "fact-checking",
+      "ipa": "/ˈfækt tʃekɪŋ/",
+      "meaningEn": "verifying names, dates, and claims before publishing",
+      "meaningAr": "تدقيق الحقائق والمعلومات",
+      "wordType": "noun",
+      "example": "Fact-checking must finish before recording starts."
+    },
+    {
+      "chunk": "jumped the gun",
+      "ipa": "/ˌdʒʌmpt ðə ˈɡʌn/",
+      "meaningEn": "acted too early before things were officially ready",
+      "meaningAr": "تسرّع قبل الأوان",
+      "wordType": "idiom",
+      "example": "Fady admitted he jumped the gun with sponsors."
+    },
+    {
+      "chunk": "safety net",
+      "ipa": "/ˈseɪfti net/",
+      "meaningEn": "a backup plan protecting against mistakes during change",
+      "meaningAr": "شبكة أمان احتياطية",
+      "wordType": "noun phrase",
+      "example": "Keeping a weekly checklist acts as a safety net."
+    },
+    {
+      "chunk": "burn out",
+      "ipa": "/ˈbɜːrn aʊt/",
+      "meaningEn": "become deeply exhausted from excessive ongoing work",
+      "meaningAr": "يُصاب بالإرهاق المهني الشديد",
+      "wordType": "phrasal verb",
+      "example": "Pausing side series stops editors from burning out."
+    },
+    {
+      "chunk": "sound booth",
+      "ipa": "/saʊnd buːθ/",
+      "meaningEn": "a quiet enclosed room built for recording audio",
+      "meaningAr": "غرفة تسجيل الصوت",
+      "wordType": "noun phrase",
+      "example": "Hard locks prevent last-minute changes in the sound booth."
+    },
+    {
+      "chunk": "hard lock",
+      "ipa": "/hɑːrd lɑːk/",
+      "meaningEn": "a strict deadline after which no more edits are allowed",
+      "meaningAr": "قفل نهائي صارم للتعديلات",
+      "wordType": "noun phrase",
+      "example": "They set a hard lock two hours before broadcast."
+    },
+    {
+      "chunk": "studio ping",
+      "ipa": "/ˈstuːdioʊ pɪŋ/",
+      "meaningEn": "a quick instant alert sent to the broadcast team",
+      "meaningAr": "تنبيه فوري للاستوديو",
+      "wordType": "noun phrase",
+      "example": "Every guest swap triggers an instant studio ping."
+    },
+    {
+      "chunk": "rushed daily blurbs",
+      "ipa": "/rʌʃt ˈdeɪli blɜːrbz/",
+      "meaningEn": "short hastily written news updates lacking depth",
+      "meaningAr": "مقتطفات يومية متسرعة",
+      "wordType": "noun phrase",
+      "example": "Margaret prefers sharper stories over rushed daily blurbs."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b2-12-q1",
+      "questionEn": "Why does Margaret object to sending raw voice drafts straight to recording?",
+      "questionAr": "لماذا تعترض مارغريت على إرسال مسودات الصوت الخام مباشرة للتسجيل؟",
+      "options": [
+        "She prefers printing scripts on paper",
+        "Fact-checking has not finished yet",
+        "Sponsors requested shorter shows",
+        "The microphones are outdated"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت مارغريت إنها تفضل ألا يرسلوا المسودات الخام قبل انتهاء تدقيق الحقائق.",
+      "explanationEn": "Margaret prefers raw drafts are not sent straight to recording before fact-checking finishes."
+    },
+    {
+      "id": "b2-12-q2",
+      "questionEn": "What did Fady admit he 'jumped the gun' about?",
+      "questionAr": "بماذا اعترف فادي أنه تسرّع قبل الأوان؟",
+      "options": [
+        "Hiring a new freelancer",
+        "Promising Friday's sponsors a preview link too early",
+        "Deleting the shared board",
+        "Canceling Monday's meeting"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "أشارت مارغريت إلى وعده رعاة الجمعة برابط معاينة قبل وصول القوالب، واعترف فادي بتسرعه.",
+      "explanationEn": "He promised Friday's sponsors a preview link before the finished design templates arrived."
+    },
+    {
+      "id": "b2-12-q3",
+      "questionEn": "Who asks Fady to keep a backup weekly checklist while learning the new board?",
+      "questionAr": "من تقترح الاحتفاظ بقائمة أسبوعية احتياطية أثناء تعلم اللوحة الجديدة؟",
+      "options": [
+        "Margaret",
+        "Huda, the copy editor",
+        "The design desk",
+        "A freelance host"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "هدى هي من سألت إن كان يفضل الاحتفاظ بقائمة أسبوعية احتياطية كشبكة أمان.",
+      "explanationEn": "Huda suggests keeping a backup weekly checklist while adapting to the new board."
+    },
+    {
+      "id": "b2-12-q4",
+      "questionEn": "When does the team agree to place a hard lock on broadcast edits?",
+      "questionAr": "متى يتفق الفريق على فرض قفل صارم على تعديلات البث؟",
+      "options": [
+        "Two days before every broadcast",
+        "Two hours before every broadcast",
+        "Thirty minutes after broadcast",
+        "Every Friday at midnight"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "اقترحت هدى ووافق فادي على فرض قفل صارم قبل كل بث بساعتين.",
+      "explanationEn": "They enforce a hard lock two hours before every broadcast."
+    },
+    {
+      "id": "b2-12-q5",
+      "questionEn": "Choose the grammatically correct sentence with 'It's high time':",
+      "questionAr": "اختر الجملة الصحيحة باستخدام It's high time:",
+      "options": [
+        "It's high time we retire those spreadsheets.",
+        "It's high time we retired those spreadsheets.",
+        "It's high time we will retire those spreadsheets.",
+        "It's high time we retiring those spreadsheets."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "بعد It's high time + فاعل نستخدم الماضي البسيط (retired) رغم أن المعنى حاضر.",
+      "explanationEn": "'It's high time' + subject always takes the past simple form (retired).",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-12-q6",
+      "questionEn": "Complete the sentence with a different subject: I'd rather they ___ raw drafts straight to recording.",
+      "questionAr": "أكمل الجملة بفاعل ثانٍ: I'd rather they ___ raw drafts straight to recording.",
+      "options": [
+        "don't send",
+        "didn't send",
+        "won't send",
+        "not send"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "عند اختلاف الفاعل مع would rather للحاضر نستخدم الماضي البسيط المنفي (didn't send).",
+      "explanationEn": "Different subject + present preference after 'would rather' takes past simple (didn't send).",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-12-q7",
+      "questionEn": "Complete the past regret sentence: I'd rather you ___ sponsors a preview link yesterday.",
+      "questionAr": "أكمل جملة العتاب على الماضي: I'd rather you ___ sponsors a preview link yesterday.",
+      "options": [
+        "didn't promise",
+        "don't promise",
+        "hadn't promised",
+        "wouldn't promise"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "للعتاب أو الندم على فعل فاعل آخر في الماضي نستخدم الماضي التام (hadn't promised).",
+      "explanationEn": "Past regret about someone else's action takes past perfect: hadn't promised.",
+      "testsGrammar": true
+    }
+  ]
+}

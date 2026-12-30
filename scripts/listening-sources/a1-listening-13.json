@@ -1,0 +1,251 @@
+{
+  "id": "a1-listening-13",
+  "level": "A1",
+  "orderInLevel": 13,
+  "titleAr": "استلام غرفة في بيت الشباب",
+  "titleEn": "Checking Into a Hostel Room",
+  "scenarioAr": "تسأل نزيلة موظف الاستقبال عن مرافق الغرفة وتتحقق من حجز أختها باستخدام have و have got.",
+  "scenarioEn": "A guest checks into a hostel, asks about room amenities, and mentions her sister's booking.",
+  "shortScenarioAr": "تستلم نزيلة غرفة في بيت الشباب وتسأل عن المرافق وحجز أختها.",
+  "shortScenarioEn": "A guest checks into a hostel, asks about room amenities, and confirms her sister's booking.",
+  "topicAr": "التعبير عن الملكية والعائلة والأوصاف بـ have و have got",
+  "shortTopicEn": "Have & Have got",
+  "shortTopicAr": "التعبير عن الملكية والأوصاف",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Maya",
+      "roleEn": "Hostel Guest",
+      "roleAr": "النزيلة",
+      "voice": "juno",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Hassan",
+      "roleEn": "Receptionist",
+      "roleAr": "موظف الاستقبال",
+      "voice": "aries",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a1-13-t1",
+      "speaker": "A",
+      "text": "Good afternoon! I have a reservation under Maya Karim for three nights.",
+      "translationAr": "مساء الخير! لديّ حجز باسم مايا كريم لمدة ثلاث ليالٍ."
+    },
+    {
+      "id": "a1-13-t2",
+      "speaker": "B",
+      "text": "Welcome, Maya! Yes, we have your booking ready. You have room twelve on the second floor.",
+      "translationAr": "أهلاً يا مايا! نعم، حجزكِ جاهز. لديكِ الغرفة رقم اثني عشر في الطابق الثاني."
+    },
+    {
+      "id": "a1-13-t3",
+      "speaker": "A",
+      "text": "Thank you! Does the room have a small balcony and free Wi-Fi?",
+      "translationAr": "شكراً لك! هل تحتوي الغرفة على شرفة صغيرة وواي فاي مجاني؟"
+    },
+    {
+      "id": "a1-13-t4",
+      "speaker": "B",
+      "text": "Yes, it has free Wi-Fi and a bright balcony, but it doesn't have a TV.",
+      "translationAr": "نعم، فيها واي فاي مجاني وشرفة مشرقة، لكنها لا تحتوي على تلفاز."
+    },
+    {
+      "id": "a1-13-t5",
+      "speaker": "A",
+      "text": "No problem at all. Have you got a hair dryer or extra towels at the front desk?",
+      "translationAr": "لا مشكلة إطلاقاً. هل لديكم مجفف شعر أو مناشف إضافية في مكتب الاستقبال؟"
+    },
+    {
+      "id": "a1-13-t6",
+      "speaker": "B",
+      "text": "We haven't got hair dryers in the rooms, yet I've got clean towels right here for you.",
+      "translationAr": "ليس لدينا مجففات شعر في الغرف، لكن لديّ مناشف نظيفة هنا لكِ."
+    },
+    {
+      "id": "a1-13-t7",
+      "speaker": "A",
+      "text": "That is very helpful. My sister has a room on this floor too, right?",
+      "translationAr": "هذا مفيد جداً. أختي لديها غرفة في هذا الطابق أيضاً، أليس كذلك؟"
+    },
+    {
+      "id": "a1-13-t8",
+      "speaker": "B",
+      "text": "Wait, does your sister have short curly hair and brown eyes? Yes, she arrived earlier.",
+      "translationAr": "انتظري، هل لدى أختكِ شعر قصير مجعد وعينان بنيتان؟ نعم، وصلت في وقت أبكر."
+    },
+    {
+      "id": "a1-13-t9",
+      "speaker": "A",
+      "text": "Yes, that is her! She has got a blue backpack, and she hasn't got a local phone number yet.",
+      "translationAr": "نعم، هي تلك! لديها حقيبة ظهر زرقاء، وليس لديها رقم هاتف محلي بعد."
+    },
+    {
+      "id": "a1-13-t10",
+      "speaker": "B",
+      "text": "Got it. Here are your keys. Have a wonderful stay with your sister!",
+      "translationAr": "فهمت. تفضلي مفاتيحكِ. أتمنى لكِ إقامة رائعة مع أختكِ!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Talk about possessions, family members, and physical features with have or have got.",
+    "roleAr": "تُستخدم للحديث عن الملكيات وأفراد العائلة والأوصاف الجسدية.",
+    "topicEn": "Have / Have got (Possession, Family & Descriptions)",
+    "topicAr": "التعبير عن الملكية والعائلة والأوصاف بـ have و have got",
+    "patternFormula": "I/You/We/They have (got) | He/She/It has (got) | Do you have...? / Have you got...?",
+    "explanationAr": "في الإنجليزية نستخدم have / has أو have got / has got للحديث عن الملكية والمرافق والعائلة والأوصاف الجسدية (has brown eyes). المهم عدم خلط النظامين عند النفي والسؤال: مع have نستخدم don't / doesn't have و Do / Does ... have (ويعود الفعل إلى المصدر have بعد does)، أما مع have got فننفي بـ haven't / hasn't got ونسأل بـ Have / Has ... got. ولا نخلط بين النظامين في الجملة الواحدة.",
+    "explanationEn": "Use have / has or have got / has got to talk about things you own, family, and appearance. Keep the two patterns separate: use do / does / don't / doesn't with have (Does it have...? / It doesn't have...), and use haven't / hasn't or Have / Has first with got (Have you got...? / She hasn't got...).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 3,
+        "highlight": "it has ... doesn't have",
+        "noteAr": "في الإثبات نستخدم has مع it، وفي النفي نستخدم doesn't + المصدر have.",
+        "noteEn": "Use has in positive sentences and doesn't have in negative ones."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "Have you got",
+        "noteAr": "تكوين السؤال بـ have got بتقديم Have قبل الفاعل.",
+        "noteEn": "Put Have before the subject you to ask with have got."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "does your sister have",
+        "noteAr": "بعد does يرجع الفعل دائماً إلى المصدر have وليس has.",
+        "noteEn": "After does, always use base have, never has."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "have a reservation",
+      "ipa": "/hæv ə ˌrɛzərˈveɪʃən/",
+      "meaningEn": "to have a room or table booked in advance",
+      "meaningAr": "لديه حجز مسبق",
+      "wordType": "collocation",
+      "example": "Good evening, I have a reservation for two nights."
+    },
+    {
+      "chunk": "second floor",
+      "ipa": "/ˈsɛkənd flɔːr/",
+      "meaningEn": "the level of a building above the first floor",
+      "meaningAr": "الطابق الثاني",
+      "wordType": "noun phrase",
+      "example": "The quiet study rooms are on the second floor."
+    },
+    {
+      "chunk": "no problem at all",
+      "ipa": "/noʊ ˈprɑːbləm æt ɔːl/",
+      "meaningEn": "a polite way to say something is completely okay",
+      "meaningAr": "لا مشكلة على الإطلاق",
+      "wordType": "expression",
+      "example": "No problem at all, I can wait five minutes."
+    },
+    {
+      "chunk": "hair dryer",
+      "ipa": "/hɛr ˈdraɪər/",
+      "meaningEn": "a small machine that blows warm air to dry hair",
+      "meaningAr": "مجفف شعر",
+      "wordType": "noun",
+      "example": "Does the hotel bathroom have a hair dryer?"
+    },
+    {
+      "chunk": "front desk",
+      "ipa": "/frʌnt dɛsk/",
+      "meaningEn": "the main service counter in a hotel or hostel",
+      "meaningAr": "مكتب الاستقبال",
+      "wordType": "noun phrase",
+      "example": "Ask the front desk for extra towels."
+    },
+    {
+      "chunk": "brown eyes",
+      "ipa": "/braʊn aɪz/",
+      "meaningEn": "eyes that are brown in color",
+      "meaningAr": "عيون بنية",
+      "wordType": "noun phrase",
+      "example": "My younger brother has short hair and brown eyes."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a1-13-q1",
+      "questionEn": "Which room and floor does Maya get?",
+      "questionAr": "ما رقم غرفة مايا وفي أي طابق تقع؟",
+      "options": [
+        "Room 12 on the second floor",
+        "Room 2 on the third floor",
+        "Room 10 on the first floor",
+        "Room 20 on the second floor"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "أخبرها الموظف حسن: You have room twelve on the second floor.",
+      "explanationEn": "Hassan tells Maya she has room twelve on the second floor."
+    },
+    {
+      "id": "a1-13-q2",
+      "questionEn": "What is NOT inside Maya's hostel room?",
+      "questionAr": "ما الذي لا يوجد داخل غرفة مايا في بيت الشباب؟",
+      "options": [
+        "Free Wi-Fi",
+        "A small balcony",
+        "A TV",
+        "Clean windows"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قال حسن بوضوح إن الغرفة بها واي فاي وشرفة، لكنها لا تحتوي على تلفاز (doesn't have a TV).",
+      "explanationEn": "Hassan explains the room has Wi-Fi and a balcony, but it doesn't have a TV."
+    },
+    {
+      "id": "a1-13-q3",
+      "questionEn": "What does Maya's sister still need to get?",
+      "questionAr": "ما الذي لا تملكه أخت مايا بعد؟",
+      "options": [
+        "A blue backpack",
+        "A local phone number",
+        "Clean towels",
+        "A hostel room"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "ذكرت مايا أن أختها ليس لديها رقم هاتف محلي بعد (hasn't got a local phone number yet).",
+      "explanationEn": "Maya says her sister hasn't got a local phone number yet."
+    },
+    {
+      "id": "a1-13-q4",
+      "questionEn": "Choose the grammatically correct question using have:",
+      "questionAr": "اختر السؤال الصحيح نحوياً باستخدام have:",
+      "options": [
+        "Does your sister has brown eyes?",
+        "Has your sister have a blue bag?",
+        "Does your sister have brown eyes?",
+        "Do your sister got a local number?"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "في السؤال بـ Does نستخدم الفاعل المفرد ثم المصدر المجرد have (وليس has).",
+      "explanationEn": "Questions with Does always take the base verb have.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a1-13-q5",
+      "questionEn": "Which negative sentence is correct in English?",
+      "questionAr": "أي جملة نفي صحيحة في اللغة الإنجليزية؟",
+      "options": [
+        "The room hasn't got a TV.",
+        "The room haven't a TV.",
+        "The room doesn't has a TV.",
+        "We hasn't got hair dryers."
+      ],
+      "correctIndex": 0,
+      "explanationAr": "مع المفرد نستخدم hasn't got (أو doesn't have)، ولا نقول haven't بدون got أو doesn't has.",
+      "explanationEn": "The singular subject takes hasn't got (or doesn't have).",
+      "testsGrammar": true
+    }
+  ]
+}

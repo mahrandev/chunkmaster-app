@@ -1,0 +1,251 @@
+{
+  "id": "a1-listening-22",
+  "level": "A1",
+  "orderInLevel": 22,
+  "titleAr": "تأكيد موعد الطيران والطقس مع مكتب الحجز",
+  "titleEn": "Confirming a Flight and Hotel Check-in",
+  "scenarioAr": "تتصل مسافرة بموظف الحجز لتأكيد الوقت والتاريخ والطقس والطابق والمسافة باستخدام الضمير It والأعداد الترتيبية.",
+  "scenarioEn": "A traveler calls a booking agent to confirm today's date, flight time, hotel floor, airport distance, and weather.",
+  "shortScenarioAr": "تتصل مسافرة بموظف الحجز لتأكيد موعد الطيران والطابق والطقس.",
+  "shortScenarioEn": "A traveler calls a booking agent to confirm her flight time, hotel floor, and weather.",
+  "topicAr": "الضمير التمهيدي It للطقس والوقت والتواريخ والأعداد الترتيبية",
+  "shortTopicEn": "Introductory It & Ordinals",
+  "shortTopicAr": "الضمير التمهيدي والأعداد الترتيبية",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Layla",
+      "roleEn": "Traveler",
+      "roleAr": "المسافرة",
+      "voice": "aurora",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Fady",
+      "roleEn": "Travel Agent",
+      "roleAr": "موظف الحجز",
+      "voice": "odysseus",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a1-22-t1",
+      "speaker": "A",
+      "text": "Hello! I am calling to confirm my flight and hotel details for this week. What is the date today?",
+      "translationAr": "مرحباً! أتصل لتأكيد تفاصيل رحلتي والفندق لهذا الأسبوع. ما تاريخ اليوم؟"
+    },
+    {
+      "id": "a1-22-t2",
+      "speaker": "B",
+      "text": "Good morning, Ms. Layla! It is Tuesday, May first today, and it is half past nine right now.",
+      "translationAr": "صباح الخير يا أستاذة ليلى! اليوم هو الثلاثاء الأول من مايو، والساعة التاسعة والنصف تماماً الآن."
+    },
+    {
+      "id": "a1-22-t3",
+      "speaker": "A",
+      "text": "Thank you. My flight is on Thursday, May third, right? What time does it leave?",
+      "translationAr": "شكراً لك. رحلتي يوم الخميس الثالث من مايو، أليس كذلك؟ في أي وقت تقلع؟"
+    },
+    {
+      "id": "a1-22-t4",
+      "speaker": "B",
+      "text": "Yes, it is on May third! It leaves at quarter to six in the evening—that is five forty-five.",
+      "translationAr": "نعم، إنها في الثالث من مايو! تقلع الساعة السادسة إلا ربعاً مساءً — أي الخامسة وخمس وأربعون دقيقة."
+    },
+    {
+      "id": "a1-22-t5",
+      "speaker": "A",
+      "text": "Perfect! And how far is my hotel from the airport?",
+      "translationAr": "ممتاز! وكم يبعد فندقي عن المطار؟"
+    },
+    {
+      "id": "a1-22-t6",
+      "speaker": "B",
+      "text": "It is very close! It is only fifteen minutes by taxi, and your room is on the fourth floor.",
+      "translationAr": "إنه قريب جداً! يبعد خمس عشرة دقيقة فقط بالتاكسي، وغرفتكِ في الطابق الرابع."
+    },
+    {
+      "id": "a1-22-t7",
+      "speaker": "A",
+      "text": "Great, the fourth floor sounds nice. Wait, what is the weather like in Amman right now?",
+      "translationAr": "رائع، الطابق الرابع يبدو جميلاً. انتظر، كيف حالة الطقس في عمّان الآن؟"
+    },
+    {
+      "id": "a1-22-t8",
+      "speaker": "B",
+      "text": "It is sunny and slightly windy today, around twenty-two degrees, so bring a light jacket.",
+      "translationAr": "الجو مشمس وعاصف قليلاً اليوم، حوالي اثنتين وعشرين درجة، لذا أحضري سترة خفيفة."
+    },
+    {
+      "id": "a1-22-t9",
+      "speaker": "A",
+      "text": "Will do! Oh, when is my return flight? Is it on May twelfth?",
+      "translationAr": "سأفعل ذلك! أوه، متى رحلة عودتي؟ هل هي في الثاني عشر من مايو؟"
+    },
+    {
+      "id": "a1-22-t10",
+      "speaker": "B",
+      "text": "Let me check... Yes, it is on the twelfth of May, departing at ten past eleven in the morning. Have a safe trip!",
+      "translationAr": "دعيني أتحقق... نعم، إنها في الثاني عشر من مايو، وتغادر الساعة الحادية عشرة وعشر دقائق صباحاً. رحلة آمنة!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Talk about weather, time, dates, and distance, and use ordinal numbers for dates and floors.",
+    "roleAr": "تُستخدم للحديث عن الطقس والوقت والتواريخ والمسافات واستعمال الأعداد الترتيبية.",
+    "topicEn": "Introductory It (Weather, Time, Dates, Distance) & Ordinal Numbers",
+    "topicAr": "الضمير التمهيدي It للطقس والوقت والتواريخ والأعداد الترتيبية",
+    "patternFormula": "It is + weather/time/day/date/distance | What time is it? | What's the date today? | 1st, 2nd, 3rd, 4th...",
+    "explanationAr": "لا تبدأ الجملة الإنجليزية بفعل بدون فاعل؛ لذلك نستخدم الضمير التمهيدي It كفاعل إلزامي مع الطقس (It is sunny / windy) والوقت (It is half past nine / quarter to six) والأيام والتواريخ (It is Tuesday, May first) والمسافة (It is fifteen minutes from here)، ولا نقول Is half past nine بدون It. وللتواريخ والطوابق نستخدم الأعداد الترتيبية (first, second, third, fourth, twelfth) ونضع حرف الجر on قبل التاريخ الكامل واليوم (on May third, on Thursday).",
+    "explanationEn": "An English sentence needs a subject, so use introductory It before is to talk about weather (It is sunny), time (It is half past nine), dates (It is May first), and distance (It is fifteen minutes away). Use ordinal numbers (first, second, third, fourth, twelfth) for dates and building floors, and use on with specific days and dates (on May third).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "It is Tuesday, May first ... it is half past nine",
+        "noteAr": "الفاعل التمهيدي It لذكر اليوم والتاريخ (بالعدد الترتيبي first) والساعة.",
+        "noteEn": "Introductory It introduces the day, ordinal date, and clock time."
+      },
+      {
+        "segmentIndex": 5,
+        "highlight": "It is only fifteen minutes ... on the fourth floor",
+        "noteAr": "It للمسافة الزمنية، وحرف الجر on مع الطابق والعدد الترتيبي fourth.",
+        "noteEn": "It states distance, and on the fourth floor uses an ordinal number."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "It is sunny and slightly windy",
+        "noteAr": "استخدام It is إلزامياً لوصف حالة الطقس بدلاً من حذف الفاعل.",
+        "noteEn": "Always start weather statements with It is."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "confirm my flight",
+      "ipa": "/kənˈfɜːrm maɪ flaɪt/",
+      "meaningEn": "to check and verify the details of a plane booking",
+      "meaningAr": "تأكيد حجز رحلة الطيران",
+      "wordType": "verb phrase",
+      "example": "I called the agency to confirm my flight details."
+    },
+    {
+      "chunk": "half past nine",
+      "ipa": "/hæf pæst naɪn/",
+      "meaningEn": "thirty minutes after nine o'clock (9:30)",
+      "meaningAr": "التاسعة والنصف",
+      "wordType": "time expression",
+      "example": "Our meeting starts at half past nine."
+    },
+    {
+      "chunk": "quarter to six",
+      "ipa": "/ˈkwɔːrtər tuː sɪks/",
+      "meaningEn": "fifteen minutes before six o'clock (5:45)",
+      "meaningAr": "السادسة إلا ربعاً",
+      "wordType": "time expression",
+      "example": "The train leaves at quarter to six."
+    },
+    {
+      "chunk": "fourth floor",
+      "ipa": "/fɔːrθ flɔːr/",
+      "meaningEn": "the floor number four in a building",
+      "meaningAr": "الطابق الرابع",
+      "wordType": "noun phrase",
+      "example": "Your hotel room is on the fourth floor."
+    },
+    {
+      "chunk": "light jacket",
+      "ipa": "/laɪt ˈdʒækɪt/",
+      "meaningEn": "a thin coat worn in mild or slightly windy weather",
+      "meaningAr": "سترة خفيفة",
+      "wordType": "noun phrase",
+      "example": "Bring a light jacket because it is windy at night."
+    },
+    {
+      "chunk": "safe trip",
+      "ipa": "/seɪf trɪp/",
+      "meaningEn": "a warm wish for someone about to travel",
+      "meaningAr": "رحلة آمنة",
+      "wordType": "expression",
+      "example": "Thank you for booking everything—have a safe trip!"
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a1-22-q1",
+      "questionEn": "What time does Layla's flight leave on May third?",
+      "questionAr": "في أي وقت تقلع رحلة ليلى يوم الثالث من مايو؟",
+      "options": [
+        "At 9:30 in the morning",
+        "At 5:45 in the evening",
+        "At 11:10 in the morning",
+        "At 6:15 in the evening"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال فادي إن الرحلة تقلع الساعة السادسة إلا ربعاً مساءً (five forty-five).",
+      "explanationEn": "Fady says her flight leaves at quarter to six (5:45) in the evening."
+    },
+    {
+      "id": "a1-22-q2",
+      "questionEn": "How far is the hotel from the airport by taxi?",
+      "questionAr": "كم يبعد الفندق عن المطار بالتاكسي؟",
+      "options": [
+        "Five minutes",
+        "Ten minutes",
+        "Fifteen minutes",
+        "Twenty-two minutes"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "أخبرها فادي: It is only fifteen minutes by taxi.",
+      "explanationEn": "Fady says the hotel is only fifteen minutes from the airport by taxi."
+    },
+    {
+      "id": "a1-22-q3",
+      "questionEn": "Why does Fady suggest bringing a light jacket?",
+      "questionAr": "لماذا يقترح فادي إحضار سترة خفيفة؟",
+      "options": [
+        "Because it is snowing heavily",
+        "Because it is sunny and slightly windy",
+        "Because the hotel has no heating",
+        "Because her flight arrives at midnight"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال إن الجو مشمس وعاصف قليلاً وحوالي 22 درجة (sunny and slightly windy).",
+      "explanationEn": "He mentions the weather is sunny and slightly windy at around 22 degrees."
+    },
+    {
+      "id": "a1-22-q4",
+      "questionEn": "Choose the grammatically complete sentence for weather and time:",
+      "questionAr": "اختر الجملة المكتملة نحوياً للتعبير عن الطقس والوقت:",
+      "options": [
+        "Now is very windy, and is half past nine.",
+        "Is sunny today, and time is quarter to six.",
+        "It is sunny today, and it is half past nine.",
+        "Today weather is windy, so is five o'clock."
+      ],
+      "correctIndex": 2,
+      "explanationAr": "الضمير التمهيدي It إلزامي كفاعل قبل is في جمل الطقس والوقت الإنجليزية.",
+      "explanationEn": "Introductory It is required before is for weather and clock time.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a1-22-q5",
+      "questionEn": "Which sentence uses a preposition and ordinal date correctly?",
+      "questionAr": "أي جملة تستخدم حرف الجر والعدد الترتيبي للتاريخ بشكل صحيح؟",
+      "options": [
+        "My return flight is on May twelfth.",
+        "My return flight is in May twelve.",
+        "My room is at the four floor.",
+        "The check-in is on May three."
+      ],
+      "correctIndex": 0,
+      "explanationAr": "نستخدم حرف الجر on مع التواريخ والأعداد الترتيبية مثل May twelfth و the fourth floor.",
+      "explanationEn": "Use on + month + ordinal number (on May twelfth).",
+      "testsGrammar": true
+    }
+  ]
+}

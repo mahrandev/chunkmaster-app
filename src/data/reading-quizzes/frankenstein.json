@@ -1,0 +1,2024 @@
+{
+  "bookId": "frankenstein",
+  "mode": "chapter",
+  "chapters": {
+    "0": [
+      {
+        "id": "frankenstein_ch0_q1",
+        "questionEn": "To whom is Robert Walton writing his letter?",
+        "questionAr": "إلى من يكتب روبرت وولتور رسالته؟",
+        "options": [
+          "His uncle Thomas",
+          "His sister Mrs. Saville",
+          "A whale-fishing captain in Greenland",
+          "His cousin in St. Petersburgh"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The letter is addressed at the beginning to Mrs. Saville in England, who is his sister.",
+        "explanationAr": "الرسالة موجهة في البداية إلى السيدة سافيل في إنجلترا، وهي أخته."
+      },
+      {
+        "id": "frankenstein_ch0_q2",
+        "questionEn": "What is Walton's main objective for his dangerous voyage?",
+        "questionAr": "ما هو الهدف الرئيسي لوولتون من رحلته الخطيرة؟",
+        "question": "What is Walton's main objective for his dangerous voyage?",
+        "options": [
+          "To find a shorter passage to the Pacific and discover the secret of the magnet",
+          "To hunt whales and trade furs in Russia",
+          "To find the lost fortune of his cousin",
+          "To escape a prohibition placed by his dying father"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Walton aims to discover a polar passage to other countries and uncover the secret of the magnet.",
+        "explanationAr": "يهدف وولتون إلى اكتشاف ممر قطبي بلدان أخرى وكشف سر المغناطيس."
+      },
+      {
+        "id": "frankenstein_ch0_q3",
+        "questionEn": "How did Walton prepare his body and mind for this enterprise over the past six years?",
+        "questionAr": "كيف أعد وولتون جسده وعقله لهذه المغامرة على مدار السنوات الست الماضية؟",
+        "options": [
+          "By studying ancient history and learning foreign languages",
+          "By living a life of ease and luxury to preserve his health",
+          "By enduring hardship on whale-fishing expeditions and studying mathematics and science",
+          "By traveling across Europe exclusively in comfortable sledges"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Walton inured his body to hardship with whale-fishers and studied mathematics and physical sciences at night.",
+        "explanationAr": "أقلم وولتون جسده على المصاعب مع صيادي الحيتان ودرس الرياضيات والعلوم الفيزيائية ليلاً."
+      },
+      {
+        "id": "frankenstein_ch0_q4",
+        "questionEn": "What prevented Walton from pursuing a seafaring life earlier in his youth?",
+        "questionAr": "ما الذي منع وولتون من متابعة حياة البحر في وقت مبكر من شبابها؟",
+        "options": [
+          "His father's dying injunction",
+          "A severe illness he suffered as a child",
+          "The lack of any books about navigation",
+          "His uncle Thomas's strict rules"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Walton mentions his regret upon learning that his father's dying injunction had forbidden his uncle to allow him to embark on a seafaring life.",
+        "explanationAr": "يذكر وولتون ندمه عندما علم أن وصية والده المحتضر منعت عمه السماح له بالشروع في حياة بحرية."
+      },
+      {
+        "id": "frankenstein_ch0_q5",
+        "questionEn": "Where does Walton plan to hire his ship and crew for the final leg of the journey?",
+        "questionAr": "أين يخطط وولتون لاستئجار سفينته وطاقمه للجزء الأخير من الرحلة؟",
+        "options": [
+          "London",
+          "St. Petersburgh",
+          "Archangel",
+          "Greenland"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Walton states his intention to travel to Archangel in a few weeks to hire a ship and engage whale-fishing sailors.",
+        "explanationAr": "يصرح وولتون بنميته السفر إلى أرخانجلسك في غضون أسابيع قليلة لاستئجار سفينة وتوظيف بحارة صيد الحيتان."
+      }
+    ],
+    "1": [
+      {
+        "id": "frankenstein_ch1_q1",
+        "questionEn": "What is the primary reason Walton feels lonely despite having hired a crew?",
+        "questionAr": "ما هو السبب الرئيسي لشعور والتون بالوحدة على الرغم من تعيينه لطاقم عمل؟",
+        "options": [
+          "He dislikes the sailors he has hired.",
+          "He lacks a friend who can share his intellectual and emotional life.",
+          "He is disappointed that his sister did not join the voyage.",
+          "He finds the weather in Archangel too harsh to endure."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Walton expresses a deep need for a companion of a cultivated mind who can sympathize with his thoughts and feelings.",
+        "explanationAr": "يعبر والتون عن حاجة ماسة لرفيق يتمتع بعقل مثقف قادر على مشاركته أفكاره ومشاعره."
+      },
+      {
+        "id": "frankenstein_ch1_q2",
+        "questionEn": "How does Walton describe his own level of education?",
+        "questionAr": "كيف يصف والتون مستواه التعليمي؟",
+        "options": [
+          "He considers himself highly educated and far superior to his crew.",
+          "He feels he is well-rounded due to his early exposure to poets.",
+          "He feels illiterate and regretful for not learning more languages earlier.",
+          "He believes his self-education is sufficient for his scientific goals."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Walton laments that he is self-educated and feels he lacks the foundational knowledge he should have acquired in his youth.",
+        "explanationAr": "يتحسر والتون على أنه علم نفسه بنفسه ويشعر أنه يفتقر إلى المعرفة الأساسية التي كان ينبغي عليه اكتسابها في شبابه."
+      },
+      {
+        "id": "frankenstein_ch1_q3",
+        "questionEn": "What quality in the ship's master does Walton particularly admire?",
+        "questionAr": "ما هي الصفة التي يعجب بها والتون بشكل خاص في ربان السفينة؟",
+        "explanationEn": "Walton admires the master's gentleness and mild discipline, contrasting it with the usual brutality found on other ships.",
+        "explanationAr": "يعجب والتون بلطف الربان وانضباطه المعتدل، مما يتناقض مع القسوة المعتادة التي توجد في السفن الأخرى.",
+        "options": [
+          "His ability to speak multiple foreign languages.",
+          "His ruthless and strict leadership style.",
+          "His incredible physical strength during storms.",
+          "His gentle nature and mild discipline."
+        ],
+        "correctIndex": 3
+      },
+      {
+        "id": "frankenstein_ch1_q4",
+        "questionEn": "Why does Walton mention the poem 'The Rime of the Ancient Mariner'?",
+        "questionAr": "لماذا يذكر والتون قصيدة 'رواية بحار قديم'؟",
+        "options": [
+          "It inspired his love for dangerous ocean mysteries.",
+          "He plans to read it to his crew to keep them entertained.",
+          "He believes it contains scientific secrets about the North Pole.",
+          "It is the only book he is bringing on his journey."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Walton credits this poem for fueling his passionate enthusiasm for the mysteries of the ocean.",
+        "explanationAr": "يعزو والتون لهذه القصيدة الفضل في إذكاء حماسه الشغوف بأسرار المحيط."
+      },
+      {
+        "id": "frankenstein_ch1_q5",
+        "questionEn": "Does Walton feel hesitant about his upcoming voyage?",
+        "questionAr": "هل يشعر والتون بالتردد بشأن رحلته القادمة؟",
+        "options": [
+          "Yes, he is worried he might die in the cold.",
+          "Yes, his crew is threatening to quit the mission.",
+          "No, his resolutions are fixed and he is preparing to depart.",
+          "No, but he regrets leaving his sister behind in England."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Despite his complaints about loneliness, Walton states that his resolutions are fixed and his determination remains strong.",
+        "explanationAr": "على الرغم من شكواه من الوحدة، يؤكد والتون أن قراراته ثابتة وأن تصميمه لا يزال قوياً."
+      }
+    ],
+    "2": [
+      {
+        "id": "frankenstein_ch2_q1",
+        "questionEn": "How does Robert Walton plan to send this third letter back to England?",
+        "questionAr": "كيف يخطط روبرت والتون لإرسال هذه الرسالة الثالثة إلى إنجلترا؟",
+        "options": [
+          "Via a merchant ship returning from Archangel",
+          "By hiring a special messenger pigeon",
+          "Through a passing royal navy vessel",
+          "He plans to take it back himself"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Walton mentions that the letter will reach England via a merchantman currently on its homeward voyage from Archangel.",
+        "explanationAr": "يُذكر والتون أن الرسالة ستصل إلى إنجلترا عبر سفينة تجارية عائدة من أرخانجيل."
+      },
+      {
+        "id": "frankenstein_ch2_q2",
+        "questionEn": "What is the attitude of Walton's crew regarding the floating sheets of ice and the dangers ahead?",
+        "questionAr": "ما هو موقف طاقم والتون تجاه صفائح الجسيمات الجليدية العائمة والمخاطر القادمة؟",
+        "options": [
+          "They are terrified and demanding to turn back immediately",
+          "They are bold, firm of purpose, and undismayed",
+          "They are apathetic and refuse to follow his orders",
+          "They are deeply panicked by the southern gales"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Walton states that his men are bold, firm of purpose, and not dismayed by the floating sheets of ice.",
+        "explanationAr": "يصرح والتون أن رجاله شجعان، راسخو الإرادة، ولا ترهبهم كتل الجليد العائمة."
+      },
+      {
+        "id": "frankenstein_ch2_q3",
+        "questionEn": "What minor accidents have occurred during the voyage so far?",
+        "questionAr": "ما هي الحوادث البسيطة التي حدثت خلال الرحلة حتى الآن؟",
+        "options": [
+          "A severe fire and the loss of the main anchor",
+          "A mutiny among the sailors and a broken mast",
+          "One or two stiff gales and the springing of a leak",
+          "A shortage of fresh water and broken compasses"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Walton notes that only one or two stiff gales and the springing of a leak have occurred.",
+        "explanationAr": "يلاحظ والتون أن عاصفتين قويتين فقط وتسرباً في السفينة قد حدثا."
+      },
+      {
+        "id": "frankenstein_ch2_q4",
+        "questionEn": "What personal traits does Walton promise his sister he will maintain for their sake?",
+        "questionAr": "ما هي الصفات الشخصية التي يعد والتون أخته بالحفاظ عليها من أجل سلامتهم؟",
+        "options": [
+          "Reckless, daring, and impulsive",
+          "Cautious, fearful, and hesitant",
+          "Cool, persevering, and prudent",
+          "Silent, detached, and solitary"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Walton assures his sister that he will not rashly encounter danger and will be cool, persevering, and prudent.",
+        "explanationAr": "يؤكد والتون لأخته أنه لن يواجه الخطر بتهور وسيكون هادئاً ومثابراً وحكيماً."
+      },
+      {
+        "id": "frankenstein_ch2_q5",
+        "questionEn": "What is Walton's ultimate belief about the determined heart and resolved will of man?",
+        "questionAr": "ما هو اعتقاد والتون النهائي بشأن قلب الإنسان العازم وإرادته القوية؟",
+        "options": [
+          "Nothing can stop it from achieving success",
+          "It is often easily defeated by nature",
+          "It should be suppressed by caution and fear",
+          "It is powerless against the stars and elements"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Walton passionately asks what can stop the determined heart and resolved will of man, believing success will crown his endeavours.",
+        "explanationAr": "يتساءل والتون بشغف عما يمكن أن يوقف قلب الإنسان العازم وإرادته القوية، مؤمناً أن النجاح ستتكلل به مساعيه."
+      }
+    ],
+    "3": [
+      {
+        "id": "frankenstein_ch3_q1",
+        "questionEn": "What unusual sight first distracted the crew from their dangerous situation surrounded by ice?",
+        "questionAr": "ما هو المشهد غير العusual الذي ألهى الطاقم لأول مرة عن وضعهم الخطير المحاط بالجليد؟",
+        "options": [
+          "A polar bear hunting seals on a floating iceberg",
+          "A gigantic figure driving a sledge pulled by dogs across the ice",
+          "A Spanish galleon trapped in the frozen sea",
+          "A flock of rare white birds flying toward the North Pole"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The crew saw a carriage on a sledge of gigantic stature being driven across the ice plains.",
+        "explanationAr": "رأى الطاقم عربة على زلاجة ذات حجم عملاقة تقاد عبر سهول الجليد."
+      },
+      {
+        "id": "frankenstein_ch3_q2",
+        "questionEn": "How did the stranger surprise Captain Walton before agreeing to come aboard the ship?",
+        "questionAr": "كيف فاجأ الغريب القابتان والتون قبل أن يوافق على الصعود إلى السفينة؟",
+        "options": [
+          "He demanded to know where the ship was bound before accepting rescue.",
+          "He refused rescue unless they promised to hunt the giant he was tracking.",
+          "He spoke in a language no one on board could understand.",
+          "He threatened the crew with a weapon until they offered him food."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The stranger asked where the ship was bound before he would consent to come on board.",
+        "explanationAr": "سأل الغريب عن وجهة السفينة قبل أن يوافق على الصعود على متنها."
+      },
+      {
+        "id": "frankenstein_ch3_q3",
+        "questionEn": "What was the physical condition of the stranger when he was rescued?",
+        "questionAr": "ما هي الحالة الجسدية للغريب عندما تم إنقاذه؟",
+        "options": [
+          "He was energetic and eager to continue his journey northward.",
+          "He was completely unharmed despite the harsh weather.",
+          "His limbs were nearly frozen and his body was emaciated by fatigue.",
+          "He was suffering from a high fever and violent delirium."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "His limbs were nearly frozen and his body dreadfully emaciated by fatigue and suffering.",
+        "explanationAr": "كانت أطرافه متجمدة تقريباً وجسده نحيلاً للغاية بسبب الإرهاق والمعاناة."
+      },
+      {
+        "id": "frankenstein_ch3_q4",
+        "questionEn": "Why did the stranger finally agree to share his tragic story with Captain Walton?",
+        "questionAr": "لماذا وافق الغريب أخيراً على مشاركة قصته المأساوية مع القابتان والتون؟",
+        "options": [
+          "Walton promised to hunt down the gigantic being for him in exchange.",
+          "He wanted to warn Walton because they shared a similar ambition for knowledge.",
+          "Walton forced him to tell his tale as a condition for receiving medical treatment.",
+          "He hoped to raise money for his future expeditions."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "He agreed to share his tale because Walton also sought knowledge and wisdom, hoping it would serve as an apt moral.",
+        "explanationAr": "وافق على مشاركة قصته لأن والتون سعى أيضاً للمعرفة والحكمة، على أمل أن تكون بمثابة عبرة مناسبة."
+      },
+      {
+        "id": "frankenstein_ch3_q5",
+        "questionEn": "What does Captain Walton plan to do with the stranger's narrative?",
+        "questionAr": "ما الذي ينوي القابتان والتون فعله برواية الغريب؟",
+        "options": [
+          "Publish it immediately in England as a scientific journal.",
+          "Keep it strictly a secret between himself and the stranger.",
+          "Record it in writing every night as nearly as possible in the man's own words.",
+          "Burn the manuscript once they return safely to civilization."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Walton resolved every night to record, as nearly as possible in the man's own words, what was related during the day.",
+        "explanationAr": "عزم والتون كل ليلة على تسجيل ما تم سردة خلال اليوم بأقرب ما يمكن بكلمات الرجل نفسه."
+      }
+    ],
+    "4": [
+      {
+        "id": "frankenstein_ch4_q1",
+        "questionEn": "Why did Beaufort choose to leave his home and move to Lucerne?",
+        "questionAr": "لماذا اختار بوفورت مغادرة منزله والانتقال إلى لوسيرن؟",
+        "options": [
+          "He wanted to find a better job as a merchant",
+          "He was ashamed of living in poverty among his former social peers",
+          "He was forced by the government to leave the country",
+          "He hoped to find a cure for his daughter's illness"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Beaufort felt too proud to live in poverty in the same place where he was previously respected and wealthy.",
+        "explanationAr": "شعر بوفورت بالفخر الشديد لدرجة أنه لم يستطع تحمل العيش في فقر في نفس المكان الذي كان يحظى فيه سابقاً بالاحترام والثراء."
+      },
+      {
+        "id": "frankenstein_ch4_q2",
+        "questionEn": "How did Caroline Beaufort support herself after her father became too ill to work?",
+        "questionAr": "كيف استطاعت كارولين بوفورت البقاء على قيد الحياة بعد أن أصبح والدها مريضاً جداً ولا يستطيع العمل؟",
+        "options": [
+          "She sold her family's remaining land in Geneva",
+          "She relied on the charity of local neighbors in Lucerne",
+          "She performed manual work like plaiting straw to earn a small income",
+          "She found employment as a servant in a wealthy household"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Caroline worked hard at various humble tasks, such as plaiting straw, to earn enough to survive.",
+        "explanationAr": "عملت كارولين بجد في مهام متواضعة مختلفة، مثل جدل القش، لتكسب ما يكفي للبقاء على قيد الحياة."
+      },
+      {
+        "id": "frankenstein_ch4_q3",
+        "questionEn": "How does the narrator describe the relationship between his parents despite their age difference?",
+        "questionAr": "كيف يصف الراوي العلاقة بين والديه على الرغم من فارق السن بينهما؟",
+        "options": [
+          "They were distant and rarely spoke to one another",
+          "They shared a bond of deep and devoted affection",
+          "They argued frequently about family finances",
+          "The mother felt trapped by her husband's control"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The text notes that the age difference only served to unite them more closely in devoted affection.",
+        "explanationAr": "يشير النص إلى أن فارق السن لم يزدهما إلا تقارباً في المودة والتفاني."
+      },
+      {
+        "id": "frankenstein_ch4_q4",
+        "questionEn": "What was the background of the young girl who became Elizabeth Lavenza?",
+        "questionAr": "ما هي خلفية الفتاة الصغيرة التي أصبحت إليزابيث لافينزا؟",
+        "options": [
+          "She was the daughter of a poor local peasant family",
+          "She was an orphan rescued from a dangerous street in Geneva",
+          "She was the daughter of a Milanese nobleman and a German mother",
+          "She was the daughter of a wealthy merchant who died in a fire"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Elizabeth was the orphaned daughter of a Milanese nobleman and a German mother, who had been left with foster parents.",
+        "explanationAr": "كانت إليزابيث الابنة اليتيمة لنبيل ميلاني وأم ألمانية، وقد تركت عند والدين بالتبني."
+      },
+      {
+        "id": "frankenstein_ch4_q5",
+        "questionEn": "How did Victor Frankenstein view Elizabeth when she first arrived at his home?",
+        "questionAr": "كيف نظر فيكتور فرانكنشتاين إلى إليزابيث عندما وصلت لأول مرة إلى منزله؟",
+        "options": [
+          "He saw her as his own possession to love and protect",
+          "He felt jealous that his parents would give her more attention",
+          "He was annoyed by her presence in his household",
+          "He viewed her only as a cousin and nothing more"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Victor interpreted his mother's words literally and regarded Elizabeth as a gift that belonged to him to protect and cherish.",
+        "explanationAr": "فسّر فيكتور كلمات والدته حرفياً واعتبر إليزابيث هدية تخصه لكي يحميها ويعتز بها."
+      }
+    ],
+    "5": [
+      {
+        "id": "frankenstein_ch5_q1",
+        "questionEn": "How did Victor's and Elizabeth's pursuits of knowledge differ during their childhood?",
+        "questionAr": "كيف اختلفت مساعي ويكتور وإليزابيث لمعرفة الأشياء خلال طفولتهما؟",
+        "options": [
+          "Elizabeth studied science while Victor focused on poetry and art.",
+          "Elizabeth admired the poetic and external beauty of nature, while Victor sought to investigate its hidden causes.",
+          "Elizabeth was uninterested in learning, whereas Victor loved studying languages and politics.",
+          "Elizabeth focused on mathematics, while Victor read books of chivalry and romance."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Victor wanted to investigate the causes of things, whereas Elizabeth contemplated the aesthetic and poetic aspects of nature.",
+        "explanationAr": "أراد ويكتور التحقيق في أسباب الأشياء، بينما تأملت إليزابيث الجوانب الجمالية والشعرية للطبيعة."
+      },
+      {
+        "id": "frankenstein_ch5_q2",
+        "questionEn": "What were the primary interests and personality of Victor's close friend, Henry Clerval?",
+        "questionAr": "ما هي الاهتمامات الأساسية وشخصية صديق ويكتور المقرب، هنري كليرفال؟",
+        "options": [
+          "He loved enterprise, hardship, romance, and writing tales of knightly adventure.",
+          "He was deeply focused on mathematics and natural philosophy.",
+          "He preferred a secluded life and avoided all forms of social interaction.",
+          "He was obsessed with discovering the physical and metaphysical secrets of electricity."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Clerval loved enterprise and romance, often writing tales of enchantment and chivalrous adventure.",
+        "explanationAr": "أحب كليرفال المغامرة والرومانسية، وكان غالباً ما يكتب قصص السحر والمغامرات الفروسية."
+      },
+      {
+        "id": "frankenstein_ch5_q3",
+        "questionEn": "Which specific natural phenomenon fundamentally changed the current of Victor's scientific ideas at age fifteen?",
+        "questionAr": "ما هي الظاهرة الطبيعية المحددة التي غيرت مجرى أفكار ويكتور العلمية في سن الخامسة عشرة؟",
+        "options": [
+          "A devastating earthquake that destroyed parts of Geneva",
+          "A violent and terrible thunderstorm that obliterated an old oak tree",
+          "A severe winter blizzard that isolated their Alpine home",
+          "A brilliant meteor shower visible over Lake Geneva"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "A violent thunderstorm struck an old oak tree near their house, reducing it completely to thin ribbons of wood.",
+        "explanationAr": "ضربت عاصفة رعدية عنيفة شجرة بلوط قديمة بالقرب من منزلهم، وحولتها بالكامل إلى شرائط رقيقة من الخشب."
+      },
+      {
+        "id": "frankenstein_ch5_q4",
+        "questionEn": "How did witnessing the destruction of the oak tree affect Victor's view of his previous studies in natural philosophy?",
+        "questionAr": "كيف أثر مشاهدة تدمير شجرة البلوط على نظرة ويكتور لدراساته السابقة في الفلسفة الطبيعية؟",
+        "options": [
+          "It inspired him to work even harder on Cornelius Agrippa and Paracelsus.",
+          "It made him believe that electricity was the only false science in existence.",
+          "It caused him to dismiss his former authorities as a would-be science and turn to mathematics.",
+          "It convinced him to abandon all scientific pursuits and dedicate his life entirely to poetry."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "A guest's theory on electricity made Victor's previous idols seem worthless, leading him to reject them and turn to mathematics.",
+        "explanationAr": "جعلت نظرية الضيف حول الكهرباء أصنام ويكتور السابقة تبدو عديمة الفائدة، مما أدى إلى رفضه لها واتجاهه نحو الرياضيات."
+      },
+      {
+        "id": "frankenstein_ch5_q5",
+        "questionEn": "How does the narrator view his sudden shift in intellectual interests looking back at it?",
+        "questionAr": "كيف ينظر الراوي إلى تحوله المفاجئ في الاهتمامات الفكرية عند النظر إليها بأثر رجعي؟",
+        "options": [
+          "As a foolish mistake that wasted his youth",
+          "As a deliberate choice made through careful logical planning",
+          "As the final effort of his guardian angel to avert the tragic destiny awaiting him",
+          "As an inevitable step toward his eventual academic success in Geneva"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Victor views the sudden change as the guardian angel's last effort to save him from the destructive destiny that awaited him.",
+        "explanationAr": "يعتبر ويكتور التغيير المفاجئ بمثابة الجهد الأخير للملاك الحارس لإنقاذه من المصير المدمر الذي كان ينتظره."
+      }
+    ],
+    "6": [
+      {
+        "id": "frankenstein_ch6_q1",
+        "questionEn": "What event caused the delay of Victor's departure for the university?",
+        "questionAr": "ما هو الحدث الذي تسبب في تأجيل رحيل فيكتور إلى الجامعة؟",
+        "options": [
+          "His own severe illness",
+          "Elizabeth falling ill with scarlet fever",
+          "A sudden change in his father's plans",
+          "His inability to find suitable transportation"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Victor's departure was delayed because Elizabeth contracted scarlet fever, which led to his mother catching the illness and eventually dying.",
+        "explanationAr": "تأجل رحيل فيكتور لأن إليزابيث أصيبت بالحمى القرمزية، مما أدى إلى إصابة والدته بالمرض ووفاتها في النهاية."
+      },
+      {
+        "id": "frankenstein_ch6_q2",
+        "questionEn": "What did Victor's mother ask of Elizabeth on her deathbed?",
+        "questionAr": "ماذا طلبت والدة فيكتور من إليزابيث وهي على فراش الموت؟",
+        "options": [
+          "To travel the world after she recovers",
+          "To take care of Victor and their younger children",
+          "To marry someone else for her own safety",
+          "To never let Victor go to Ingolstadt"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The mother expressed her hope for a union between Victor and Elizabeth and asked Elizabeth to care for the younger children.",
+        "explanationAr": "عبرت الأم عن أملها في زواج فيكتور وإليزابيث وطلبت من إليزابيث العناية بالأطفال الصغار."
+      },
+      {
+        "id": "frankenstein_ch6_q3",
+        "questionEn": "How did M. Waldman react to the mention of Cornelius Agrippa and Paracelsus?",
+        "questionAr": "كيف كان رد فعل السيد والدمان عند ذكر أسماء كورنيليوس أغريبا وباراسيلسوس؟",
+        "options": [
+          "He laughed at them with complete contempt",
+          "He said they were irrelevant to modern science",
+          "He acknowledged them as contributors to the foundations of knowledge",
+          "He forbade Victor from ever reading their works again"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Unlike M. Krempe, M. Waldman explained that modern philosophers owe a debt to the zeal of these earlier men.",
+        "explanationAr": "على عكس السيد كريمب، أوضح السيد والدمان أن الفلاسفة المعاصرين مدينون لحماس هؤلاء الرجال الأوائل."
+      },
+      {
+        "id": "frankenstein_ch6_q4",
+        "questionEn": "What advice did M. Waldman give to Victor regarding his scientific studies?",
+        "questionAr": "ما هي النصيحة التي قدمها السيد والدمان لفيكتور فيما يتعلق بدراساته العلمية؟",
+        "options": [
+          "To focus exclusively on chemistry",
+          "To abandon mathematics and pursue only medicine",
+          "To study all branches of natural philosophy, including mathematics",
+          "To stop reading books and rely only on his intuition"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Waldman advised that a true man of science should not focus on one department alone but apply himself to all branches of natural philosophy.",
+        "explanationAr": "نصح والدمان بأن العالم الحقيقي لا يجب أن يركز على قسم واحد فقط، بل يجب أن يدرس جميع فروع الفلسفة الطبيعية."
+      },
+      {
+        "id": "frankenstein_ch6_q5",
+        "questionEn": "How did Victor describe his feelings immediately after his mother's death?",
+        "questionAr": "كيف وصف فيكتور مشاعره فور وفاة والدته؟",
+        "options": [
+          "He felt a sense of relief that she was no longer suffering",
+          "He experienced a void and despair that felt irreparable",
+          "He felt energized to begin his studies immediately",
+          "He was indifferent and focused only on his travel plans"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Victor describes the loss of a loved one as an irreparable evil that leaves a void in the soul.",
+        "explanationAr": "يصف فيكتور فقدان شخص عزيز بأنه شر لا يمكن إصلاحه ويترك فراغاً في الروح."
+      }
+    ],
+    "7": [
+      {
+        "id": "frankenstein_ch7_q1",
+        "questionEn": "How did Victor describe his experience with M. Waldman compared to M. Krempe?",
+        "questionAr": "كيف وصف فيكتور تجربته مع السيد والدمان مقارنة بالسيد كريمبي؟",
+        "options": [
+          "He found both men equally repulsive and difficult to understand.",
+          "He preferred Krempe's scientific knowledge over Waldman's gentle nature.",
+          "He considered Waldman a true friend whose guidance made learning easy.",
+          "He felt that both professors were too dogmatic and lacked practical sense."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Victor appreciated Waldman's gentleness and frankness, which helped him learn without the pressure of pedantry.",
+        "explanationAr": "قدّر فيكتور لطف السيد والدمان وصراحته التي ساعدته على التعلم دون ضغوط التشدد الأكاديمي."
+      },
+      {
+        "id": "frankenstein_ch7_q2",
+        "questionEn": "What scientific breakthrough led to Victor receiving esteem at the university?",
+        "questionAr": "ما هو الإنجاز العلمي الذي أدى إلى حصول فيكتور على التقدير في الجامعة؟",
+        "options": [
+          "He discovered a new method to preserve human bodies indefinitely.",
+          "He improved several chemical instruments through his dedicated research.",
+          "He successfully created life in a laboratory setting after two years.",
+          "He proved that Cornelius Agrippa's theories were entirely correct."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "After two years of intense focus, Victor improved chemical instruments, earning him great admiration.",
+        "explanationAr": "بعد عامين من التركيز الشديد، قام فيكتور بتحسين الأدوات الكيميائية، مما أكسبه إعجابًا كبيرًا."
+      },
+      {
+        "id": "frankenstein_ch7_q3",
+        "questionEn": "Why did Victor believe that studying the causes of life required studying death?",
+        "questionAr": "لماذا اعتقد فيكتور أن دراسة أسباب الحياة تتطلب دراسة الموت؟",
+        "options": [
+          "Because he was interested in writing a biography about famous dead scientists.",
+          "Because he believed life could only be understood by observing decay and corruption.",
+          "Because the university forced all students to work in the city cemetery.",
+          "Because he wanted to prove that death was merely a social construct."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Victor concluded that to examine the origins of life, he had to examine the natural decay of the human body.",
+        "explanationAr": "استنتج فيكتور أنه لكي يفحص أصول الحياة، كان عليه أن يفحص التحلل الطبيعي لجسم الإنسان."
+      },
+      {
+        "id": "frankenstein_ch7_q4",
+        "questionEn": "What philosophical conclusion did Victor reach regarding the pursuit of knowledge?",
+        "questionAr": "ما هو الاستنتاج الفلسفي الذي توصل إليه فيكتور فيما يتعلق بالسعي وراء المعرفة؟",
+        "options": [
+          "Scientific study is only unlawful if it damages one's domestic affections.",
+          "Knowledge should always be pursued regardless of the personal cost.",
+          "One should never study science because it leads to political corruption.",
+          "True knowledge can only be gained by isolating oneself from society permanently."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Victor reflected that any study that weakens human affections and domestic tranquillity is ultimately harmful.",
+        "explanationAr": "تأمل فيكتور أن أي دراسة تضعف العواطف الإنسانية والهدوء الأسري هي في النهاية ضارة."
+      },
+      {
+        "id": "frankenstein_ch7_q5",
+        "questionEn": "How did Victor's physical and mental state change as his experiment neared completion?",
+        "questionAr": "كيف تغيرت حالة فيكتور الجسدية والعقلية مع اقتراب تجربته من الاكتمال؟",
+        "options": [
+          "He became energized and felt a sense of immense joy and peace.",
+          "He grew indifferent and lost all interest in his original scientific goals.",
+          "He suffered from fever and nervousness, avoiding others as if he were guilty.",
+          "He regained his health by spending time in nature and observing the seasons."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The intensity of his work caused Victor to become nervous, feverish, and socially isolated.",
+        "explanationAr": "تسببت كثافة عمله في إصابة فيكتور بالتوتر والحمى والعزلة الاجتماعية."
+      }
+    ],
+    "8": [
+      {
+        "id": "frankenstein_ch8_q1",
+        "questionEn": "What was Victor's initial physical reaction immediately after the creature came to life?",
+        "questionAr": "ماذا كانت ردة الفعل الجسدية الأولية لفيكتور مباشرة بعد أن دبت الحياة في المخلوق؟",
+        "options": [
+          "He fainted from exhaustion.",
+          "He felt disgust and rushed out of the room.",
+          "He attacked the creature in fear.",
+          "He immediately began to teach the creature to speak."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Victor was filled with horror and disgust upon seeing his creation and fled his bedchamber.",
+        "explanationAr": "شعر فيكتور بالرعب والاشمئزاز عند رؤية مخلوقه وفر من غرفته."
+      },
+      {
+        "id": "frankenstein_ch8_q2",
+        "questionEn": "What did Victor dream about after he fell asleep in his clothes?",
+        "questionAr": "ما الذي حلم به فيكتور بعد أن نام بملابسه؟",
+        "questionEd": "He dreamt that he was reuniting with Elizabeth, but she transformed into the corpse of his dead mother.",
+        "options": [
+          "He dreamt that he was being chased by a group of angry villagers.",
+          "He dreamt that he was reuniting with Elizabeth, but she transformed into the corpse of his dead mother.",
+          "He dreamt that the creature was destroying his laboratory.",
+          "He dreamt that he had achieved fame for his scientific discovery."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Victor experienced a nightmare where his beloved Elizabeth turned into his deceased mother's corpse.",
+        "explanationAr": "مر فيكتور بكابوس تحولت فيه محبوبته إليزابيث إلى جثة والدته المتوفاة."
+      },
+      {
+        "id": "frankenstein_ch8_q3",
+        "questionEn": "Who took care of Victor during his months of illness?",
+        "questionAr": "من الذي اعتنى بفيكتور خلال أشهر مرضه؟",
+        "options": [
+          "His father",
+          "Elizabeth",
+          "A hired nurse",
+          "Henry Clerval"
+        ],
+        "correctIndex": 3,
+        "explanationEn": "Henry Clerval acted as Victor's nurse and kept his illness a secret from his family.",
+        "explanationAr": "قام هنري كليرفال بدور الممرض لفيكتور وأخفى مرضه عن عائلته."
+      },
+      {
+        "id": "frankenstein_ch8_q4",
+        "questionEn": "How did Henry Clerval discover that Victor's illness was caused by a specific event?",
+        "questionAr": "كيف اكتشف هنري كليرفال أن مرض فيكتور كان بسبب حدث معين؟",
+        "options": [
+          "Victor confessed everything to him in a letter.",
+          "Henry found Victor's secret laboratory notes.",
+          "Victor spoke repeatedly about the creature while delirious.",
+          "The servants told Henry about the monster."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Victor's persistent rambling about the creature during his fever convinced Henry that his illness had a deeper cause.",
+        "explanationAr": "هذيان فيكتور المستمر حول المخلوق أثناء الحمى أقنع هنري بأن لمرضه سبباً أعمق."
+      },
+      {
+        "id": "frankenstein_ch8_q5",
+        "questionEn": "What does Henry Clerval suggest Victor do once he begins to recover?",
+        "questionAr": "ما الذي يقترحه هنري كليرفال على فيكتور القيام به بمجرد أن يبدأ في التعافي؟",
+        "options": [
+          "Write a letter to his father and cousin.",
+          "Return to his laboratory studies immediately.",
+          "Travel to Ingolstadt to meet his professor.",
+          "Burn all his remaining scientific research."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Henry suggests that writing to his concerned family would bring them happiness and comfort.",
+        "explanationAr": "يقترح هنري أن الكتابة إلى عائلته القلقة ستجلب لهم السعادة والراحة."
+      }
+    ],
+    "9": [
+      {
+        "id": "frankenstein_ch9_q1",
+        "questionEn": "Why did Elizabeth prevent her uncle from traveling to Ingolstadt to see Victor?",
+        "questionAr": "لماذا منعت إليزابيث عمّها من السفر إلى إنغولشتات لرؤية فيكتور؟",
+        "options": [
+          "To ensure his letters would reach Vic­tor quickly",
+          "To spare him the inconveniences and dangers of the long journey",
+          "Because Victor strictly forbade any visitors during recovery",
+          "Because the roads to Ingolstadt were blocked by snow"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Elizabeth explains that she restrained her uncle from the journey to protect him from the hassles and potential dangers involved.",
+        "explanationAr": "تشرح إليزابيث أنها كبتت رغبة عمّها في السفر لحماية نفسه من المتاعب والمخاطر المحتملة المرتبطة بذلك."
+      },
+      {
+        "id": "frankenstein_ch9_q2",
+        "questionEn": "According to Elizabeth, how is the role of a servant in Geneva different from that in France or England?",
+        "questionAr": "وفقاً لإليزابيث، ما هو الفرق بين دور الخادم في جنيف ودوره في فرنسا أو إنجلترا؟",
+        "options": [
+          "Servants in Geneva are paid significantly higher wages",
+          "The condition of a servant in Geneva does not imply ignorance or a loss of human dignity",
+          "Servants in Geneva are required to study philosophy and history",
+          "There is no distinct class of servants in Geneva compared to other countries"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Elizabeth argues that due to the republican institutions and less rigid class distinctions in Geneva, servitude does not carry the same stigma of lowliness as in larger monarchies.",
+        "explanationAr": "تجادل إليزابيث بأنه بسبب المؤسسات الجمهورية والفرق الطبقي الأكثر انضباطاً في جنيف، لا تحمل العبودية الوضعية نفسها من وصمة الدناءة الموجودة في الممالك الكبرى."
+      },
+      {
+        "id": "frankenstein_ch9_q3",
+        "questionEn": "What was the primary reason Victor waited until spring to return home to Geneva?",
+        "questionAr": "ما هو السبب الرئيسي الذي جعل فيكتور ينتظر حتى الربيع للعودة إلى الوطن في جنيف؟",
+        "options": [
+          "He was too weak to withstand the winter cold",
+          "He refused to leave Clerval alone in a strange place until Henry made friends there",
+          "The universities remained closed during the winter months",
+          "Elizabeth requested he wait until Ernest turned sixteen"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Victor delayed his return for the winter primarily out of an unwillingness to leave his friend Clerval isolated in a foreign city without local acquaintances.",
+        "explanationAr": "أجّل فيكتور عودته خلال الشتاء بشكل أساسي بسبب عدم رغبته في ترك صديقه كليرفاليه معزولاً في مدينة أجنبية دون معارف محليين."
+      },
+      {
+        "id": "frankenstein_ch9_q4",
+        "questionEn": "How did Clerval contribute to Victor's emotional recovery during their tour of Ingolstadt?",
+        "questionAr": "كيف ساهم كليرفاليه في تعافٍ فيكتور العاطفي أثناء جولتهما في إنغولشتات؟",
+        "options": [
+          "By forcing Victor to resume his scientific experiments",
+          "By gently encouraging Victor to appreciate nature and adopt a more cheerful outlook",
+          "By distracting Victor with complex philosophical debates",
+          "By arranging immediate transportation back to Switzerland"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Clerval used conversation and walks to restore Victor's love for nature and ease the grim thoughts that had been weighing on him.",
+        "explanationAr": "استخدم كليرفاليه المحادثات والنشاطات لتجديد حب فيكتور للطبيعة تخفيف الأفكار القاتمة التي كانت تثقل كاهله."
+      },
+      {
+        "id": "frankenstein_ch9_q5",
+        "questionEn": "What specific literary influence is mentioned regarding Clerval's storytelling while they were walking?",
+        "questionAr": "أي تأثير أدبي محدد ذُكر فيما يتعلق بقصص كليرفاليه أثناء سيرهما؟",
+        "options": [
+          "He quoted extensively from Roman classical myths",
+          "He mimicked the style of Persian and Arabic writers by inventing tales of fancy",
+          "He recited only poems written by Elizabeth",
+          "He argued points using strictly logical scientific methods"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The text states that Clerval often imitated Persian and Arabic writers by creating stories filled with imaginative fancy and passion.",
+        "explanationAr": "تصرّح النص بأن كليرفاليه كان يقلّد غالباً الكتّاب الفرس والعرب من خلال ابتكار قصص مليئة بالخيال والعاطفة."
+      }
+    ],
+    "10": [
+      {
+        "id": "frankenstein_ch10_q1",
+        "questionEn": "What was the immediate cause that motivated the murderer to kill young William?",
+        "questionAr": "ما هو السبب المباشر الذي دفع القاتل لقتل الصغير ويليام؟",
+        "options": [
+          "A desire for revenge against Victor",
+          "A fight that got out of control",
+          "The theft of a valuable miniature portrait",
+          "The child witnessed a crime"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Elizabeth explains that William had been wearing a valuable miniature portrait of his mother, which was missing after the murder.",
+        "explanationAr": "أوضحت إليزابيث أن ويليام كان يرتدي صورة مصغرة ثمينة لوالدته، والتي فُقدت بعد جريمة القتل."
+      },
+      {
+        "id": "frankenstein_ch10_q2",
+        "questionEn": "How did Elizabeth react when she first saw William's body?",
+        "questionAr": "كيف كانت رد فعل إليزابيث عندما رأت جثة ويليام لأول مرة؟",
+        "options": [
+          "She blamed herself for his death",
+          "She suspected Justine immediately",
+          "She remained completely silent",
+          "She blamed Victor for not being there"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "After seeing the body, Elizabeth exclaimed that she had murdered the child, feeling responsible for his death.",
+        "explanationAr": "بعد رؤية الجثة، هتفت إليزابيث بأنها هي من قتلت الطفل، لشعورها بالمسؤولية عن وفاته."
+      },
+      {
+        "id": "frankenstein_ch10_q3",
+        "questionEn": "Why does Victor decide not to reveal the truth about the murderer to his family?",
+        "questionAr": "لماذا قرر فيكتور عدم كشف الحقيقة حول القاتل لعائلته؟",
+        "options": [
+          "He wants to protect the murderer",
+          "He fears people will think he is insane",
+          "He does not have enough evidence yet",
+          "He wants to solve the mystery himself"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Victor believes that his account of creating a monster would be seen as madness by others.",
+        "explanationAr": "يعتقد فيكتور أن قصته حول خلق وحش ستُعتبر جنوناً من قبل الآخرين."
+      },
+      {
+        "id": "frankenstein_ch10_q4",
+        "questionEn": "Who is currently accused of murdering William?",
+        "questionAr": "من المتهم حالياً بقتل ويليام؟",
+        "options": [
+          "Victor",
+          "Ernest",
+          "A stranger",
+          "Justine"
+        ],
+        "correctIndex": 3,
+        "explanationEn": "Justine is the person currently facing trial for the murder of William, despite Elizabeth and Victor's belief in her innocence.",
+        "explanationAr": "جوستين هي الشخص الذي يواجه المحاكمة حالياً بتهمة قتل ويليام، على الرغم من إيمان إليزابيث وفيكتور ببراءتها."
+      },
+      {
+        "id": "frankenstein_ch10_q5",
+        "questionEn": "What does Victor's father believe about the murderer of William?",
+        "questionAr": "ماذا يعتقد والد فيكتور بخصوص قاتل ويليام؟",
+        "options": [
+          "He believes the murderer is still unknown",
+          "He is convinced of Justine's guilt",
+          "He suspects Victor knows the truth",
+          "He thinks it was a tragic accident"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Victor's father expresses deep disappointment, stating that he discovered depravity in someone he valued highly, referring to Justine.",
+        "explanationAr": "يعبر والد فيكتور عن خيبة أمله العميقة، مشيراً إلى أنه اكتشف فساداً في شخص كان يقدره كثيراً، في إشارة إلى جوستين."
+      }
+    ],
+    "11": [
+      {
+        "id": "frankenstein_ch11_q1",
+        "questionEn": "Why does Victor decide not to confess to the crime during the trial?",
+        "questionAr": "لماذا قرر فيكتور عدم الاعتراف بالجريمة أثناء المحاكمة؟",
+        "options": [
+          "He believes the court would view his confession as the ravings of a madman.",
+          "He is afraid that he would be executed alongside Justine.",
+          "He thinks that the evidence against Justine is too strong to be overturned.",
+          "He is convinced by his father that he should remain silent."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Victor realizes that because he was absent during the murder, a confession would not save Justine and would only make him appear insane.",
+        "explanationAr": "أدرك فيكتور أنه بما أنه كان غائباً وقت وقوع الجريمة، فإن اعترافه لن ينقذ جوستين بل سيجعله يبدو مختلاً عقلياً."
+      },
+      {
+        "id": "frankenstein_ch11_q2",
+        "questionEn": "What specific piece of physical evidence is used to implicate Justine in the murder?",
+        "questionAr": "ما هو الدليل المادي المحدد الذي استُخدم لاتهام جوستين بارتكاب جريمة القتل؟",
+        "options": [
+          "A bloodstained knife found in her bedroom.",
+          "A letter written to her by the monster.",
+          "The locket (picture) that was taken from William.",
+          "Her torn clothing found near the river."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The locket containing a picture, which Elizabeth had placed on William, was found in Justine's pocket.",
+        "explanationAr": "تم العثور على القلادة التي تحتوي على صورة، والتي وضعتها إليزابيث حول عنق ويليام، في جيب جوستين."
+      },
+      {
+        "id": "frankenstein_ch11_q3",
+        "questionEn": "How does Justine appear when she enters the courtroom?",
+        "questionAr": "كيف بدت جوستين عندما دخلت قاعة المحكمة؟",
+        "options": [
+          "She is crying uncontrollably and begging for mercy.",
+          "She is dressed in mourning and appears calm despite the accusations.",
+          "She is angry and insults the judges for their unfair trial.",
+          "She is terrified and attempts to flee the courtroom."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Although she is distressed, Justine maintains a calm and confident appearance to signal her innocence.",
+        "explanationAr": "على الرغم من أنها كانت تعاني من ضيق، إلا أن جوستين حافظت على مظهر هادئ وواثق للتأكيد على براءتها."
+      },
+      {
+        "id": "frankenstein_ch11_q4",
+        "questionEn": "What happens to Justine at the conclusion of the trial?",
+        "questionAr": "ماذا حدث لجوستين في نهاية المحاكمة؟",
+        "options": [
+          "She is acquitted and allowed to return home.",
+          "She is sentenced to life in prison.",
+          "She is executed on the scaffold.",
+          "She manages to escape with Elizabeth's help."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Despite the protestations of innocence, the judges find Justine guilty, and she is executed the following day.",
+        "explanationAr": "على الرغم من تأكيداتها على البراءة، وجد القضاة جوستين مذنبة، وتم إعدامها في اليوم التالي."
+      },
+      {
+        "id": "frankenstein_ch11_q5",
+        "questionEn": "How does Victor describe his internal state after the trial?",
+        "questionAr": "كيف يصف فيكتور حالته الداخلية بعد المحاكمة؟",
+        "explanationEn": "Victor describes himself as carrying a personal hell of remorse and despair because he knows he is the true cause of the tragedy.",
+        "explanationAr": "يصف فيكتور نفسه بأنه يحمل جحيماً شخصياً من الندم واليأس لأنه يعلم أنه السبب الحقيقي لهذه المأساة.",
+        "options": [
+          "He feels relieved that the truth about his invention is hidden.",
+          "He feels an overwhelming sense of peace and divine justice.",
+          "He feels physically ill but emotionally detached from the event.",
+          "He feels an internal torment and despair, calling himself the true murderer."
+        ],
+        "correctIndex": 3
+      }
+    ],
+    "12": [
+      {
+        "id": "frankenstein_ch12_q1",
+        "questionEn": "What specific emotional burden makes Victor's state of mind different from his father's grief?",
+        "questionAr": "ما هو العبء العاطفي المحدد الذي يجعل حالة عقل Victor مختلفة عن حزن والده؟",
+        "options": [
+          "He is mourning the loss of his brother William.",
+          "He is suffering from severe physical illness.",
+          "Remorse and guilt are mixed with his sorrow.",
+          "He is angry at his father for trying to comfort him."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Victor explains that his father's advice was inapplicable because remorse and terror of his secret guilt mingled with his grief.",
+        "explanationAr": "يوضح فيكتور أن نصيحة والده لم تكن قابلة للتطبيق لأن الندم وخوفه من ذنبه السري امتزجا بحزنه."
+      },
+      {
+        "id": "frankenstein_ch12_q2",
+        "questionEn": "Where does the family retire to escape the restrictive rules and painful memories of Geneva?",
+        "questionAr": "إلى أين تنسحب العائلة للهروب من القواعد المقيدة والذكريات المؤلمة لجنيف؟",
+        "options": [
+          "A house at Belrive",
+          "The valley of Chamounix",
+          "A cottage near the bridge of Pélissier",
+          "An isolated cabin in the high Alps"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The family retires to their house at Belrive, where the freedom of the lake and later hours provided some relief.",
+        "explanationAr": "تنسحب العائلة إلى منزلهم في بيلريف، حيث وفرت حرية البحيرة والساعات المتأخرة بعض الراحة."
+      },
+      {
+        "id": "frankenstein_ch12_q3",
+        "questionEn": "What stops Victor from ending his life by plunging into the lake during his late-night boat trips?",
+        "questionAr": "ما الذي يمنع فيكتور من إنهاء حياته بالقفز في البحيرة أثناء رحلاته الليلية بالقارب؟",
+        "options": [
+          "The fear of being caught by the authorities in Geneva",
+          "His desire to seek revenge on the monster",
+          "The thought of the heroic and suffering Elizabeth",
+          "The calming influence of the natural scenery around him"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Victor states he was restrained from plunging into the lake when he thought of the heroic and suffering Elizabeth.",
+        "explanationAr": "يصرح فيكتور بأنه امتنع عن القفز في البحيرة عندما فكر في إليزابيث البطلة التي تعاني."
+      },
+      {
+        "id": "frankenstein_ch12_q4",
+        "questionEn": "What natural feature temporarily lightens the weight upon Victor's spirit as he travels?",
+        "questionAr": "ما هي الميزة الطبيعية التي تخفف مؤقتاً العبء على روح فيكتور أثناء سفره؟",
+        "options": [
+          "The calm waters of Lake Geneva",
+          "The ravine of Arve and the surrounding majestic Alps",
+          "The fertile fields and ruined castles of Servox",
+          "The quiet village streets of Chamounix"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The weight upon his spirit was sensibly lightened as he plunged deeper into the ravine of Arve and experienced the magnificent Alps.",
+        "explanationAr": "خف الوزن على روحه بشكل ملحوظ عندما توغل أكثر في وادي أرف وشهد جبال الألب الرائعة."
+      },
+      {
+        "id": "frankenstein_ch12_q5",
+        "questionEn": "How does Victor finally find relief just after arriving at the village of Chamounix?",
+        "questionAr": "كيف يجد فيكتور الراحة أخيرًا فور وصوله إلى قرية شاموني؟",
+        "options": [
+          "By talking openly about his crimes to a local resident",
+          "Through the lulling sounds of lightning and the rushing river that help him sleep",
+          "By writing a letter of confession to Elizabeth",
+          "By climbing to the top of Mont Blanc to clear his mind"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The lulling sounds of the pallid lightnings and the rushing Arve acted as a lullaby, allowing sleep to finally claim him.",
+        "explanationAr": "عملت أصوات البرق الشاحب ونهر أرف المتدفق كتهويدة، مما سمح للنوم أن يسيطر عليه أخيرًا."
+      }
+    ],
+    "13": [
+      {
+        "id": "frankenstein_ch13_q1",
+        "questionEn": "What did the narrator describe as giving him consolation during the day?",
+        "questionAr": "ما الذي وصفه الراوي أنه يمنحه الراحة خلال النهار؟",
+        "options": [
+          "The glacier",
+          "The sound of rain",
+          "The mountain scenery",
+          "The mule"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The narrator found consolation in the magnificent mountain scenery.",
+        "explanationAr": "وجد الراوي الراحة في المناظر الجبلية الرائعة."
+      },
+      {
+        "id": "frankenstein_ch13_q2",
+        "questionEn": "Why did the narrator decide to climb Montanvert without a guide?",
+        "questionAr": "لماذا قرر الراوي صعود مونتانفرت دون دليل؟",
+        "options": [
+          "He had no money",
+          "He feared the guide would be lost",
+          "He wanted the experience alone",
+          "He was well acquainted and preferred solitude"
+        ],
+        "correctIndex": 3,
+        "explanationEn": "He preferred the solitude of the climb and felt confident in his knowledge of the path.",
+        "explanationAr": "فضّل الراوي عزلة الصعود وثق بمعرفته للمسار."
+      },
+      {
+        "id": "frankenstein_ch13_q3",
+        "questionEn": "What danger is mentioned about speaking loudly near the ravine?",
+        "questionAr": "ما الخطر المذكور عند التحدث بصوت عالٍ قرب الوادي؟",
+        "options": [
+          "An avalanche",
+          "A collapsing rock",
+          "A concussive blast of air",
+          "A sudden snowfall"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "A loud voice can cause a concussive blast of air that endangers the speaker's head.",
+        "explanationAr": "الصوت العالي يمكن أن يسبب صدمة هوائية تهدد رأس المتحدث."
+      },
+      {
+        "id": "frankenstein_ch13_q4",
+        "questionEn": "What emotion does the narrator say the glacier scene gave him?",
+        "questionAr": "ما المشاعر التي يقول الراوي إنها أعطاها له منظر الجليد؟",
+        "options": [
+          "Anger",
+          "Ecstasy",
+          "Fear",
+          "Boredom"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "He said the glacier filled him with sublime ecstasy.",
+        "explanationAr": "قال أن الجليد ملأه بالانتصاب السامي."
+      },
+      {
+        "id": "frankenstein_ch13_q5",
+        "questionEn": "Which of the following is NOT mentioned as part of the narrator's journey?",
+        "questionAr": "أي مما يلي لم يُذكر كجزء من رحلة الراوي؟",
+        "options": [
+          "A mule",
+          "A hut",
+          "A guide",
+          "An avalanche"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The narrator's journey involved a mule, a hut, and an avalanche, but no guide.",
+        "explanationAr": "تضمن الرحلة الماعز والبيت والزلزال الجليدي، لكن لا دليل."
+      }
+    ],
+    "14": [
+      {
+        "id": "frankenstein_ch14_q1",
+        "questionEn": "What did the narrator initially struggle to distinguish during their early sensory experience?",
+        "questionAr": "ما الذي كان يواجه صعوبة في تمييزه المرسل في تجربته الحسية المبكرة؟",
+        "options": [
+          "sight only",
+          "hearing only",
+          "touch only",
+          "all senses simultaneously"
+        ],
+        "correctIndex": 3,
+        "explanationEn": "The narrator first could not separate simultaneous sensations of sight, hearing, touch, and smell.",
+        "explanationAr": "كان المرسل في البداية غير قادر على فصل الحواس المتزامنة للرؤية، والسمع، واللمس، والحس بالروائح."
+      },
+      {
+        "id": "frankenstein_ch14_q2",
+        "questionEn": "What did the narrator find in the forest near Ingolstadt that helped relieve hunger?",
+        "questionAr": "ما الذي وجد المرسل في الغابة قرب إنغولشتات الذي ساعد على تخفيف الجوع؟",
+        "options": [
+          "fish",
+          "berries",
+          "mushrooms",
+          "insects"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The narrator ate berries found hanging on trees or on the ground.",
+        "explanationAr": "أكل المرسل التوت المتدلى على الأشجار أو الموجود على الأرض."
+      },
+      {
+        "id": "frankenstein_ch14_q3",
+        "questionEn": "Which object did the narrator fix their eyes on with pleasure?",
+        "questionAr": "ما هو الشيء الذي ركّز عليه المرسل بفرح؟",
+        "options": [
+          "the sun",
+          "the stars",
+          "the bright moon",
+          "the fire"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The narrator's only clear focus was the bright moon.",
+        "explanationAr": "الشيء الوحيد الواضح للمرسل هو القمر الساطع."
+      },
+      {
+        "id": "frankenstein_ch14_q4",
+        "questionEn": "What did the narrator describe as the sensation of the old man's kindness?",
+        "questionAr": "ما الذي وصفه المرسل كإحساس برحمة الرجل العجوز؟",
+        "options": [
+          "pain alone",
+          "pleasure alone",
+          "a mixture of pain and pleasure",
+          "indifference"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The narrator felt a mixture of pain and pleasure from the old man's kindness.",
+        "explanationAr": "شعر المرسل بمزيج من الألم والسرور من رحمة الرجل العجوز."
+      },
+      {
+        "id": "frankenstein_ch14_q5",
+        "questionEn": "How did the narrator describe the old man compared to the young man?",
+        "questionAr": "كيف وصف المرسل الرجل العجوز مقارنة بالرجل الشاب؟",
+        "options": [
+          "old man more cheerful",
+          "young man more cheerful",
+          "old man more sad",
+          "young man more sad"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The old man was described as cheerful, while the young man was more sad.",
+        "explanationAr": "وصف الرجل العجوز بأنه مبتهج، بينما كان الرجل الشاب أكثر حزنًا."
+      }
+    ],
+    "15": [
+      {
+        "id": "frankenstein_ch15_q1",
+        "questionEn": "What specific action did the creature take to help the De Lacey family after observing the youth collect wood?",
+        "questionAr": "ماذا فعل الكائن لمساعدة عائلة دي لاسي بعد أن لاحظ أن الشاب يجمع الحطب؟",
+        "options": [
+          "He stole extra food from their kitchen to share with them.",
+          "He secretly collected wood using the youth's tools during the night.",
+          "He asked the old man for permission to help with the chores.",
+          "He cleared the snow from the path at the very first dawn."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The creature learned to use Felix's tools and brought home sufficient firewood for several days, performing this labor by an 'invisible hand' while the family slept.",
+        "explanationAr": "تعلم الكائن استخدام أدوات فيليكس وجلب كمية كافية من الحطب لبضعة أيام، وأدى هذا العمل بواسطة \"يد خفية\" بينما كانت العائلة نائمة."
+      },
+      {
+        "id": "frankenstein_ch15_q2",
+        "questionEn": "Why did the creature decide to stop stealing food from the cottagers' store?",
+        "questionAr": "لماذا قرر الكائن التوقف عن سرقة الطعام من مخزون سكان الكوخ؟",
+        "options": [
+          "He realized that his theft was causing them distress and suffering.",
+          "He discovered that the food in the store was poisonous and dangerous.",
+          "He found that berries and nuts were more nutritious than their food.",
+          "The old man discovered him and threatened to call the villagers."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The creature abstained from stealing because he saw that his actions inflicted pain on the cottagers, who often saved food for the old man while going hungry themselves.",
+        "explanationAr": "امتنع الكائن عن السرقة لأنه رأى أن أفعاله تسببت في ألم لسكان الكوخ، الذين كانوا يدخرون الطعام غالباً للعمياء بينما يعانون هم من جوع شديد."
+      },
+      {
+        "id": "frankenstein_ch15_q3",
+        "questionEn": "According to the text, what did the creature interpret the cottagers' tears to signify?",
+        "questionAr": "وفقاً للنص، ماذا فسّر الكائن دموع سكان الكوخ؟",
+        "options": [
+          "Physical pain resulting from lack of sleep.",
+          "Anger towards the creature for his hidden presence.",
+          "Poverty and the distressing degree of their suffering.",
+          "Fear of the approaching winter and cold weather."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Although initially unable to solve the question, the creature eventually discovered that a major cause of the family's uneasiness and tears was their severe poverty.",
+        "explanationAr": "Although أول الأمر لم يستطع حل السؤال، اكتشف الكائن في النهاية أن سبباً رئيسياً لقلق العائلة ودموعهم كان فقرهم الشديد."
+      },
+      {
+        "id": "frankenstein_ch15_q4",
+        "questionEn": "How did the narrator describe the cottagers when he began to form plans to reveal himself to them?",
+        "questionAr": "كيف وصف الراوي سكان الكوخ عندما بدأ بتشكيل خطط للكشف عن نفسه لهم؟",
+        "options": [
+          "As barbarous villagers who deserved punishment for their arrogance.",
+          "As superior beings who would be the arbiters of his future destiny.",
+          "As ordinary people who only wanted to be left in peace.",
+          "As enemies who would inevitably destroy him if they found out."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The creature looked upon Felix, Agatha, and the old man as superior beings who would decide his future, hoping to win their favour and love through gentle demeanour.",
+        "explanationAr": "نظر الكائن إلى فيليكس وأغاثا والعمياء ككائنات خارقة سترسم مصيره المستقبلي، آملاً في كسب رضاهم ومحبتهم بسلوكه الرقيق."
+      },
+      {
+        "id": "frankenstein_ch15_q5",
+        "questionEn": "What effect did the arrival of spring have on the creature's mental state?",
+        "questionAr": "ما كان الأثر الذي خلفه وصول الربيع على الحالة العقلية للكائن؟",
+        "options": [
+          "It made him fearful because the villagers would soon return to hunt him.",
+          "It left him indifferent as he remained focused on his daily observations.",
+          "It elevated his spirits and made the future seem gilded by hope.",
+          "It caused him to forget how to speak because of the noise of nature."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The pleasant showers and warmth of spring altered the earth's aspect, which was enchanting to the creature, elevating his spirits and making the future appear bright with joy.",
+        "explanationAr": "غيّرت المطر اللطيف ودفء الربيع مظهر الأرض، مما كان ساحراً للكائن، فارتفعت معنوياته وبدا المستقبل مشرقاً بالفرح والأمل."
+      }
+    ],
+    "16": [
+      {
+        "id": "frankenstein_ch16_q1",
+        "questionEn": "How did the arrival of the Arabian lady alter the atmosphere in the De Lacey cottage?",
+        "questionAr": "كيف غيّرت وصول السيدة العربية الأجواء في كوخ عائلة ديليسيكسي؟",
+        "options": [
+          "It increased the tension and made the old man stop playing his guitar in anger.",
+          "It dispelled the sorrow in the cottage, much like the sun dissipates morning mists.",
+          "It caused Felix to become more melancholic and withdrawn from his family.",
+          "It made Agatha and the old man leave the cottage to host the stranger alone."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The text explicitly states that her presence diffused gladness and dispelled their sorrow as the sun dissipates morning mists.",
+        "explanationAr": "يذكر النص صراحة أن حضورها نشر البهجة وأبدد حزنها كما تبخر الشمس ضباب الصباح."
+      },
+      {
+        "id": "frankenstein_ch16_q2",
+        "questionEn": "What realization about knowledge does the Creature describe as being akin to lichen on a rock?",
+        "questionAr": "ما الإدراك حول المعرفة الذي يصفه المخلوق كأنه طحللب على الصخر؟",
+        "options": [
+          "Knowledge makes people physically stronger and more agile than others.",
+          "Knowledge clings to the mind permanently once it has seized it, causing pain.",
+          "Knowledge allows one to learn new languages quickly to fit in with others.",
+          "Knowledge is the only source of happiness for those who are isolated."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The Creature states that knowledge 'clings to the mind when it has once seized on it like a lichen on the rock,' and he wishes to shake off the thought and feeling.",
+        "explanationAr": "يقول المخلوق إن المعرفة 'التصق بعقله بمجرد أن سيطرت عليه كالطحلب على الصخر'، ويتمنى أن يتخلص من هذا التفكير والشعور."
+      },
+      {
+        "id": "frankenstein_ch16_q3",
+        "questionEn": "According to the text, what is the single means the Creature discovered to overcome the sensation of pain caused by his knowledge?",
+        "questionAr": "وفقاً للنص، ما هو الوسيلة الواحدة التي اكتشفها المخلوق للتغلب على شعور الألم الناتج عن معرفته؟",
+        "options": [
+          "Blindness",
+          "Death",
+          "Physical escape to a new location",
+          "Rationalization"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The Creature explicitly mentions that 'there was but one means to overcome the sensation of pain, and that was death—a state which I feared yet did not understand.'",
+        "explanationAr": "يذكر المخلوق صراحةً أن 'كانت هناك وسيلة واحدة فقط للتغلب على إحساس الألم، وهي الموت-حالة كنت أخاف منها لكنني لم أفهمها'."
+      },
+      {
+        "id": "frankenstein_ch16_q4",
+        "questionEn": "What specific physical and social attributes does the Creature list to justify calling himself a monster and a blot upon the earth?",
+        "questionAr": "ما هي السمات الجسدية والاجتماعية المحددة التي يعدها المخلوق لتبرير تسميته بشيطان وبقعة على وجه الأرض؟",
+        "options": [
+          "His inability to speak, his short stature, and his lack of physical strength.",
+          "His hideously deformed figure, lack of social ties, and being of a different nature than man.",
+          "His loud voice, his aggressive behavior, and his refusal to help the cottagers.",
+          "His poverty, his hatred of music, and his dislike of children."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The Creature lists his 'hideously deformed and loathsome' figure, the fact that he is 'not even of the same nature as man,' and that he has no money, friends, or property.",
+        "explanationAr": "يذكر المخلوق شكلاً مشوهاً ومقزظاً، وكونه 'ليس من طبيعة الإنسان'، وأنه لا يملك مالاً أو أصدقاء أو ممتلكات."
+      },
+      {
+        "id": "frankenstein_ch16_q5",
+        "questionEn": "Why does the Creature refer to the De Laceys as his 'protectors' at the end of the chapter?",
+        "questionAr": "لماذا يسمي المخلوق عائلة ديليسيكسي بـ'الحماة' في نهاية الفصل؟",
+        "options": [
+          "Because they actively sheltered him from the harsh winter weather.",
+          "Because they provided him with food and financial support openly.",
+          "Because he felt an innocent, self-deceptive love and reverence for them despite their rejection.",
+          "Because they agreed to adopt him as one of their family members."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The text states he loved to call them his protectors in an 'innocent, half-painful self-deceit,' despite being 'shut out from intercourse with them.'",
+        "explanationAr": "يذكر النص أنه أحب أن يسميهم حماه في 'خداع ذاتي بريء وأليم إلى حد ما'، مع أنه كان 'محروماً من أي تواصل معهم'."
+      }
+    ],
+    "17": [
+      {
+        "id": "frankenstein_ch17_q1",
+        "questionEn": "What is the occupation of De Lacey's son as described in the chapter?",
+        "questionAr": "ما هو مهنة ابن دي لايسي كما ذُكِر في الفصل؟",
+        "options": [
+          "soldier",
+          "merchant",
+          "lawyer",
+          "doctor"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The text states that De Lacey's son was bred in the service of his country, indicating he was a soldier.",
+        "explanationAr": "النص يذكر أن ابن دي لايسي تربّى في خدمة بلده، مما يعني أنه جندي."
+      },
+      {
+        "id": "frankenstein_ch17_q2",
+        "questionEn": "Why was Safie's father sentenced to death, according to the narrator?",
+        "questionAr": "لماذا حُكم بالإعدام على والد سافي حسب الراوي؟",
+        "options": [
+          "He committed murder",
+          "He was a spy",
+          "His religion and wealth",
+          "He stole money"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The narrator explains that the father's religion and wealth, not the alleged crime, caused his condemnation.",
+        "explanationAr": "الراوي يوضح أن دين الأب وثروته، وليس الجريمة المزعومة، هي السبب في إدانته."
+      },
+      {
+        "id": "frankenstein_ch17_q3",
+        "questionEn": "How did Felix first become aware of Safie's gratitude towards him?",
+        "questionAr": "كيف علم فليكس أولاً بامتنان سافي تجاهه؟",
+        "options": [
+          "Through letters delivered by an old man",
+          "Through a direct conversation",
+          "Through a public announcement",
+          "Through a newspaper article"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Safie's letters, conveyed by an old servant who understood French, informed Felix of her gratitude.",
+        "explanationAr": "رسائل سافي، التي نقلها خادم قديم يجيد الفرنسية، أخبرت فليكس بامتنانها."
+      },
+      {
+        "id": "frankenstein_ch17_q4",
+        "questionEn": "What action did Safie take after her father decided to leave Italy?",
+        "questionAr": "ما الإجراء الذي اتخذته سافي بعد أن قرر والدها مغادرة إيطاليا؟",
+        "options": [
+          "She stayed in Italy",
+          "She returned to Constantinople",
+          "She fled to Germany with jewels and money",
+          "She married Felix"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Safie took jewels and money, left Italy with an attendant, and traveled to Germany for safety.",
+        "explanationAr": "سافي أخذت الجواهر والمال، غادرت إيطاليا مع مرافق، وسافرت إلى ألمانيا للعثور على الأمان."
+      },
+      {
+        "id": "frankenstein_ch17_q5",
+        "questionEn": "What misfortune befell Safie's attendant during their journey?",
+        "questionAr": "ما المصيبة التي لحقت بمرافق سافي أثناء رحلتهما؟",
+        "options": [
+          "He was captured by the police",
+          "He fell dangerously ill",
+          "He was lost at sea",
+          "He refused to travel further"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The attendant became dangerously ill and eventually died while they were near the Lacey cottage.",
+        "explanationAr": "المرافق أصيب بمرض شديد الخطورة وتوفي في النهاية عندما كانوا قرب كوخ لايسي."
+      }
+    ],
+    "18": [
+      {
+        "id": "frankenstein_ch18_q1",
+        "questionEn": "What does the creature find in the wood that changes his intellectual development?",
+        "questionAr": "ما الذي وجده المخلوق في الغابة والذي غيّر تطوره الفكري؟",
+        "options": [
+          "a leather portmanteau containing books",
+          "a hunting knife",
+          "an old map",
+          "a diary of a traveler"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "He discovers a leather portmanteau with several articles of dress and books, which he studies eagerly.",
+        "explanationAr": "اكتشف حقيبة جلدية تحتوي على بعض الملابس وبعض الكتب، ودرَسها بحماس."
+      },
+      {
+        "id": "frankenstein_ch18_q2",
+        "questionEn": "Which book most often raised the creature to ecstasy but also sank him into dejection?",
+        "questionAr": "أي كتاب كان يرفع المخلوق إلى النشوة لكنه أيضًا يغمره بالاكتئاب؟",
+        "options": [
+          "Paradise Lost",
+          "Plutarch’s Lives",
+          "The Sorrows of Werter",
+          "A travelogue of ancient lands"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The Sorrows of Werter produced in him both ecstatic images and profound dejection.",
+        "explanationAr": "كتاب 'آلام فرتير' كان يخلق فيه صورًا مبهجة وشعورًا عميقًا بالاكتئاب."
+      },
+      {
+        "id": "frankenstein_ch18_q3",
+        "questionEn": "How does the creature describe his own physical appearance?",
+        "questionAr": "كيف يصف المخلوق مظهره الجسدي؟",
+        "options": [
+          "hideous and gigantic",
+          "slender and graceful",
+          "average and unremarkable",
+          "tiny and frail"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "He states, “My person was hideous and my stature gigantic.”",
+        "explanationAr": "قال إن “جسده كان قبيحًا وقامته عملاقة”."
+      },
+      {
+        "id": "frankenstein_ch18_q4",
+        "questionEn": "What feeling does the creature experience when Felix strikes him with a stick?",
+        "questionAr": "ما الشعور الذي يختبره المخلوق عندما يضربه فيليكس بعصا؟",
+        "options": [
+          "a desire for revenge",
+          "bitter sickness",
+          "overwhelming joy",
+          "indifference"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "He says his heart sank within him “as with bitter sickness” after being struck.",
+        "explanationAr": "قال إن قلبه غاص داخله \"كما في المرض المرير\" بعد الضربة."
+      },
+      {
+        "id": "frankenstein_ch18_q5",
+        "questionEn": "What concept does the creature associate with reading Plutarch’s Lives?",
+        "questionAr": "ما المفهوم الذي يربط المخلوق بقراءته لكتاب حياة بلوتارخ؟",
+        "options": [
+          "high thoughts and admiration for heroes",
+          "deep despair",
+          "romantic love",
+          "scientific curiosity"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Plutarch’s Lives elevates him to “high thoughts” and admiration of past heroes.",
+        "explanationAr": "كتاب حياة بلوتارخ يرفع به إلى \"أفكار سامية\" وإعجاب بالأبطال السابقين."
+      }
+    ],
+    "19": [
+      {
+        "id": "frankenstein_ch19_q1",
+        "questionEn": "What primary emotion does the monster experience while wandering through the woods at night?",
+        "questionAr": "ما هو الشعور الرئيسي الذي يختبره الوحش أثناء تجواله في الغابة ليلًا؟",
+        "options": [
+          "rage and revenge",
+          "joy and relief",
+          "indifference",
+          "fear and love"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The monster describes his feelings as those of rage and revenge during his nocturnal wanderings.",
+        "explanationAr": "يصف الوحش مشاعره بأنها الغضب والانتقام أثناء تجواله الليلي."
+      },
+      {
+        "id": "frankenstein_ch19_q2",
+        "questionEn": "After reflecting on his actions at the cottage, what decision does the monster make regarding humanity?",
+        "questionAr": "بعد تأمله لأفعاله في الكوخ، ماذا يقرر الوحش بشأن البشرية؟",
+        "options": [
+          "He will seek forgiveness",
+          "He vows to destroy all humans",
+          "He decides to live peacefully",
+          "He plans to return to the cottage"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "He declares an everlasting war against the human species and especially against his creator.",
+        "explanationAr": "يعلن حربًا أبدية ضد الجنس البشري وخاصةً ضد خالقه."
+      },
+      {
+        "id": "frankenstein_ch19_q3",
+        "questionEn": "What object does the monster take from the child's chest?",
+        "questionAr": "ما الشيء الذي يأخذه الوحش من صدر الطفل؟",
+        "options": [
+          "a gold coin",
+          "a portrait of a woman",
+          "a wooden toy",
+          "a silver locket"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "He picks up a portrait of a most lovely woman that was glimmering on the child's breast.",
+        "explanationAr": "يأخذ صورة امرأة جميلة كانت تتلألأ على صدر الطفل."
+      },
+      {
+        "id": "frankenstein_ch19_q4",
+        "questionEn": "What does the monster do after encountering the sleeping woman in the barn?",
+        "questionAr": "ماذا يفعل الوحش بعد مواجهته للمرأة النائمة في الإسطبل؟",
+        "options": [
+          "He attacks her",
+          "He kisses her",
+          "He hides the portrait in her dress and runs",
+          "He sleeps beside her"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "He places the portrait into one of the folds of her dress and then flees the scene.",
+        "explanationAr": "يضع الصورة في أحد طيات فستانها ثم يهرب من المكان."
+      },
+      {
+        "id": "frankenstein_ch19_q5",
+        "questionEn": "What request does the monster make to his creator at the end of the passage?",
+        "questionAr": "ما الطلب الذي يقدمه الوحش إلى خالقه في ختام المقطع؟",
+        "options": [
+          "He asks for forgiveness",
+          "He asks for food",
+          "He asks to be destroyed",
+          "He asks for a companion like himself"
+        ],
+        "correctIndex": 3,
+        "explanationEn": "He implores the creator to make a companion who shares his deformities and species.",
+        "explanationAr": "يتوسل إلى خالقه أن يصنع له رفيقًا يشاركهم عيوبه ونوعه."
+      }
+    ],
+    "20": [
+      {
+        "id": "frankenstein_ch20_q1",
+        "questionEn": "What demand does the creature make of Victor Frankenstein?",
+        "questionAr": "ما الطلب الذي يطلبه المخلوق من فيكتور فرانكنشتاين؟",
+        "options": [
+          "To destroy him once and for all",
+          "To create a female companion for him",
+          "To confess his crimes to society",
+          "To accompany him to South America"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The creature demands that Victor create a female companion so they can live together in isolation.",
+        "explanationAr": "يطلب المخلوق من فيكتور أن يخلق له رفيقة أنثى لكي يعيشا معاً في عزلة."
+      },
+      {
+        "id": "frankenstein_ch20_q2",
+        "questionEn": "How does Victor initially respond to the creature's demand?",
+        "questionAr": "كيف كان رد فعل فيكتور الأول على طلب المخلوق؟",
+        "options": [
+          "He immediately agrees out of pity",
+          "He runs away in terror",
+          "He flatly refuses and expresses intense rage",
+          "He tries to attack him with a weapon"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Victor angrily refuses, stating that no torture could ever make him consent to creating another monster.",
+        "explanationAr": "يرفض فيكتور بغضب، مبيناً أن أي تعذيب لا يمكن أن يجعله يوافق على خلق وحش آخر."
+      },
+      {
+        "id": "frankenstein_ch20_q3",
+        "questionEn": "What justification does the creature give for his malicious behavior?",
+        "questionAr": "ما التبرير الذي يقدمه المخلوق لسلوكه الخبيث؟",
+        "options": [
+          "He was born with an evil soul",
+          "He is simply following Victor's direct orders",
+          "He is malicious because he is miserable, shunned, and hated by all mankind",
+          "He wants to rule over the human race"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The creature explains that his malice stems from his misery and the constant rejection he faces from humanity.",
+        "explanationAr": "يوضح المخلوق أن خبثه ينبع من تعاسته والرفض المستمر الذي يواجهه من البشرية."
+      },
+      {
+        "id": "frankenstein_ch20_q4",
+        "questionEn": "What condition does Victor attach to his eventual consent to the creature's demand?",
+        "questionAr": "ما الشرط الذي يربطه فيكتور بموافقته النهائية على طلب المخلوق؟",
+        "options": [
+          "That the creature leaves Europe forever and stays away from humans",
+          "That the creature helps him in his scientific laboratory",
+          "That the creature reveals his hiding place",
+          "That they meet once a year to report on their lives"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Victor consents only on the condition that the creature swears to quit Europe and all human neighborhoods forever.",
+        "explanationAr": "يوافق فيكتور بشرط واحد فقط وهو أن يقسم المخلوق على ترك أوروبا وجميع التجمعات البشرية إلى الأبد."
+      },
+      {
+        "id": "frankenstein_ch20_q5",
+        "questionEn": "How does Victor feel upon returning home to Geneva?",
+        "questionAr": "ما شعور فيكتور عند عودته إلى منزله في جنيف؟",
+        "options": [
+          "Relieved and joyful to be reunited with his family",
+          "Indifferent and exhausted from the journey",
+          "Haggard, burdened, and feeling as though he is under a ban",
+          "Excited to begin his scientific experiment openly"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Victor returns with a haggard appearance, feeling burdened by his secret and as if he is cut off from normal human companionship.",
+        "explanationAr": "يعود فيكتور بمظهر شاحب، يشعر بالثقل بسبب سر وكأنه مقطوع عن رفقة البشر العادية."
+      }
+    ],
+    "21": [
+      {
+        "id": "frankenstein_ch21_q1",
+        "questionEn": "What task did Victor keep delaying upon his return to Geneva?",
+        "questionAr": "ما هي المهمة التي ظل فيكتور يؤجلها عند عودته إلى جنيف؟",
+        "options": [
+          "Writing a letter of apology to Elizabeth",
+          "Creating a female companion for the monster",
+          "Traveling to England for medical treatment",
+          "Visiting his father's estate in the mountains"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Victor continually avoided the repugnant task of composing a female creature as demanded by the monster.",
+        "explanationAr": "تجنب فيكتور باستمرار مهمة صنع مخلوقة أنثوية كما طلب منه الوحش."
+      },
+      {
+        "id": "frankenstein_ch21_q2",
+        "questionEn": "How did Victor try to cure his returning melancholy and find composure?",
+        "questionAr": "كيف حاول فيكتور علاج حزنه المتكرر وإيجاد راحة البال؟",
+        "options": [
+          "By spending whole days alone in a boat on the lake",
+          "By engaging in long philosophical debates with Clerval",
+          "By reading ancient poetry on the mountain peaks",
+          "By hosting large social gatherings at his family home"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Victor found solace by spending entire days alone on the lake in a little boat, watching the clouds and waves.",
+        "explanationAr": "وجد فيكتور العزاء يقضي أ بأكمله بمفرده في قارب على البحيرة مراقباً الغيوم والأمواج."
+      },
+      {
+        "id": "frankenstein_ch21_q3",
+        "questionEn": "What concern did Victor's father initially have regarding Victor's unhappiness?",
+        "questionAr": "ما هو القلق الذي كان لدى والد فيكتور في البداية بشأن تعاسة ابنه؟",
+        "options": [
+          "He feared Victor was hiding a terminal illness.",
+          "He worried Victor had secretly married someone else.",
+          "He suspected Victor might not actually wish to marry Elizabeth.",
+          "He believed Victor was going bankrupt due to his studies."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Alphonse Frankenstein worried that Victor might only view Elizabeth as a sister and was struggling with an unwanted engagement.",
+        "explanationAr": "قلق ألفونس فيكتور من أن ابنه قد ينظر إلى إليزابيث كأخت فقط وكان يعاني من خطوبة غير مرغوب فيها."
+      },
+      {
+        "id": "frankenstein_ch21_q4",
+        "questionEn": "How did Victor react to his father's suggestion about marrying Elizabeth?",
+        "questionAr": "كيف كان رد فعل فيكتور على اقتراح والده بشأن الزواج من إليزابيث؟",
+        "options": [
+          "He rejected the idea angrily and demanded more time.",
+          "He assured his father that he loved Elizabeth tenderly and sincerely.",
+          "He confessed that he was already in love with a foreign woman.",
+          "He burst into tears and fled the room without answering."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Victor reassured his father, stating that he loved Elizabeth sincerely and that his future hopes were tied to their union.",
+        "explanationAr": "طمأن فيكتور والده، مؤكداً أنه يحب إليزابيث بإخلاص وأن آماله المستقبلية مرتبطة باتحادهما."
+      },
+      {
+        "id": "frankenstein_ch21_q5",
+        "questionEn": "By what means did Victor and his companion finally reach England after descending to the plains of Holland?",
+        "questionAr": "بأي وسيلة وصل فيكتور ورفيقه أخيراً إلى إنجلترا بعد نزولهما إلى سهول هولندا؟",
+        "options": [
+          "By hiring a private steamship directly from Amsterdam",
+          "By traveling entirely on horseback across the countryside",
+          "By posting the remainder of their way to Rotterdam and proceeding by sea",
+          "By walking along the banks of the river Thames"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "They resolved to post the remainder of their way to Rotterdam because the river stream was too gentle, and then proceeded by sea to England.",
+        "explanationAr": "قررا إكمال ما تبقى من طريقهما إلى روتردام بالخيول البريدية لأن مجيار النهر كان بطيئاً جداً، ثم تواصلا بحراً إلى إنجلترا."
+      }
+    ],
+    "22": [
+      {
+        "id": "frankenstein_ch22_q1",
+        "questionEn": "What was Victor's primary reason for visiting the men of genius and natural philosophers in London?",
+        "questionAr": "ما هو السبب الرئيسي وراء زيارة فيكتور للعلماء والفلاسفة الطبيعيين في لندن؟",
+        "options": [
+          "To make new lifelong friends and enjoy social gatherings",
+          "To obtain information necessary for fulfilling his promise to create a companion",
+          "To help Henry Clerval establish trade connections in India",
+          "To escape from the memories of his home in Geneva"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Victor visited the philosophers primarily to gain the scientific information he needed to fulfill his promise to the monster.",
+        "explanationAr": "زار فيكتور الفلاسفة بشكل أساسي للحصول على المعلومات العلمية التي يحتاجها للإيفاء بوعده للمخلوق."
+      },
+      {
+        "id": "frankenstein_ch22_q2",
+        "questionEn": "How did Henry Clerval's attitude toward their time in London differ from Victor's?",
+        "questionAr": "كيف اختلف موقف هنري كليرفال عن موقف فيكتور تجاه وقتهما في لندن؟",
+        "options": [
+          "Clerval found the city depressing, whereas Victor enjoyed the busy streets.",
+          "Clerval wanted to study chemistry, while Victor wanted to study languages.",
+          "Clerval was enthusiastic, inquisitive, and eager for experience, while Victor was dejected and burdened by sorrow.",
+          "Clerval avoided meeting people, while Victor sought out constant companionship."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Clerval was full of curiosity and enthusiasm for learning, while Victor was deeply depressed and tormented by his secret.",
+        "explanationAr": "كان كليرفال مليئاً بالفضول والتحمس للتعلم، بينما كان فيكتور مكتئباً بعمق ومذنباً بسبب سرّه."
+      },
+      {
+        "id": "frankenstein_ch22_q3",
+        "questionEn": "What long-term goal was Henry Clerval pursuing during their travels in Britain?",
+        "questionAr": "ما هو الهدف طويل المدى الذي كان هنري كليرفال يسعى إليه خلال رحلاتهما في بريطانيا؟",
+        "options": [
+          "To visit India and assist the progress of European colonization and trade",
+          "To find a cure for Victor's mysterious illness",
+          "To map the Cumberland lakes and Scottish highlands",
+          "To establish a new university in Edinburgh"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Clerval's design was to visit India to help assist European colonization and trade using his knowledge of languages and society.",
+        "explanationAr": "كان تصميم كليرفال هو زيارة الهند للمساعدة في تقدم الاستعمار التجاري الأوروبي مستخدماً معرفته باللغات والمجتمع."
+      },
+      {
+        "id": "frankenstein_ch22_q4",
+        "questionEn": "Why did Victor describe his renewed work on the second creation very differently from his first experiment?",
+        "questionAr": "لماذا وصف فيكتور عمله المتجدد على المخلوق الثاني بشكل مختلف تماماً عن تجربته الأولى؟",
+        "options": [
+          "He had better laboratory equipment and assistance this time.",
+          "He was blinded by an enthusiastic frenzy during the first creation, but now worked in cold blood with a sickened heart.",
+          "He was forced at gunpoint by the monster to complete the task.",
+          "He believed the second creation would be much more beautiful and less dangerous."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "During his first experiment an enthusiastic frenzy blinded him, but now he worked in cold blood with extreme anguish.",
+        "explanationAr": "خلال تجربته الأولى أعمته نشوة حماسية، لكنه الآن يعمل بدم بارد وبعذاب شديد."
+      },
+      {
+        "id": "frankenstein_ch22_q5",
+        "questionEn": "What kind of living conditions did Victor choose when he rented a hut on the remote island?",
+        "questionAr": "ما هي نوعية الظروف المعيشية التي اختارها فيكتور عندما استأجر كوخاً في الجزيرة النائية؟",
+        "options": [
+          "A luxurious mansion with full modern conveniences",
+          "A well-maintained cottage surrounded by green vineyards",
+          "A miserable, unplastered two-room hut with a fallen thatch roof and broken door",
+          "A spacious stone castle overlooking the bustling port of Edinburgh"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Victor hired a miserable, squalid hut with unplastered walls, a fallen thatch, and a door off its hinges.",
+        "explanationAr": "استأجر فيكتور كوخاً بائساً ومتروكاً بجدران غير مصصمة وسقف متداعي وباب خلع عن مفصلاته."
+      }
+    ],
+    "23": [
+      {
+        "id": "frankenstein_ch23_q1",
+        "questionEn": "What suddenly made Victor realize the wickedness of his promise to create a female creature?",
+        "questionAr": "ما الذي جعل فيكتور يدرك فجأة شر وعده بخلق مخلوق أنثى؟",
+        "options": [
+          "The creature threatened to kill his remaining family members.",
+          "He feared the creation of a race of devils that could destroy humankind.",
+          "His father sent him a letter forbidding him to continue.",
+          "Clerval begged him to abandon his dangerous scientific experiments."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Victor suddenly realized that the female might refuse the compact or they might have children, propagating a race of devils that could threaten all of humanity.",
+        "explanationAr": "أدرك فيكتور فجأة أن الأنثى قد ترفض الاتفاق أو قد ينجبان أطفالاً، مما ينشر سلالة من الشياطين تهدد البشرية جمعاء."
+      },
+      {
+        "id": "frankenstein_ch23_q2",
+        "questionEn": "How did the creature react when Victor tore the female creation to pieces?",
+        "questionAr": "كيف كانت ردة فعل المخلوق عندما مزق فيكتور مخلوقة الأنثى إلى قطع؟",
+        "options": [
+          "He immediately attacked Victor and strangled him.",
+          "He begged for mercy and promised to leave Europe forever.",
+          "He uttered a howl of devilish despair and revenge, then withdrew.",
+          "He laughed maniacally and set the laboratory on fire."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Upon seeing Victor destroy the creature he depended on, the monster gave a howl of devilish despair and revenge before leaving.",
+        "explanationAr": "عند رؤية فيكتور يدمر المخلوق الذي يعتمد عليه، أطلق الموحش عواءً من اليأس الشيطاني والانتقام قبل أن ينصرف."
+      },
+      {
+        "id": "frankenstein_ch23_q3",
+        "questionEn": "What language did Victor speak when he arrived at the small Irish town?",
+        "questionAr": "ما هي اللغة التي تحدث بها فيكتور عندما وصل إلى البلدة الإيرلندية الصغيرة؟",
+        "options": [
+          "German",
+          "French",
+          "Latin",
+          "English"
+        ],
+        "correctIndex": 3,
+        "explanationEn": "Victor noticed the locals spoke English and therefore addressed them in that language.",
+        "explanationAr": "لاحظ فيكتور أن السكان المحليين يتحدثون الإنجليزية ولذلك خاطبهم بهذه اللغة."
+      },
+      {
+        "id": "frankenstein_ch23_q4",
+        "questionEn": "Why did the townspeople in Ireland treat Victor with hostility?",
+        "questionAr": "لماذا عامل أهل البلدة في إيرلندا فيكتور بحقد وعداء؟",
+        "options": [
+          "They suspected him of committing a murder found out the previous night.",
+          "They mistook him for a dangerous French spy during wartime.",
+          "Foreigners were legally not allowed to land on their shores.",
+          "They recognized him as a notorious criminal from Geneva."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Victor was brought before Mr. Kirwin because a gentleman had been found murdered, and Victor was suspected of the crime.",
+        "explanationAr": "تم إحضار فيكتور أمام السيد كيروين لأنه تم العثور على رجل مقتول، وكان فيكتور مشتبهاً به في الجريمة."
+      },
+      {
+        "id": "frankenstein_ch23_q5",
+        "questionEn": "Who is Mr. Kirwin according to the text?",
+        "questionAr": "من هو السيد كيروين وفقاً للنص؟",
+        "options": [
+          "A local innkeeper who offered Victor a place to stay.",
+          "A magistrate before whom Victor had to account for himself.",
+          "The captain of the fishing vessel that rescued Victor at sea.",
+          "A close friend of Henry Clerval who lived in Ireland."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Mr. Kirwin is identified as a magistrate to whom Victor must give an account of himself regarding the murder.",
+        "explanationAr": "تم تعريف السيد كيروين على أنه قاضٍ يجب على فيكتور أن يمثل أمامه لتوضيح أمره بخصوص جريمة القتل."
+      }
+    ],
+    "24": [
+      {
+        "id": "frankenstein_ch24_q1",
+        "questionEn": "How did the fishermen discover the body of the young man?",
+        "questionAr": "كيف اكتشف الصيادون جثة الشاب؟",
+        "options": [
+          "They saw it floating in the water near their boat.",
+          "One of them tripped over it while walking along the sands.",
+          "They found it inside an abandoned fishing cottage.",
+          "The magistrate pointed it out to them from the shore."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The first fisherman struck his foot against something and fell, discovering the body on the ground.",
+        "explanationAr": "اصطدم الصياد الأول بشيء ووقع على الأرض، مكتشفاً الجثة هناك."
+      },
+      {
+        "id": "frankenstein_ch24_q2",
+        "questionEn": "What physical evidence on the corpse deeply agitated Victor Frankenstein?",
+        "questionAr": "ما هو الدليل الجسدي على الجثة الذي أثار قلق وتوتر فيكتور فرانكنشتاين بعمق؟",
+        "options": [
+          "Wet clothes from the sea",
+          "A severe wound from a dagger",
+          "The black mark of fingers on the neck",
+          "A locket containing a picture of Elizabeth"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Victor was agitated when the mark of fingers on the neck was mentioned, reminding him of his brother's murder.",
+        "explanationAr": "اضطرب فيكتور عندما ذُكرت علامة الأصابع على العنق، مما تذكره بمقتل أخيه."
+      },
+      {
+        "id": "frankenstein_ch24_q3",
+        "questionEn": "What did Daniel Nugent testify he saw near the shore just before the body was found?",
+        "questionAr": "ماذا شهد دانيال نوجنت بأنه رأى بالقرب من الشاطئ قبيل العثور على الجثة؟",
+        "options": [
+          "A monster hiding behind the rocks",
+          "A boat with a single man in it",
+          "Victor running away into the woods",
+          "A group of smugglers landing stolen goods"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Daniel Nugent swore he saw a boat with a single man in it at a short distance from the shore.",
+        "explanationAr": "أقسم دانيال نوجنت أنه رأى قاربًا بداخله رجل واحد على مسافة قصيرة من الشاطئ."
+      },
+      {
+        "id": "frankenstein_ch24_q4",
+        "questionEn": "Why did Victor and his father eventually leave Ireland despite Victor's poor health?",
+        "questionAr": "لماذا غادر فيكتور ووالده إيرلندا في النهاية على الرغم من سوء صحة فيكتور؟",
+        "options": [
+          "They were ordered to be deported by the magistrate.",
+          "Victor urged their leaving with great inquietude and impatience.",
+          "The weather suddenly improved to allow safe travel.",
+          "Henry Clerval's relatives insisted they return to Geneva."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Because Victor urged leaving Ireland with such inquietude and impatience, his father thought it best to yield.",
+        "explanationAr": "لأن فيكتور ألح على مغادرة إيرلندا بقلق وافترار شديدين، رأى والده أن من الأفضل الاستسلام لرغبته."
+      },
+      {
+        "id": "frankenstein_ch24_q5",
+        "questionEn": "What drug did Victor take every night to help him sleep, and what did he do on the ship?",
+        "questionAr": "ما هو الدواء الذي كان فيكتور يتناوله كل ليلة ليساعده على النوم، وماذا فعل على متن السفينة؟",
+        "options": [
+          "Laudanum; he swallowed double his usual quantity.",
+          "Opium; he refused to take any during the voyage.",
+          "Morphine; he accidentally dropped his entire supply in the sea.",
+          "A herbal sedative; he gave half of it to his grieving father."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Victor habitually took a small quantity of laudanum, but on the ship, he swallowed double his usual quantity.",
+        "explanationAr": "كان فيكتور يتناول عادة كمية صغيرة من اللودانوم، لكنه ابتلع على السفينة ضعف كميته المعتادة."
+      }
+    ],
+    "25": [
+      {
+        "id": "frankenstein_ch25_q1",
+        "questionEn": "Why does Victor refuse to socialize with other people after returning to Paris?",
+        "questionAr": "لماذا يرفض فيكتور الاختلاط بالناس الآخرين بعد عودته إلى باريس؟",
+        "options": [
+          "He fears the creature will attack him in public.",
+          "He believes he is unworthy of human company because of the crimes he caused.",
+          "He is physically too weak from his illness to enjoy social events.",
+          "He wants to keep his father from finding out about his secret research."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Victor feels that he is responsible for the deaths of his loved ones and believes he has no right to participate in human society.",
+        "explanationAr": "يشعر فيكتور بأنه مسؤول عن وفاة أحبائه ويعتقد أنه لا يملك الحق في المشاركة في المجتمع البشري."
+      },
+      {
+        "id": "frankenstein_ch25_q2",
+        "questionEn": "How does Victor's father interpret Victor's frequent self-accusations of murder?",
+        "questionAr": "كيف يفسر والد فيكتور اتهامات فيكتور المتكررة لنفسه بالقتل؟",
+        "options": [
+          "He believes Victor is telling the truth and wants to call the authorities.",
+          "He thinks Victor is suffering from a mental breakdown or delirium.",
+          "He assumes Victor is being blackmailed by someone else.",
+          "He believes Victor is trying to protect someone else by taking the blame."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Victor's father dismisses the confessions as madness or the result of Victor's long illness.",
+        "explanationAr": "يعتبر والد فيكتور هذه الاعترافات ناتجة عن الجنون أو بسبب مرضه الطويل."
+      },
+      {
+        "id": "frankenstein_ch25_q3",
+        "questionEn": "What does Victor decide to do about the secret of his creature?",
+        "questionAr": "ماذا يقرر فيكتور أن يفعل بشأن سر مخلوقه؟",
+        "options": [
+          "He decides to confess everything to his father before his wedding.",
+          "He writes a letter to Elizabeth explaining the dangers he faces.",
+          "He maintains his silence because he fears being labeled insane or causing horror.",
+          "He plans to reveal the truth only to the authorities in Evian."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Victor stays silent because he fears he would be considered mad and does not want to fill others with horror.",
+        "explanationAr": "يظل فيكتور صامتاً لأنه يخشى أن يُعتبر مجنوناً ولا يريد أن يملأ الآخرين بالرعب."
+      },
+      {
+        "id": "frankenstein_ch25_q4",
+        "questionEn": "How does Elizabeth feel as she travels with Victor to Evian?",
+        "questionAr": "كيف تشعر إليزابيث بينما تسافر مع فيكتور إلى إيفيان؟",
+        "options": [
+          "She is entirely carefree and expects their future to be perfectly happy.",
+          "She is anxious and senses a vague feeling of impending distress despite the beautiful scenery.",
+          "She is angry at Victor for his refusal to talk about the past.",
+          "She is excited about their wedding but worried about her father's health."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Elizabeth experiences a mix of hope and internal distraction, noting that something whispers to her not to expect too much happiness.",
+        "explanationAr": "تمر إليزابيث بمزيج من الأمل والتشتت الداخلي، وتلاحظ أن هناك ما يهمس لها ألا تتوقع الكثير من السعادة."
+      },
+      {
+        "id": "frankenstein_ch25_q5",
+        "questionEn": "What happens to Victor's mood as they land at Evian?",
+        "questionAr": "ماذا يحدث لمزاج فيكتور عندما يصلون إلى إيفيان؟",
+        "options": [
+          "He feels a sense of peace as the journey has finally come to an end.",
+          "He feels an immediate return of his anxieties and fears as he touches the shore.",
+          "He is overwhelmed by the beauty of the Alps and forgets his problems.",
+          "He becomes optimistic about starting a new life with Elizabeth."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "As soon as he touches the shore at Evian, Victor feels his old cares and fears rushing back to him.",
+        "explanationAr": "بمجرد أن يلمس الشاطئ في إيفيان، يشعر فيكتور بعودة همومه ومخاوفه القديمة إليه فوراً."
+      }
+    ],
+    "26": [
+      {
+        "id": "frankenstein_ch26_q1",
+        "questionEn": "What weapon did Victor conceal in his bosom as night fell on their wedding day?",
+        "questionAr": "ما هو السلاح الذي أخفاه فيكتور في ملابسه مع حلول الظلام في يوم زفافهما؟",
+        "options": [
+          "A dagger",
+          "A pistol",
+          "A heavy sword",
+          "A poisoned dart"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Victor reveals that he was anxious and watchful, grasping a hidden pistol in his bosom.",
+        "explanationAr": "يكشف فيكتور أنه كان قلقاً ومترقباً، ممسكاً بمسدس مخفي في صدره."
+      },
+      {
+        "id": "frankenstein_ch26_q2",
+        "questionEn": "Why did Victor eventually ask Elizabeth to retire to her room?",
+        "questionAr": "لماذا طلب فيكتور في النهاية من إليزابيث الانسحاب إلى غرفتها؟",
+        "options": [
+          "She was extremely tired from the journey.",
+          "He wanted to search the inn for his adversary without alarming her.",
+          "He wanted her to prepare for sleep while he ate.",
+          "The innkeeper requested that the guests separate."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Victor sent Elizabeth away so she wouldn't witness the fearful combat he expected while he searched for the monster.",
+        "explanationAr": "أرسل فيكتور إليزابيث بعيداً كي لا تشهد القتال المخيف الذي كان يتوقعه بينما كان يبحث عن الوحش."
+      },
+      {
+        "id": "frankenstein_ch26_q3",
+        "questionEn": "What tragic event interrupted Victor's search of the inn?",
+        "questionAr": "ما هو الحدث المأساوي الذي قاطع بحث فيكتور في النزل؟",
+        "options": [
+          "A fire broke out in the lower kitchen.",
+          "He heard a shrill and dreadful scream coming from Elizabeth's room.",
+          "The innkeeper rushed in to report a prowler outside.",
+          "The wind shattered all the windows of the building."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Victor heard a shrill scream from Elizabeth's room, leading to the discovery of her murder.",
+        "explanationAr": "سمع فيكتور صرخة حادة من غرفة إليزابيث، مما أدى إلى اكتشاف مقتلها."
+      },
+      {
+        "id": "frankenstein_ch26_q4",
+        "questionEn": "How did the magistrate initially react to Victor's story about the creature?",
+        "questionAr": "كيف كانت ردة فعل القاضي في البداية تجاه قصة فيكتور عن المخلوق؟",
+        "options": [
+          "He immediately ordered a full military manhunt.",
+          "He laughed openly and accused Victor of committing the crime himself.",
+          "He listened with a half-kind of belief given to supernatural tales, but hesitated to act officially.",
+          "He refused to listen and threw Victor out of his office."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The magistrate listened with half-belief like a tale of spirits, but his incredulity returned when asked to take official action.",
+        "explanationAr": "استمع القاضي بنصف تصديق وكأنها حكاية أرواح، لكن شكوكه عادت عندما طلب منه اتخاذ إجراء رسمي."
+      },
+      {
+        "id": "frankenstein_ch26_q5",
+        "questionEn": "What did Victor declare to be the devouring and only passion of his soul at the end of the chapter?",
+        "questionAr": "ماذا أعلن فيكتور أنه الشغف الوحيد والمستهلك لروحه في نهاية الفصل؟",
+        "options": [
+          "Revenge",
+          "Scientific discovery",
+          "Sorrow for Elizabeth",
+          "Fame and glory"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Victor confesses that revenge is the devouring and only passion of his soul.",
+        "explanationAr": "يعترف فيكتور بأن الانتقام هو الشغف الوحيد والمستهلك لروحه."
+      }
+    ],
+    "27": [
+      {
+        "id": "frankenstein_ch27_q1",
+        "questionEn": "What single emotion kept Victor Frankenstein alive and gave him composure after leaving Geneva?",
+        "questionAr": "ما هو الشعور الوحيد الذي أبقى فيكتور فرانكشتاين على قيد الحياة وأمنحه الرباطة بعد مغادرة جنيف؟",
+        "options": [
+          "Hope of reconciliation",
+          "Deep remorse",
+          "Revenge",
+          "Fear of the unknown"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Victor states that revenge alone endowed him with strength and kept him alive to pursue his adversary.",
+        "explanationAr": "يصرح فيكتور أن الانتقام وحده هو ما منحه القوة وأبقاه على قيد الحياة لمطاردة خصمه."
+      },
+      {
+        "id": "frankenstein_ch27_q2",
+        "questionEn": "Where did Victor go to make his solemn vow of vengeance upon quitting Geneva?",
+        "questionAr": "إ إلى أين ذهب فيكتور ليؤدي قسم الانتقام المهيب عند مغادرته جنيف؟",
+        "options": [
+          "The family estate in Belrive",
+          "The cemetery where William, Elizabeth, and his father were buried",
+          "The top of Mount Blanc",
+          "A secluded cave near the lake"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Victor wandered to the cemetery and approached the tombs of William, Elizabeth, and his father before making his oath.",
+        "explanationAr": "تجه فيكتور إلى المقبرة واقترب من قبور ويليام وإليزابيث ووالده قبل أن يؤدي قسمه."
+      },
+      {
+        "id": "frankenstein_ch27_q3",
+        "questionEn": "How did the creature respond to Victor's passionate oath of vengeance at the cemetery?",
+        "questionAr": "كيف رد المخلوق على قسم فيكتور العاطفي بالانتقام في المقبرة؟",
+        "options": [
+          "He attacked Victor physically",
+          "He begged for forgiveness",
+          "He answered with a loud and fiendish laugh",
+          "He remained completely silent and fled"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The creature answered the stillness of the night with a loud and fiendish laugh that rang in Victor's ears.",
+        "explanationAr": "أجاب المخلوق سكون الليل بضحكة عالية وشيطانية دوت في آذان فيكتور."
+      },
+      {
+        "id": "frankenstein_ch27_q4",
+        "questionEn": "What final fate does the creature plan for himself at the end of the chapter?",
+        "questionAr": "ما هو المصير الأخير الذي يخطط له المخلوق لنفسه في نهاية الفصل؟",
+        "options": [
+          "To rule over a new race of monsters",
+          "To hide secretly among human civilization",
+          "To build a funeral pile on an ice raft and burn himself to ashes",
+          "To surrender to authorities in Europe"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The creature announces he will seek the northern extremity of the globe, build a funeral pile, and consume his frame to ashes.",
+        "explanationAr": "يعلن المخلوق أنه سيبحث عن أقصى شمال الكرة الأرضية، ويبني محرقة جنائزية، ويحرق جسده إلى رماد."
+      },
+      {
+        "id": "frankenstein_ch27_q5",
+        "questionEn": "According to the creature, what is worse than the physical agony he has suffered?",
+        "questionAr": "وفقاً للمخلوق، ما هو الأسوأ من العذاب الجسدي الذي عاناه؟",
+        "options": [
+          "The bitter sting of remorse",
+          "The loneliness of the ice",
+          "The hatred of Victor Frankenstein",
+          "The loss of his creator"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The creature states that his agony was superior because the bitter sting of remorse would not cease to rankle in his wounds.",
+        "explanationAr": "صرح المخلوق أن عذابه كان أشد لأن لسعة الندم المريرة لن تتوقف عن الإيلام في جروحه."
+      }
+    ]
+  }
+}

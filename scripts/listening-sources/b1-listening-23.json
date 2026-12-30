@@ -1,0 +1,398 @@
+{
+  "id": "b1-listening-23",
+  "level": "B1",
+  "orderInLevel": 23,
+  "titleAr": "توضيح أسباب تأخر الشحن وخطط التلافي",
+  "titleEn": "Explaining Shipping Delays to a Retail Partner",
+  "scenarioAr": "تعقد مديرة العمليات هند ومنسق اللوجستيات بلال وممثلة الدعم آية مكالمة مع المشتري تريفور لشرح تأخر شحنة الملابس الشتوية. يوضحون أسباب التأخير بسبب الضباب ونقص الشاحنات، والخطوات العملية التي نفذوها حتى تصل البضاعة قبل نهاية الأسبوع.",
+  "scenarioEn": "Operations manager Hend, logistics coordinator Bilal, and support agent Aya explain a delayed winter clothing shipment to retail buyer Trevor. They break down the fog and driver shortage behind the slip and outline the rerouting steps taken so shelves stay stocked on time.",
+  "shortScenarioAr": "توضح هند وبلال وآية للمشتري تريفور أسباب تأخر الشحن وخطط المعالجة.",
+  "shortScenarioEn": "Hend, Bilal, and Aya explain shipping delays and fixes to retail buyer Trevor.",
+  "topicAr": "روابط الغرض والسبب والنتيجة (in order to / so that / due to / therefore)",
+  "shortTopicEn": "Purpose, Cause & Result",
+  "shortTopicAr": "روابط الغرض والسبب والنتيجة",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Hend",
+      "roleEn": "Operations Manager",
+      "roleAr": "مديرة عمليات",
+      "voice": "theia",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Bilal",
+      "roleEn": "Logistics Coordinator",
+      "roleAr": "منسق لوجستيات",
+      "voice": "mars",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Trevor",
+      "roleEn": "Retail Buyer",
+      "roleAr": "مشتري تجزئة",
+      "voice": "hyperion",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "D",
+      "name": "Aya",
+      "roleEn": "Customer Support Agent",
+      "roleAr": "مسؤولة دعم عملاء",
+      "voice": "phoebe",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b1-23-t1",
+      "speaker": "A",
+      "text": "Thanks for jumping on this call, Trevor. We called early in order to explain Monday's shipment delay honestly.",
+      "translationAr": "شكراً لانضمامك إلى هذه المكالمة يا تريفور. اتصلنا مبكراً كي نشرح تأخر شحنة الإثنين بصدق."
+    },
+    {
+      "id": "b1-23-t2",
+      "speaker": "C",
+      "text": "I appreciate the heads-up, Hend. Our weekend display sits empty, so what held up the pallets?",
+      "translationAr": "أقدّر التنبيه المسبق يا هند. واجهة عرض عطلة نهاية الأسبوع ما زالت فارغة، فما الذي أخّر المنصات؟"
+    },
+    {
+      "id": "b1-23-t3",
+      "speaker": "B",
+      "text": "The port closed for twelve hours due to dense coastal fog, and trucks waited outside until noon.",
+      "translationAr": "أُغلق الميناء لاثنتي عشرة ساعة بسبب الضباب الساحلي الكثيف، وانتظرت الشاحنات بالخارج حتى الظهر."
+    },
+    {
+      "id": "b1-23-t4",
+      "speaker": "D",
+      "text": "Owing to a regional driver shortage, our carrier also lost two morning slots right after reopening.",
+      "translationAr": "ونظراً لنقص إقليمي في السائقين، فقد الناقل أيضاً فترتي تحميل صباحيتين فور إعادة الفتح."
+    },
+    {
+      "id": "b1-23-t5",
+      "speaker": "C",
+      "text": "That's frustrating. Since our winter ad already started running, shoppers will expect those coats by Friday.",
+      "translationAr": "هذا محبط. وبما أن إعلاننا الشتوي بدأ بالعمل بالفعل، فسيتوقع المتسوقون وجود تلك المعاطف بحلول الجمعة."
+    },
+    {
+      "id": "b1-23-t6",
+      "speaker": "A",
+      "text": "Completely understood. We split the shipment into two vans so that your flagship store can stock first.",
+      "translationAr": "مفهوم تماماً. قسّمنا الشحنة على شاحنتين صغيرتين كي يتمكن متجرك الرئيسي من التخزين أولاً."
+    },
+    {
+      "id": "b1-23-t7",
+      "speaker": "B",
+      "text": "We also booked an overnight highway route so as not to hit morning city traffic near the mall.",
+      "translationAr": "كما حجزنا مسار طريق سريع ليلي لكي لا نعلق في ازدحام المدينة الصباحي قرب المول."
+    },
+    {
+      "id": "b1-23-t8",
+      "speaker": "D",
+      "text": "Because of that rerouting, tracking links changed; therefore, I just emailed fresh links to every branch manager.",
+      "translationAr": "وبسبب تغيير المسار ذاك تغيّرت روابط التتبع؛ ولذلك أرسلتُ للتو روابط جديدة لكل مدير فرع."
+    },
+    {
+      "id": "b1-23-t9",
+      "speaker": "C",
+      "text": "Okay, that helps a lot! Wait—will those express vans add surprise freight charges to my invoice?",
+      "translationAr": "حسناً، ذلك يساعد كثيراً! لحظة—هل ستضيف تلك الشاحنات السريعة رسوم شحن مفاجئة لفاتورتي؟"
+    },
+    {
+      "id": "b1-23-t10",
+      "speaker": "A",
+      "text": "Not at all! Since the delay happened on our carrier's side, we are covering the extra express cost.",
+      "translationAr": "إطلاقاً! بما أن التأخير حدث من جهة ناقلنا، فنحن نغطي تكلفة الشحن السريع الإضافية."
+    },
+    {
+      "id": "b1-23-t11",
+      "speaker": "B",
+      "text": "Consequently, your unit price stays completely unchanged, and unloading begins Thursday at six a.m.",
+      "translationAr": "وبالتالي يظل سعر الوحدة دون أي تغيير، ويبدأ التفريغ الخميس الساعة السادسة صباحاً."
+    },
+    {
+      "id": "b1-23-t12",
+      "speaker": "C",
+      "text": "Honestly, Thursday at six works—though I need exact carton counts so that my floor team can prep hangers.",
+      "translationAr": "بصراحة، الخميس في السادسة مناسب—لكنني أحتاج أعداد الكراتين بدقة كي يجهّز فريقي الشماعات."
+    },
+    {
+      "id": "b1-23-t13",
+      "speaker": "D",
+      "text": "I'll send the packing list right after we hang up in order to confirm sizes and colors.",
+      "translationAr": "سأرسل قائمة التعبئة فور إنهاء المكالمة كي نؤكد المقاسات والألوان."
+    },
+    {
+      "id": "b1-23-t14",
+      "speaker": "A",
+      "text": "For December orders, we're adding a secondary port warehouse so as not to rely on one harbor.",
+      "translationAr": "وبالنسبة لطلبات ديسمبر، نضيف مستودع ميناء ثانياً كي لا نعتمد على ميناء واحد."
+    },
+    {
+      "id": "b1-23-t15",
+      "speaker": "B",
+      "text": "We're also locking in backup drivers early because December demand always spikes across the coast.",
+      "translationAr": "كما نثبّت سائقين احتياطيين مبكراً لأن الطلب في ديسمبر يرتفع دائماً عبر الساحل."
+    },
+    {
+      "id": "b1-23-t16",
+      "speaker": "C",
+      "text": "As a result, both our main branch and our outlet shops should avoid empty racks during the holidays.",
+      "translationAr": "ونتيجةً لذلك، سيتجنب فرعنا الرئيسي ومتاجر التصفية الرفوف الفارغة خلال العطلات."
+    },
+    {
+      "id": "b1-23-t17",
+      "speaker": "D",
+      "text": "Wait—let's keep a direct SMS alert active so that your buyer desk gets updates every four hours.",
+      "translationAr": "لحظة—لنبقِ تنبيه الرسائل النصية مفعّلاً كي يتلقى مكتب المشتريات تحديثات كل أربع ساعات."
+    },
+    {
+      "id": "b1-23-t18",
+      "speaker": "A",
+      "text": "Great call, Aya. Trevor, thank you for staying patient owing to the weather disruptions.",
+      "translationAr": "قرار ممتاز يا آية. تريفور، شكراً لصبرك نظراً لاضطرابات الطقس."
+    },
+    {
+      "id": "b1-23-t19",
+      "speaker": "B",
+      "text": "I'll text you the driver's gate photo as soon as van one clears the warehouse exit tonight.",
+      "translationAr": "سأرسل لك صورة بوابة السائق فور خروج الشاحنة الأولى من المستودع الليلة."
+    },
+    {
+      "id": "b1-23-t20",
+      "speaker": "C",
+      "text": "Sounds solid—I'll tell my morning crew to open the loading bay right at five forty-five!",
+      "translationAr": "يبدو محكماً—سأخبر طاقمي الصباحي بفتح رصيف التحميل في الخامسة وخمس وأربعين دقيقة تماماً!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Connect purposes, causes, and results accurately with clauses vs. noun phrases.",
+    "roleAr": "تُستخدم لربط الغرض والسبب والنتيجة بدقة مع التمييز بين الجملة الكاملة والعبارة الاسمية.",
+    "topicEn": "Purpose, Cause & Result Connectors",
+    "topicAr": "روابط الغرض والسبب والنتيجة (in order to / so that / due to / therefore)",
+    "patternFormula": "Purpose: in order (not) to / so as (not) to + verb | so that + Subject + can/could/will | Cause: because/since + clause vs. due to/owing to/because of + noun | Result: therefore / consequently / as a result",
+    "explanationAr": "قواعد الربط الاحترافية في B1: (1) الغرض: نستخدم in order (not) to / so as (not) to + المصدر حين يكون الفاعل واحداً (called in order to explain / so as not to hit traffic)، أما عند اختلاف الفاعل أو وجود modal فنستخدم so that + فاعل + can/could/will (so that your flagship store can stock first). (2) السبب: الروابط because / since / as يتبعها جملة كاملة (since our ad started)، بينما due to / owing to / because of يتبعها اسم أو عبارة اسمية فقط! (due to dense coastal fog — خطأ شائع: due to the port closed). (3) النتيجة الرسمية: therefore / consequently / as a result تتبعها فاصلة.",
+    "explanationEn": "Formal B1 connectors work in strict pairs: (1) Purpose: 'in order (not) to / so as (not) to' + base verb; use 'so that + subject + can/could/will' especially when the subject changes. (2) Cause: 'because / since / as' + full CLAUSE; 'because of / due to / owing to' + NOUN phrase ONLY (NEVER 'due to it rained'). (3) Result: 'therefore / consequently / as a result' introduce the outcome after a semicolon or period.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 2,
+        "highlight": "due to dense coastal fog",
+        "noteAr": "due to يتبعها عبارة اسمية (dense coastal fog) وليس جملة فعلية كاملة.",
+        "noteEn": "'Due to' must be followed by a noun phrase, never a full clause."
+      },
+      {
+        "segmentIndex": 5,
+        "highlight": "so that your flagship store can stock",
+        "noteAr": "بعد so that نضع فاعلاً مختلفاً + modal (can) للتعبير عن الغرض.",
+        "noteEn": "'So that' + subject + can expresses purpose when the subject changes."
+      },
+      {
+        "segmentIndex": 6,
+        "highlight": "so as not to hit",
+        "noteAr": "نفي الغرض: so as not to + المصدر المجرد (وليس so as to not أو to don't).",
+        "noteEn": "Negative purpose places 'not' before 'to': so as not to + base verb."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "Because of that rerouting ... therefore,",
+        "noteAr": "Because of + عبارة اسمية للسبب، وtherefore, لربط النتيجة.",
+        "noteEn": "'Because of' takes a noun phrase; 'therefore' introduces the formal result."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "heads-up",
+      "ipa": "/ˈhedz ʌp/",
+      "meaningEn": "an early warning about an upcoming change or problem",
+      "meaningAr": "تنبيه مسبق",
+      "wordType": "noun",
+      "example": "Trevor thanked Hend for the early heads-up."
+    },
+    {
+      "chunk": "dense coastal fog",
+      "ipa": "/dens ˈkoʊstəl fɑːɡ/",
+      "meaningEn": "very thick mist near the sea blocking visibility",
+      "meaningAr": "ضباب ساحلي كثيف",
+      "wordType": "noun phrase",
+      "example": "The port shut down due to dense coastal fog."
+    },
+    {
+      "chunk": "driver shortage",
+      "ipa": "/ˈdraɪvər ˈʃɔːrtɪdʒ/",
+      "meaningEn": "not having enough available truck drivers",
+      "meaningAr": "نقص في السائقين",
+      "wordType": "noun phrase",
+      "example": "Owing to a driver shortage, two morning slots disappeared."
+    },
+    {
+      "chunk": "flagship store",
+      "ipa": "/ˈflæɡʃɪp stɔːr/",
+      "meaningEn": "a company's largest and most important main shop",
+      "meaningAr": "المتجر الرئيسي",
+      "wordType": "noun phrase",
+      "example": "Van one heads straight to the flagship store."
+    },
+    {
+      "chunk": "rerouting",
+      "ipa": "/ˌriːˈraʊtɪŋ/",
+      "meaningEn": "sending a shipment along a different road or path",
+      "meaningAr": "تغيير مسار الشحن",
+      "wordType": "noun",
+      "example": "The rerouting changed all tracking links."
+    },
+    {
+      "chunk": "freight charges",
+      "ipa": "/freɪt ˈtʃɑːrdʒɪz/",
+      "meaningEn": "fees charged for transporting commercial goods",
+      "meaningAr": "رسوم الشحن",
+      "wordType": "noun phrase",
+      "example": "There are no extra freight charges on Trevor's invoice."
+    },
+    {
+      "chunk": "unit price",
+      "ipa": "/ˈjuːnɪt praɪs/",
+      "meaningEn": "the cost of one single item in a bulk order",
+      "meaningAr": "سعر الوحدة",
+      "wordType": "noun phrase",
+      "example": "The unit price stays completely unchanged."
+    },
+    {
+      "chunk": "packing list",
+      "ipa": "/ˈpækɪŋ lɪst/",
+      "meaningEn": "the itemized sheet listing every carton, size, and color",
+      "meaningAr": "قائمة التعبئة",
+      "wordType": "noun phrase",
+      "example": "Aya will email the packing list right after the call."
+    },
+    {
+      "chunk": "empty racks",
+      "ipa": "/ˈempti ræks/",
+      "meaningEn": "bare clothing stands with no items left to sell",
+      "meaningAr": "رفوف عرض فارغة",
+      "wordType": "noun phrase",
+      "example": "Backup drivers help stores avoid empty racks."
+    },
+    {
+      "chunk": "loading bay",
+      "ipa": "/ˈloʊdɪŋ beɪ/",
+      "meaningEn": "the rear store area where delivery trucks unload",
+      "meaningAr": "رصيف التحميل والتفريغ",
+      "wordType": "noun phrase",
+      "example": "The morning crew opens the loading bay at five forty-five."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b1-23-q1",
+      "questionEn": "Why did the port close for twelve hours?",
+      "questionAr": "لماذا أُغلق الميناء لمدة اثنتي عشرة ساعة؟",
+      "options": [
+        "Due to a holiday",
+        "Due to dense coastal fog",
+        "Because the flagship store closed",
+        "Due to missing hangers"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "أوضح بلال أن الميناء أُغلق لاثنتي عشرة ساعة بسبب الضباب الساحلي الكثيف.",
+      "explanationEn": "Bilal explains the port closed for twelve hours due to dense coastal fog."
+    },
+    {
+      "id": "b1-23-q2",
+      "questionEn": "Who emailed fresh tracking links to every branch manager?",
+      "questionAr": "من أرسل روابط التتبع الجديدة بالبريد إلى كل مدير فرع؟",
+      "options": [
+        "Hend",
+        "Bilal",
+        "Trevor",
+        "Aya, the customer support agent"
+      ],
+      "correctIndex": 3,
+      "explanationAr": "آية مسؤولة دعم العملاء هي من أرسلت روابط التتبع المحدّثة لكل مدير فرع.",
+      "explanationEn": "Aya says she just emailed fresh tracking links to every branch manager."
+    },
+    {
+      "id": "b1-23-q3",
+      "questionEn": "Who pays for the extra express van cost?",
+      "questionAr": "من يتحمل التكلفة الإضافية للشاحنات السريعة؟",
+      "options": [
+        "Trevor's retail chain",
+        "Shoppers at checkout",
+        "Hend's company covers it",
+        "The branch managers split it"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "أكدت هند أن شركتهم تغطي التكلفة الإضافية لأن التأخير حدث من جهة ناقلهم.",
+      "explanationEn": "Hend confirms her company covers the extra express cost since the carrier caused the delay."
+    },
+    {
+      "id": "b1-23-q4",
+      "questionEn": "How are they preventing similar delays for December orders?",
+      "questionAr": "كيف يمنعون تكرار تأخيرات مشابهة في طلبات ديسمبر؟",
+      "options": [
+        "Canceling winter ads",
+        "Adding a secondary port warehouse and backup drivers",
+        "Using only small cars",
+        "Shipping two months late"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "تضيف الشركة مستودع ميناء ثانياً وتثبّت سائقين احتياطيين مبكراً.",
+      "explanationEn": "They are adding a secondary port warehouse and locking in backup drivers early."
+    },
+    {
+      "id": "b1-23-q5",
+      "questionEn": "Choose the grammatically correct sentence using 'due to':",
+      "questionAr": "اختر الجملة الصحيحة باستخدام due to:",
+      "options": [
+        "The port closed due to it was foggy.",
+        "The port closed due to dense coastal fog.",
+        "The port closed due to fog blocked ships.",
+        "Due to the port closed, trucks waited."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "due to يتبعها اسم أو عبارة اسمية فقط (dense coastal fog) وليس جملة كاملة.",
+      "explanationEn": "'Due to' requires a noun phrase, not a subject + verb clause.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-23-q6",
+      "questionEn": "Complete the purpose sentence: We booked an overnight route ___ hit morning traffic.",
+      "questionAr": "أكمل جملة الغرض: We booked an overnight route ___ hit morning traffic.",
+      "options": [
+        "so as not to",
+        "so that not",
+        "due to not",
+        "in order don't"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "صيغة نفي الغرض الصحيحة هي so as not to + المصدر المجرد.",
+      "explanationEn": "Use 'so as not to' + base verb for negative purpose.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-23-q7",
+      "questionEn": "Complete the clause: We split the order ___ your flagship store can stock first.",
+      "questionAr": "أكمل الجملة: We split the order ___ your flagship store can stock first.",
+      "options": [
+        "in order to",
+        "because of",
+        "so that",
+        "owing to"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "عندما يتبعها فاعل + فعل ناقص (your flagship store can) نستخدم so that.",
+      "explanationEn": "Use 'so that' before a clause with a subject and modal (store can stock).",
+      "testsGrammar": true
+    }
+  ]
+}

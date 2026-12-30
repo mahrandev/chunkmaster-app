@@ -1,0 +1,398 @@
+{
+  "id": "b1-listening-16",
+  "level": "B1",
+  "orderInLevel": 16,
+  "titleAr": "الاستعداد لتفتيش السلامة السنوي",
+  "titleEn": "Preparing for an External Safety Audit",
+  "scenarioAr": "يتعاون مدير العمليات أيمن ومهندسة السلامة سلوى وفني المعمل لوكاس والمساعدة الإدارية منى قبل وصول مفتش السلامة الخارجي. يراجعون التحذيرات العاجلة، وما كان من المفترض تجهيزه مسبقاً، وما لا داعي لطباعته قبل أن يكتشفوا خزانة كيميائية غير مقفلة.",
+  "scenarioEn": "Operations manager Ayman, safety engineer Salwa, lab technician Lukas, and assistant Mona prepare for an external safety audit. They review urgent warnings, overdue items the courier was supposed to deliver, and documents they needn't print, before catching an unlocked cabinet right as the inspector pulls in.",
+  "shortScenarioAr": "يستعد أربعة موظفين لإصلاح ملاحظات السلامة قبل وصول المفتش السنوي.",
+  "shortScenarioEn": "Four staff members rush to fix safety checklists before an annual audit arrives.",
+  "topicAr": "درجات النصيحة الملحة والالتزام المتوقع (had better / ought to / be supposed to / needn't)",
+  "shortTopicEn": "Urgent Advice & Expectations",
+  "shortTopicAr": "النصيحة الملحة والالتزام المتوقع",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Ayman",
+      "roleEn": "Operations Manager",
+      "roleAr": "مدير العمليات",
+      "voice": "orpheus",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Salwa",
+      "roleEn": "Safety Engineer",
+      "roleAr": "مهندسة سلامة",
+      "voice": "cora",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Lukas",
+      "roleEn": "Lab Technician",
+      "roleAr": "فني معمل",
+      "voice": "draco",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    },
+    {
+      "id": "D",
+      "name": "Mona",
+      "roleEn": "Admin Assistant",
+      "roleAr": "مساعدة إدارية",
+      "voice": "phoebe",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b1-16-t1",
+      "speaker": "A",
+      "text": "Good morning, everyone. The external auditor was supposed to arrive at nine, so we have twenty minutes left.",
+      "translationAr": "صباح الخير جميعاً. كان من المفترض أن يصل المدقق الخارجي التاسعة، لذا بقيت لدينا عشرون دقيقة."
+    },
+    {
+      "id": "b1-16-t2",
+      "speaker": "B",
+      "text": "Then we'd better check every station right now, or we could lose points on the final score.",
+      "translationAr": "إذن من الأفضل أن نفحص كل محطة الآن، وإلا قد نخسر نقاطاً في التقييم النهائي."
+    },
+    {
+      "id": "b1-16-t3",
+      "speaker": "C",
+      "text": "I replaced the eyewash signs upstairs, though the courier was supposed to deliver fresh gloves yesterday.",
+      "translationAr": "استبدلتُ لافتات غسل العيون بالأعلى، رغم أنه كان من المفترض أن يسلّم الساعي قفازات جديدة أمس."
+    },
+    {
+      "id": "b1-16-t4",
+      "speaker": "D",
+      "text": "Oh, those gloves arrived at eight! Should I print all fifty pages of the archived reports?",
+      "translationAr": "أوه، وصلت تلك القفازات الساعة الثامنة! هل أطبع الخمسين صفحة كلها من التقارير المؤرشفة؟"
+    },
+    {
+      "id": "b1-16-t5",
+      "speaker": "B",
+      "text": "No, Mona, you needn't print old archives—digital copies on the tablet are completely fine.",
+      "translationAr": "لا يا منى، لا داعي لطباعة الأرشيف القديم—فالنسخ الرقمية على الجهاز اللوحي كافية تماماً."
+    },
+    {
+      "id": "b1-16-t6",
+      "speaker": "A",
+      "text": "Right! We also don't need to empty the recycling bin yet, since it's under half full.",
+      "translationAr": "صحيح! ولسنا بحاجة لتفريغ سلة إعادة التدوير بعد، لأنها أقل من النصف."
+    },
+    {
+      "id": "b1-16-t7",
+      "speaker": "C",
+      "text": "By the way, I think we ought to replace that flickering bulb beside the fire exit.",
+      "translationAr": "بالمناسبة، أعتقد أنه ينبغي أن نستبدل ذلك المصباح الوامض بجانب مخرج الطوارئ."
+    },
+    {
+      "id": "b1-16-t8",
+      "speaker": "A",
+      "text": "Good catch! You'd better not forget the ladder lock while changing it, Lukas.",
+      "translationAr": "ملاحظة ذكية! من الأفضل ألا تنسى قفل السلم أثناء تغييره يا لوكاس."
+    },
+    {
+      "id": "b1-16-t9",
+      "speaker": "D",
+      "text": "Wait—isn't the yellow chemical cabinet supposed to stay locked during every morning check?",
+      "translationAr": "انتظروا—أليس من المفترض أن تبقى خزانة الكيماويات الصفراء مقفلة خلال كل فحص صباحي؟"
+    },
+    {
+      "id": "b1-16-t10",
+      "speaker": "B",
+      "text": "Oh no, it's cracked open! Nobody touched it? That would fail our audit immediately!",
+      "translationAr": "يا إلهي، إنها مواربة! ألم يلمسها أحد؟ ذلك سيُفشل تفتيشنا فوراً!"
+    },
+    {
+      "id": "b1-16-t11",
+      "speaker": "C",
+      "text": "Let me lock it right now—I'll verify every bottle seal inside before closing the latch.",
+      "translationAr": "دعوني أقفلها الآن—سأتحقق من ختم كل زجاجة بالداخل قبل إغلاق المزلاج."
+    },
+    {
+      "id": "b1-16-t12",
+      "speaker": "A",
+      "text": "Thanks, Lukas. Staff members ought to sign the key log every single time they open it.",
+      "translationAr": "شكراً يا لوكاس. ينبغي للموظفين التوقيع في سجل المفاتيح في كل مرة يفتحونها فيها."
+    },
+    {
+      "id": "b1-16-t13",
+      "speaker": "D",
+      "text": "And I just got a text—the auditor's car is entering the front parking lot right now!",
+      "translationAr": "ووصلتني رسالة للتو—سيارة المدقق تدخل موقف السيارات الأمامي الآن!"
+    },
+    {
+      "id": "b1-16-t14",
+      "speaker": "B",
+      "text": "We'd better tuck those loose floor cables into the tray before walking him down the corridor.",
+      "translationAr": "من الأفضل أن ندخل كابلات الأرضية السائبة في مجراها قبل اصطحابه عبر الممر."
+    },
+    {
+      "id": "b1-16-t15",
+      "speaker": "A",
+      "text": "Mona, you needn't bring tea to the lab since drinks aren't supposed to enter safety zones.",
+      "translationAr": "منى، لا داعي لإحضار الشاي للمعمل لأن المشروبات غير مفترض أن تدخل مناطق السلامة."
+    },
+    {
+      "id": "b1-16-t16",
+      "speaker": "C",
+      "text": "Cabinet locked, seals intact, and the fire-exit light is bright and steady now!",
+      "translationAr": "الخزانة مقفلة، الأختام سليمة، وضوء مخرج الطوارئ ساطع وثابت الآن!"
+    },
+    {
+      "id": "b1-16-t17",
+      "speaker": "B",
+      "text": "Phew! Also, we ought to schedule monthly spot checks so we're never rushing like this again.",
+      "translationAr": "يا للارتياح! كما ينبغي أن نجدول فحوصات شهرية مفاجئة كي لا نتسرع هكذا مجدداً."
+    },
+    {
+      "id": "b1-16-t18",
+      "speaker": "D",
+      "text": "Agreed! Should I greet the auditor at reception and hand him his visitor badge?",
+      "translationAr": "متفقون! هل أستقبل المدقق عند الاستقبال وأسلمه بطاقة الزائر؟"
+    },
+    {
+      "id": "b1-16-t19",
+      "speaker": "A",
+      "text": "Yes, please! And remind him we don't need to start on floor two if he prefers the main lab.",
+      "translationAr": "نعم من فضلكِ! وذكّريه بأننا لسنا بحاجة للبدء بالطابق الثاني إن فضّل المعمل الرئيسي."
+    },
+    {
+      "id": "b1-16-t20",
+      "speaker": "B",
+      "text": "Awesome teamwork, everyone—now we're truly ready to pass this audit cleanly!",
+      "translationAr": "عمل جماعي رائع جميعاً—الآن نحن مستعدون حقاً لاجتياز هذا التفتيش بنظافة!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Give urgent warnings, sensible advice, state expectations, and say something is not necessary.",
+    "roleAr": "تُستخدم لتقديم التحذيرات العاجلة والنصائح والالتزامات المتوقعة وبيان عدم الضرورة.",
+    "topicEn": "Had better, Ought to, Be supposed to & Needn't",
+    "topicAr": "درجات النصيحة الملحة والالتزام المتوقع (had better / ought to / be supposed to / needn't)",
+    "patternFormula": "had better ('d better) (not) + base verb (NO to) | ought to + base verb | be supposed to + base verb | needn't + base verb vs. don't need to + base verb",
+    "explanationAr": "أربع صيغ أساسية للنصيحة والتوقعات في العمل: (1) had better ('d better) للنصيحة الملحة ذات عاقبة قريبة، ويتبعها المصدر المجرد بدون to أبداً (we'd better check — خطأ: we'd better to check)، ونفيها had better not (وليس hadn't better): You'd better not forget. (2) ought to + المصدر للنصيحة الموضوعية أو الواجب الأخلاقي (we ought to replace / staff ought to sign). (3) be supposed to + المصدر للقواعد والتوقعات، وكثيراً ما تُشير في الماضي لشيء لم يحدث كما هو متوقع (was supposed to deliver gloves yesterday). (4) عدم الضرورة: needn't + المصدر بدون to (you needn't print) تساوي don't need to + المصدر.",
+    "explanationEn": "Four key forms for strong advice and expectations: (1) had better ('d better) gives an urgent warning with a consequence; ALWAYS use the base verb without to (we'd better check), and negative is had better NOT (You'd better not forget). (2) ought to + base verb gives sensible advice or duty. (3) be supposed to expresses rules or expectations—in the past it often hints something did NOT happen (was supposed to arrive). (4) needn't + base verb (NO to) means the same as don't need to + base verb.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "was supposed to arrive",
+        "noteAr": "توقع في الماضي (كان من المفترض أن يصل) ويشير غالباً لتأخره.",
+        "noteEn": "Past expectation using was supposed to, often hinting a delay."
+      },
+      {
+        "segmentIndex": 1,
+        "highlight": "we'd better check",
+        "noteAr": "نصيحة عاجلة مع عاقبة: 'd better + المصدر بدون to.",
+        "noteEn": "Urgent warning: 'd better + base verb with NO to."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "you needn't print",
+        "noteAr": "needn't يتبعها المصدر مباشرة دون to (وتعادل don't need to print).",
+        "noteEn": "Needn't takes the base verb directly with NO to."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "You'd better not forget",
+        "noteAr": "نفي had better هو had better not (وليس hadn't better).",
+        "noteEn": "Negative form is had better not + base verb (never hadn't better)."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "external auditor",
+      "ipa": "/ɪkˈstɜːrnəl ˈɔːdɪtər/",
+      "meaningEn": "an independent inspector checking rules and records",
+      "meaningAr": "مدقق خارجي",
+      "wordType": "noun phrase",
+      "example": "The external auditor checks safety standards every year."
+    },
+    {
+      "chunk": "eyewash signs",
+      "ipa": "/ˈaɪwɑːʃ saɪnz/",
+      "meaningEn": "signs marking the emergency eye-cleaning station",
+      "meaningAr": "لافتات غسل العيون",
+      "wordType": "noun phrase",
+      "example": "Lukas replaced the old eyewash signs upstairs."
+    },
+    {
+      "chunk": "archived reports",
+      "ipa": "/ˈɑːrkaɪvd rɪˈpɔːrts/",
+      "meaningEn": "older reports kept safely in storage or digitally",
+      "meaningAr": "التقارير المؤرشفة",
+      "wordType": "noun phrase",
+      "example": "She needn't print the archived reports."
+    },
+    {
+      "chunk": "flickering bulb",
+      "ipa": "/ˈflɪkərɪŋ bʌlb/",
+      "meaningEn": "a light bulb turning on and off weakly",
+      "meaningAr": "مصباح وامض",
+      "wordType": "noun phrase",
+      "example": "They fixed the flickering bulb by the fire exit."
+    },
+    {
+      "chunk": "ladder lock",
+      "ipa": "/ˈlædər lɑːk/",
+      "meaningEn": "the safety catch that keeps a ladder steady",
+      "meaningAr": "قفل السلم",
+      "wordType": "noun phrase",
+      "example": "Always engage the ladder lock before climbing."
+    },
+    {
+      "chunk": "chemical cabinet",
+      "ipa": "/ˈkemɪkəl ˈkæbɪnət/",
+      "meaningEn": "a locked metal cupboard storing lab chemicals",
+      "meaningAr": "خزانة الكيماويات",
+      "wordType": "noun phrase",
+      "example": "The yellow chemical cabinet must stay locked."
+    },
+    {
+      "chunk": "key log",
+      "ipa": "/kiː lɔːɡ/",
+      "meaningEn": "the sheet where staff write when they take a key",
+      "meaningAr": "سجل المفاتيح",
+      "wordType": "noun phrase",
+      "example": "Staff ought to sign the key log every time."
+    },
+    {
+      "chunk": "safety zones",
+      "ipa": "/ˈseɪfti zoʊnz/",
+      "meaningEn": "protected lab areas with strict safety rules",
+      "meaningAr": "مناطق السلامة",
+      "wordType": "noun phrase",
+      "example": "Drinks are not allowed inside safety zones."
+    },
+    {
+      "chunk": "spot checks",
+      "ipa": "/spɑːt tʃeks/",
+      "meaningEn": "short surprise inspections done regularly",
+      "meaningAr": "فحوصات مفاجئة",
+      "wordType": "noun phrase",
+      "example": "Monthly spot checks keep the lab always ready."
+    },
+    {
+      "chunk": "visitor badge",
+      "ipa": "/ˈvɪzɪtər bædʒ/",
+      "meaningEn": "a name card worn by guests entering a building",
+      "meaningAr": "بطاقة الزائر",
+      "wordType": "noun phrase",
+      "example": "Mona will hand the auditor his visitor badge."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b1-16-q1",
+      "questionEn": "Why does Salwa tell Mona she needn't print the fifty-page archived reports?",
+      "questionAr": "لماذا تخبر سلوى منى أنه لا داعي لطباعة الخمسين صفحة من التقارير المؤرشفة؟",
+      "options": [
+        "The printer is out of ink",
+        "Digital copies on the tablet are fine",
+        "The auditor hates reading",
+        "The reports were lost"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت سلوى إن النسخ الرقمية على الجهاز اللوحي مقبولة تماماً.",
+      "explanationEn": "Salwa explains that digital copies on the tablet are completely fine."
+    },
+    {
+      "id": "b1-16-q2",
+      "questionEn": "What serious mistake do they discover before the auditor enters?",
+      "questionAr": "ما الخطأ الخطير الذي يكتشفونه قبل دخول المدقق؟",
+      "options": [
+        "The recycling bin is overflowing",
+        "The gloves never arrived",
+        "The yellow chemical cabinet is cracked open",
+        "No visitor badges exist"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "لاحظت منى أن خزانة الكيماويات الصفراء غير مقفلة، وهو ما قد يُفشل التفتيش.",
+      "explanationEn": "They find the yellow chemical cabinet is cracked open instead of locked."
+    },
+    {
+      "id": "b1-16-q3",
+      "questionEn": "Who asks about the yellow chemical cabinet?",
+      "questionAr": "من يسأل عن خزانة الكيماويات الصفراء؟",
+      "options": [
+        "Ayman",
+        "Salwa",
+        "Lukas",
+        "Mona, the admin assistant"
+      ],
+      "correctIndex": 3,
+      "explanationAr": "منى المساعدة الإدارية هي من نبّهت الجميع بسؤالها إن كان مفترضاً أن تبقى مقفلة.",
+      "explanationEn": "Mona asks whether the yellow chemical cabinet is supposed to stay locked."
+    },
+    {
+      "id": "b1-16-q4",
+      "questionEn": "Why can't Mona bring tea into the lab?",
+      "questionAr": "لماذا لا تستطيع منى إحضار الشاي إلى المعمل؟",
+      "options": [
+        "The kettle is broken",
+        "Drinks aren't supposed to enter safety zones",
+        "The auditor only drinks water",
+        "There are no cups"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال أيمن إن المشروبات غير مفترض أن تدخل مناطق السلامة.",
+      "explanationEn": "Ayman reminds Mona that drinks are not supposed to enter safety zones."
+    },
+    {
+      "id": "b1-16-q5",
+      "questionEn": "Choose the correct negative urgent warning:",
+      "questionAr": "اختر التحذير العاجل المنفي الصحيح:",
+      "options": [
+        "You hadn't better forget the lock.",
+        "You'd better not forget the lock.",
+        "You'd better not to forget the lock.",
+        "You better don't forget the lock."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "نفي had better هو had better not + المصدر المجرد بدون to.",
+      "explanationEn": "The negative is had better not + base verb with NO to.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-16-q6",
+      "questionEn": "Complete the sentence: You ___ print old archives—tablet copies are fine.",
+      "questionAr": "أكمل الجملة: You ___ print old archives—tablet copies are fine.",
+      "options": [
+        "needn't to",
+        "needn't",
+        "mustn't to",
+        "don't need"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الفعل needn't يتبعه المصدر مباشرة بدون to (needn't print).",
+      "explanationEn": "Needn't is followed directly by the base verb with NO to.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-16-q7",
+      "questionEn": "What does 'The courier was supposed to deliver gloves yesterday' suggest?",
+      "questionAr": "بماذا توحي جملة 'The courier was supposed to deliver gloves yesterday'؟",
+      "options": [
+        "The courier definitely arrived early yesterday.",
+        "He was expected yesterday, hinting he was late.",
+        "Gloves were banned yesterday.",
+        "He never delivers gloves."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "was supposed to تعبّر عن توقع في الماضي وغالباً توحي أنه لم يحدث في موعده.",
+      "explanationEn": "Was supposed to expresses a past expectation, often hinting it did not happen on time.",
+      "testsGrammar": true
+    }
+  ]
+}

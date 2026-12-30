@@ -1,0 +1,376 @@
+{
+  "id": "b2-listening-21",
+  "level": "B2",
+  "orderInLevel": 21,
+  "titleAr": "مراجعة إفادات الشهود حول حادثة بسيطة في المخزن",
+  "titleEn": "Reviewing Witness Accounts of a Warehouse Incident",
+  "scenarioAr": "تجمع مديرة العمليات نور مع العامل ياسر ومنسق السلامة مازن شهادات العمال حول انزلاق منصة كرتونية في المخزن. يفرّقون بين من رأى الحادث كاملاً ومن لمح جزءاً منه، ويحسمون الاعتراضات على تغيير ساعات التحميل.",
+  "scenarioEn": "Operations manager Nour, warehouse worker Yasser, and safety coordinator Mazen piece together witness accounts after a minor pallet spill in Bay 4. They distinguish actions seen in full from actions noticed in progress, use tricky 'to + -ing' patterns, and prevent blame by uncovering a loose wheel clamp.",
+  "shortScenarioAr": "تراجع نور وياسر ومازن إفادات الشهود حول حادثة منصة في المخزن.",
+  "shortScenarioEn": "Nour, Yasser, and Mazen review witness accounts after a minor warehouse spill.",
+  "topicAr": "أنماط الأفعال المتقدمة (أفعال الحواس وto + -ing والجراند والمصدر التام)",
+  "shortTopicEn": "Advanced Verb Patterns",
+  "shortTopicAr": "أنماط الأفعال والحواس والمصدر",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Nour",
+      "roleEn": "Operations Manager",
+      "roleAr": "مديرة عمليات",
+      "voice": "athena",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Yasser",
+      "roleEn": "Warehouse Worker",
+      "roleAr": "عامل مخزن",
+      "voice": "mars",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Mazen",
+      "roleEn": "Safety Coordinator",
+      "roleAr": "منسق سلامة",
+      "voice": "odysseus",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b2-21-t1",
+      "speaker": "A",
+      "text": "Thanks for meeting right away. Nobody was hurt in Bay Four, and I'm committed to keeping our report fair.",
+      "translationAr": "شكراً للاجتماع فوراً. لم يُصب أحد في الرصيف الرابع، وأنا ملتزمة بإبقاء تقريرنا عادلاً."
+    },
+    {
+      "id": "b2-21-t2",
+      "speaker": "B",
+      "text": "I appreciate that, Nour. I saw the pallet cart tipping sideways while I was walking past the tape shelf.",
+      "translationAr": "أقدّر ذلك يا نور. رأيتُ عربة المنصات تميل جانبياً بينما كنت أمشي بمحاذاة رف الأشرطة."
+    },
+    {
+      "id": "b2-21-t3",
+      "speaker": "C",
+      "text": "Wait, Yasser—did you actually watch the driver lock the rear wheel brake before stepping off?",
+      "translationAr": "لحظة يا ياسر—هل شاهدتَ السائق يقفل مكبح العجلة الخلفية كاملاً قبل نزوله؟"
+    },
+    {
+      "id": "b2-21-t4",
+      "speaker": "B",
+      "text": "Yes, I definitely saw him pull the brake lever all the way down and test it twice.",
+      "translationAr": "نعم، رأيتُه بكل تأكيد يسحب ذراع المكبح للأسفل كاملاً ويختبره مرتين."
+    },
+    {
+      "id": "b2-21-t5",
+      "speaker": "A",
+      "text": "Good to note! Then the cart appears to have rolled after a bolt snapped inside the clamp.",
+      "translationAr": "جيد تدوين ذلك! إذن يبدو أن العربة تحركت بعد انكسار برغي داخل المشبك."
+    },
+    {
+      "id": "b2-21-t6",
+      "speaker": "C",
+      "text": "Right—I inspected the axle just now, and the contractor admitted to skipping last month's wheel check.",
+      "translationAr": "صحيح—فحصتُ المحور للتو، واعترف المتعاقد بتخطي فحص العجلات الشهر الماضي."
+    },
+    {
+      "id": "b2-21-t7",
+      "speaker": "A",
+      "text": "Aha! Earlier, two callers wrongly accused the night loader, yet he denied having touched Bay Four at all.",
+      "translationAr": "آها! مبكراً اتهم متصلان عامل التحميل الليلي خطأً، لكنه أنكر لمس الرصيف الرابع إطلاقاً."
+    },
+    {
+      "id": "b2-21-t8",
+      "speaker": "B",
+      "text": "And I heard the warning horn sounding loudly as the crate slid across the painted floor line.",
+      "translationAr": "وسمعتُ بوق التحذير يدوّي عالياً بينما كان الصندوق ينزلق عبر الخط المرسوم على الأرض."
+    },
+    {
+      "id": "b2-21-t9",
+      "speaker": "C",
+      "text": "Notice how quickly people react—nobody objected to pausing Bay Four for an hour while we cleared boxes.",
+      "translationAr": "لاحظا سرعة استجابة الناس—لم يعترض أحد على إيقاف الرصيف الرابع لساعة بينما نزيل الصناديق."
+    },
+    {
+      "id": "b2-21-t10",
+      "speaker": "A",
+      "text": "Wait, would drivers object to starting afternoon loading fifteen minutes earlier for extra cart inspections?",
+      "translationAr": "انتظرا، هل سيعترض السائقون على بدء تحميل الظهيرة قبل الموعد بربع ساعة لإجراء فحوصات إضافية للعربات؟"
+    },
+    {
+      "id": "b2-21-t11",
+      "speaker": "B",
+      "text": "Not at all! Most of us already adapted to using the digital tablet checklist each morning.",
+      "translationAr": "إطلاقاً! معظمنا تأقلم بالفعل مع استخدام قائمة الجهاز اللوحي الرقمية كل صباح."
+    },
+    {
+      "id": "b2-21-t12",
+      "speaker": "C",
+      "text": "And nobody regrets having replaced those flimsy wooden ramps last winter—they saved us real trouble today.",
+      "translationAr": "ولا أحد يندم على استبدال تلك المنحدرات الخشبية الهشة الشتاء الماضي—فقد وفّرت علينا متاعب حقيقية اليوم."
+    },
+    {
+      "id": "b2-21-t13",
+      "speaker": "A",
+      "text": "Still, the maintenance contractor seems to have misplaced two inspection sheets from January.",
+      "translationAr": "ومع ذلك، يبدو أن متعاقد الصيانة أضاع ورقتَي فحص من شهر يناير."
+    },
+    {
+      "id": "b2-21-t14",
+      "speaker": "C",
+      "text": "I'll follow up with him right away—and I'm looking forward to reviewing the upgraded digital log next week.",
+      "translationAr": "سأتابع معه فوراً—وأتطلع إلى مراجعة السجل الرقمي المطوّر الأسبوع القادم."
+    },
+    {
+      "id": "b2-21-t15",
+      "speaker": "B",
+      "text": "Hey, I noticed one bright sticker peeling off cart seven too—should I swap it before my shift ends?",
+      "translationAr": "مهلاً، لاحظتُ ملصقاً لامعاً مقشوراً على العربة السابعة أيضاً—هل أستبدله قبل انتهاء مناوبتي؟"
+    },
+    {
+      "id": "b2-21-t16",
+      "speaker": "A",
+      "text": "Yes, please! Thank you for speaking up instead of assuming someone else noticed the hazard.",
+      "translationAr": "نعم من فضلك! شكراً لمبادرتك بالكلام بدلاً من افتراض أن شخصاً آخر لاحظ الخطر."
+    },
+    {
+      "id": "b2-21-t17",
+      "speaker": "C",
+      "text": "Wait—let's include a short reminder on Friday praising Bay Four staff for keeping aisles clear.",
+      "translationAr": "انتظرا—لنضف تذكيراً قصيراً الجمعة يشيد بموظفي الرصيف الرابع على إبقاء الممرات خالية."
+    },
+    {
+      "id": "b2-21-t18",
+      "speaker": "A",
+      "text": "Love that! I look forward to reading that memo—and getting Bay Four back at full speed tomorrow!",
+      "translationAr": "يعجبني ذلك! أتطلع إلى قراءة تلك المذكرة—وعودة الرصيف الرابع بكامل سرعته غداً!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Distinguish full vs. partial witnessed actions, handle tricky 'to + -ing' phrases, and signal earlier events with perfect gerunds/infinitives.",
+    "roleAr": "تُستخدم للتمييز بين مشاهدة الحدث كاملاً أو جزء منه، وضبط تعبيرات to + -ing والمصدر والجراند التامين.",
+    "topicEn": "Advanced Verb Patterns (Perception, to + -ing, Perfect Forms)",
+    "topicAr": "أنماط الأفعال المتقدمة (أفعال الحواس وto + -ing والجراند والمصدر التام)",
+    "patternFormula": "see/hear/watch + obj + bare verb (whole action) vs. verb-ing (in progress) | look forward to / object to / admit to / committed to + verb-ing | Perfect: having + PP / to have + PP",
+    "explanationAr": "ثلاث قواعد أفعال متقدمة أساسية في B2: (1) أفعال الحواس (see / hear / watch / notice): + مفعول + **مصدر مجرد** تعني رؤية/سماع الفعل كاملاً من بدايته لنهايته (saw him pull the lever)، بينما + **verb-ing** تعني لحظة مستمرة أو جزءاً من الحدث (saw the cart tipping / heard the horn sounding). (2) تعبيرات تنتهي بحرف الجر **to** فيُتبعها **verb-ing** وجوباً لا المصدر! (committed to keeping / admitted to skipping / object to pausing / adapted to using / look forward to reading — يُمنع look forward to read!). (3) المصدر التام والجراند التام لإظهار أسبقية الحدث: appears to have rolled / denied having touched.",
+    "explanationEn": "Three essential B2 verb patterns: (1) Perception verbs (see/hear/watch/notice) + object + BARE verb = COMPLETE action (saw him pull the lever); + VERB-ING = action IN PROGRESS / partial (saw the cart tipping). (2) Tricky phrases ending in preposition 'to' require VERB-ING (NEVER base verb): look forward to reading, object to pausing, admit to skipping, committed to keeping, adapt to using. (3) Perfect gerund ('having + PP': denied having touched) and perfect infinitive ('to have + PP': appears to have rolled) show an earlier event.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "saw the pallet cart tipping",
+        "noteAr": "verb-ing بعد فعل الإدراك (saw) تعبّر عن مشهد مستمر أثناء المرور.",
+        "noteEn": "Perception verb + '-ing' shows the action happening in progress."
+      },
+      {
+        "segmentIndex": 3,
+        "highlight": "saw him pull the brake lever",
+        "noteAr": "المصدر المجرد (pull) بعد saw يدل على مشاهدة الحركة كاملة حتى نهايتها.",
+        "noteEn": "Perception verb + bare verb (pull) shows the entire completed action."
+      },
+      {
+        "segmentIndex": 5,
+        "highlight": "admitted to skipping",
+        "noteAr": "to هنا حرف جر، لذلك يُتبع بـ verb-ing (skipping) لا بالمصدر.",
+        "noteEn": "'Admit to' takes a gerund ('skipping') because 'to' is a preposition."
+      },
+      {
+        "segmentIndex": 6,
+        "highlight": "denied having touched",
+        "noteAr": "الجراند التام (having + PP) يبرز أسبقية الحدث المنفي قبل وقت الشهادة.",
+        "noteEn": "Perfect gerund (having touched) highlights an earlier denied event."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "pallet spill",
+      "ipa": "/ˈpælɪt spɪl/",
+      "meaningEn": "boxes falling off a wooden shipping tray in a warehouse",
+      "meaningAr": "انزلاق وسقوط حمولة منصة",
+      "wordType": "noun phrase",
+      "example": "Nobody was injured in the Bay Four pallet spill."
+    },
+    {
+      "chunk": "brake lever",
+      "ipa": "/breɪk ˈlevər/",
+      "meaningEn": "the handle pulled to lock a heavy cart's wheels",
+      "meaningAr": "ذراع المكبح",
+      "wordType": "noun phrase",
+      "example": "Yasser saw the driver pull the brake lever down."
+    },
+    {
+      "chunk": "bolt snapped",
+      "ipa": "/boʊlt snæpt/",
+      "meaningEn": "a metal fastener broke suddenly under pressure",
+      "meaningAr": "انكسر برغي التثبيت فجأة",
+      "wordType": "verb phrase",
+      "example": "A worn bolt snapped inside the wheel clamp."
+    },
+    {
+      "chunk": "wheel clamp",
+      "ipa": "/wiːl klæmp/",
+      "meaningEn": "a metal locking grip holding a cart wheel steady",
+      "meaningAr": "مشبك تثبيت العجلة",
+      "wordType": "noun phrase",
+      "example": "The wheel clamp failed after a missed check."
+    },
+    {
+      "chunk": "night loader",
+      "ipa": "/naɪt ˈloʊdər/",
+      "meaningEn": "a worker who loads delivery trucks overnight",
+      "meaningAr": "عامل التحميل الليلي",
+      "wordType": "noun phrase",
+      "example": "Callers wrongly blamed the night loader at first."
+    },
+    {
+      "chunk": "warning horn",
+      "ipa": "/ˈwɔːrnɪŋ hɔːrn/",
+      "meaningEn": "a loud safety alarm signaling moving danger",
+      "meaningAr": "بوق التحذير الصوتي",
+      "wordType": "noun phrase",
+      "example": "He heard the warning horn sounding loudly."
+    },
+    {
+      "chunk": "flimsy wooden ramps",
+      "ipa": "/ˈflɪmzi ˈwʊdən ræmps/",
+      "meaningEn": "weak, easily damaged wooden slopes for rolling cargo",
+      "meaningAr": "منحدرات خشبية هشة",
+      "wordType": "noun phrase",
+      "example": "Replacing flimsy wooden ramps prevented bigger damage."
+    },
+    {
+      "chunk": "inspection sheets",
+      "ipa": "/ɪnˈspekʃən ʃiːts/",
+      "meaningEn": "printed checklists verifying safety tests were completed",
+      "meaningAr": "أوراق فحص السلامة",
+      "wordType": "noun phrase",
+      "example": "Two January inspection sheets were misplaced."
+    },
+    {
+      "chunk": "speaking up",
+      "ipa": "/ˈspiːkɪŋ ʌp/",
+      "meaningEn": "reporting a safety issue or concern openly",
+      "meaningAr": "المبادرة بالإبلاغ والكلام",
+      "wordType": "phrasal verb",
+      "example": "Nour thanked Yasser for speaking up about cart seven."
+    },
+    {
+      "chunk": "aisles clear",
+      "ipa": "/aɪlz klɪr/",
+      "meaningEn": "keeping warehouse walking paths free of clutter",
+      "meaningAr": "إبقاء الممرات خالية وآمنة",
+      "wordType": "phrase",
+      "example": "Keeping aisles clear stopped anyone from tripping."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b2-21-q1",
+      "questionEn": "What actually caused the pallet cart to roll in Bay Four?",
+      "questionAr": "ما السبب الحقيقي لتحرك عربة المنصات في الرصيف الرابع؟",
+      "options": [
+        "The driver forgot the brake",
+        "The night loader pushed it",
+        "A bolt snapped inside the wheel clamp after a missed check",
+        "The floor ramp collapsed"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "شهد ياسر أن السائق قفل المكبح، واتضح انكسار برغي داخل المشبك بعد تخطي المتعاقد للفحص.",
+      "explanationEn": "A bolt snapped inside the clamp after the contractor skipped last month's wheel check."
+    },
+    {
+      "id": "b2-21-q2",
+      "questionEn": "Who confirms that the contractor admitted to skipping last month's wheel check?",
+      "questionAr": "من يؤكد أن المتعاقد اعترف بتخطي فحص العجلات الشهر الماضي؟",
+      "options": [
+        "Nour",
+        "Yasser",
+        "Mazen, the safety coordinator",
+        "The night loader"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "مازن منسق السلامة فحص المحور وأكد اعتراف المتعاقد بتخطي فحص العجلات.",
+      "explanationEn": "Mazen inspected the axle and confirms the contractor admitted skipping the check."
+    },
+    {
+      "id": "b2-21-q3",
+      "questionEn": "What extra safety issue does Yasser notice on cart seven?",
+      "questionAr": "ما الملاحظة الإضافية التي رصدها ياسر على العربة السابعة؟",
+      "options": [
+        "A missing handle",
+        "A bright sticker peeling off",
+        "A cracked battery",
+        "Wet cardboard boxes"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "لاحظ ياسر أن ملصقاً لامعاً مقشور على العربة السابعة وعرض استبداله.",
+      "explanationEn": "Yasser noticed a bright sticker peeling off cart seven."
+    },
+    {
+      "id": "b2-21-q4",
+      "questionEn": "Why does Mazen want to add a note praising Bay Four staff on Friday?",
+      "questionAr": "لماذا يريد مازن إضافة إشادة بموظفي الرصيف الرابع يوم الجمعة؟",
+      "options": [
+        "For finishing early",
+        "For keeping aisles clear",
+        "For buying new ramps",
+        "For painting floor lines"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "أراد مازن الإشادة بهم لحفاظهم على الممرات خالية من العوائق.",
+      "explanationEn": "Mazen wants to praise them for keeping the aisles clear."
+    },
+    {
+      "id": "b2-21-q5",
+      "questionEn": "Choose the grammatically correct sentence with 'look forward to':",
+      "questionAr": "اختر الجملة الصحيحة مع العبارة look forward to:",
+      "options": [
+        "I look forward to read that memo.",
+        "I look forward to reading that memo.",
+        "I look forward read that memo.",
+        "I look forward for reading that memo."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "كلمة to في look forward to حرف جر، فيتبعها verb-ing (reading) وجوباً.",
+      "explanationEn": "'To' in 'look forward to' is a preposition, so use verb-ing (reading).",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-21-q6",
+      "questionEn": "What is the difference between 'I saw him pull the lever' and 'I saw him pulling the lever'?",
+      "questionAr": "ما الفرق بين الجملتين مع فعل الإدراك الحسي saw؟",
+      "options": [
+        "They mean the exact same thing.",
+        "'Pull' = whole completed action; 'pulling' = part of the action in progress.",
+        "'Pull' is passive; 'pulling' is active.",
+        "'Pulling' happens only in the future."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "المصدر المجرد يدل على مشاهدة الحدث كاملاً، أما verb-ing فيدل على جزء أثناء استمراره.",
+      "explanationEn": "Bare verb = entire completed action; '-ing' = action seen in progress.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-21-q7",
+      "questionEn": "Complete the perfect gerund highlighting an earlier denied action: He denied ___ Bay Four.",
+      "questionAr": "أكمل الجراند التام لحدث سابق منفي: He denied ___ Bay Four.",
+      "options": [
+        "to touch",
+        "having touched",
+        "have touched",
+        "touched"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "بعد deny لحدث أسبق نستخدم الجراند التام (having + التصريف الثالث).",
+      "explanationEn": "Use 'having + past participle' (having touched) for an earlier denied event.",
+      "testsGrammar": true
+    }
+  ]
+}

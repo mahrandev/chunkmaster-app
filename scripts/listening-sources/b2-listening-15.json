@@ -1,0 +1,376 @@
+{
+  "id": "b2-listening-15",
+  "level": "B2",
+  "orderInLevel": 15,
+  "titleAr": "تحليل التحول السريع في ثقة العملاء",
+  "titleEn": "Investigating a Rapid Turnaround in Customer Trust",
+  "scenarioAr": "يدرس مدير الأبحاث سليم ومحللة العملاء هالة وقائد الدعم أوليفر القفزة المفاجئة في تقييمات رضا العملاء خلال شهر واحد. يتتبعون تسلسل الإصلاحات الدقيق، ويدركون أن مراجعة السجلات الصوتية هي وحدها ما كشف السبب الحقيقي وراء استعادة الثقة.",
+  "scenarioEn": "Research director Salim, customer analyst Hala, and support lead Oliver investigate why satisfaction ratings jumped dramatically in a single month. Through dramatic storytelling and restrictive inversions, they trace how callback promises and call reviews sparked an unexpectedly fast recovery.",
+  "shortScenarioAr": "يحلل سليم وهالة وأوليفر أسباب التحول المفاجئ في ثقة العملاء.",
+  "shortScenarioEn": "Salim, Hala, and Oliver uncover what drove a rapid rebound in customer trust.",
+  "topicAr": "التقديم والقلب النحوي الكامل (Not only / No sooner / Hardly / Only after)",
+  "shortTopicEn": "Full Negative Inversion",
+  "shortTopicAr": "القلب النحوي الكامل للنفي والتقييد",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Salim",
+      "roleEn": "Research Director",
+      "roleAr": "مدير أبحاث",
+      "voice": "atlas",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Hala",
+      "roleEn": "Customer Analyst",
+      "roleAr": "محللة عملاء",
+      "voice": "athena",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Oliver",
+      "roleEn": "Support Lead",
+      "roleAr": "قائد دعم العملاء",
+      "voice": "draco",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b2-15-t1",
+      "speaker": "A",
+      "text": "Look at these April trust scores! Never before have our quarterly ratings climbed twenty points in four weeks.",
+      "translationAr": "انظرا إلى مؤشرات الثقة في أبريل! لم يسبق أبداً أن ارتفعت تقييماتنا الربعية عشرين نقطة في أربعة أسابيع."
+    },
+    {
+      "id": "b2-15-t2",
+      "speaker": "B",
+      "text": "I was stunned too, Salim. Little did we realize how deeply hold-music loops irritated anxious callers.",
+      "translationAr": "اندهشتُ أيضاً يا سليم. لم نكن ندرك إطلاقاً مدى إزعاج موسيقى الانتظار المتكررة للمتصلين القلقين."
+    },
+    {
+      "id": "b2-15-t3",
+      "speaker": "C",
+      "text": "No sooner had we switched on the callback queue than complaint emails dropped by half overnight!",
+      "translationAr": "ما إن فعّلنا ميزة معاودة الاتصال حتى انخفضت رسائل الشكاوى إلى النصف بين ليلة وضحاها!"
+    },
+    {
+      "id": "b2-15-t4",
+      "speaker": "A",
+      "text": "That fast? Wait—did anything else change during the same week besides callbacks?",
+      "translationAr": "بهذه السرعة؟ لحظة—هل تغير أي شيء آخر في الأسبوع نفسه بجانب معاودة الاتصال؟"
+    },
+    {
+      "id": "b2-15-t5",
+      "speaker": "B",
+      "text": "Yes! Not only did agents stop transferring callers three times, but they also gained instant refund authority.",
+      "translationAr": "نعم! لم يكتفِ الموظفون بالتوقف عن تحويل المتصلين ثلاث مرات، بل حصلوا أيضاً على صلاحية استرداد فورية."
+    },
+    {
+      "id": "b2-15-t6",
+      "speaker": "C",
+      "text": "Honestly, hardly had we published the new refund threshold when returning customers started praising us online.",
+      "translationAr": "بصراحة، ما كدنا ننشر سقف الاسترداد الجديد حتى بدأ العملاء العائدون يمدحوننا عبر الإنترنت."
+    },
+    {
+      "id": "b2-15-t7",
+      "speaker": "A",
+      "text": "Interesting! Still, only after reading forty raw transcripts did I spot why small orders mattered most.",
+      "translationAr": "مثير للاهتمام! ومع ذلك، لم أكتشف سبب الأهمية القصوى للطلبات الصغيرة إلا بعد قراءة أربعين نص محادثة خام."
+    },
+    {
+      "id": "b2-15-t8",
+      "speaker": "B",
+      "text": "Exactly! At no time were shoppers asking for huge coupons—they just hated repeating their order ID.",
+      "translationAr": "بالضبط! لم يكن المتسوقون يطلبون قسائم ضخمة أبداً—لقد كرهوا فقط تكرار رقم الطلب."
+    },
+    {
+      "id": "b2-15-t9",
+      "speaker": "C",
+      "text": "And under no circumstances should we re-enable automated phone menus for urgent damaged-item calls.",
+      "translationAr": "وتحت أي ظرف لا ينبغي لنا إعادة تفعيل القوائم الهاتفية الآلية لمكالمات المنتجات المتضررة العاجلة."
+    },
+    {
+      "id": "b2-15-t10",
+      "speaker": "A",
+      "text": "Agreed! Wait—what about evening shift burnout? Did instant refunds overload Oliver's younger agents?",
+      "translationAr": "متفق! لحظة—وماذا عن إرهاق المناوبة المسائية؟ هل أثقلت الاستردادات الفورية كاهل موظفي أوليفر الجدد؟"
+    },
+    {
+      "id": "b2-15-t11",
+      "speaker": "C",
+      "text": "Actually, the opposite! Only when agents felt trusted to solve problems did morale jump alongside customer ratings.",
+      "translationAr": "في الواقع العكس تماماً! لم تقفز المعنويات بجانب تقييمات العملاء إلا عندما شعر الموظفون بأنهم موثوقون لحل المشكلات."
+    },
+    {
+      "id": "b2-15-t12",
+      "speaker": "B",
+      "text": "Scarcely had one pilot week passed when average handle time fell from eleven minutes to under five.",
+      "translationAr": "ما كاد أسبوع التجربة الأول يمضي حتى انخفض متوسط مدة المكالمة من إحدى عشرة دقيقة إلى أقل من خمس."
+    },
+    {
+      "id": "b2-15-t13",
+      "speaker": "A",
+      "text": "Incredible data. Not until next Tuesday's board deck will finance realize how much churn we just prevented.",
+      "translationAr": "بيانات مذهلة. لن تدرك المالية مقدار فقدان العملاء الذي منعناه إلا في عرض مجلس الإدارة الثلاثاء القادم."
+    },
+    {
+      "id": "b2-15-t14",
+      "speaker": "B",
+      "text": "I ran the conservative estimate already—retention savings could easily cover our training budget twice over.",
+      "translationAr": "أعددتُ التقدير المتحفظ بالفعل—قد تغطي وفورات الاحتفاظ بالعملاء ميزانية التدريب لدينا مرتين."
+    },
+    {
+      "id": "b2-15-t15",
+      "speaker": "C",
+      "text": "Should headquarters keep one permanent lesson from April, let it be simplicity over scripted apologies.",
+      "translationAr": "إذا احتفظ المقر الرئيسي بدرس دائم واحد من أبريل، فليكن البساطة فوق الاعتذارات المكتوبة مسبقاً."
+    },
+    {
+      "id": "b2-15-t16",
+      "speaker": "A",
+      "text": "Well put! In no way should future bots hide the direct button to reach a real human.",
+      "translationAr": "أحسنتَ قولاً! لا ينبغي بأي حال أن تخفي الروبوتات المستقبلية الزر المباشر للوصول إلى إنسان حقيقي."
+    },
+    {
+      "id": "b2-15-t17",
+      "speaker": "B",
+      "text": "I'll lock those exact charts into the executive memo and highlight Oliver's handle-time breakthrough.",
+      "translationAr": "سأثبّت تلك الرسوم البيانية في المذكرة التنفيذية وأبرز إنجاز أوليفر في زمن المكالمات."
+    },
+    {
+      "id": "b2-15-t18",
+      "speaker": "C",
+      "text": "Thanks, Hala! And wait until you hear the recorded thank-you messages—my team literally framed one quote.",
+      "translationAr": "شكراً يا هالة! وانتظري حتى تسمعي رسائل الشكر المسجّلة—فريقي وضع إحدى العبارات في إطار!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Invert the auxiliary and subject after initial negative or restrictive phrases for dramatic formal emphasis.",
+    "roleAr": "تُستخدم لقلب الفعل المساعد قبل الفاعل بعد عبارات النفي والتقييد الافتتاحية للتوكيد البلاغي القوي.",
+    "topicEn": "Full Negative & Restrictive Inversion",
+    "topicAr": "التقديم والقلب النحوي الكامل (Not only / No sooner / Hardly / Only after)",
+    "patternFormula": "Never / Little / At no time / Under no circumstances + aux + S + verb | No sooner + had + S + PP + THAN | Hardly / Scarcely + had + S + PP + WHEN | Only after/when [clause] + aux + S + verb",
+    "explanationAr": "استكمال كامل لمنظومة القلب النحوي في B2 (بعد Seldom/Rarely في b2-listening-08): (1) النفي الافتتاحي: Never before have ratings climbed / Little did we realize / At no time were shoppers... / Under no circumstances should we... (2) التتابع الفوري في الماضي — احفظ الاقتران بدقة: **No sooner ... THAN** (مع than لا when!)، و**Hardly / Scarcely ... WHEN** (مع when لا than!). (3) التقييد الزمني: في Only after / Only when / Not until يحدث القلب في **الجملة الرئيسية الثانية** وليس الأولى! (Only after reading transcripts DID I spot... / Not until Tuesday WILL finance realize...).",
+    "explanationEn": "Master the full B2 inversion toolkit: (1) Negative openers flip aux + subject: Never before have ratings climbed / Little did we realize / Under no circumstances should we... (2) Immediate sequence pairs: 'No sooner + had + S + PP + THAN' vs. 'Hardly/Scarcely + had + S + PP + WHEN' (never mix than/when!). (3) With 'Only after / Only when / Not until', invert the MAIN clause (the second part), NOT the opening clause: Only after reading transcripts DID I spot...",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "Never before have our quarterly ratings climbed",
+        "noteAr": "قلب الفعل المساعد (have) قبل الفاعل بعد Never before.",
+        "noteEn": "Initial 'Never before' flips 'have' before the subject."
+      },
+      {
+        "segmentIndex": 2,
+        "highlight": "No sooner had we switched on the callback queue than",
+        "noteAr": "No sooner تتلازم مع had + فاعل + تصريف ثالث ثم أداة الربط than (وليس when).",
+        "noteEn": "'No sooner' pairs with inverted past perfect AND 'than' (never 'when')."
+      },
+      {
+        "segmentIndex": 5,
+        "highlight": "hardly had we published ... when",
+        "noteAr": "hardly / scarcely تتلازم مع had + فاعل + تصريف ثالث ثم when.",
+        "noteEn": "'Hardly / Scarcely' pairs with inverted past perfect AND 'when'."
+      },
+      {
+        "segmentIndex": 6,
+        "highlight": "only after reading forty raw transcripts did I spot",
+        "noteAr": "القلب (did I spot) يحدث في الجملة الرئيسية الثانية بعد عبارة Only after.",
+        "noteEn": "In 'Only after', inversion (did I spot) happens in the MAIN second clause."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "trust scores",
+      "ipa": "/trʌst skɔːrz/",
+      "meaningEn": "measured survey numbers tracking customer confidence",
+      "meaningAr": "مؤشرات ثقة العملاء",
+      "wordType": "noun phrase",
+      "example": "Trust scores rose twenty points during April."
+    },
+    {
+      "chunk": "hold-music loops",
+      "ipa": "/hoʊld ˈmjuːzɪk luːps/",
+      "meaningEn": "short repeating music clips played while callers wait",
+      "meaningAr": "موسيقى الانتظار المتكررة",
+      "wordType": "noun phrase",
+      "example": "Long hold-music loops deeply irritated callers."
+    },
+    {
+      "chunk": "callback queue",
+      "ipa": "/ˈkɔːlbæk kjuː/",
+      "meaningEn": "a phone feature that calls customers back automatically",
+      "meaningAr": "قائمة معاودة الاتصال",
+      "wordType": "noun phrase",
+      "example": "The callback queue cut complaint emails in half."
+    },
+    {
+      "chunk": "instant refund authority",
+      "ipa": "/ˈɪnstənt ˈriːfʌnd əˈθɔːrəti/",
+      "meaningEn": "permission for support staff to return money immediately",
+      "meaningAr": "صلاحية الاسترداد الفوري",
+      "wordType": "noun phrase",
+      "example": "Agents gained instant refund authority for small orders."
+    },
+    {
+      "chunk": "refund threshold",
+      "ipa": "/ˈriːfʌnd ˈθreʃhoʊld/",
+      "meaningEn": "the maximum dollar amount approved for fast returns",
+      "meaningAr": "سقف مبلغ الاسترداد",
+      "wordType": "noun phrase",
+      "example": "Publishing the refund threshold restored shopper trust."
+    },
+    {
+      "chunk": "raw transcripts",
+      "ipa": "/rɔː ˈtrænskrɪpts/",
+      "meaningEn": "unedited word-for-word written copies of support calls",
+      "meaningAr": "نصوص المحادثات الخام",
+      "wordType": "noun phrase",
+      "example": "Salim read forty raw transcripts to find the root cause."
+    },
+    {
+      "chunk": "morale",
+      "ipa": "/məˈræl/",
+      "meaningEn": "the confidence, energy, and mood of a working team",
+      "meaningAr": "الروح المعنوية للفريق",
+      "wordType": "noun",
+      "example": "Team morale jumped once agents felt trusted."
+    },
+    {
+      "chunk": "average handle time",
+      "ipa": "/ˈævərɪdʒ ˈhændəl taɪm/",
+      "meaningEn": "the typical length of one customer support call",
+      "meaningAr": "متوسط مدة معالجة المكالمة",
+      "wordType": "noun phrase",
+      "example": "Average handle time dropped below five minutes."
+    },
+    {
+      "chunk": "churn",
+      "ipa": "/tʃɜːrn/",
+      "meaningEn": "the rate at which customers stop using a business",
+      "meaningAr": "معدل فقدان العملاء",
+      "wordType": "noun",
+      "example": "Fast callbacks prevented costly customer churn."
+    },
+    {
+      "chunk": "scripted apologies",
+      "ipa": "/ˈskrɪptɪd əˈpɑːlədʒiz/",
+      "meaningEn": "copied polite lines that sound robotic and insincere",
+      "meaningAr": "اعتذارات مصطنعة مكتوبة مسبقاً",
+      "wordType": "noun phrase",
+      "example": "Customers prefer simple help over scripted apologies."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b2-15-q1",
+      "questionEn": "What dropped by half overnight right after switching on the callback queue?",
+      "questionAr": "ما الذي انخفض إلى النصف بين ليلة وضحاها فور تفعيل قائمة معاودة الاتصال؟",
+      "options": [
+        "Refund amounts",
+        "Complaint emails",
+        "Evening shifts",
+        "Shipping prices"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال أوليفر إنه ما إن فعّلوا معاودة الاتصال حتى انخفضت رسائل الشكاوى للنصف.",
+      "explanationEn": "Oliver says complaint emails dropped by half overnight."
+    },
+    {
+      "id": "b2-15-q2",
+      "questionEn": "Who points out that shoppers were NOT asking for huge coupons—they hated repeating order IDs?",
+      "questionAr": "من تشير إلى أن المتسوقين لم يطلبوا قسائم ضخمة بل كرهوا تكرار رقم الطلب؟",
+      "options": [
+        "Salim",
+        "Hala, the customer analyst",
+        "Oliver",
+        "The board chair"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "هالة محللة العملاء هي التي أكدت أنهم لم يطلبوا قسائم ضخمة بل كرهوا تكرار رقم الطلب.",
+      "explanationEn": "Hala notes shoppers simply hated repeating their order ID."
+    },
+    {
+      "id": "b2-15-q3",
+      "questionEn": "How much did average handle time drop after one pilot week?",
+      "questionAr": "كم انخفض متوسط مدة المكالمة بعد أسبوع التجربة الأول؟",
+      "options": [
+        "From 20 minutes to 12",
+        "From 11 minutes to under 5",
+        "From 8 minutes to 7",
+        "From 15 minutes to 9"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت هالة إن المتوسط انخفض من إحدى عشرة دقيقة إلى أقل من خمس دقائق.",
+      "explanationEn": "Hala states average handle time fell from eleven minutes to under five."
+    },
+    {
+      "id": "b2-15-q4",
+      "questionEn": "What does Salim say should NOT happen with future automated phone bots?",
+      "questionAr": "ماذا ينبغي ألا تفعله روبوتات الهاتف المستقبلية وفق سليم؟",
+      "options": [
+        "Offer callbacks",
+        "Hide the direct button to reach a real human",
+        "Track handle times",
+        "Show order IDs"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال سليم إنه لا ينبغي للروبوتات أن تخفي الزر المباشر للوصول إلى إنسان حقيقي.",
+      "explanationEn": "Salim warns future bots must never hide the direct button to reach a real human."
+    },
+    {
+      "id": "b2-15-q5",
+      "questionEn": "Complete the correlative pair: No sooner had we launched the queue ___ complaints fell.",
+      "questionAr": "أكمل التركيب المتلازم: No sooner had we launched the queue ___ complaints fell.",
+      "options": [
+        "when",
+        "than",
+        "then",
+        "while"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "العبارة No sooner تقترن دائماً بـ than (أما hardly/scarcely فتقترنان بـ when).",
+      "explanationEn": "'No sooner' always pairs with 'than' (not 'when' or 'then').",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-15-q6",
+      "questionEn": "Where does inversion happen after 'Only after'?",
+      "questionAr": "أين يحدث القلب النحوي بعد عبارة Only after؟",
+      "options": [
+        "Only after did I read transcripts, I spotted the issue.",
+        "Only after reading transcripts did I spot the issue.",
+        "Only after reading transcripts I did spot the issue.",
+        "Only after I read did transcripts, I spotted the issue."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "يحدث القلب في الجملة الرئيسية الثانية (did I spot)، لا في الجزء الأول.",
+      "explanationEn": "Invert the auxiliary + subject in the MAIN second clause: did I spot.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-15-q7",
+      "questionEn": "Choose the grammatically correct sentence with 'Under no circumstances':",
+      "questionAr": "اختر الجملة الصحيحة مع Under no circumstances:",
+      "options": [
+        "Under no circumstances we should re-enable old menus.",
+        "Under no circumstances should we re-enable old menus.",
+        "Under no circumstances should not we re-enable old menus.",
+        "Under no circumstances do should we re-enable old menus."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "عبارة Under no circumstances نافية بذاتها فتستلزم قلب الفعل المساعد المثبت (should we).",
+      "explanationEn": "'Under no circumstances' triggers positive auxiliary inversion: should we.",
+      "testsGrammar": true
+    }
+  ]
+}

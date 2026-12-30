@@ -1,0 +1,62 @@
+[
+  {
+    "index": 0,
+    "title": "Chapter I: The Lost Hat and Goose",
+    "titleAr": "الفصل الأول: القبعة والأوزة المفقودة",
+    "paragraphs": [
+      {
+        "index": 0,
+        "text": "Sherlock Holmes is a famous detective. He lives in London. He helps people solve mysteries. One cold December morning, my friend Holmes called me. He had a strange hat and a dead goose. A man found them on the street."
+      },
+      {
+        "index": 1,
+        "text": "The man was poor, but the goose was very fat. When Holmes inspected the goose, his friend Mr. Peterson found a beautiful blue stone inside it. The stone was the famous Blue Carbuncle. It belonged to the Countess of Morcar."
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "title": "Chapter II: The Stolen Gem",
+    "titleAr": "الفصل الثاني: الجوهرة المسروقة",
+    "paragraphs": [
+      {
+        "index": 0,
+        "text": "The Blue Carbuncle was very expensive. Someone stole it from a hotel room a few days ago. The police arrested a poor plumber named John Horner. The plumber said he was innocent, but no one believed him."
+      },
+      {
+        "index": 1,
+        "text": "Holmes wanted to find the real thief. He looked at the hat and the goose carefully. He said, 'We must find the man who lost the goose. Let's write an advertisement in the newspapers.'"
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "title": "Chapter III: The Search for the Owner",
+    "titleAr": "الفصل الثالث: البحث عن صاحب الأوزة",
+    "paragraphs": [
+      {
+        "index": 0,
+        "text": "In the evening, a man named Henry Baker came to Holmes's house. He was the owner of the hat. Holmes gave him a new goose. Baker was happy. He did not know about the blue stone inside his old goose."
+      },
+      {
+        "index": 1,
+        "text": "Holmes asked Baker, 'Where did you get that goose?' Baker replied, 'I bought it from Mr. Windigate, the landlord of the Alpha Inn.' Holmes smiled. We now had a clue to follow."
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "title": "Chapter IV: The Real Thief",
+    "titleAr": "الفصل الرابع: اللص الحقيقي",
+    "paragraphs": [
+      {
+        "index": 0,
+        "text": "Holmes and I went to the Alpha Inn. We found out that the geese came from a seller in Covent Garden. We went there and met a small, nervous man named James Ryder. Ryder was the head assistant at the hotel."
+      },
+      {
+        "index": 1,
+        "text": "Ryder confessed to stealing the gem. He hid it inside a goose on his sister's farm, but he took the wrong goose by mistake. Holmes let him go because it was Christmas. Horner was saved, and Holmes solved another mystery."
+      }
+    ]
+  }
+]

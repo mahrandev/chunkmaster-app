@@ -1,0 +1,376 @@
+{
+  "id": "b1-listening-24",
+  "level": "B1",
+  "orderInLevel": 24,
+  "titleAr": "رواية موقف اللقاء الأول بالمرشد المهني",
+  "titleEn": "Sharing How We Met Our Mentor",
+  "scenarioAr": "في قاعة لقاء خريجي الجامعة، تروي الطالبة ريم والمهندس يوسف والأستاذ المتقاعد السيد عادل قصة لقائهم الأول بالصدفة منذ أربع سنوات. تتسلسل الحكاية بين ما كان يحدث في العاصفة وما كانوا يبحثون عنه طوال أسابيع، وما أنجزوه قبل وصول الحافلة.",
+  "scenarioEn": "At a university alumni reunion, graduate student Reem, civil engineer Youssef, and retired professor Mr. Adel retell the storm-night mix-up that first introduced them four years ago. They weave together background scenes, weeks of prior searching, and the exact moment their mentorship began.",
+  "shortScenarioAr": "يروي ريم ويوسف والسيد عادل قصة لقائهم الأول في ليلة ماطرة قبل سنوات.",
+  "shortScenarioEn": "Reem, Youssef, and Mr. Adel retell the rainy night they first met years ago.",
+  "topicAr": "تكامل أزمنة السرد والماضي التام المستمر (had been + -ing)",
+  "shortTopicEn": "Narrative Tenses & Past Perf. Cont.",
+  "shortTopicAr": "أزمنة السرد والماضي التام المستمر",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Reem",
+      "roleEn": "Graduate Student",
+      "roleAr": "طالبة دراسات عليا",
+      "voice": "pandora",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Youssef",
+      "roleEn": "Civil Engineer",
+      "roleAr": "مهندس مدني",
+      "voice": "orpheus",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Mr. Adel",
+      "roleEn": "Retired Professor",
+      "roleAr": "أستاذ متقاعد",
+      "voice": "jupiter",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b1-24-t1",
+      "speaker": "A",
+      "text": "I can't believe this reunion hall looks exactly the same! Mr. Adel, remember that stormy November evening?",
+      "translationAr": "لا أصدق أن قاعة لقاء الخريجين تبدو مطابقة تماماً! أستاذ عادل، هل تتذكر تلك الأمسية العاصفة في نوفمبر؟"
+    },
+    {
+      "id": "b1-24-t2",
+      "speaker": "C",
+      "text": "How could I forget? Wind was rattling the library glass while I was locking up the engineering wing.",
+      "translationAr": "كيف أنسى؟ كانت الرياح تهز زجاج المكتبة بينما كنت أغلق جناح الهندسة."
+    },
+    {
+      "id": "b1-24-t3",
+      "speaker": "B",
+      "text": "And I ran inside soaking wet because I had been waiting for the campus shuttle for forty minutes!",
+      "translationAr": "ودخلتُ راكضاً مبللاً تماماً لأنني كنت أنتظر حافلة الحرم الجامعي منذ أربعين دقيقة!"
+    },
+    {
+      "id": "b1-24-t4",
+      "speaker": "A",
+      "text": "My eyes were completely red too, since I had been staring at bridge blueprints all afternoon.",
+      "translationAr": "وكانت عيناي محمرتين تماماً أيضاً، لأنني كنت أحدّق في مخططات الجسور طوال بعد الظهر."
+    },
+    {
+      "id": "b1-24-t5",
+      "speaker": "C",
+      "text": "Wait—by the time you both reached the desk, you had already finished three rough sketches, right?",
+      "translationAr": "انتظرا—بحلول وقت وصولكما إلى المكتب، كنتما قد أنهيتما ثلاث مسودات أولية، صحيح؟"
+    },
+    {
+      "id": "b1-24-t6",
+      "speaker": "B",
+      "text": "Mostly! I had printed my calculation sheet earlier, though the rain smeared two corners inside my bag.",
+      "translationAr": "غالباً! كنت قد طبعت ورقة حساباتي مبكراً، رغم أن المطر بلل زاويتين داخل حقيبتي."
+    },
+    {
+      "id": "b1-24-t7",
+      "speaker": "A",
+      "text": "Honestly, we had been searching for a mentor for nearly six weeks before bumping into you that night.",
+      "translationAr": "بصراحة، كنا نبحث عن مرشد لقرابة ستة أسابيع قبل أن نصادفك في تلك الليلة."
+    },
+    {
+      "id": "b1-24-t8",
+      "speaker": "C",
+      "text": "Haha, lucky accident! The lights flickered briefly right as I was pouring lukewarm tea from my thermos.",
+      "translationAr": "يا لها من صدفة محظوظة! ومضت الأضواء قليلاً تماماً بينما كنت أسكب شاياً فاتراً من الترمس."
+    },
+    {
+      "id": "b1-24-t9",
+      "speaker": "B",
+      "text": "And when the corridor went dim, Reem accidentally dropped her folder and spilled sixty index cards!",
+      "translationAr": "وعندما خفت ضوء الممر، أسقطت ريم ملفها بالخطأ فتناثرت ستون بطاقة فهرس!"
+    },
+    {
+      "id": "b1-24-t10",
+      "speaker": "A",
+      "text": "I was so embarrassed! I had spent the whole weekend sorting those cards by beam strength.",
+      "translationAr": "شعرتُ بإحراج شديد! كنت قد قضيت عطلة نهاية الأسبوع كاملة أرتب تلك البطاقات حسب قوة العوارض."
+    },
+    {
+      "id": "b1-24-t11",
+      "speaker": "C",
+      "text": "Yet picking them up turned into our first lesson—while we were stacking cards, I spotted a clever truss idea.",
+      "translationAr": "ومع ذلك تحول جمعها إلى أول درس لنا—فبينما كنا نرتب البطاقات لاحظتُ فكرة ذكية لجمالون."
+    },
+    {
+      "id": "b1-24-t12",
+      "speaker": "B",
+      "text": "Wait, I remember you had been teaching structural design for thirty years by that November!",
+      "translationAr": "انتظر، أتذكر أنك كنت تدرّس التصميم الإنشائي لثلاثين عاماً بحلول ذلك نوفمبر!"
+    },
+    {
+      "id": "b1-24-t13",
+      "speaker": "C",
+      "text": "Thirty-one, actually! And by the time my taxi arrived, we had sketched a whole footbridge proposal.",
+      "translationAr": "واحداً وثلاثين في الحقيقة! وبحلول وصول سيارة الأجرة الخاصة بي، كنا قد رسمنا مقترح جسر مشاة كامل."
+    },
+    {
+      "id": "b1-24-t14",
+      "speaker": "A",
+      "text": "That proposal won first prize at the spring fair, even though two judges doubted our budget at first.",
+      "translationAr": "فاز ذلك المقترح بالجائزة الأولى في معرض الربيع، رغم أن حكمَين شككا في ميزانيتنا بالبداية."
+    },
+    {
+      "id": "b1-24-t15",
+      "speaker": "B",
+      "text": "I'll never forget calling my parents afterward—my voice shook because I had been hoping for that medal all year.",
+      "translationAr": "لن أنسى أبداً الاتصال بوالديّ بعدها—ارتجف صوتي لأنني كنت آمل بتلك الميدالية طوال العام."
+    },
+    {
+      "id": "b1-24-t16",
+      "speaker": "C",
+      "text": "And look at you two now: Reem finishes her master's soon, and Youssef leads real coastal bridge crews!",
+      "translationAr": "وانظرا إليكما الآن: ريم تنهي الماجستير قريباً، ويوسف يقود فرق جسور ساحلية حقيقية!"
+    },
+    {
+      "id": "b1-24-t17",
+      "speaker": "A",
+      "text": "All because you didn't just lock the door and hurry home while the rain was pouring down.",
+      "translationAr": "وكل ذلك لأنك لم تقفل الباب وتسرع للمنزل بينما كان المطر ينهمر."
+    },
+    {
+      "id": "b1-24-t18",
+      "speaker": "B",
+      "text": "Let's take a photo under that same library sign—and promise we won't drop sixty index cards this time!",
+      "translationAr": "لنلتقط صورة تحت لافتة المكتبة نفسها—ونتعاهد ألا نسقط ستين بطاقة هذه المرة!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Weave four narrative tenses together, highlighting long duration before a past event with 'had been -ing'.",
+    "roleAr": "تُستخدم لدمج أزمنة السرد الأربعة وإبراز المدة المستمرة قبل حدث ماضٍ بـ had been + -ing.",
+    "topicEn": "Narrative Tenses & Past Perfect Continuous",
+    "topicAr": "تكامل أزمنة السرد والماضي التام المستمر (had been + -ing)",
+    "patternFormula": "Main event: Past Simple | Background in progress: was/were + verb-ing | Earlier completed result: had + PP | Earlier ongoing duration: had been + verb-ing",
+    "explanationAr": "تعمل أزمنة السرد الأربعة معاً مثل عدسات الكاميرا: (1) الماضي البسيط للأحداث المتتالية الرئيسية (I ran inside, Reem dropped her folder). (2) الماضي المستمر للخلفية لحظة الحدث (I was locking up / while we were stacking). (3) الماضي التام البسيط (had + PP) لنتيجة اكتملت قبل لحظة ماضية (you had already finished three sketches / I had printed my sheet). (4) الماضي التام المستمر (had been + -ing) للمدة التي استمرت قبل حدث ماضٍ أو تفسر أثراً ماضياً (I had been waiting for forty minutes / we had been searching for six weeks). خطأ شائع: قول was waiting for forty minutes before I ran بدلاً من had been waiting.",
+    "explanationEn": "Four narrative tenses work together in stories: (1) Past Simple = main actions (I ran inside, Reem dropped her folder). (2) Past Continuous = background scene at that moment (while I was locking up). (3) Past Perfect = completed result BEFORE that moment (had finished three sketches). (4) Past Perfect Continuous = ongoing duration BEFORE that moment or explaining a visible result (had been waiting for 40 minutes, had been staring all afternoon).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 2,
+        "highlight": "ran inside ... had been waiting for the campus shuttle for forty minutes",
+        "noteAr": "حدث رئيسي بالماضي البسيط (ran)، وسبب/مدة مستمرة قبله بالماضي التام المستمر (had been waiting).",
+        "noteEn": "Past simple main event paired with past perfect continuous duration before it."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "had already finished three rough sketches",
+        "noteAr": "عدد أو نتيجة مكتملة قبل الوصول ← ماضٍ تام بسيط (had finished) لا مستمر.",
+        "noteEn": "Completed count/result before a past moment uses past perfect simple."
+      },
+      {
+        "segmentIndex": 6,
+        "highlight": "had been searching for a mentor for nearly six weeks before",
+        "noteAr": "مدة طويلة استمرت قبل لحظة اللقاء في الماضي (had been searching).",
+        "noteEn": "Long ongoing search prior to meeting Mr. Adel uses had been + -ing."
+      },
+      {
+        "segmentIndex": 10,
+        "highlight": "while we were stacking cards, I spotted",
+        "noteAr": "خلفية جارية (were stacking) قاطعها حدث مفاجئ قصير (spotted).",
+        "noteEn": "Background past continuous interrupted by a short past simple action."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "reunion hall",
+      "ipa": "/riˈjuːnjən hɔːl/",
+      "meaningEn": "the room where former graduates gather years later",
+      "meaningAr": "قاعة لقاء الخريجين",
+      "wordType": "noun phrase",
+      "example": "The reunion hall brought back stormy memories."
+    },
+    {
+      "chunk": "soaking wet",
+      "ipa": "/ˈsoʊkɪŋ wet/",
+      "meaningEn": "completely drenched from rain or water",
+      "meaningAr": "مبلل تماماً",
+      "wordType": "adjective phrase",
+      "example": "Youssef ran inside soaking wet after waiting outside."
+    },
+    {
+      "chunk": "bridge blueprints",
+      "ipa": "/brɪdʒ ˈbluːprɪnts/",
+      "meaningEn": "detailed technical drawings used to design a bridge",
+      "meaningAr": "مخططات الجسور الهندسية",
+      "wordType": "noun phrase",
+      "example": "Reem stared at bridge blueprints all afternoon."
+    },
+    {
+      "chunk": "rough sketches",
+      "ipa": "/rʌf ˈsketʃɪz/",
+      "meaningEn": "quick early drawings made before final plans",
+      "meaningAr": "مسودات رسم أولية",
+      "wordType": "noun phrase",
+      "example": "They had finished three rough sketches by evening."
+    },
+    {
+      "chunk": "lukewarm tea",
+      "ipa": "/ˌluːkˈwɔːrm tiː/",
+      "meaningEn": "tea that is only slightly warm, almost cool",
+      "meaningAr": "شاي فاتر",
+      "wordType": "noun phrase",
+      "example": "Mr. Adel poured lukewarm tea from his thermos."
+    },
+    {
+      "chunk": "index cards",
+      "ipa": "/ˈɪndeks kɑːrdz/",
+      "meaningEn": "small stiff paper cards used to organize study notes",
+      "meaningAr": "بطاقات فهرس الملاحظات",
+      "wordType": "noun phrase",
+      "example": "Sixty index cards spilled across the dim corridor."
+    },
+    {
+      "chunk": "beam strength",
+      "ipa": "/biːm streŋθ/",
+      "meaningEn": "how much weight a structural support bar can carry",
+      "meaningAr": "قوة تحمّل العوارض",
+      "wordType": "noun phrase",
+      "example": "She sorted her notes by beam strength all weekend."
+    },
+    {
+      "chunk": "truss idea",
+      "ipa": "/trʌs aɪˈdɪə/",
+      "meaningEn": "a triangle-frame design supporting bridges or roofs",
+      "meaningAr": "فكرة تصميم الجمالون",
+      "wordType": "noun phrase",
+      "example": "Stacking cards revealed a clever truss idea."
+    },
+    {
+      "chunk": "footbridge proposal",
+      "ipa": "/ˈfʊtbrɪdʒ prəˈpoʊzəl/",
+      "meaningEn": "a written and drawn plan for a pedestrian bridge",
+      "meaningAr": "مقترح جسر مشاة",
+      "wordType": "noun phrase",
+      "example": "Their footbridge proposal won first prize."
+    },
+    {
+      "chunk": "pouring down",
+      "ipa": "/ˈpɔːrɪŋ daʊn/",
+      "meaningEn": "raining very heavily",
+      "meaningAr": "ينهمر بغزارة",
+      "wordType": "phrasal verb",
+      "example": "Rain was pouring down when they met Mr. Adel."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b1-24-q1",
+      "questionEn": "Why did Youssef run inside the library soaking wet?",
+      "questionAr": "لماذا دخل يوسف المكتبة وهو مبلل تماماً؟",
+      "options": [
+        "He walked home without a coat",
+        "He had been waiting for the campus shuttle for forty minutes",
+        "He dropped his umbrella in the lake",
+        "The library roof leaked"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال يوسف إنه كان ينتظر حافلة الحرم الجامعي أربعين دقيقة تحت المطر.",
+      "explanationEn": "Youssef says he had been waiting for the campus shuttle for forty minutes."
+    },
+    {
+      "id": "b1-24-q2",
+      "questionEn": "How long had Mr. Adel been teaching structural design by that November?",
+      "questionAr": "كم سنة كان السيد عادل يدرّس التصميم الإنشائي بحلول ذلك نوفمبر؟",
+      "options": [
+        "Six weeks",
+        "Twenty years",
+        "Thirty-one years",
+        "Forty years"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "صحّح السيد عادل رقم يوسف قائلاً إنها كانت إحدى وثلاثين سنة لا ثلاثين.",
+      "explanationEn": "Mr. Adel gently corrects Youssef: thirty-one years, actually."
+    },
+    {
+      "id": "b1-24-q3",
+      "questionEn": "Who spilled sixty index cards in the dim corridor?",
+      "questionAr": "من أسقطت ستين بطاقة فهرس في الممر الخافت؟",
+      "options": [
+        "Reem, the graduate student",
+        "Youssef",
+        "Mr. Adel",
+        "One of the spring fair judges"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "ذكر يوسف أن ريم أسقطت ملفها بالخطأ فتناثرت ستون بطاقة فهرس.",
+      "explanationEn": "Youssef recalls Reem accidentally dropping her folder of sixty index cards."
+    },
+    {
+      "id": "b1-24-q4",
+      "questionEn": "What did the three of them achieve before Mr. Adel's taxi arrived?",
+      "questionAr": "ماذا أنجز الثلاثة قبل وصول سيارة الأجرة الخاصة بالسيد عادل؟",
+      "options": [
+        "They fixed the flickering lights",
+        "They built a wooden model",
+        "They sketched a whole footbridge proposal",
+        "They graded student papers"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قال السيد عادل إنهم رسموا مقترح جسر مشاة كاملاً قبل وصول سيارة الأجرة.",
+      "explanationEn": "Mr. Adel says they had sketched a whole footbridge proposal before his taxi arrived."
+    },
+    {
+      "id": "b1-24-q5",
+      "questionEn": "Choose the best narrative tense for duration BEFORE a past event: We ___ for a mentor for six weeks before meeting him.",
+      "questionAr": "اختر الزمن الأنسب لمدة مستمرة قبل حدث ماضٍ: We ___ for a mentor for six weeks before meeting him.",
+      "options": [
+        "were searching",
+        "had been searching",
+        "search",
+        "have been searching"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "لمدة نشاط استمر قبل حدث آخر في الماضي نستخدم الماضي التام المستمر (had been searching).",
+      "explanationEn": "Past perfect continuous (had been searching) highlights duration before a past moment.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-24-q6",
+      "questionEn": "Which tense highlights a COMPLETED count before another past action?",
+      "questionAr": "أي زمن يبرز عدداً مكتملاً قبل حدث آخر في الماضي؟",
+      "options": [
+        "You had been finishing three rough sketches.",
+        "You had already finished three rough sketches.",
+        "You were finishing three rough sketches already.",
+        "You have finished three rough sketches by then."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "مع العدد المكتمل قبل نقطة ماضية نستخدم الماضي التام البسيط (had already finished).",
+      "explanationEn": "Completed counts before a past moment take past perfect simple (had finished).",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-24-q7",
+      "questionEn": "Complete the interrupted action: While we ___ cards, I spotted a clever truss idea.",
+      "questionAr": "أكمل الحدث المقطوع: While we ___ cards, I spotted a clever truss idea.",
+      "options": [
+        "stacked",
+        "were stacking",
+        "had stacked",
+        "have been stacking"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "بعد while لحدث خلفي كان مستمراً لحظة المقاطعة نستخدم الماضي المستمر (were stacking).",
+      "explanationEn": "Background action in progress at that past moment uses past continuous (were stacking).",
+      "testsGrammar": true
+    }
+  ]
+}

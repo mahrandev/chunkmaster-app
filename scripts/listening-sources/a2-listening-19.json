@@ -1,0 +1,398 @@
+{
+  "id": "a2-listening-19",
+  "level": "A2",
+  "orderInLevel": 19,
+  "titleAr": "مراجعة المهام قبل بازار المخبوزات الخيري",
+  "titleEn": "Checking Tasks Before the Charity Bake Sale",
+  "scenarioAr": "تجتمع المنسقة نورا وطاهي المعجنات عمر وأمين الصندوق زين والخالة سميرة قبل افتتاح بازار المخبوزات الخيري بساعة. يتحققون من قائمة الاتصالات والمكونات وتأخر وصول اللافتات، ويكتشفون بالخطأ أن شاحنة التوصيل وصلت للبوابة الخطأ.",
+  "scenarioEn": "Event coordinator Noura, pastry chef Omar, cashier Zain, and senior baker Aunt Samira meet an hour before a charity bake sale opens. They review phone calls, missing supplies, and a sudden sign mix-up, then discover the delivery van parked at the wrong gate.",
+  "shortScenarioAr": "تراجع نورا وعمر وزين والخالة سميرة مهام واتصالات بازار المخبوزات.",
+  "shortScenarioEn": "Noura, Omar, Zain, and Aunt Samira double-check bake sale tasks and calls.",
+  "topicAr": "أسئلة الفاعل وأسئلة المفعول (Who called? مقابل Who did you call?)",
+  "shortTopicEn": "Subject vs. Object Questions",
+  "shortTopicAr": "أسئلة الفاعل وأسئلة المفعول",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Noura",
+      "roleEn": "Event Coordinator",
+      "roleAr": "منسقة الفعالية",
+      "voice": "helena",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Omar",
+      "roleEn": "Pastry Chef",
+      "roleAr": "طاهي معجنات",
+      "voice": "orion",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Zain",
+      "roleEn": "Store Cashier",
+      "roleAr": "أمين صندوق",
+      "voice": "hermes",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    },
+    {
+      "id": "D",
+      "name": "Aunt Samira",
+      "roleEn": "Senior Baker",
+      "roleAr": "خبّازة متمرسة",
+      "voice": "athena",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a2-19-t1",
+      "speaker": "A",
+      "text": "Good morning, team! The doors open in one hour, so let's check our list quickly.",
+      "translationAr": "صباح الخير يا فريق! تفتح الأبواب خلال ساعة، لذا دعونا نراجع قائمتنا بسرعة."
+    },
+    {
+      "id": "a2-19-t2",
+      "speaker": "D",
+      "text": "I just placed the warm lemon cakes on the front shelf. Who organized the price tags?",
+      "translationAr": "وضعت للتو كعك الليمون الدافئ على الرف الأمامي. من الذي نظّم بطاقات الأسعار؟"
+    },
+    {
+      "id": "a2-19-t3",
+      "speaker": "C",
+      "text": "I did! What did you bake first this morning, Aunt Samira?",
+      "translationAr": "أنا من فعل ذلك! ماذا خبزتِ أولاً هذا الصباح يا خالة سميرة؟"
+    },
+    {
+      "id": "a2-19-t4",
+      "speaker": "D",
+      "text": "I baked the cinnamon rolls first, and Omar made the dark chocolate cookies.",
+      "translationAr": "خبزت لفائف القرفة أولاً، وصنع عمر بسكويت الشوكولاتة الداكنة."
+    },
+    {
+      "id": "a2-19-t5",
+      "speaker": "B",
+      "text": "Wait—who called me from the print shop five minutes ago? I missed the call!",
+      "translationAr": "لحظة، من اتصل بي من المطبعة قبل خمس دقائق؟ لقد فاتتني المكالمة!"
+    },
+    {
+      "id": "a2-19-t6",
+      "speaker": "A",
+      "text": "The driver called you because he couldn't find our parking entrance. Who did you call back?",
+      "translationAr": "السائق اتصل بك لأنه لم يجد مدخل موقف السيارات. بمن اتصلت أنت مرة أخرى؟"
+    },
+    {
+      "id": "a2-19-t7",
+      "speaker": "B",
+      "text": "I called the shop manager, and she said our big banner left at eight thirty.",
+      "translationAr": "اتصلت بمديرة المطبعة، وقالت إن لافتتنا الكبيرة غادرت الساعة الثامنة والنصف."
+    },
+    {
+      "id": "a2-19-t8",
+      "speaker": "C",
+      "text": "Oh! Wait—I hear a loud truck horn outside. What caused that noise by the side door?",
+      "translationAr": "أوه! لحظة، أسمع بوق شاحنة عالياً بالخارج. ما الذي سبّب ذلك الضجيج عند الباب الجانبي؟"
+    },
+    {
+      "id": "a2-19-t9",
+      "speaker": "A",
+      "text": "That sounds like the delivery van! It must be parked at the wrong gate again.",
+      "translationAr": "يبدو ذلك صوت شاحنة التوصيل! لا بد أنها متوقفة عند البوابة الخطأ مجدداً."
+    },
+    {
+      "id": "a2-19-t10",
+      "speaker": "B",
+      "text": "I'll run out and wave him over. Which banner design did you choose, Noura?",
+      "translationAr": "سأخرج وأشير له ليأتي هنا. أي تصميم للافتة اخترتِ يا نورا؟"
+    },
+    {
+      "id": "a2-19-t11",
+      "speaker": "A",
+      "text": "I chose the bright yellow banner with blue letters so everyone reads it from the street.",
+      "translationAr": "اخترت اللافتة الصفراء الزاهية ذات الحروف الزرقاء كي يقرأها الجميع من الشارع."
+    },
+    {
+      "id": "a2-19-t12",
+      "speaker": "D",
+      "text": "Lovely choice! By the way, who brought these pretty glass jars for the small coins?",
+      "translationAr": "اختيار جميل! بالمناسبة، من أحضر هذه البرطمانات الزجاجية الجميلة للعملات المعدنية؟"
+    },
+    {
+      "id": "a2-19-t13",
+      "speaker": "C",
+      "text": "My sister lent them to me last night. Who helped you carry those hot trays, Omar?",
+      "translationAr": "أعارتني إياها أختي الليلة الماضية. من ساعدك في حمل تلك الصواني الساخنة يا عمر؟"
+    },
+    {
+      "id": "a2-19-t14",
+      "speaker": "B",
+      "text": "Zain did—wait, I mean the bakery neighbor did! Who did Zain help instead?",
+      "translationAr": "زين—لا، أقصد جار المخبز هو من ساعدني! من الذي ساعده زين بدلاً من ذلك؟"
+    },
+    {
+      "id": "a2-19-t15",
+      "speaker": "C",
+      "text": "I helped Noura count the paper bags and set up the card reader.",
+      "translationAr": "ساعدت نورا في عدّ الأكياس الورقية وتجهيز جهاز قراءة البطاقات."
+    },
+    {
+      "id": "a2-19-t16",
+      "speaker": "A",
+      "text": "And Zain did a great job! Tell me, what did the local school promise to donate?",
+      "translationAr": "وقد أبلى زين بلاءً حسناً! أخبروني، بماذا وعدت المدرسة المحلية أن تتبرع؟"
+    },
+    {
+      "id": "a2-19-t17",
+      "speaker": "D",
+      "text": "They promised forty folding chairs and two large coffee urns for our guests.",
+      "translationAr": "وعدوا بأربعين كرسياً قابلاً للطي وإناءين كبيرين للقهوة لضيوفنا."
+    },
+    {
+      "id": "a2-19-t18",
+      "speaker": "B",
+      "text": "Great news—I see the yellow banner coming inside right now! Who signed the receipt?",
+      "translationAr": "خبر رائع، أرى اللافتة الصفراء تدخل الآن! من الذي وقّع الإيصال؟"
+    },
+    {
+      "id": "a2-19-t19",
+      "speaker": "C",
+      "text": "Noura signed it at the door, and the driver left safely.",
+      "translationAr": "وقّعته نورا عند الباب، وغادر السائق بأمان."
+    },
+    {
+      "id": "a2-19-t20",
+      "speaker": "A",
+      "text": "Everything is ready now. Thank you all—let's raise lots of money for the clinic!",
+      "translationAr": "كل شيء جاهز الآن. شكراً لكم جميعاً، لنجمع الكثير من المال للعيادة!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Ask who or what performed an action versus who or what received it.",
+    "roleAr": "تُستخدم للسؤال عن الفاعل الذي قام بالفعل أو المفعول الذي وقع عليه الفعل.",
+    "topicEn": "Subject Questions vs. Object Questions",
+    "topicAr": "أسئلة الفاعل مقابل أسئلة المفعول (Who / What / Which)",
+    "patternFormula": "Subject Q: Who / What / Which + Verb (NO do / does / did)? | Object Q: Who / What / Which + do / does / did + Subject + Base Verb?",
+    "explanationAr": "عندما تسأل أداة الاستفهام (Who أو What أو Which) عن الفاعل الذي قام بالفعل، لا نستخدم do أو does أو did، بل نضع الفعل المصرّف مباشرة بعدها: Who organized the price tags? وWho called me? وWhat caused that noise? أما عندما تسأل عن المفعول به الذي وقع عليه الفعل، فنحتاج إلى الفعل المساعد do / does / did + الفاعل + المصدر المجرد: What did you bake? وWho did you call back? وWhich banner design did you choose? قارن المعنى: Who helped Zain? (من ساعد زين؟) مقابل Who did Zain help? (من الذي ساعده زين؟).",
+    "explanationEn": "When Who, What, or Which asks about the SUBJECT (the person or thing doing the action), do NOT use do, does, or did. Put the main verb right after: Who organized the price tags? Who called me? What caused that noise? When it asks about the OBJECT (who or what receives the action), use do, does, or did + subject + base verb: What did you bake? Who did you call back? Compare the meaning: Who helped Zain? asks who gave help. Who did Zain help? asks who received Zain's help.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "Who organized the price tags?",
+        "noteAr": "سؤال عن الفاعل: لا نستخدم did قبل organized.",
+        "noteEn": "Subject question: do not use did before organized."
+      },
+      {
+        "segmentIndex": 2,
+        "highlight": "What did you bake",
+        "noteAr": "سؤال عن المفعول: نستخدم did + الفاعل you + المصدر bake.",
+        "noteEn": "Object question: use did + subject (you) + base verb (bake)."
+      },
+      {
+        "segmentIndex": 5,
+        "highlight": "Who did you call back?",
+        "noteAr": "سؤال عن المفعول (من اتصلت به؟) لذا نحتاج إلى did.",
+        "noteEn": "Object question asking who received Omar's call, so we need did."
+      },
+      {
+        "segmentIndex": 13,
+        "highlight": "Who did Zain help",
+        "noteAr": "قارن مع Who helped Zain: هنا نسأل عن الشخص الذي ساعده زين.",
+        "noteEn": "Compare with Who helped Zain: here we ask who received Zain's help."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "bake sale",
+      "ipa": "/ˈbeɪk seɪl/",
+      "meaningEn": "an event selling homemade cakes and cookies to raise money",
+      "meaningAr": "بازار مخبوزات خيري",
+      "wordType": "noun phrase",
+      "example": "The charity bake sale opens in one hour."
+    },
+    {
+      "chunk": "price tags",
+      "ipa": "/ˈpraɪs tæɡz/",
+      "meaningEn": "small labels that show how much items cost",
+      "meaningAr": "بطاقات الأسعار",
+      "wordType": "noun phrase",
+      "example": "Zain organized all the price tags neatly."
+    },
+    {
+      "chunk": "cinnamon rolls",
+      "ipa": "/ˈsɪnəmən roʊlz/",
+      "meaningEn": "sweet rolled bread flavored with cinnamon",
+      "meaningAr": "لفائف القرفة",
+      "wordType": "noun phrase",
+      "example": "Aunt Samira baked cinnamon rolls first."
+    },
+    {
+      "chunk": "missed the call",
+      "ipa": "/mɪst ðə kɔːl/",
+      "meaningEn": "did not answer the phone in time",
+      "meaningAr": "فاتته المكالمة",
+      "wordType": "verb phrase",
+      "example": "Omar was busy baking and missed the call."
+    },
+    {
+      "chunk": "parking entrance",
+      "ipa": "/ˈpɑːrkɪŋ ˈentrəns/",
+      "meaningEn": "the driveway where cars enter the parking area",
+      "meaningAr": "مدخل موقف السيارات",
+      "wordType": "noun phrase",
+      "example": "The driver could not find the parking entrance."
+    },
+    {
+      "chunk": "delivery van",
+      "ipa": "/dɪˈlɪvəri væn/",
+      "meaningEn": "a large vehicle that brings ordered goods",
+      "meaningAr": "شاحنة التوصيل",
+      "wordType": "noun phrase",
+      "example": "The delivery van parked at the wrong gate."
+    },
+    {
+      "chunk": "wave him over",
+      "ipa": "/weɪv hɪm ˈoʊvər/",
+      "meaningEn": "move your hand to show someone where to come",
+      "meaningAr": "يشير له بيده ليقترب",
+      "wordType": "verb phrase",
+      "example": "Omar went outside to wave the driver over."
+    },
+    {
+      "chunk": "glass jars",
+      "ipa": "/ɡlæs dʒɑːrz/",
+      "meaningEn": "clear glass containers with wide tops",
+      "meaningAr": "برطمانات زجاجية",
+      "wordType": "noun phrase",
+      "example": "They put small coins inside glass jars."
+    },
+    {
+      "chunk": "card reader",
+      "ipa": "/kɑːrd ˈriːdər/",
+      "meaningEn": "a small machine that takes bank card payments",
+      "meaningAr": "جهاز قراءة البطاقات",
+      "wordType": "noun phrase",
+      "example": "Zain set up the card reader at the counter."
+    },
+    {
+      "chunk": "coffee urns",
+      "ipa": "/ˈkɔːfi ɜːrnz/",
+      "meaningEn": "large metal containers that serve hot coffee",
+      "meaningAr": "أواني قهوة كبيرة",
+      "wordType": "noun phrase",
+      "example": "The school donated two large coffee urns."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a2-19-q1",
+      "questionEn": "Why did the print shop driver call Omar?",
+      "questionAr": "لماذا اتصل سائق المطبعة بعمر؟",
+      "options": [
+        "To cancel the big banner",
+        "He couldn't find the parking entrance",
+        "He forgot the blue paint",
+        "To order chocolate cookies"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت نورا إن السائق اتصل بعمر لأنه لم يجد مدخل موقف السيارات.",
+      "explanationEn": "Noura says the driver called Omar because he could not find the parking entrance."
+    },
+    {
+      "id": "a2-19-q2",
+      "questionEn": "What color is the banner that Noura chose?",
+      "questionAr": "ما لون اللافتة التي اختارتها نورا؟",
+      "options": [
+        "Red with white letters",
+        "Green with black letters",
+        "Bright yellow with blue letters",
+        "Blue with yellow letters"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "اختارت نورا اللافتة الصفراء الزاهية ذات الحروف الزرقاء لتكون واضحة من الشارع.",
+      "explanationEn": "Noura chose the bright yellow banner with blue letters."
+    },
+    {
+      "id": "a2-19-q3",
+      "questionEn": "Who helped Noura count the paper bags and set up the card reader?",
+      "questionAr": "من الذي ساعد نورا في عدّ الأكياس الورقية وتجهيز جهاز البطاقات؟",
+      "options": [
+        "Omar",
+        "Zain, the cashier",
+        "Aunt Samira",
+        "The bakery neighbor"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال زين إنه ساعد نورا في عدّ الأكياس الورقية وتجهيز جهاز قراءة البطاقات.",
+      "explanationEn": "Zain says he helped Noura count the paper bags and set up the card reader."
+    },
+    {
+      "id": "a2-19-q4",
+      "questionEn": "What did the local school promise to donate?",
+      "questionAr": "بماذا وعدت المدرسة المحلية أن تتبرع؟",
+      "options": [
+        "Glass jars and lemon cakes",
+        "Forty folding chairs and two coffee urns",
+        "Paper bags and cinnamon rolls",
+        "A new delivery van"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "أوضحت الخالة سميرة أن المدرسة وعدت بأربعين كرسياً قابلاً للطي وإناءين للقهوة.",
+      "explanationEn": "Aunt Samira says the school promised forty folding chairs and two large coffee urns."
+    },
+    {
+      "id": "a2-19-q5",
+      "questionEn": "Which sentence is a correct SUBJECT question?",
+      "questionAr": "أي جملة تُعد سؤال فاعل صحيحاً؟",
+      "options": [
+        "Who did bring the glass jars?",
+        "Who brought the glass jars?",
+        "Who bring did the glass jars?",
+        "Did who bring the glass jars?"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "عند السؤال عن الفاعل لا نستخدم did؛ نقول Who brought the glass jars? مباشرة.",
+      "explanationEn": "Subject questions do not use did: Who brought the glass jars?",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-19-q6",
+      "questionEn": "Choose the correct OBJECT question:",
+      "questionAr": "اختر سؤال المفعول الصحيح:",
+      "options": [
+        "What you baked first?",
+        "What did you bake first?",
+        "What did you baked first?",
+        "What baked you first?"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "في سؤال المفعول نستخدم did + الفاعل + المصدر المجرد: What did you bake first?",
+      "explanationEn": "Object questions use did + subject + base verb: What did you bake first?",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-19-q7",
+      "questionEn": "What does 'Who did Omar call?' ask?",
+      "questionAr": "عمّ يسأل السؤال: 'Who did Omar call?'؟",
+      "options": [
+        "Which person telephoned Omar",
+        "Which person received Omar's phone call",
+        "Why Omar missed the call",
+        "What time Omar left the kitchen"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "وجود did يعني أن Omar هو الفاعل، والسؤال عن المفعول (الشخص الذي اتصل به عمر).",
+      "explanationEn": "Because did is used, Omar is the subject and the question asks who received his call.",
+      "testsGrammar": true
+    }
+  ]
+}

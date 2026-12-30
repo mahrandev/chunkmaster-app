@@ -1,0 +1,376 @@
+{
+  "id": "b1-listening-10",
+  "level": "B1",
+  "orderInLevel": 10,
+  "titleAr": "تذوق عينات القائمة الجديدة قبل الافتتاح",
+  "titleEn": "Tasting New Menu Samples Before Opening",
+  "scenarioAr": "تجتمع مديرة المطعم رشا مع كبير الطهاة ماركو وخباز المعجنات أدهم لتذوق عينات القائمة الجديدة قبل الافتتاح. يميزون بين أوصاف الطعم والرائحة الثابتة وبين أفعال التذوق والوزن الجارية الآن، ويعالجون مشكلة ملوحة الصلصة قبل وصول المورد.",
+  "scenarioEn": "Restaurant manager Rasha, head chef Marco, and pastry baker Adham taste new menu samples before opening night. As they weigh butter and inspect aromas, they discover the tomato sauce tastes far too salty and agree on a fast adjustment before the supplier arrives.",
+  "shortScenarioAr": "يتذوق راشا والشيف ماركو وأدهم عينات القائمة الجديدة قبل الافتتاح.",
+  "shortScenarioEn": "Rasha, Chef Marco, and baker Adham taste new menu sauces and weigh ingredients.",
+  "topicAr": "الأفعال التقريرية والحركية والأفعال ذات المعنيين (think / have / see / taste / weigh)",
+  "shortTopicEn": "Stative vs. Dynamic Verbs",
+  "shortTopicAr": "الأفعال التقريرية والحركية",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Rasha",
+      "roleEn": "Restaurant Manager",
+      "roleAr": "مديرة مطعم",
+      "voice": "helena",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Chef Marco",
+      "roleEn": "Head Chef",
+      "roleAr": "كبير الطهاة",
+      "voice": "draco",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Adham",
+      "roleEn": "Pastry Baker",
+      "roleAr": "خباز معجنات",
+      "voice": "atlas",
+      "provider": "cloudflare",
+      "ageGroup": "young",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b1-10-t1",
+      "speaker": "A",
+      "text": "Good morning, everyone. We're having a quick tasting before opening, and I believe this menu will impress.",
+      "translationAr": "صباح الخير جميعاً. نجري جلسة تذوق سريعة قبل الافتتاح، وأؤمن بأن هذه القائمة ستبهر الزوار."
+    },
+    {
+      "id": "b1-10-t2",
+      "speaker": "B",
+      "text": "Thank you, Rasha. I think the roasted garlic soup looks rich, and it smells wonderful already.",
+      "translationAr": "شكراً لكِ يا رشا. أعتقد أن حساء الثوم المشوي يبدو غنياً، ورائحته رائعة بالفعل."
+    },
+    {
+      "id": "b1-10-t3",
+      "speaker": "C",
+      "text": "That pastry recipe belongs to my grandfather, and right now I'm weighing the butter for the crust.",
+      "translationAr": "وصفة المعجنات تلك تخص جدي، والآن أنا أزن الزبدة من أجل العجينة."
+    },
+    {
+      "id": "b1-10-t4",
+      "speaker": "A",
+      "text": "Good—wait, how heavy is that bag of almond flour on the lower counter?",
+      "translationAr": "جيد—لحظة، ما وزن كيس دقيق اللوز ذاك على المنضدة السفلية؟"
+    },
+    {
+      "id": "b1-10-t5",
+      "speaker": "B",
+      "text": "The bag weighs two kilos. Oh, hold on—I'm tasting the red tomato sauce right now, and something seems off.",
+      "translationAr": "يزن الكيس كيلوغرامين. أوه، لحظة—أنا أتذوق صلصة الطماطم الحمراء الآن، وهناك شيء يبدو غير مضبوط."
+    },
+    {
+      "id": "b1-10-t6",
+      "speaker": "C",
+      "text": "Really? Wait—I tasted it earlier! Let me check—oh no, it tastes way too salty!",
+      "translationAr": "حقاً؟ لحظة، تذوقتها سابقاً! دعني أتحقق—يا إلهي، طعمها مالح أكثر من اللازم!"
+    },
+    {
+      "id": "b1-10-t7",
+      "speaker": "A",
+      "text": "I see what you mean now. Do you know how the extra salt ended up in that pot?",
+      "translationAr": "أفهم ما تقصدانه الآن. هل تعلمان كيف انتهى الملح الزائد في ذلك القدر؟"
+    },
+    {
+      "id": "b1-10-t8",
+      "speaker": "B",
+      "text": "I bet the labels got mixed up. By the way, I'm seeing the spice supplier at eleven today.",
+      "translationAr": "أراهن أن الملصقات اختلطت. بالمناسبة، سأقابل مورد التوابل في الحادية عشرة اليوم."
+    },
+    {
+      "id": "b1-10-t9",
+      "speaker": "C",
+      "text": "Good timing, because we owe him two empty herb crates, and we prefer the mild sea salt anyway.",
+      "translationAr": "توقيت جيد، لأننا مدينون له بصندوقين فارغين للأعشاب، ونفضل ملح البحر الخفيف على أي حال."
+    },
+    {
+      "id": "b1-10-t10",
+      "speaker": "A",
+      "text": "We have three large ovens, so we can start a fresh batch of sauce right away.",
+      "translationAr": "لدينا ثلاثة أفران كبيرة، لذا يمكننا البدء بدفعة طازجة من الصلصة فوراً."
+    },
+    {
+      "id": "b1-10-t11",
+      "speaker": "B",
+      "text": "Actually, I'm thinking about changing the honey glaze on the carrots too—it feels slightly sticky.",
+      "translationAr": "في الواقع، أفكر في تغيير طبقة العسل على الجزر أيضاً—فهي تبدو لزجة قليلاً."
+    },
+    {
+      "id": "b1-10-t12",
+      "speaker": "C",
+      "text": "I prefer a lighter lemon glaze! And look, the whole kitchen smells like fresh rosemary now.",
+      "translationAr": "أفضل طبقة ليمون أخف! وانظرا، رائحة المطبخ كله تفوح بإكليل الجبل الطازج الآن."
+    },
+    {
+      "id": "b1-10-t13",
+      "speaker": "A",
+      "text": "Look at the chef's assistant—why is he smelling the olive oil bottle near the window?",
+      "translationAr": "انظرا إلى مساعد الطاهي، لماذا يشم زجاجة زيت الزيتون قرب النافذة؟"
+    },
+    {
+      "id": "b1-10-t14",
+      "speaker": "B",
+      "text": "He's checking whether it's the lemon-infused oil or the plain one. That dish consists of simple ingredients.",
+      "translationAr": "إنه يتحقق إن كان زيت الليمون أم الزيت العادي. ذلك الطبق يتكون من مكونات بسيطة."
+    },
+    {
+      "id": "b1-10-t15",
+      "speaker": "C",
+      "text": "Smart check! Do you think guests will notice if we move the tart to the evening special?",
+      "translationAr": "فحص ذكي! هل تعتقدان أن الضيوف سيلاحظون إن نقلنا التارت إلى قائمة المساء الخاصة؟"
+    },
+    {
+      "id": "b1-10-t16",
+      "speaker": "A",
+      "text": "Not at all. I think keeping it chilled until five o'clock makes the berry topping taste brighter.",
+      "translationAr": "على الإطلاق. أعتقد أن إبقاءه مبرداً حتى الخامسة يجعل طعم طبقة التوت أكثر إشراقاً."
+    },
+    {
+      "id": "b1-10-t17",
+      "speaker": "B",
+      "text": "Agreed! Now let me taste this corrected sauce once more—ah, balanced, warm, and ready to serve!",
+      "translationAr": "متفقان! والآن دعني أتذوق هذه الصلصة المعدّلة مرة أخرى—آه، متوازنة ودافئة وجاهزة للتقديم!"
+    },
+    {
+      "id": "b1-10-t18",
+      "speaker": "C",
+      "text": "Awesome! I'm feeling really proud of our team today, and I can't wait for our first guests.",
+      "translationAr": "رائع! أشعر بفخر كبير بفريقنا اليوم، ولا أطيق الانتظار لوصول أول ضيوفنا."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Recognize verbs that describe states versus action meanings, including dual-meaning verbs like think, have, and taste.",
+    "roleAr": "تُستخدم لتمييز أفعال الحالة عن الأفعال الحركية وفهم الأفعال ذات المعنيين.",
+    "topicEn": "Stative vs. Dynamic Verbs (Dual-Meaning Verbs)",
+    "topicAr": "الأفعال التقريرية والحركية والأفعال ذات المعنيين",
+    "patternFormula": "State (opinion / possession / inherent sense -> Simple only) | Action (deliberate process / event / check -> Continuous allowed)",
+    "explanationAr": "الأفعال التقريرية الخالصة تصف حالة أو ملكية أو شعوراً أو قناعة ولا تأخذ الأزمنة المستمرة عادةً مثل: belong وowe وseem وprefer وbelieve وconsist of (خطأ: am belonging أو am believing). أما الأفعال ثنائية المعنى فيتغير معناها جذرياً بين البسيط والمستمر: think (رأي: I think it looks rich مقابل تفكير نشط: I'm thinking about changing)، وhave (ملكية: We have three ovens مقابل حدث/تناول: We're having a tasting)، وsee (يفهم: I see what you mean مقابل مقابلة: I'm seeing the supplier)، وtaste/smell/weigh (صفة ثابتة للشيء: The soup tastes salty / The bag weighs two kilos مقابل فعل متعمد الآن: I'm tasting the sauce / I'm weighing the butter).",
+    "explanationEn": "Pure state verbs describe belief, ownership, or permanent facts and do NOT normally take -ing: belong, owe, seem, prefer, believe, consist of. Dual-meaning verbs change meaning in the continuous: I think (= opinion) vs. I'm thinking about (= mental process); We have three ovens (= own) vs. We're having a tasting (= event); I see (= understand) vs. I'm seeing the supplier (= meeting); It tastes salty / weighs two kilos (= quality) vs. I'm tasting the sauce / weighing the butter (= doing an action now).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "We're having a quick tasting ... I believe",
+        "noteAr": "have هنا فعل حدث (نجري جلسة) فجاء مستمراً، بينما believe تقريري خالص.",
+        "noteEn": "Have means taking part in an event (dynamic), while believe is a pure state verb."
+      },
+      {
+        "segmentIndex": 2,
+        "highlight": "belongs to my grandfather ... I'm weighing the butter",
+        "noteAr": "belong للملكية الثابتة (بسيط)، وI'm weighing فعل وزن مقصود يجري الآن.",
+        "noteEn": "Belong shows ownership (simple), while I'm weighing is an active task right now."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "The bag weighs two kilos ... I'm tasting the red tomato sauce",
+        "noteAr": "weighs تصف الوزن الثابت للكيس، وI'm tasting تصف فعل التذوق الجاري.",
+        "noteEn": "Weighs states a fact; I'm tasting describes the chef deliberately checking flavor."
+      },
+      {
+        "segmentIndex": 10,
+        "highlight": "I'm thinking about changing",
+        "noteAr": "thinking about تعبّر عن التفكير في قرار الآن (عكس I think للرأي الثابت).",
+        "noteEn": "Thinking about describes considering a change right now, unlike I think for opinion."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "menu samples",
+      "ipa": "/ˈmenjuː ˈsæmpəlz/",
+      "meaningEn": "small test portions of dishes before launching a menu",
+      "meaningAr": "عينات القائمة",
+      "wordType": "noun phrase",
+      "example": "The staff tasted new menu samples before opening."
+    },
+    {
+      "chunk": "roasted garlic",
+      "ipa": "/ˈroʊstɪd ˈɡɑːrlɪk/",
+      "meaningEn": "garlic cooked slowly in the oven until soft and sweet",
+      "meaningAr": "ثوم مشوي",
+      "wordType": "noun phrase",
+      "example": "The roasted garlic soup smelled wonderful."
+    },
+    {
+      "chunk": "almond flour",
+      "ipa": "/ˈɑːmənd ˈflaʊər/",
+      "meaningEn": "finely ground almonds used for baking",
+      "meaningAr": "دقيق اللوز",
+      "wordType": "noun phrase",
+      "example": "The bag of almond flour weighs two kilos."
+    },
+    {
+      "chunk": "seems off",
+      "ipa": "/siːmz ɔːf/",
+      "meaningEn": "feels wrong or not quite as expected",
+      "meaningAr": "يبدو غير مضبوط",
+      "wordType": "phrase",
+      "example": "Something in the tomato sauce seems off today."
+    },
+    {
+      "chunk": "spice supplier",
+      "ipa": "/spaɪs səˈplaɪər/",
+      "meaningEn": "the company or person who sells spices to a kitchen",
+      "meaningAr": "مورد التوابل",
+      "wordType": "noun phrase",
+      "example": "Chef Marco is seeing the spice supplier at eleven."
+    },
+    {
+      "chunk": "sea salt",
+      "ipa": "/siː sɔːlt/",
+      "meaningEn": "salt collected from evaporated ocean water",
+      "meaningAr": "ملح البحر",
+      "wordType": "noun phrase",
+      "example": "They prefer using mild sea salt in sauces."
+    },
+    {
+      "chunk": "fresh batch",
+      "ipa": "/freʃ bætʃ/",
+      "meaningEn": "a new group of food cooked all together",
+      "meaningAr": "دفعة طازجة",
+      "wordType": "noun phrase",
+      "example": "They cooked a fresh batch of tomato sauce."
+    },
+    {
+      "chunk": "honey glaze",
+      "ipa": "/ˈhʌni ɡleɪz/",
+      "meaningEn": "a thin sweet honey coating brushed onto food",
+      "meaningAr": "طبقة عسل لامعة",
+      "wordType": "noun phrase",
+      "example": "Marco wants to adjust the honey glaze on the carrots."
+    },
+    {
+      "chunk": "fresh rosemary",
+      "ipa": "/freʃ ˈroʊzməri/",
+      "meaningEn": "a fragrant green herb used in cooking",
+      "meaningAr": "إكليل الجبل الطازج",
+      "wordType": "noun phrase",
+      "example": "The kitchen smelled like fresh rosemary."
+    },
+    {
+      "chunk": "berry topping",
+      "ipa": "/ˈberi ˈtɑːpɪŋ/",
+      "meaningEn": "berries placed over the top of a dessert",
+      "meaningAr": "طبقة التوت العلوية",
+      "wordType": "noun phrase",
+      "example": "Keeping the tart chilled helps the berry topping taste brighter."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b1-10-q1",
+      "questionEn": "What issue does Chef Marco discover while tasting the tomato sauce?",
+      "questionAr": "ما المشكلة التي يكتشفها الشيف ماركو أثناء تذوق صلصة الطماطم؟",
+      "options": [
+        "It tastes too sweet",
+        "It is far too salty",
+        "It has no garlic",
+        "It is completely cold"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "بعد تذوقها وجد ماركو وأدهم أن طعم صلصة الطماطم مالح أكثر من اللازم.",
+      "explanationEn": "Marco notices something seems off, and Adham confirms it tastes way too salty."
+    },
+    {
+      "id": "b1-10-q2",
+      "questionEn": "Why is the chef's assistant smelling the olive oil bottle?",
+      "questionAr": "لماذا يشم مساعد الطاهي زجاجة زيت الزيتون؟",
+      "options": [
+        "To check if the bottle is empty",
+        "To tell whether it is lemon-infused oil or plain oil",
+        "To measure two kilos of oil",
+        "To test how salty the sauce is"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال ماركو إنه يتحقق إن كانت زجاجة زيت الليمون أم الزيت العادي.",
+      "explanationEn": "Marco explains he is checking whether it is the lemon-infused oil or the plain one."
+    },
+    {
+      "id": "b1-10-q3",
+      "questionEn": "Who says the pastry recipe belongs to their grandfather?",
+      "questionAr": "من يقول إن وصفة المعجنات تخص جده؟",
+      "options": [
+        "Rasha",
+        "Chef Marco",
+        "Adham, the pastry baker",
+        "The spice supplier"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "أدهم خباز المعجنات هو من قال إن وصفة المعجنات تخص جده.",
+      "explanationEn": "Adham says the pastry recipe belongs to his grandfather."
+    },
+    {
+      "id": "b1-10-q4",
+      "questionEn": "Why does Rasha want to keep the tart chilled until five o'clock?",
+      "questionAr": "لماذا تريد رشا إبقاء التارت مبرداً حتى الخامسة؟",
+      "options": [
+        "To make the berry topping taste brighter",
+        "Because the ovens are broken",
+        "So the soup cools down",
+        "To wait for the spice supplier"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "قالت رشا إن تبريده حتى الخامسة يجعل طعم طبقة التوت أكثر إشراقاً.",
+      "explanationEn": "Rasha thinks keeping it chilled until five makes the berry topping taste brighter."
+    },
+    {
+      "id": "b1-10-q5",
+      "questionEn": "Which sentence expresses an opinion correctly?",
+      "questionAr": "أي جملة تعبّر عن رأي بشكل صحيح؟",
+      "options": [
+        "I am thinking this soup is delicious.",
+        "I think this soup is delicious.",
+        "This soup is tasting delicious to me now.",
+        "I am believing this menu will impress."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "عند التعبير عن رأي ثابت نستخدم think في البسيط (I think)، وليس المستمر.",
+      "explanationEn": "For an opinion, use think in the simple form: I think this soup is delicious.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-10-q6",
+      "questionEn": "What does 'I'm seeing the spice supplier at eleven' mean?",
+      "questionAr": "ماذا تعني جملة 'I'm seeing the spice supplier at eleven'؟",
+      "options": [
+        "I can look at him from across the street.",
+        "I have a meeting arranged with him at eleven.",
+        "I understand what he said.",
+        "I own a spice shop."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "في صيغة المستمر، يعني الفعل see مقابلة شخص أو موعداً مرتباً معه.",
+      "explanationEn": "In the continuous form, see means meeting someone by arrangement.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-10-q7",
+      "questionEn": "Choose the right pair: The flour ___ two kilos, and Adham ___ the butter now.",
+      "questionAr": "اختر الثنائي الصحيح: The flour ___ two kilos, and Adham ___ the butter now.",
+      "options": [
+        "is weighing / weighs",
+        "weighs / is weighing",
+        "is weighing / is weighing",
+        "weighs / weighs"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "وزن الدقيق حقيقة ثابتة (weighs)، أما أدهم فيقوم بفعل الوزن الآن (is weighing).",
+      "explanationEn": "Weight is a state/fact (weighs); measuring right now is an action (is weighing).",
+      "testsGrammar": true
+    }
+  ]
+}

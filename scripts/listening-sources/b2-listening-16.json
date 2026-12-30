@@ -1,0 +1,398 @@
+{
+  "id": "b2-listening-16",
+  "level": "B2",
+  "orderInLevel": 16,
+  "titleAr": "مقارنة باقات البنية السحابية للمشروع",
+  "titleEn": "Comparing Cloud Infrastructure Plans",
+  "scenarioAr": "تجتمع مهندسة السحابة لينا والمراجع المالي وليد والمطور دانيال وقائدة العمليات فاطمة لمقارنة ثلاثة مزودي سحابة قبل تجديد العقد السنوي. يزنون الفروق الكبيرة والضئيلة في الكلفة والسرعة والتعقيد، ويتفقون على خيار متوازن يزداد كفاءة مع نمو المستخدمين.",
+  "scenarioEn": "Cloud architect Lina, finance auditor Walid, backend developer Daniel, and operations lead Fatima compare three cloud hosting plans ahead of renewal. Using precise comparative modifiers, they show why the cheapest tier is nowhere near as reliable as the mid-tier option and map a cleaner migration path.",
+  "shortScenarioAr": "تقارن لينا ووليد ودانيال وفاطمة ثلاث باقات سحابية قبل تجديد العقد.",
+  "shortScenarioEn": "Lina, Walid, Daniel, and Fatima compare three cloud plans ahead of renewal.",
+  "topicAr": "المقارنات المتقدمة ومعدلات الدرجة (the..., the... / nowhere near as / considerably)",
+  "shortTopicEn": "Advanced Comparisons & Modifiers",
+  "shortTopicAr": "المقارنات المتقدمة ومعدلات الدرجة",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Lina",
+      "roleEn": "Cloud Architect",
+      "roleAr": "مهندسة سحابة",
+      "voice": "phoebe",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Walid",
+      "roleEn": "Finance Auditor",
+      "roleAr": "مراجع مالي",
+      "voice": "orpheus",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Daniel",
+      "roleEn": "Backend Developer",
+      "roleAr": "مطور أنظمة خلفية",
+      "voice": "aries",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    },
+    {
+      "id": "D",
+      "name": "Fatima",
+      "roleEn": "Operations Lead",
+      "roleAr": "قائدة عمليات",
+      "voice": "pandora",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b2-16-t1",
+      "speaker": "A",
+      "text": "Let's finalize our cloud renewal today. The earlier we lock the scope, the smoother our transition will be.",
+      "translationAr": "لنحسم تجديد السحابة اليوم. كلما ثبّتنا النطاق أبكر، كان انتقالنا أكثر سلاسة."
+    },
+    {
+      "id": "b2-16-t2",
+      "speaker": "B",
+      "text": "Agreed, Lina—though Plan C looks considerably more expensive than our current annual contract.",
+      "translationAr": "متفق يا لينا—رغم أن الباقة الثالثة تبدو أغلى بكثير من عقدنا السنوي الحالي."
+    },
+    {
+      "id": "b2-16-t3",
+      "speaker": "C",
+      "text": "True, yet Plan A is nowhere near as reliable as Plan B during sudden traffic spikes.",
+      "translationAr": "صحيح، لكن الباقة الأولى ليست قريبة إطلاقاً من موثوقية الباقة الثانية أثناء ارتفاعات الحركة المفاجئة."
+    },
+    {
+      "id": "b2-16-t4",
+      "speaker": "D",
+      "text": "Wait—how huge is the speed gap? In our benchmark, Plan B ran nearly twice as fast as Plan A.",
+      "translationAr": "انتظروا—كم تبلغ فجوة السرعة؟ في اختبارنا عملت الباقة الثانية بسرعة تقارب ضعف الأولى."
+    },
+    {
+      "id": "b2-16-t5",
+      "speaker": "A",
+      "text": "Right, and automated backups on Plan B are far simpler to restore than manual snapshots on Plan A.",
+      "translationAr": "صحيح، والنسخ الاحتياطية الآلية في الباقة الثانية أسهل بكثير في الاستعادة من اللقطات اليدوية بالأولى."
+    },
+    {
+      "id": "b2-16-t6",
+      "speaker": "B",
+      "text": "Okay, fair. What about the price difference between Plan B and Plan C—is it only slightly higher?",
+      "translationAr": "حسناً، عادل. وماذا عن فرق السعر بين الثانية والثالثة—هل هو أعلى قليلاً فقط؟"
+    },
+    {
+      "id": "b2-16-t7",
+      "speaker": "A",
+      "text": "No, Plan C costs significantly more—about forty percent higher—because it includes dedicated hardware we don't need.",
+      "translationAr": "لا، الثالثة تكلف أكثر بكثير—حوالي أربعين بالمئة أعلى—لأنها تشمل خوادم مخصصة لا نحتاجها."
+    },
+    {
+      "id": "b2-16-t8",
+      "speaker": "C",
+      "text": "And frankly, regional latency on Plan B is only marginally slower than Plan C—under eight milliseconds!",
+      "translationAr": "وبصراحة، زمن الاستجابة الإقليمي في الثانية أبطأ بهامش ضئيل فقط من الثالثة—أقل من ثمانية أجزاء من الألف من الثانية!"
+    },
+    {
+      "id": "b2-16-t9",
+      "speaker": "D",
+      "text": "The more users join from mobile networks, the more valuable predictable latency becomes for our checkout.",
+      "translationAr": "كلما انضم مستخدمون أكثر من شبكات الجوال، زادت قيمة استقرار زمن الاستجابة لصفحة الدفع لدينا."
+    },
+    {
+      "id": "b2-16-t10",
+      "speaker": "B",
+      "text": "Right—and outages are getting more and more costly as enterprise buyers sign strict uptime agreements.",
+      "translationAr": "صحيح—والانقطاعات تصبح أكثر تكلفة فأكثر مع توقيع عملاء الشركات لاتفاقيات توافر صارمة."
+    },
+    {
+      "id": "b2-16-t11",
+      "speaker": "A",
+      "text": "Notice one subtle catch: Plan B's free storage limit is slightly smaller than what our video archives use.",
+      "translationAr": "انتبهوا لمأزق بسيط: حد التخزين المجاني في الثانية أصغر قليلاً مما تستهلكه أرشيفات الفيديو لدينا."
+    },
+    {
+      "id": "b2-16-t12",
+      "speaker": "C",
+      "text": "Easy fix—we can move cold videos to archive storage, which is ten times cheaper than active disks.",
+      "translationAr": "حل سهل—يمكننا نقل الفيديوهات القديمة للتخزين البارد، وهو أرخص عشر مرات من الأقراص النشطة."
+    },
+    {
+      "id": "b2-16-t13",
+      "speaker": "D",
+      "text": "Nice! Honestly, cold archiving sounds nearly as easy to query as regular folders once indexed.",
+      "translationAr": "رائع! بصراحة، يبدو الأرشيف البارد سهل البحث فيه تقريباً بسهولة المجلدات العادية بعد فهرسته."
+    },
+    {
+      "id": "b2-16-t14",
+      "speaker": "B",
+      "text": "With that adjustment, Plan B is much better value overall—and far less risky than staying on Plan A.",
+      "translationAr": "مع ذلك التعديل، تُعد الباقة الثانية أفضل قيمة بكثير إجمالاً—وأقل خطورة بكثير من البقاء على الأولى."
+    },
+    {
+      "id": "b2-16-t15",
+      "speaker": "A",
+      "text": "Wait—the longer we postpone archiving, the messier the billing audit will look next quarter.",
+      "translationAr": "انتظروا—كلما أجّلنا الأرشفة أكثر، بدا تدقيق الفواتير أكثر فوضوية الربع القادم."
+    },
+    {
+      "id": "b2-16-t16",
+      "speaker": "C",
+      "text": "True! I'll script the cold-storage transfer this week so logs stay leaner and leaner every month.",
+      "translationAr": "صحيح! سأبرمج نقل التخزين البارد هذا الأسبوع كي تبقى السجلات أخف فأخف كل شهر."
+    },
+    {
+      "id": "b2-16-t17",
+      "speaker": "D",
+      "text": "Great—and I'll verify the support-response tier on Plan B is every bit as fast as promised in writing.",
+      "translationAr": "ممتاز—وسأتأكد من أن شريحة سرعة الدعم في الثانية مطابقة تماماً لما وُعدنا به كتابياً."
+    },
+    {
+      "id": "b2-16-t18",
+      "speaker": "B",
+      "text": "Once you confirm that SLA clause, I'll sign off on Plan B before Thursday's renewal cutoff.",
+      "translationAr": "بمجرد تأكيد بند مستوى الخدمة ذاك، سأوافق رسمياً على الباقة الثانية قبل موعد تجديد الخميس."
+    },
+    {
+      "id": "b2-16-t19",
+      "speaker": "A",
+      "text": "Awesome! Solid engineering backed by sharp numbers makes decisions considerably easier for all of us.",
+      "translationAr": "رائع! الهندسة الرصينة المدعومة بأرقام دقيقة تجعل القرارات أسهل بكثير علينا جميعاً."
+    },
+    {
+      "id": "b2-16-t20",
+      "speaker": "D",
+      "text": "Agreed—sending the SLA check right now so we wrap up ahead of schedule!",
+      "translationAr": "متفقون—أرسل فحص اتفاقية الخدمة الآن كي ننتهي قبل الجدول الزمني!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Scale comparisons precisely using double comparatives, big/small gap modifiers, and 'as...as' multipliers.",
+    "roleAr": "تُستخدم لضبط حجم الفارق في المقارنة والتناسب الطردي والمضاعفات العددية بدقة احترافية.",
+    "topicEn": "Advanced Comparisons & Modifiers",
+    "topicAr": "المقارنات المتقدمة ومعدلات الدرجة (the..., the... / nowhere near as / considerably)",
+    "patternFormula": "The + comp..., the + comp... | BIG gap: far / much / considerably / significantly + comp | SMALL gap: slightly / marginally + comp | Equality/Multipliers: nowhere near as...as / nearly as...as / twice as...as",
+    "explanationAr": "قواعد المقارنة المتقدمة في B2: (1) التناسب الطردي: The + مقارنة..., the + مقارنة... (The earlier we lock..., the smoother... / The more users join..., the more valuable...). (2) معدلات الفارق الكبير: far / much / considerably / significantly + صفة مقارنة (**تحذير:** يُمنع استخدام very قبل صفة المقارنة! خطأ: very better؛ الصواب: much / far better). (3) الفارق الضئيل: slightly / marginally + مقارنة. (4) المساواة والمضاعفة: nowhere near as ... as (فارق هائل)، nearly as ... as، وtwice as fast as (وليس twice faster than في الأسلوب القياسي).",
+    "explanationEn": "Precise B2 comparison patterns: (1) Proportional change: 'The + comparative..., the + comparative...' (The earlier we lock..., the smoother...). (2) Large gaps: 'far / much / considerably / significantly' + comparative (NEVER 'very better'!). (3) Tiny gaps: 'slightly / marginally' + comparative. (4) Multipliers & contrasts: 'nowhere near as ... as', 'nearly as ... as', and 'twice as fast as' (standard English prefers this over 'twice faster than').",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "The earlier we lock the scope, the smoother",
+        "noteAr": "تركيب التناسب الطردي يتطلب وجود the مع كلتا صفتي المقارنة.",
+        "noteEn": "Double comparative requires 'the' + comparative in BOTH halves."
+      },
+      {
+        "segmentIndex": 1,
+        "highlight": "considerably more expensive",
+        "noteAr": "معدّل فارق كبير قبل المقارنة (ولا نستخدم very أبداً قبل المقارنة).",
+        "noteEn": "'Considerably' marks a large gap before a comparative (never 'very')."
+      },
+      {
+        "segmentIndex": 2,
+        "highlight": "nowhere near as reliable as",
+        "noteAr": "nowhere near as + الصفة الأصلية + as تعبّر عن فجوة كبيرة جداً.",
+        "noteEn": "'Nowhere near as + base adj + as' stresses a huge gap in reliability."
+      },
+      {
+        "segmentIndex": 3,
+        "highlight": "nearly twice as fast as",
+        "noteAr": "المضاعفة القياسية: twice / three times + as + صفة + as.",
+        "noteEn": "Standard multipliers use 'twice as + base adjective + as'."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "cloud renewal",
+      "ipa": "/klaʊd rɪˈnuːəl/",
+      "meaningEn": "extending a yearly hosting service contract",
+      "meaningAr": "تجديد عقد السحابة",
+      "wordType": "noun phrase",
+      "example": "They met to finalize the annual cloud renewal."
+    },
+    {
+      "chunk": "traffic spikes",
+      "ipa": "/ˈtræfɪk spaɪks/",
+      "meaningEn": "sudden sharp jumps in website visitor numbers",
+      "meaningAr": "ارتفاعات مفاجئة في عدد الزوار",
+      "wordType": "noun phrase",
+      "example": "Plan A struggles during sudden traffic spikes."
+    },
+    {
+      "chunk": "benchmark",
+      "ipa": "/ˈbentʃmɑːrk/",
+      "meaningEn": "a standard speed test used to compare systems fairly",
+      "meaningAr": "اختبار قياس الأداء",
+      "wordType": "noun",
+      "example": "In their benchmark, Plan B ran twice as fast."
+    },
+    {
+      "chunk": "dedicated hardware",
+      "ipa": "/ˈdedɪkeɪtɪd ˈhɑːrdwer/",
+      "meaningEn": "private physical servers reserved for one customer only",
+      "meaningAr": "خوادم مادية مخصصة",
+      "wordType": "noun phrase",
+      "example": "Plan C includes dedicated hardware they do not need."
+    },
+    {
+      "chunk": "regional latency",
+      "ipa": "/ˈriːdʒənəl ˈleɪtənsi/",
+      "meaningEn": "the delay for data traveling across nearby regions",
+      "meaningAr": "زمن استجابة الشبكة الإقليمي",
+      "wordType": "noun phrase",
+      "example": "Regional latency stayed under eight milliseconds."
+    },
+    {
+      "chunk": "uptime agreements",
+      "ipa": "/ˈʌptaɪm əˈɡriːmənts/",
+      "meaningEn": "contracts guaranteeing a service stays online reliably",
+      "meaningAr": "اتفاقيات استمرارية التشغيل",
+      "wordType": "noun phrase",
+      "example": "Enterprise buyers sign strict uptime agreements."
+    },
+    {
+      "chunk": "archive storage",
+      "ipa": "/ˈɑːrkaɪv ˈstɔːrɪdʒ/",
+      "meaningEn": "low-cost cloud space for rarely opened old files",
+      "meaningAr": "التخزين السحابي للأرشيف",
+      "wordType": "noun phrase",
+      "example": "Cold videos move to cheap archive storage."
+    },
+    {
+      "chunk": "active disks",
+      "ipa": "/ˈæktɪv dɪsks/",
+      "meaningEn": "fast, pricier drives serving live files right away",
+      "meaningAr": "أقراص التخزين النشطة",
+      "wordType": "noun phrase",
+      "example": "Archive storage is ten times cheaper than active disks."
+    },
+    {
+      "chunk": "leaner and leaner",
+      "ipa": "/ˈliːnər ænd ˈliːnər/",
+      "meaningEn": "smaller, lighter, and cleaner over time",
+      "meaningAr": "أخف وأكثر تنظيماً باستمرار",
+      "wordType": "phrase",
+      "example": "Monthly scripts keep server logs leaner and leaner."
+    },
+    {
+      "chunk": "SLA clause",
+      "ipa": "/ˌes el ˈeɪ klɔːz/",
+      "meaningEn": "a contract promise specifying support speed and uptime",
+      "meaningAr": "بند اتفاقية مستوى الخدمة",
+      "wordType": "noun phrase",
+      "example": "Walid signs once Fatima checks the SLA clause."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b2-16-q1",
+      "questionEn": "Why does the team reject Plan C even though it is slightly faster?",
+      "questionAr": "لماذا يرفض الفريق الباقة الثالثة رغم أنها أسرع قليلاً؟",
+      "options": [
+        "It lacks automated backups",
+        "It costs about 40% more for dedicated hardware they don't need",
+        "It blocks mobile users",
+        "It closes next month"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "ذكرت لينا أن الثالثة أغلى بنحو أربعين بالمئة لأنها تتضمن خوادم مخصصة لا يحتاجونها.",
+      "explanationEn": "Lina says Plan C costs roughly 40% more for unneeded dedicated hardware."
+    },
+    {
+      "id": "b2-16-q2",
+      "questionEn": "Who proposes moving cold videos to archive storage to save space?",
+      "questionAr": "من يقترح نقل الفيديوهات القديمة إلى التخزين البارد لتوفير المساحة؟",
+      "options": [
+        "Lina",
+        "Walid",
+        "Daniel, the backend developer",
+        "Fatima"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "دانيال هو من اقترح نقل الفيديوهات القديمة للتخزين البارد الأرخص عشر مرات.",
+      "explanationEn": "Daniel suggests moving cold videos to archive storage, ten times cheaper than active disks."
+    },
+    {
+      "id": "b2-16-q3",
+      "questionEn": "How does Plan B's regional latency compare with Plan C's?",
+      "questionAr": "كيف يُقارن زمن الاستجابة الإقليمي في الباقة الثانية بالثالثة؟",
+      "options": [
+        "Ten times slower",
+        "Only marginally slower (under eight milliseconds)",
+        "Twice as fast",
+        "Completely unreliable"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال دانيال إن الفارق ضئيل جداً (أقل من ثمانية أجزاء من الألف من الثانية).",
+      "explanationEn": "Daniel says Plan B is only marginally slower—under eight milliseconds."
+    },
+    {
+      "id": "b2-16-q4",
+      "questionEn": "What must Fatima verify before Walid signs off on Plan B?",
+      "questionAr": "ما الذي يجب على فاطمة التحقق منه قبل أن يوقّع وليد على الباقة الثانية؟",
+      "options": [
+        "The cold-storage index",
+        "The written support-response SLA clause",
+        "Old invoice numbers",
+        "Daniel's vacation schedule"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال وليد إنه سيوقّع بمجرد أن تؤكد فاطمة بند سرعة الدعم (SLA) كتابياً.",
+      "explanationEn": "Walid will sign off once Fatima confirms the written support-response SLA clause."
+    },
+    {
+      "id": "b2-16-q5",
+      "questionEn": "Choose the grammatically correct large-gap modifier:",
+      "questionAr": "اختر معدّل المقارنة الصحيح للفارق الكبير:",
+      "options": [
+        "Plan B is very better value overall.",
+        "Plan B is much better value overall.",
+        "Plan B is very more reliable.",
+        "Plan B is considerably more better."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "يُمنع استخدام very قبل صيغة المقارنة؛ نستخدم much / far / considerably.",
+      "explanationEn": "Never use 'very' before a comparative; use 'much / far / considerably'.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-16-q6",
+      "questionEn": "Complete the double comparative: ___ we lock the scope, ___ our transition will be.",
+      "questionAr": "أكمل التناسب الطردي: ___ we lock the scope, ___ our transition will be.",
+      "options": [
+        "Earlier / smoother",
+        "The earlier / the smoother",
+        "The more early / smoother",
+        "As early / the smoother"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "التركيب القياسي يتطلب the + صيغة المقارنة في الشقين معاً.",
+      "explanationEn": "Double comparatives require 'the + comparative' in both clauses.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-16-q7",
+      "questionEn": "Pick the standard multiplier comparison:",
+      "questionAr": "اختر صيغة المضاعفة القياسية الصحيحة:",
+      "options": [
+        "Plan B ran twice faster than Plan A.",
+        "Plan B ran twice as fast as Plan A.",
+        "Plan B ran twice as faster as Plan A.",
+        "Plan B ran two times fast as Plan A."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "نستخدم twice as + الصفة الأصلية + as (twice as fast as).",
+      "explanationEn": "Standard English uses 'twice as + base adjective + as'.",
+      "testsGrammar": true
+    }
+  ]
+}

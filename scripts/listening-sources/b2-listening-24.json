@@ -1,0 +1,376 @@
+{
+  "id": "b2-listening-24",
+  "level": "B2",
+  "orderInLevel": 24,
+  "titleAr": "عرض النتائج الربعية لمشروع جودة الهواء",
+  "titleEn": "Presenting Quarterly Impact Findings on Air Quality",
+  "scenarioAr": "تستعرض عالمة البيئة د. فريدة ومذيع العلوم عمر ومحلل البيانات السيد كينيث في الاستوديو نتائج مشروع مراقبة جودة الهواء. يستخدمون لغة تقارير أكاديمية مركّزة، ويتحققون بدقة من مطابقة الفعل مع العبارات الخادعة والأسماء غير المعدودة.",
+  "scenarioEn": "Environmental scientist Dr. Farida, science host Omar, and data analyst Mr. Kenneth present quarterly air-quality findings live in the studio. Through crisp academic nominalization and flawless subject-verb agreement—'a number of' vs. 'the number of', 'along with', and uncountable nouns—they report clean-air gains and next year's monitoring rollout.",
+  "shortScenarioAr": "يعرض د. فريدة وعمر والسيد كينيث نتائج جودة الهواء الربعية بدقة أكاديمية.",
+  "shortScenarioEn": "Dr. Farida, Omar, and Mr. Kenneth share quarterly air-quality findings on air.",
+  "topicAr": "التسمية الأكاديمية والمطابقة الخادعة بين الفاعل والفعل (a/the number of)",
+  "shortTopicEn": "Nominalization & Agreement",
+  "shortTopicAr": "التسمية الأكاديمية ومطابقة الفعل",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr. Farida",
+      "roleEn": "Environmental Scientist",
+      "roleAr": "عالمة بيئة",
+      "voice": "phoebe",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Omar",
+      "roleEn": "Science Host",
+      "roleAr": "مقدم علمي",
+      "voice": "atlas",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Mr. Kenneth",
+      "roleEn": "Data Analyst",
+      "roleAr": "محلل بيانات",
+      "voice": "orpheus",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b2-24-t1",
+      "speaker": "B",
+      "text": "Good evening, everyone! Tonight we examine how our city's rapid adoption of electric buses improved winter air.",
+      "translationAr": "مساء الخير جميعاً! نفحص الليلة كيف حسّن التبني السريع للحافلات الكهربائية في مدينتنا هواء الشتاء."
+    },
+    {
+      "id": "b2-24-t2",
+      "speaker": "A",
+      "text": "Thanks, Omar. A number of neighborhood schools were equipped with low-cost sensors starting last October.",
+      "translationAr": "شكراً يا عمر. جُهّز عدد من مدارس الأحياء بأجهزة استشعار منخفضة التكلفة ابتداءً من أكتوبر الماضي."
+    },
+    {
+      "id": "b2-24-t3",
+      "speaker": "C",
+      "text": "And importantly, the number of high-pollution mornings has fallen by twenty-four percent since baseline testing.",
+      "translationAr": "والأهم أن العدد الإجمالي لصباحات التلوث المرتفع قد انخفض بنسبة أربع وعشرين بالمئة منذ الاختبار الأساسي."
+    },
+    {
+      "id": "b2-24-t4",
+      "speaker": "B",
+      "text": "Impressive drop! Tell listeners plainly: is all that monitoring equipment staying reliable in heavy rain?",
+      "translationAr": "انخفاض مبهر! أخبرا المستمعين بوضوح: هل تبقى جميع معدات المراقبة تلك موثوقة في المطر الغزير؟"
+    },
+    {
+      "id": "b2-24-t5",
+      "speaker": "A",
+      "text": "Yes, our new sensor equipment works cleanly outdoors—though early dust-cover replacement remains vital.",
+      "translationAr": "نعم، معدات الاستشعار الجديدة تعمل بنظافة في الخارج—رغم أن الاستبدال المبكر لأغطية الغبار يبقى ضرورياً."
+    },
+    {
+      "id": "b2-24-t6",
+      "speaker": "C",
+      "text": "Right—and remember, the lead technician, along with two lab interns, is recalibrating hilltop units this week.",
+      "translationAr": "صحيح—وتذكرا أن الفني الرئيسي، برفقة متدربَين مخبريين، يقوم بإعادة معايرة وحدات التلال هذا الأسبوع."
+    },
+    {
+      "id": "b2-24-t7",
+      "speaker": "B",
+      "text": "Wait, listeners sent in a sharp question: has public research on fine-particle reduction changed local policy?",
+      "translationAr": "لحظة، أرسل المستمعون سؤالاً دقيقاً: هل غيّرت الأبحاث العامة حول تقليل الجسيمات الدقيقة السياسة المحلية؟"
+    },
+    {
+      "id": "b2-24-t8",
+      "speaker": "A",
+      "text": "Yes! That independent research is already guiding bus-route expansion toward congested hospital avenues.",
+      "translationAr": "نعم! تلك الأبحاث المستقلة توجّه بالفعل توسيع مسارات الحافلات نحو شوارع المستشفيات المزدحمة."
+    },
+    {
+      "id": "b2-24-t9",
+      "speaker": "C",
+      "text": "Wait—either the downtown sensor or the two harbor monitors have been logging slight humidity drift.",
+      "translationAr": "انتظرا—إما مستشعر وسط المدينة أو جهازَا الميناء يسجلون انجرافاً طفيفاً في الرطوبة."
+    },
+    {
+      "id": "b2-24-t10",
+      "speaker": "B",
+      "text": "Good catch! What about funding? Economics always plays a decisive role when councils weigh upgrades.",
+      "translationAr": "ملاحظة ممتازة! وماذا عن التمويل؟ علم الاقتصاد يلعب دائماً دوراً حاسماً حين تزن المجالس التحديثات."
+    },
+    {
+      "id": "b2-24-t11",
+      "speaker": "A",
+      "text": "Very true—yet cost reduction from healthier winters lowers emergency clinic visits significantly.",
+      "translationAr": "صحيح جداً—غير أن خفض التكلفة الناتج عن شتاء أكثر صحة يقلل زيارات عيادات الطوارئ كثيراً."
+    },
+    {
+      "id": "b2-24-t12",
+      "speaker": "C",
+      "text": "And neither the published criteria nor the calibration evidence leaves much room for doubt today.",
+      "translationAr": "ولا المعايير المنشورة ولا أدلة المعايرة تترك مجالاً كبيراً للشك اليوم."
+    },
+    {
+      "id": "b2-24-t13",
+      "speaker": "B",
+      "text": "So overall, this quarter's news is genuinely encouraging for parents walking children to school.",
+      "translationAr": "إذن إجمالاً، أخبار هذا الربع مشجعة حقاً للآباء الذين يوصلون أبناءهم للمدرسة سيراً."
+    },
+    {
+      "id": "b2-24-t14",
+      "speaker": "A",
+      "text": "It really is! Steady progress depends on transparent information that residents can check daily on their phones.",
+      "translationAr": "إنها كذلك فعلاً! التقدم المستمر يعتمد على معلومات شفافة يستطيع السكان فحصها يومياً على هواتفهم."
+    },
+    {
+      "id": "b2-24-t15",
+      "speaker": "C",
+      "text": "And wait—our team's advice is simple: skip dense morning traffic lanes whenever side-street bike paths exist.",
+      "translationAr": "وانتظرا—نصيحة فريقنا بسيطة: تجنبوا مسارات المرور الصباحية الكثيفة كلما وُجدت مسارات دراجات جانبية."
+    },
+    {
+      "id": "b2-24-t16",
+      "speaker": "B",
+      "text": "Brilliant! A number of volunteers are also planting shade trees beside playground fences this Saturday.",
+      "translationAr": "رائع! وعدد من المتطوعين يزرعون أيضاً أشجار ظل بجانب أسوار الملاعب هذا السبت."
+    },
+    {
+      "id": "b2-24-t17",
+      "speaker": "A",
+      "text": "And the city council's formal approval of thirty more monitors completes our full ninety-six-block grid!",
+      "translationAr": "واعتماد مجلس المدينة الرسمي لثلاثين جهاز مراقبة إضافياً يُكمل شبكتنا الكاملة من ستة وتسعين مربعاً!"
+    },
+    {
+      "id": "b2-24-t18",
+      "speaker": "C",
+      "text": "What a milestone—cleaner streets, sharper data, and ninety-six neighborhoods breathing easier together!",
+      "translationAr": "يا له من إنجاز—شوارع أنظف، وبيانات أدق، وستة وتسعون حياً يتنفسون بسهولة أكبر معاً!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Condense ideas with nominalization and match verbs accurately to tricky singular, plural, and nearest subjects.",
+    "roleAr": "تُستخدم لتكثيف الأفكار بالعبارات الاسمية ومطابقة الفعل بدقة مع الفاعل الحقيقي والأسماء غير المعدودة.",
+    "topicEn": "Nominalization & Tricky Subject-Verb Agreement",
+    "topicAr": "التسمية الأكاديمية والمطابقة الخادعة بين الفاعل والفعل (a/the number of)",
+    "patternFormula": "Nominalization: adopt rapidly -> rapid adoption / reduce costs -> cost reduction | A number of + plural -> PLURAL verb | The number of + plural -> SINGULAR verb | S + along with... -> follows S | Either A or B -> follows nearest B | Uncountable (equipment/research/news/information/advice) -> SINGULAR",
+    "explanationAr": "خاتمة قواعد B2 لتقديم التقارير الأكاديمية الرصينة: (1) **التسمية (`Nominalization`):** تحويل الأفعال والصفات إلى عبارات اسمية مركزة (`rapid adoption of`, `dust-cover replacement`, `cost reduction`, `formal approval`). (2) **أشهر مصائد المطابقة العددية:** `A number of + جمع` تأخذ **فعل جمع** (`A number of schools were equipped`)؛ بينما `The number of + جمع` تأخذ **فعل مفرد** (`The number of mornings has fallen`). (3) **الإضافات الاعتراضية:** (`along with / as well as`) لا تغيّر الفاعل (`The technician, along with two interns, IS...`). (4) **`Either A or B / Neither A nor B`:** يتبع الفعل **الفاعل الأقرب إليه** (`or the two monitors HAVE` / `nor the evidence LEAVES`). (5) الأسماء غير المعدودة الخادعة (`equipment, research, news, information, advice, progress`) مفردة دائماً بلا `s`!",
+    "explanationEn": "Master high-register B2 reporting: (1) Nominalization condenses clauses into crisp noun phrases (rapid adoption, cost reduction, formal approval). (2) Agreement traps: 'A number of + plural' takes a PLURAL verb (were equipped), while 'The number of + plural' takes a SINGULAR verb (has fallen). (3) Interrupters like 'along with / as well as' do NOT make a singular subject plural (is recalibrating). (4) 'Either A or B / Neither A nor B' matches the NEAREST subject (monitors have / evidence leaves). (5) Uncountables (equipment, research, news, information, advice, progress) are ALWAYS singular—never add -s!",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "A number of neighborhood schools were equipped",
+        "noteAr": "عبارة A number of (= عدة / كثير من) تأخذ فعل جمع (were equipped).",
+        "noteEn": "'A number of + plural noun' takes a plural verb (were equipped)."
+      },
+      {
+        "segmentIndex": 2,
+        "highlight": "the number of high-pollution mornings has fallen",
+        "noteAr": "عبارة The number of (= العدد الإجمالي) فاعلها مفرد فتأخذ has fallen.",
+        "noteEn": "'The number of + plural noun' is singular and takes 'has fallen'."
+      },
+      {
+        "segmentIndex": 5,
+        "highlight": "the lead technician, along with two lab interns, is recalibrating",
+        "noteAr": "عبارة along with اعتراضية ولا تحوّل الفاعل المفرد إلى جمع (نستخدم is).",
+        "noteEn": "'Along with...' does not change the singular subject: use 'is recalibrating'."
+      },
+      {
+        "segmentIndex": 8,
+        "highlight": "either the downtown sensor or the two harbor monitors have been logging",
+        "noteAr": "مع either...or يتبع الفعل الفاعل الأقرب إليه (monitors جمع ← have).",
+        "noteEn": "With 'either A or B', the verb matches the nearest subject (monitors -> have)."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "rapid adoption",
+      "ipa": "/ˈræpɪd əˈdɑːpʃən/",
+      "meaningEn": "fast widespread switch to a new tool or technology",
+      "meaningAr": "التبنّي السريع لتقنية جديدة",
+      "wordType": "noun phrase",
+      "example": "Rapid adoption of electric buses improved city air."
+    },
+    {
+      "chunk": "baseline testing",
+      "ipa": "/ˈbeɪslaɪn ˈtestɪŋ/",
+      "meaningEn": "initial starting measurements used to track later change",
+      "meaningAr": "القياسات المرجعية الأساسية",
+      "wordType": "noun phrase",
+      "example": "Pollution dropped 24% since baseline testing."
+    },
+    {
+      "chunk": "monitoring equipment",
+      "ipa": "/ˈmɑːnɪtərɪŋ ɪˈkwɪpmənt/",
+      "meaningEn": "instruments and sensors measuring environmental conditions",
+      "meaningAr": "معدات المراقبة والرصد",
+      "wordType": "noun phrase",
+      "example": "The monitoring equipment stays accurate in rain."
+    },
+    {
+      "chunk": "dust-cover replacement",
+      "ipa": "/dʌst ˈkʌvər rɪˈpleɪsmənt/",
+      "meaningEn": "swapping out protective caps that block dirt on sensors",
+      "meaningAr": "استبدال أغطية الغبار",
+      "wordType": "noun phrase",
+      "example": "Timely dust-cover replacement keeps readings sharp."
+    },
+    {
+      "chunk": "hilltop units",
+      "ipa": "/ˈhɪltɑːp ˈjuːnɪts/",
+      "meaningEn": "air-quality measuring stations placed on elevated ground",
+      "meaningAr": "وحدات القياس فوق التلال",
+      "wordType": "noun phrase",
+      "example": "The technician is recalibrating hilltop units this week."
+    },
+    {
+      "chunk": "fine-particle reduction",
+      "ipa": "/faɪn ˈpɑːrtɪkəl rɪˈdʌkʃən/",
+      "meaningEn": "lowering tiny harmful dust specks floating in air",
+      "meaningAr": "تقليل الجسيمات الدقيقة العالقة",
+      "wordType": "noun phrase",
+      "example": "Fine-particle reduction shapes bus-route expansion."
+    },
+    {
+      "chunk": "humidity drift",
+      "ipa": "/hjuːˈmɪdəti drɪft/",
+      "meaningEn": "small sensor errors caused by damp moisture over time",
+      "meaningAr": "انحراف القراءات بسبب الرطوبة",
+      "wordType": "noun phrase",
+      "example": "Harbor monitors showed slight humidity drift."
+    },
+    {
+      "chunk": "cost reduction",
+      "ipa": "/kɔːst rɪˈdʌkʃən/",
+      "meaningEn": "lowering overall spending or health expenses",
+      "meaningAr": "خفض التكاليف",
+      "wordType": "noun phrase",
+      "example": "Cleaner air drives long-term healthcare cost reduction."
+    },
+    {
+      "chunk": "transparent information",
+      "ipa": "/trænsˈpærənt ˌɪnfərˈmeɪʃən/",
+      "meaningEn": "open, clear public facts anyone can verify easily",
+      "meaningAr": "معلومات شفافة وواضحة",
+      "wordType": "noun phrase",
+      "example": "Transparent information helps residents plan commutes."
+    },
+    {
+      "chunk": "formal approval",
+      "ipa": "/ˈfɔːrməl əˈpruːvəl/",
+      "meaningEn": "official sign-off authorizing a plan or budget",
+      "meaningAr": "الاعتماد الرسمي",
+      "wordType": "noun phrase",
+      "example": "Council formal approval completed the citywide grid."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b2-24-q1",
+      "questionEn": "By how much has the number of high-pollution mornings fallen since baseline testing?",
+      "questionAr": "بكم بالمئة انخفض عدد صباحات التلوث المرتفع منذ القياس الأساسي؟",
+      "options": [
+        "Ten percent",
+        "Twenty-four percent",
+        "Fifty percent",
+        "Seventy percent"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "أعلن السيد كينيث أن العدد انخفض بنسبة أربع وعشرين بالمئة منذ القياس الأساسي.",
+      "explanationEn": "Mr. Kenneth reports high-pollution mornings fell by twenty-four percent."
+    },
+    {
+      "id": "b2-24-q2",
+      "questionEn": "Who points out that the lead technician, along with two interns, is recalibrating hilltop units?",
+      "questionAr": "من يوضح أن الفني الرئيسي برفقة متدربَين يعيد معايرة وحدات التلال هذا الأسبوع؟",
+      "options": [
+        "Dr. Farida",
+        "Omar",
+        "Mr. Kenneth, the data analyst",
+        "A city councilor"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "السيد كينيث محلل البيانات هو من ذكر ذلك وتفاصيل انجراف الرطوبة أيضاً.",
+      "explanationEn": "Mr. Kenneth notes the technician and two interns are recalibrating hilltop units."
+    },
+    {
+      "id": "b2-24-q3",
+      "questionEn": "How does cleaner winter air lower healthcare spending, according to Dr. Farida?",
+      "questionAr": "كيف يقلل الهواء الشتوي الأنظف نفقات الرعاية الصحية وفق د. فريدة؟",
+      "options": [
+        "It closes all schools",
+        "It lowers emergency clinic visits significantly",
+        "It cuts bus tickets",
+        "It replaces dust covers"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت د. فريدة إن خفض التكلفة يأتي من تقليل زيارات عيادات الطوارئ كثيراً.",
+      "explanationEn": "She explains healthier winters lower emergency clinic visits significantly."
+    },
+    {
+      "id": "b2-24-q4",
+      "questionEn": "How many total city blocks does the monitoring grid reach after formal approval of thirty more monitors?",
+      "questionAr": "كم إجمالي مربعات المدينة التي تغطيها شبكة المراقبة بعد اعتماد ثلاثين جهازاً إضافياً؟",
+      "options": [
+        "Thirty",
+        "Sixty-four",
+        "Ninety-six",
+        "One hundred twenty"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "أوضحت د. فريدة أن اعتماد ثلاثين جهازاً إضافياً يكمل شبكة من ستة وتسعين مربعاً.",
+      "explanationEn": "Dr. Farida says the thirty additional monitors complete the ninety-six-block grid."
+    },
+    {
+      "id": "b2-24-q5",
+      "questionEn": "Choose the grammatically correct agreement pair:",
+      "questionAr": "اختر الجملة الصحيحة لمطابقة الفعل مع a number of وthe number of:",
+      "options": [
+        "A number of schools was equipped; the number of mornings have fallen.",
+        "A number of schools were equipped; the number of mornings has fallen.",
+        "Both take singular verbs always.",
+        "Both take plural verbs always."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "A number of تعني 'عدة' فتأخذ جمعاً (were)، بينما The number of تعني 'العدد' فتأخذ مفرداً (has).",
+      "explanationEn": "'A number of' is plural (were); 'The number of' is singular (has).",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-24-q6",
+      "questionEn": "Complete the sentence: The technician, along with two interns, ___ hilltop units this week.",
+      "questionAr": "أكمل الجملة: The technician, along with two interns, ___ hilltop units this week.",
+      "options": [
+        "are recalibrating",
+        "is recalibrating",
+        "were recalibrate",
+        "recalibrate"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "العبارة الاعتراضية along with لا تغير إفراد الفاعل الأصلي (the technician → is).",
+      "explanationEn": "Interrupters like 'along with' do not make a singular subject plural (is).",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-24-q7",
+      "questionEn": "Which sentence treats uncountable nouns correctly?",
+      "questionAr": "أي جملة تتعامل مع الأسماء غير المعدودة بشكل صحيح؟",
+      "options": [
+        "Our new equipments work cleanly and give helpful advices.",
+        "Our new equipment works cleanly and gives helpful advice.",
+        "Our new research are guiding policies and news are good.",
+        "Transparent informations help every resident."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الأسماء equipment وadvice وresearch وnews وinformation غير معدودة ومفردة دائماً بدون s.",
+      "explanationEn": "Equipment, advice, research, news, and information are uncountable singular nouns (no -s).",
+      "testsGrammar": true
+    }
+  ]
+}

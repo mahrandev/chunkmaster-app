@@ -1,0 +1,146 @@
+{
+  "bookId": "morning_coffee_cairo_a1",
+  "mode": "book",
+  "questions": [
+    {
+      "id": "morning_coffee_cairo_a1_q1",
+      "questionEn": "What time does Kareem open Jasmine Corner Café?",
+      "questionAr": "في أي وقت يفتح كريم مقهى ركن الياسمين؟",
+      "options": [
+        "At seven o'clock",
+        "At six o'clock",
+        "At eight o'clock",
+        "At nine o'clock"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "The text states that Kareem unlocks the blue wooden door at seven o'clock.",
+      "explanationAr": "يذكر النص أن كريم يفتح الباب الخشبي الأزرق في الساعة السابعة تماماً."
+    },
+    {
+      "id": "morning_coffee_cairo_a1_q2",
+      "questionEn": "What does Mr. Adel order from the café?",
+      "questionAr": "ماذا طلب السيد عادل من المقهى؟",
+      "options": [
+        "Green tea with lemon",
+        "Sweet mint tea",
+        "Black coffee without sugar",
+        "Hot coffee with milk"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Mr. Adel asks for one black coffee with no sugar.",
+      "explanationAr": "طلب السيد عادل قهوة سادة واحدة دون سكر."
+    },
+    {
+      "id": "morning_coffee_cairo_a1_q3",
+      "questionEn": "What is Uncle Hassan's secret ingredient for great coffee?",
+      "questionAr": "ما هو المكون السري للعم حسن لصنع قهوة رائعة؟",
+      "options": [
+        "Sweet green cardamom",
+        "Brown sugar",
+        "Fresh cinnamon",
+        "Warm milk"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "Uncle Hassan explains that adding a pinch of sweet green cardamom makes his coffee rich.",
+      "explanationAr": "يوضح العم حسن أن إضافة رشة من الحبهان الأخضر الحلو تجعل قهوته غنية النكهة."
+    },
+    {
+      "id": "morning_coffee_cairo_a1_q4",
+      "questionEn": "Which place is Tom the tourist trying to find?",
+      "questionAr": "ما المكان الذي يحاول السائح توم العثور عليه؟",
+      "options": [
+        "The Cairo Tower",
+        "The Egyptian Museum",
+        "The train station",
+        "The big market"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Tom explains to Kareem that he is looking for the Egyptian Museum.",
+      "explanationAr": "أوضح توم لكريم أنه يبحث عن المتحف المصري."
+    },
+    {
+      "id": "morning_coffee_cairo_a1_q5",
+      "questionEn": "Where does Kareem draw a simple map for Tom?",
+      "questionAr": "أين رسم كريم خريطة بسيطة لتوم؟",
+      "options": [
+        "In a small notebook",
+        "On a postcard",
+        "On a wooden table",
+        "On a paper napkin"
+      ],
+      "correctIndex": 3,
+      "explanationEn": "Kareem draws a clear, simple map on a paper napkin to guide Tom.",
+      "explanationAr": "رسم كريم خريطة واضحة وبسيطة على منديل ورقي لإرشاد توم."
+    },
+    {
+      "id": "morning_coffee_cairo_a1_q6",
+      "questionEn": "Who is Mishmish?",
+      "questionAr": "من هو مشمش؟",
+      "options": [
+        "A friendly neighborhood dog",
+        "A quiet college student",
+        "A round orange café cat",
+        "A young waiter at the café"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Mishmish is described as a round orange cat with bright green eyes living at the café.",
+      "explanationAr": "يوصف مشمش بأنه قط برتقالي مستدير ذو عينين خضراوين لامعتين يعيش في المقهى."
+    },
+    {
+      "id": "morning_coffee_cairo_a1_q7",
+      "questionEn": "How does Mishmish help Omar make new friends?",
+      "questionAr": "كيف ساعد مشمش عمر في تكوين صداقات جديدة؟",
+      "options": [
+        "He plays with Omar's yellow pen",
+        "He jumps onto the food table",
+        "He carries Omar's notebook outside",
+        "He meows loudly at the teacher"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "Mishmish playfully bats Omar's dropped yellow pen, making the students laugh and start talking.",
+      "explanationAr": "دحرج مشمش بقدمه قلم عمر الأصفر بمرح، مما جعل الطلاب يضحكون ويبدأون الحديث."
+    },
+    {
+      "id": "morning_coffee_cairo_a1_q8",
+      "questionEn": "Why do twenty people suddenly enter the café in Chapter 5?",
+      "questionAr": "لماذا دخل عشرون شخصاً فجأة إلى المقهى في الفصل الخامس؟",
+      "options": [
+        "They want to hear live music",
+        "The café offers free pastries",
+        "The sun becomes too hot outside",
+        "Heavy rain begins to fall"
+      ],
+      "correctIndex": 3,
+      "explanationEn": "Sudden rain starts falling, so twenty wet people hurry inside to stay dry.",
+      "explanationAr": "بدأ مطر مفاجئ بالهطول، فسارع عشرون شخصاً مبللاً بالدخول للاحتماء من المطر."
+    },
+    {
+      "id": "morning_coffee_cairo_a1_q9",
+      "questionEn": "What advice does Uncle Hassan give Kareem during the busy rush?",
+      "questionAr": "ما النصيحة التي قدمها العم حسن لكريم أثناء الازدحام الشديد؟",
+      "options": [
+        "To work as fast as possible",
+        "To call another helper for work",
+        "To stay calm and work step by step",
+        "To close the door until it gets quiet"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Uncle Hassan smiles and tells Kareem to stay calm and work step by step.",
+      "explanationAr": "ابتسم العم حسن وقال لكريم أن يبقى هادئاً ويعمل خطوة بخطوة."
+    },
+    {
+      "id": "morning_coffee_cairo_a1_q10",
+      "questionEn": "What musical instrument does the neighborhood musician play in the evening?",
+      "questionAr": "ما الآلة الموسيقية التي يعزف عليها عازف الحي في المساء؟",
+      "options": [
+        "A shiny brass flute",
+        "A wooden oud",
+        "A traditional small drum",
+        "An acoustic guitar"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "A neighborhood musician arrives with a wooden oud and plays peaceful melodies under the lanterns.",
+      "explanationAr": "حضر عازف من الحي حاملاً عوداً خشبياً وعزف ألحاناً هادئة تحت الفوانيس."
+    }
+  ]
+}

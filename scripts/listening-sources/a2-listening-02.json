@@ -1,0 +1,376 @@
+{
+  "id": "a2-listening-02",
+  "level": "A2",
+  "orderInLevel": 2,
+  "titleAr": "ماذا حدث عندما انقطع التيار الكهربائي؟",
+  "titleEn": "When the Lights Went Out",
+  "scenarioAr": "تروي مريم وياسر لفني المبنى حسام ما كانا يفعلانه لحظة انقطاع الكهرباء المفاجئ في المكتب مساء أمس. يشرح حسام سبب العطل وكيف أصلح القاطع الرئيسي ثم يتفقون على فحص المولد الاحتياطي.",
+  "scenarioEn": "Graphic designer Mariam and event coordinator Yasser tell building mechanic Hossam what they were doing when the office power suddenly went out yesterday evening. Hossam explains the storm breaker trip and checks the backup generator plan with them.",
+  "shortScenarioAr": "يشرح مريم وياسر لحسام ما فعلاه لحظة انقطاع الكهرباء بالمكتب.",
+  "shortScenarioEn": "Mariam and Yasser tell mechanic Hossam what happened during the office blackout.",
+  "topicAr": "الماضي المستمر مقابل الماضي البسيط",
+  "shortTopicEn": "Past Continuous vs. Past Simple",
+  "shortTopicAr": "الماضي المستمر مقابل البسيط",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Mariam",
+      "roleEn": "Graphic Designer",
+      "roleAr": "مصممة الجرافيك",
+      "voice": "helena",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Yasser",
+      "roleEn": "Event Coordinator",
+      "roleAr": "منسق الفعاليات",
+      "voice": "orion",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Hossam",
+      "roleEn": "Building Mechanic",
+      "roleAr": "فني صيانة المبنى",
+      "voice": "zeus",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a2-02-t1",
+      "speaker": "B",
+      "text": "Good morning, Hossam! Thanks for coming early to check yesterday's sudden blackout.",
+      "translationAr": "صباح الخير يا حسام! شكراً لحضورك مبكراً لفحص انقطاع الكهرباء المفاجئ أمس."
+    },
+    {
+      "id": "a2-02-t2",
+      "speaker": "C",
+      "text": "Happy to help. Tell me what you were both doing around seven when the power dropped.",
+      "translationAr": "يسعدني المساعدة. أخبراني ماذا كنتما تفعلان حوالي السابعة عندما انقطع التيار."
+    },
+    {
+      "id": "a2-02-t3",
+      "speaker": "A",
+      "text": "I was saving a large client poster when my monitor suddenly turned completely black.",
+      "translationAr": "كنت أحفظ ملصق عميل كبير عندما أصبحت شاشتي سوداء تماماً فجأة."
+    },
+    {
+      "id": "a2-02-t4",
+      "speaker": "B",
+      "text": "Did you lose the design, Mariam, or did your laptop save a backup copy?",
+      "translationAr": "هل فقدتِ التصميم يا مريم، أم حفظ حاسوبك نسخة احتياطية؟"
+    },
+    {
+      "id": "a2-02-t5",
+      "speaker": "A",
+      "text": "Thankfully my laptop had plenty of battery, so the entire file stayed safe on disk.",
+      "translationAr": "الحمد لله كان في جهازي المحمول بطارية وفيرة، لذا بقي الملف كله آمناً على القرص."
+    },
+    {
+      "id": "a2-02-t6",
+      "speaker": "C",
+      "text": "Smart! And Yasser, did you hear anything unusual right before the hallway lights went out?",
+      "translationAr": "ذكي! وأنت يا ياسر، هل سمعت شيئاً غير عادي قبل انطفاء أضواء الممر مباشرة؟"
+    },
+    {
+      "id": "a2-02-t7",
+      "speaker": "B",
+      "text": "Yes—while I was making coffee in the kitchen, I heard loud thunder outside the window.",
+      "translationAr": "نعم — بينما كنت أعد القهوة في المطبخ، سمعت رعداً عالياً خارج النافذة."
+    },
+    {
+      "id": "a2-02-t8",
+      "speaker": "A",
+      "text": "Wait, did every ceiling light go dark at the exact same moment as the kitchen?",
+      "translationAr": "انتظر، هل انطفأت كل أضواء السقف في اللحظة نفسها تماماً مثل المطبخ؟"
+    },
+    {
+      "id": "a2-02-t9",
+      "speaker": "B",
+      "text": "Every single one! I was walking back with a hot mug when everything went dark.",
+      "translationAr": "كل ضوء بلا استثناء! كنت أمشي عائداً ومعي كوب ساخن عندما أظلم كل شيء."
+    },
+    {
+      "id": "a2-02-t10",
+      "speaker": "C",
+      "text": "That confirms my guess. Lightning hit a pole down the street and tripped the main breaker.",
+      "translationAr": "هذا يؤكد توقعي. ضرب البرق عموداً آخر الشارع وفصل القاطع الرئيسي."
+    },
+    {
+      "id": "a2-02-t11",
+      "speaker": "A",
+      "text": "Oh! So I was sitting in the dark looking at my reflection while you stood frozen!",
+      "translationAr": "أوه! إذاً كنت أجلس في الظلام أنظر إلى انعكاسي بينما بقيت أنت متجمداً!"
+    },
+    {
+      "id": "a2-02-t12",
+      "speaker": "B",
+      "text": "Basically! I stood completely still and used my phone flashlight so I wouldn't spill tea.",
+      "translationAr": "تقريباً! وقفت ثابتاً تماماً واستخدمت كشاف هاتفي حتى لا أسكب الشاي."
+    },
+    {
+      "id": "a2-02-t13",
+      "speaker": "C",
+      "text": "Good move. When I checked the basement panel, the backup generator was already cooling down.",
+      "translationAr": "تصرف جيد. عندما فحصت لوحة القبو، كان المولد الاحتياطي يبرد بالفعل."
+    },
+    {
+      "id": "a2-02-t14",
+      "speaker": "A",
+      "text": "Good thing that backup generator started two minutes later before our video meeting!",
+      "translationAr": "من حسن الحظ أن ذلك المولد الاحتياطي عمل بعد دقيقتين قبل اجتماع الفيديو الخاص بنا!"
+    },
+    {
+      "id": "a2-02-t15",
+      "speaker": "C",
+      "text": "I'll test the automatic switch every Friday so nobody sits in the dark next storm.",
+      "translationAr": "سأختبر المفتاح التلقائي كل جمعة حتى لا يجلس أحد في الظلام في العاصفة القادمة."
+    },
+    {
+      "id": "a2-02-t16",
+      "speaker": "B",
+      "text": "Appreciate it, Hossam! I'll also leave two flashlights near the front desk just in case.",
+      "translationAr": "نقدّر ذلك يا حسام! سأترك أيضاً كشافين قرب مكتب الاستقبال احتياطياً."
+    },
+    {
+      "id": "a2-02-t17",
+      "speaker": "A",
+      "text": "And I'll save my posters every ten minutes while I'm working on big files.",
+      "translationAr": "وسأحفظ ملصقاتي كل عشر دقائق بينما أعمل على الملفات الكبيرة."
+    },
+    {
+      "id": "a2-02-t18",
+      "speaker": "C",
+      "text": "Perfect plan! Call me right away if the hallway lights ever blink again.",
+      "translationAr": "خطة ممتازة! اتصلا بي فوراً إذا ومضت أضواء الممر مجدداً."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Set the background scene in the past and show when a shorter action interrupted it.",
+    "roleAr": "تُستخدم لوصف حدث ماضٍ مستمر قطعه حدث أقصر مفاجئ.",
+    "topicEn": "Past Continuous vs. Past Simple (while / when)",
+    "topicAr": "الماضي المستمر (كان يفعل) مع الماضي البسيط (حدث قاطع)",
+    "patternFormula": "was / were + verb-ing (ongoing action) + when + Past Simple (interruption) | while + was/were + verb-ing",
+    "explanationAr": "نستخدم الماضي المستمر (was/were + verb-ing) للحدث الطويل الذي كان مستمراً في الخلفية (I was saving a poster)، والماضي البسيط للحدث المفاجئ الذي قطعه (when my monitor turned black). تأتي while قبل الحدث المستمر: while I was making coffee, I heard thunder.",
+    "explanationEn": "Use the past continuous (was or were plus verb-ing) for a longer action in progress in the background (I was saving a poster). Use the past simple for the shorter action that interrupted it (when my monitor turned black). Put while before the ongoing action: while I was making coffee, I heard thunder.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 2,
+        "highlight": "I was saving a large client poster when my monitor suddenly turned",
+        "noteAr": "حدث طويل مستمر (was saving) قطعه حدث قصير مفاجئ (turned).",
+        "noteEn": "An ongoing background action (was saving) interrupted by a sudden event (turned)."
+      },
+      {
+        "segmentIndex": 6,
+        "highlight": "while I was making coffee in the kitchen, I heard loud thunder",
+        "noteAr": "تأتي while مع الماضي المستمر ثم الماضي البسيط للحدث المفاجئ.",
+        "noteEn": "While introduces the continuous action, followed by a past simple interruption."
+      },
+      {
+        "segmentIndex": 8,
+        "highlight": "I was walking back with a hot mug when everything went dark",
+        "noteAr": "was walking مستمر لحظة حدوث went dark.",
+        "noteEn": "Was walking was in progress at the moment everything went dark."
+      },
+      {
+        "segmentIndex": 12,
+        "highlight": "When I checked the basement panel, the backup generator was already cooling down",
+        "noteAr": "حتى عند البدء بـ when + ماضٍ بسيط، يبقى الحدث الذي كان جارياً في الماضي المستمر.",
+        "noteEn": "When starts the past simple check while the ongoing state stays past continuous."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "sudden blackout",
+      "ipa": "/ˈsʌdən ˈblækaʊt/",
+      "meaningEn": "a quick loss of electric power across a building",
+      "meaningAr": "انقطاع كهربائي مفاجئ",
+      "wordType": "noun phrase",
+      "example": "Thanks for checking yesterday's sudden blackout."
+    },
+    {
+      "chunk": "went out",
+      "ipa": "/went aʊt/",
+      "meaningEn": "stopped shining or working (lights or power)",
+      "meaningAr": "انطفأ / انقطع",
+      "wordType": "phrasal verb",
+      "example": "The hallway lights suddenly went out."
+    },
+    {
+      "chunk": "plenty of",
+      "ipa": "/ˈplenti əv/",
+      "meaningEn": "more than enough of something",
+      "meaningAr": "كمية وفيرة / أكثر من الكافي",
+      "wordType": "quantifier",
+      "example": "Thankfully my laptop had plenty of battery."
+    },
+    {
+      "chunk": "stayed safe",
+      "ipa": "/steɪd seɪf/",
+      "meaningEn": "remained unharmed or protected",
+      "meaningAr": "بقي محفوظاً / آمناً",
+      "wordType": "collocation",
+      "example": "The entire file stayed safe on disk."
+    },
+    {
+      "chunk": "at the exact same moment",
+      "ipa": "/æt ði ɪɡˈzækt seɪm ˈmoʊmənt/",
+      "meaningEn": "happening together at the very same second",
+      "meaningAr": "في اللحظة نفسها تماماً",
+      "wordType": "phrase",
+      "example": "Every light went dark at the exact same moment."
+    },
+    {
+      "chunk": "main breaker",
+      "ipa": "/meɪn ˈbreɪkər/",
+      "meaningEn": "the central safety switch that turns off building power",
+      "meaningAr": "القاطع الكهربائي الرئيسي",
+      "wordType": "noun phrase",
+      "example": "Lightning tripped the main breaker in the basement."
+    },
+    {
+      "chunk": "completely still",
+      "ipa": "/kəmˈpliːtli stɪl/",
+      "meaningEn": "not moving at all",
+      "meaningAr": "ثابتاً تماماً بلا حركة",
+      "wordType": "collocation",
+      "example": "He stood completely still so he wouldn't spill tea."
+    },
+    {
+      "chunk": "backup generator",
+      "ipa": "/ˈbækʌp ˈdʒenəreɪtər/",
+      "meaningEn": "an extra machine that supplies electricity during outages",
+      "meaningAr": "مولد كهرباء احتياطي",
+      "wordType": "noun phrase",
+      "example": "The backup generator started two minutes later."
+    },
+    {
+      "chunk": "good thing",
+      "ipa": "/ɡʊd θɪŋ/",
+      "meaningEn": "it is lucky that something happened",
+      "meaningAr": "من حسن الحظ أن",
+      "wordType": "expression",
+      "example": "Good thing you saved your work earlier!"
+    },
+    {
+      "chunk": "just in case",
+      "ipa": "/dʒʌst ɪn keɪs/",
+      "meaningEn": "as a precaution against a future problem",
+      "meaningAr": "احتياطياً / تحسباً لأي طارئ",
+      "wordType": "phrase",
+      "example": "I'll leave two flashlights near the desk just in case."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a2-02-q1",
+      "questionEn": "Why didn't Mariam lose her client poster?",
+      "questionAr": "لماذا لم تفقد مريم ملصق العميل؟",
+      "options": [
+        "Yasser printed it beforehand",
+        "Her laptop had plenty of battery",
+        "Her monitor stayed bright",
+        "She emailed it to Hossam"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت: Thankfully my laptop had plenty of battery, so the entire file stayed safe.",
+      "explanationEn": "Mariam's laptop had plenty of battery, so the file stayed safe on disk."
+    },
+    {
+      "id": "a2-02-q2",
+      "questionEn": "What caused the sudden blackout according to Hossam?",
+      "questionAr": "ما سبب انقطاع الكهرباء المفاجئ بحسب حسام؟",
+      "options": [
+        "Old coffee machines in the kitchen",
+        "Lightning hitting a pole and tripping the main breaker",
+        "The backup generator breaking down",
+        "A planned repair at seven"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "أوضح حسام أن البرق ضرب عموداً وفصل القاطع الرئيسي.",
+      "explanationEn": "Hossam explains lightning hit a pole down the street and tripped the main breaker."
+    },
+    {
+      "id": "a2-02-q3",
+      "questionEn": "What did Yasser do right when everything went dark?",
+      "questionAr": "ماذا فعل ياسر فور انطفاء الأضواء؟",
+      "options": [
+        "Ran down to the basement",
+        "Stood completely still and used his phone flashlight",
+        "Left the building immediately",
+        "Unplugged the generator"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "وقف ثابتاً تماماً واستخدم كشاف هاتفه حتى لا يسكب الكوب الساخن.",
+      "explanationEn": "He stood completely still and used his phone flashlight to avoid spilling tea."
+    },
+    {
+      "id": "a2-02-q4",
+      "questionEn": "How often will Hossam test the automatic switch from now on?",
+      "questionAr": "كم مرة سيختبر حسام المفتاح التلقائي من الآن فصاعداً؟",
+      "options": [
+        "Once a year",
+        "Every Friday",
+        "Every morning",
+        "Only after storms"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال حسام: I'll test the automatic switch every Friday.",
+      "explanationEn": "Hossam promises to test the automatic switch every Friday."
+    },
+    {
+      "id": "a2-02-q5",
+      "questionEn": "Choose the correct Past Continuous and Past Simple combination:",
+      "questionAr": "اختر التركيب الصحيح للماضي المستمر مع الماضي البسيط:",
+      "options": [
+        "While I made coffee, the lights were going out.",
+        "I was saving the file when my monitor turned black.",
+        "When I was hearing thunder, I walked back.",
+        "She was sleep while the generator start."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الحدث الطويل بالماضي المستمر (was saving) والحدث المفاجئ القاطع بالماضي البسيط (turned black).",
+      "explanationEn": "Use past continuous (was saving) for the ongoing action and past simple (turned) for the interruption.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-02-q6",
+      "questionEn": "Which word fits before an ongoing background action: '___ I was making coffee, I heard thunder'?",
+      "questionAr": "أي أداة تناسب قبل الحدث المستمر: '___ I was making coffee, I heard thunder'؟",
+      "options": [
+        "While",
+        "Because of",
+        "Instead",
+        "Until"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "نستخدم while قبل الحدث المستمر (was making coffee).",
+      "explanationEn": "While commonly introduces an ongoing past continuous action.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-02-q7",
+      "questionEn": "Complete the sentence: 'What ___ you both doing when the power dropped?'",
+      "questionAr": "أكمل الجملة: 'What ___ you both doing when the power dropped?'",
+      "options": [
+        "was",
+        "were",
+        "did",
+        "are"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الضمير you يأخذ were في الماضي المستمر: What were you both doing?",
+      "explanationEn": "With the subject you, use were plus verb-ing in the past continuous.",
+      "testsGrammar": true
+    }
+  ]
+}

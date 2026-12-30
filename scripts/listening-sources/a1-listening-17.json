@@ -1,0 +1,251 @@
+{
+  "id": "a1-listening-17",
+  "level": "A1",
+  "orderInLevel": 17,
+  "titleAr": "استقبال ضيف في المنزل",
+  "titleEn": "Hosting a Guest at Home",
+  "scenarioAr": "تستقبل مضيفة ضيفتها في المنزل وتعرض عليها الضيافة بلباقة مستخدمة الفرق بين would like و like.",
+  "scenarioEn": "A host welcomes a friend to her home and offers tea and snacks, contrasting polite offers (would like) with general tastes (like).",
+  "shortScenarioAr": "تستقبل مضيفة ضيفتها في المنزل وتعرض عليها الشاي والمرطبات.",
+  "shortScenarioEn": "A host welcomes a friend home and offers tea and snacks politely.",
+  "topicAr": "الفرق بين الطلب المهذب would like والتفضيل الدائم like",
+  "shortTopicEn": "Would like vs. Like",
+  "shortTopicAr": "الفرق بين الطلب والتفضيل",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Amira",
+      "roleEn": "Host",
+      "roleAr": "المضيفة",
+      "voice": "phoebe",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Dalia",
+      "roleEn": "Guest",
+      "roleAr": "الضيفة",
+      "voice": "thalia",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a1-17-t1",
+      "speaker": "A",
+      "text": "Welcome to my home, Dalia! Please come in. Would you like to sit on the soft sofa?",
+      "translationAr": "أهلاً بكِ في منزلي يا داليا! تفضلي بالدخول. هل تودين الجلوس على الأريكة المريحة؟"
+    },
+    {
+      "id": "a1-17-t2",
+      "speaker": "B",
+      "text": "Thank you, Amira! Yes, please. Your living room is so bright and cozy.",
+      "translationAr": "شكراً لكِ يا أميرة! نعم، من فضلكِ. غرفة معيشتكِ مشرقة ودافئة جداً."
+    },
+    {
+      "id": "a1-17-t3",
+      "speaker": "A",
+      "text": "I am glad you like it. Now, what would you like to drink?",
+      "translationAr": "يسعدني أنها أعجبتكِ. والآن، ماذا تودين أن تشربي؟"
+    },
+    {
+      "id": "a1-17-t4",
+      "speaker": "B",
+      "text": "Hmm, I'd like a glass of cold water first, please.",
+      "translationAr": "همم، أودّ كوباً من الماء البارد أولاً، من فضلكِ."
+    },
+    {
+      "id": "a1-17-t5",
+      "speaker": "A",
+      "text": "Right away! By the way, do you like green tea or mint tea in general?",
+      "translationAr": "فوراً! بالمناسبة، هل تحبين الشاي الأخضر أم شاي النعناع بشكل عام؟"
+    },
+    {
+      "id": "a1-17-t6",
+      "speaker": "B",
+      "text": "I love drinking mint tea! I usually have a warm cup every evening.",
+      "translationAr": "أحب شرب شاي النعناع كثيراً! عادةً ما أشرب كوباً دافئاً كل مساء."
+    },
+    {
+      "id": "a1-17-t7",
+      "speaker": "A",
+      "text": "Me too! Would you like some fresh mint tea and date cookies right now?",
+      "translationAr": "وأنا أيضاً! هل تودين بعض شاي النعناع الطازج وبسكويت التمر الآن؟"
+    },
+    {
+      "id": "a1-17-t8",
+      "speaker": "B",
+      "text": "I'd like some mint tea, please! For the cookies, no, thank you—I just had lunch.",
+      "translationAr": "أودّ بعض شاي النعناع، من فضلكِ! أما البسكويت، فلا، شكراً لكِ — لقد تناولت الغداء للتو."
+    },
+    {
+      "id": "a1-17-t9",
+      "speaker": "A",
+      "text": "No problem at all! Would you like to look at our family photos after tea?",
+      "translationAr": "لا مشكلة إطلاقاً! هل تودين رؤية صور عائلتنا بعد الشاي؟"
+    },
+    {
+      "id": "a1-17-t10",
+      "speaker": "B",
+      "text": "Oh, I'd love to! I really like hearing stories about your trips.",
+      "translationAr": "أوه، يسعدني ذلك جداً! أنا حقاً أحب سماع قصص رحلاتكِ."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Make polite offers and requests now, distinct from talking about general tastes.",
+    "roleAr": "تُستخدم لتقديم العروض والطلبات المهذبة الآن، مقابل الحديث عن التفضيلات العامة.",
+    "topicEn": "Would like vs. Like (Polite Offers & Desires)",
+    "topicAr": "الفرق بين الطلب المهذب would like والتفضيل الدائم like",
+    "patternFormula": "I'd like + noun / to + verb | Would you like + noun / to + verb? | vs. I like + noun / verb-ing",
+    "explanationAr": "نستخدم would like (ومختصرها 'd like) عند تقديم عرض مهذب أو طلب شيء في اللحظة الحالية، ويتبعها اسم مباشرة (I'd like a glass of water) أو to + الفعل في المصدر (Would you like to sit?). ونرد على العرض بلباقة بـ Yes, please أو No, thank you بدلاً من الطلب المباشر I want. أما like (أو Do you like...?) فتعبر عن الذوق العام والعادة الدائمة ويتبعها اسم أو verb-ing (I like hearing stories).",
+    "explanationEn": "Use would like ('d like) to ask politely for something now or make an offer. Always follow it with a noun (I'd like some tea) or to + base verb (Would you like to sit?). Reply politely with Yes, please or No, thank you. Use like + noun or verb-ing for general tastes you always enjoy.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "Would you like to sit",
+        "noteAr": "عرض مهذب لفعل شيء الآن باستخدام Would you like + to + المصدر.",
+        "noteEn": "Polite offer for right now using Would you like + to + verb."
+      },
+      {
+        "segmentIndex": 3,
+        "highlight": "I'd like a glass of cold water",
+        "noteAr": "طلب مهذب باستخدام I'd like متبوعة باسم مباشر.",
+        "noteEn": "I'd like followed by a noun is a polite request."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "do you like green tea",
+        "noteAr": "سؤال عن الذوق العام الدائم (in general) باستخدام Do you like.",
+        "noteEn": "Do you like asks about general taste, not an offer now."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "living room",
+      "ipa": "/ˈlɪvɪŋ ruːm/",
+      "meaningEn": "the main room in a home where people relax and welcome guests",
+      "meaningAr": "غرفة المعيشة",
+      "wordType": "noun phrase",
+      "example": "Our guests are sitting in the living room."
+    },
+    {
+      "chunk": "bright and cozy",
+      "ipa": "/braɪt ænd ˈkoʊzi/",
+      "meaningEn": "full of natural light and feeling warm and comfortable",
+      "meaningAr": "مشرقة ومريحة ودافئة",
+      "wordType": "collocation",
+      "example": "Her small apartment feels very bright and cozy."
+    },
+    {
+      "chunk": "by the way",
+      "ipa": "/baɪ ðə weɪ/",
+      "meaningEn": "used to introduce a related or new topic naturally",
+      "meaningAr": "بالمناسبة / على فكرة",
+      "wordType": "discourse marker",
+      "example": "By the way, do you prefer tea or coffee?"
+    },
+    {
+      "chunk": "in general",
+      "ipa": "/ɪn ˈdʒɛnərəl/",
+      "meaningEn": "usually, overall, not just at one moment",
+      "meaningAr": "بشكل عام / عموماً",
+      "wordType": "adverbial phrase",
+      "example": "In general, I enjoy warm drinks in winter."
+    },
+    {
+      "chunk": "just had lunch",
+      "ipa": "/dʒʌst hæd lʌntʃ/",
+      "meaningEn": "ate the midday meal a very short time ago",
+      "meaningAr": "تناول الغداء للتو",
+      "wordType": "verb phrase",
+      "example": "Thank you, I am full because I just had lunch."
+    },
+    {
+      "chunk": "I'd love to",
+      "ipa": "/aɪd lʌv tuː/",
+      "meaningEn": "a warm, enthusiastic way to say yes to an invitation",
+      "meaningAr": "يسعدني ذلك كثيراً",
+      "wordType": "expression",
+      "example": "Would you like to join us? — Oh, I'd love to!"
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a1-17-q1",
+      "questionEn": "What does Dalia ask to drink first?",
+      "questionAr": "ماذا تطلب داليا أن تشرب أولاً؟",
+      "options": [
+        "A cup of green tea",
+        "A glass of cold water",
+        "Hot coffee with milk",
+        "Fresh orange juice"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت داليا: I'd like a glass of cold water first, please.",
+      "explanationEn": "Dalia politely asks for a glass of cold water first."
+    },
+    {
+      "id": "a1-17-q2",
+      "questionEn": "Why does Dalia politely say no to the date cookies?",
+      "questionAr": "لماذا اعتذرت داليا بلباقة عن بسكويت التمر؟",
+      "options": [
+        "Because she hates sweet snacks",
+        "Because she just had lunch",
+        "Because she only drinks green tea",
+        "Because she needs to leave immediately"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت داليا إنها تناولت الغداء للتو (I just had lunch).",
+      "explanationEn": "Dalia explains she just had lunch."
+    },
+    {
+      "id": "a1-17-q3",
+      "questionEn": "What do Amira and Dalia plan to do after drinking tea?",
+      "questionAr": "ماذا تخطط أميرة وداليا لفعله بعد شرب الشاي؟",
+      "options": [
+        "Look at family photos",
+        "Bake more cookies together",
+        "Go shopping outside",
+        "Clean the living room"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "سألتها أميرة عن رؤية صور العائلة بعد الشاي، ووافقت داليا بحماس.",
+      "explanationEn": "Amira invites Dalia to look at their family photos after tea."
+    },
+    {
+      "id": "a1-17-q4",
+      "questionEn": "Choose the polite offer to ask a guest if they want tea right now:",
+      "questionAr": "اختر الصيغة المهذبة لعرض الشاي على ضيف في الوقت الحالي:",
+      "options": [
+        "Do you like a cup of mint tea right now?",
+        "Would you like a cup of mint tea?",
+        "You want some mint tea right now?",
+        "Would you liking a cup of tea?"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "نستخدم Would you like + اسم لتقديم عرض أو ضيافة مهذبة في الموقف الحالي.",
+      "explanationEn": "Use Would you like + noun to offer something politely now.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a1-17-q5",
+      "questionEn": "Which sentence correctly uses 'd like with a verb?",
+      "questionAr": "أي جملة تستخدم 'd like مع فعل آخر بشكل صحيح؟",
+      "options": [
+        "I'd like sit near the window, please.",
+        "I'd like sitting near the window, please.",
+        "I'd like to sit near the window, please.",
+        "I like to sit water right now."
+      ],
+      "correctIndex": 2,
+      "explanationAr": "عندما يأتي فعل بعد would like / 'd like يجب أن نضع قبله to + المصدر.",
+      "explanationEn": "Always put to before a verb after would like / 'd like.",
+      "testsGrammar": true
+    }
+  ]
+}

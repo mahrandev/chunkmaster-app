@@ -1,0 +1,146 @@
+{
+  "bookId": "tom_sawyer_a2",
+  "mode": "book",
+  "questions": [
+    {
+      "id": "tom_sawyer_a2_q1",
+      "questionEn": "Why did Aunt Polly tell Tom to paint the long wooden fence on Saturday morning?",
+      "questionAr": "لماذا طلبت العمة پولي من توم طلاء السياج الخشبي الطويل في صباح يوم السبت؟",
+      "options": [
+        "Because it was his birthday present",
+        "Because he skipped school the day before",
+        "Because the fence was old and broken",
+        "Because he asked to learn how to paint"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Aunt Polly punished Tom by making him paint the fence because he had skipped school the day before.",
+      "explanationAr": "عاقبت العمة پولي توم بجعله يدهن السياج لأنه تخلف عن ذهابه للمدرسة في اليوم السابق."
+    },
+    {
+      "id": "tom_sawyer_a2_q2",
+      "questionEn": "What did Tom trade his marbles and brass key for in Sunday school?",
+      "questionAr": "بماذا استبدل توم كراته الزجاجية ومفتاحه النحاسي في مدرسة الأحد؟",
+      "options": [
+        "Fresh apples",
+        "Small blue Bible tickets",
+        "A shiny gold prize book",
+        "A new kite and string"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Tom traded his treasures to get his classmates' blue tickets so he could win a gold prize book.",
+      "explanationAr": "قام توم بتبادل كنوزه ليحصل على التذاكر الزجاجية الخاصة بزملائه لكي يفوز بكتاب جائزة ذهبي."
+    },
+    {
+      "id": "tom_sawyer_a2_q3",
+      "questionEn": "Who was Huckleberry Finn, the boy Tom met on Monday morning?",
+      "questionAr": "من هو هاكلبيري فين، الفتى الذي قابله توم صباح الاثنين؟",
+      "options": [
+        "A strict school teacher with spectacles",
+        "A judge who visited Sunday school",
+        "A free-spirited boy who fished whenever he pleased",
+        "A new student with golden ribbons"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Huck was an admired boy who had no strict rules and fished whenever he pleased.",
+      "explanationAr": "كان هاك فتى محبوباً ليس لديه قواعد صارمة ويصطاد الأسماك متى شاء."
+    },
+    {
+      "id": "tom_sawyer_a2_q4",
+      "questionEn": "Why did Becky Thatcher get upset and walk away from Tom at lunchtime?",
+      "questionAr": "لماذا غضبت بيكي ثاتشر وابتعدت عن توم وقت الغداء؟",
+      "options": [
+        "Because he drew a picture of a house",
+        "Because he dropped her slate in the dust",
+        "Because he accidentally mentioned playing marbles with Amy Lawrence",
+        "Because he refused to share his lunch"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Becky got upset when Tom carelessly mentioned he had once played marbles with another girl named Amy Lawrence.",
+      "explanationAr": "انزعجت بيكي عندما ذكر توم بتهور أنه لعب الكرات الزجاجية ذات مرة مع فتاة أخرى تدعى إيمي لورانس."
+    },
+    {
+      "id": "tom_sawyer_a2_q5",
+      "questionEn": "What did Tom and Huck witness while hiding near the hilltop at night?",
+      "questionAr": "ما الذي شهده توم وهاك أثناء اختبائهما بالقرب من قمة التل ليلاً؟",
+      "options": [
+        "A group of children playing a folklore game",
+        "Three men arguing and Muff Potter being framed for stealing silver",
+        "A lost treasure chest buried under an oak tree",
+        "The town judge visiting the old farmhouse"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The boys watched three men argue and saw Muff Potter framed for stealing the town's missing silver.",
+      "explanationAr": "شاهد الولدان ثلاثة رجال يتشاجرون ورأيا كيف تم اتهام موف بوتر ظلماً بسرقات الفضة."
+    },
+    {
+      "id": "tom_sawyer_a2_q6",
+      "questionEn": "Why did Joe Harper grow quiet on the third evening at Jackson's Island?",
+      "questionAr": "لماذا صمت جو هاربر في المساء الثالث على جزيرة جاكسون؟",
+      "options": [
+        "Because he was tired of catching fish",
+        "Because he wondered if their families were worried",
+        "Because it started to rain heavily",
+        "Because they ran out of bread and matches"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Joe grew quiet and wondered if their families were worried while watching distant lantern lights.",
+      "explanationAr": "أصبح جو هادئاً وتساءل عما إذا كانت عائلاتهم قلقة بينما كان يشاهد أضواء الفوانيس البعيدة."
+    },
+    {
+      "id": "tom_sawyer_a2_q7",
+      "questionEn": "How did Tom show his honesty and care for Becky during the schoolbook incident?",
+      "questionAr": "كيف أظهر توم صدقه واهتمامه ببيكي خلال حادثة كتاب المدرسة؟",
+      "options": [
+        "He helped her clean up the classroom",
+        "He blamed another student for tearing the page",
+        "He confessed that he tore the teacher's book instead of her",
+        "He ran away to Jackson's Island again"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Tom bravely confessed 'I did it, sir' to save Becky from getting into trouble for tearing the book.",
+      "explanationAr": "اعترف توم بشجاعة قائلاً 'أنا فعلت ذلك يا سيدي' لإنقاذ بيكي من الوقوع في المشاكل بسبب تمزيق الكتاب."
+    },
+    {
+      "id": "tom_sawyer_a2_q8",
+      "questionEn": "What happened to Muff Potter after Tom spoke in the courtroom?",
+      "questionAr": "ماذا حدث لموف بوتر بعد أن تحدث توم في قاعة المحكمة؟",
+      "options": [
+        "He was sent to prison for a long time",
+        "He walked free and thanked Tom",
+        "He ran away to Cardiff Hill",
+        "He became a teacher at the village school"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Muff Potter walked free that very afternoon and thanked Tom with grateful tears.",
+      "explanationAr": "خرج موف بوتر حراً في نفس الظهيرة وشكر توم بدموع الامتنان."
+    },
+    {
+      "id": "tom_sawyer_a2_q9",
+      "questionEn": "How did Tom and Becky finally escape from McDougal's Cave?",
+      "questionAr": "كيف هرب توم وبيكي في النهاية من كهف ماكدوجال؟",
+      "options": [
+        "Judge Thatcher found them with a large search party",
+        "Injun Joe showed them the way out",
+        "Tom followed a tiny cool draft to a bright blue sky opening",
+        "They climbed out through the cave's front chimney"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Tom followed a tiny cool draft along a ledge and spotted a bright blue triangle of sky.",
+      "explanationAr": "اتبع توم تيارات الهواء البارد الصغيرة على طول حافة واكتشف مثلثاً أزرق لامعاً من السماء."
+    },
+    {
+      "id": "tom_sawyer_a2_q10",
+      "questionEn": "What did Tom and Huck find inside the secret leather chest under the cave rock?",
+      "questionAr": "ماذا وجد توم وهاك داخل الصندوق الجلدي السري تحت صخرة الكهف؟",
+      "options": [
+        "Old school books and blue tickets",
+        "Over twelve thousand dollars in gleaming gold coins",
+        "The town's missing silver silverware",
+        "A wooden box filled with brass keys and kites"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "They found a leather treasure box stuffed full of over twelve thousand dollars in gold coins.",
+      "explanationAr": "وجدا صندوق كنوز جلدياً مليئاً بأكثر من اثني عشر ألف دولار من العملات الذهبية."
+    }
+  ]
+}

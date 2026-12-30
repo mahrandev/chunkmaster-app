@@ -1,0 +1,271 @@
+{
+  "id": "a1-listening-03",
+  "level": "A1",
+  "orderInLevel": 3,
+  "titleAr": "مقارنة روتين الصباح في المكتب",
+  "titleEn": "Comparing Morning Commutes at the Office",
+  "scenarioAr": "تتحدث مريم مع زميلها طارق حول مواعيد الاستيقاظ والمواصلات وعادات المساء اليومية.",
+  "scenarioEn": "Mariam and her coworker Tarek talk about morning schedules, commuting, and evening habits.",
+  "shortScenarioAr": "يتحدث زميلان عن روتين الصباح والمواصلات وعادات المساء.",
+  "shortScenarioEn": "Two coworkers compare their morning routines, commutes, and evening habits.",
+  "topicAr": "الروتين اليومي",
+  "shortTopicEn": "Present Simple & Adverbs of Frequency",
+  "shortTopicAr": "المضارع البسيط وظروف التكرار",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Tarek",
+      "roleEn": "Accountant",
+      "roleAr": "محاسب",
+      "voice": "atlas",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Mariam",
+      "roleEn": "Designer",
+      "roleAr": "مصممة",
+      "voice": "luna",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a1-03-t1",
+      "speaker": "A",
+      "text": "Good morning, Mariam! You always arrive at the office so early.",
+      "translationAr": "صباح الخير يا مريم! أنتِ دائماً تصلين إلى المكتب مبكراً جداً."
+    },
+    {
+      "id": "a1-03-t2",
+      "speaker": "B",
+      "text": "Thanks, Tarek! I usually wake up at six thirty and make coffee at home.",
+      "translationAr": "شكراً يا طارق! أنا عادةً أستيقظ في السادسة والنصف وأُعد القهوة في المنزل."
+    },
+    {
+      "id": "a1-03-t3",
+      "speaker": "A",
+      "text": "Six thirty? How do you get to work? Do you drive?",
+      "translationAr": "السادسة والنصف؟ كيف تصلين إلى العمل؟ هل تقودين السيارة؟"
+    },
+    {
+      "id": "a1-03-t4",
+      "speaker": "B",
+      "text": "No, I never drive in morning traffic. I always take the metro.",
+      "translationAr": "لا، أنا لا أقود أبداً في زحام الصباح. أنا أركب المترو دائماً."
+    },
+    {
+      "id": "a1-03-t5",
+      "speaker": "A",
+      "text": "Smart choice. My brother takes the bus, and he often arrives late.",
+      "translationAr": "اختيار ذكي. أخي يركب الحافلة، وغالباً ما يصل متأخراً."
+    },
+    {
+      "id": "a1-03-t6",
+      "speaker": "B",
+      "text": "What time does your brother start work?",
+      "translationAr": "في أي ساعة يبدأ أخوك العمل؟"
+    },
+    {
+      "id": "a1-03-t7",
+      "speaker": "A",
+      "text": "He starts at nine, so he leaves home around eight o'clock.",
+      "translationAr": "يبدأ في التاسعة، لذلك يغادر المنزل حوالي الساعة الثامنة."
+    },
+    {
+      "id": "a1-03-t8",
+      "speaker": "B",
+      "text": "What do you usually do after work in the evening?",
+      "translationAr": "ماذا تفعل عادةً بعد العمل في المساء؟"
+    },
+    {
+      "id": "a1-03-t9",
+      "speaker": "A",
+      "text": "I sometimes go to the gym, or I read an English book for twenty minutes.",
+      "translationAr": "أحياناً أذهب إلى النادي الرياضي، أو أقرأ كتاباً بالإنجليزية لمدة عشرين دقيقة."
+    },
+    {
+      "id": "a1-03-t10",
+      "speaker": "B",
+      "text": "That sounds healthy! Do you cook dinner every night?",
+      "translationAr": "يبدو ذلك صحياً! هل تطبخ العشاء كل ليلة؟"
+    },
+    {
+      "id": "a1-03-t11",
+      "speaker": "A",
+      "text": "Almost every night, yes, and I rarely order fast food.",
+      "translationAr": "تقريباً كل ليلة نعم، ونادراً ما أطلب وجبات سريعة."
+    },
+    {
+      "id": "a1-03-t12",
+      "speaker": "B",
+      "text": "Good for you! Time for our nine o'clock meeting.",
+      "translationAr": "أحسنت! حان وقت اجتماع الساعة التاسعة."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Describe daily routines, habits, and how often things happen.",
+    "roleAr": "تُستخدم لوصف الروتين اليومي والعادات وتكرار حدوث الأشياء.",
+    "topicEn": "Present Simple & Adverbs of Frequency",
+    "topicAr": "المضارع البسيط وظروف التكرار",
+    "patternFormula": "Subject + always/usually/often/sometimes/never + Verb(-s)",
+    "explanationAr": "نستخدم المضارع البسيط للتحدث عن الروتين والعادات اليومية. نضيف s مع he/she/it مثل He starts / takes. وتأتي ظروف التكرار (always, usually, sometimes, rarely, never) قبل الفعل الأساسي وبعد فعل الكينونة be. وفي السؤال والنفي مع he/she/it نستخدم does / doesn't + الفعل في المصدر (What time does your brother start work?).",
+    "explanationEn": "Use Present Simple for daily routines and habits. Add -s after he, she, or it (He starts, takes). Put adverbs of frequency (always, usually, sometimes, rarely, never) before the main verb and after be. For questions and negatives with he, she, or it, use does / doesn't + base verb (What time does your brother start work?).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "I usually wake up at six thirty",
+        "noteAr": "ظرف التكرار usually يسبق الفعل الأساسي wake up.",
+        "noteEn": "The frequency adverb usually comes before the main verb wake up."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "My brother takes the bus, and he often arrives late",
+        "noteAr": "إضافة حرف s للفعل مع الفاعل المفرد الغائب (takes / arrives).",
+        "noteEn": "Add -s to the verb for singular third-person subjects (takes, arrives)."
+      },
+      {
+        "segmentIndex": 5,
+        "highlight": "What time does your brother start work?",
+        "noteAr": "استخدام does مع المفرد الغائب وإرجاع الفعل start للمصدر.",
+        "noteEn": "Use does for he/she/it questions and keep start in base form."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "wake up",
+      "ipa": "/weɪk ʌp/",
+      "meaningEn": "stop sleeping and get ready for the day",
+      "meaningAr": "يستيقظ",
+      "wordType": "phrasal verb",
+      "example": "I usually wake up at six thirty."
+    },
+    {
+      "chunk": "get to work",
+      "ipa": "/ɡɛt tuː wɜːrk/",
+      "meaningEn": "travel from home to your workplace",
+      "meaningAr": "يصل إلى العمل",
+      "wordType": "verb phrase",
+      "example": "How do you get to work every day?"
+    },
+    {
+      "chunk": "morning traffic",
+      "ipa": "/ˈmɔːrnɪŋ ˈtræfɪk/",
+      "meaningEn": "heavy cars and slow roads in the morning",
+      "meaningAr": "زحام الصباح المروري",
+      "wordType": "collocation",
+      "example": "I never drive in morning traffic."
+    },
+    {
+      "chunk": "take the metro",
+      "ipa": "/teɪk ðə ˈmɛtroʊ/",
+      "meaningEn": "travel by underground subway train",
+      "meaningAr": "يركب المترو",
+      "wordType": "collocation",
+      "example": "She always takes the metro downtown."
+    },
+    {
+      "chunk": "Smart choice",
+      "ipa": "/smɑːrt tʃɔɪs/",
+      "meaningEn": "a clever or practical decision",
+      "meaningAr": "اختيار ذكي",
+      "wordType": "expression",
+      "example": "Taking the train early is a smart choice."
+    },
+    {
+      "chunk": "after work",
+      "ipa": "/ˈæftər wɜːrk/",
+      "meaningEn": "when the workday ends in the evening",
+      "meaningAr": "بعد العمل",
+      "wordType": "time expression",
+      "example": "I sometimes go to the gym after work."
+    },
+    {
+      "chunk": "Good for you",
+      "ipa": "/ɡʊd fɔːr juː/",
+      "meaningEn": "friendly praise when someone does something positive",
+      "meaningAr": "برافو عليك / أحسنت",
+      "wordType": "expression",
+      "example": "You study every evening? Good for you!"
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a1-03-q1",
+      "questionEn": "How does Mariam travel to the office?",
+      "questionAr": "كيف تذهب مريم إلى المكتب؟",
+      "options": [
+        "She takes the metro.",
+        "She drives her car.",
+        "She takes the bus.",
+        "She walks with Tarek."
+      ],
+      "correctIndex": 0,
+      "explanationAr": "قالت مريم إنها لا تقود أبداً في الصباح بل تركب المترو دائماً.",
+      "explanationEn": "Mariam says she never drives in traffic and always takes the metro."
+    },
+    {
+      "id": "a1-03-q2",
+      "questionEn": "What does Tarek sometimes do for twenty minutes after work?",
+      "questionAr": "ماذا يفعل طارق أحياناً لمدة 20 دقيقة بعد العمل؟",
+      "options": [
+        "Reads an English book",
+        "Orders fast food",
+        "Drinks morning coffee",
+        "Attends an office meeting"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "يقرأ كتاباً بالإنجليزية لمدة عشرين دقيقة أو يذهب للنادي.",
+      "explanationEn": "He says he sometimes reads an English book for twenty minutes."
+    },
+    {
+      "id": "a1-03-q3",
+      "questionEn": "Why does Tarek's brother often arrive late?",
+      "questionAr": "لماذا يصل شقيق طارق متأخراً غالباً؟",
+      "options": [
+        "He takes the bus.",
+        "He wakes up at nine.",
+        "He cooks dinner in the morning.",
+        "He lives next door."
+      ],
+      "correctIndex": 0,
+      "explanationAr": "ذكر طارق أن أخاه يركب الحافلة وغالباً يصل متأخراً.",
+      "explanationEn": "Tarek says his brother takes the bus and often arrives late."
+    },
+    {
+      "id": "a1-03-q4",
+      "questionEn": "Choose the correct Present Simple sentence:",
+      "questionAr": "اختر الجملة الصحيحة في زمن المضارع البسيط:",
+      "options": [
+        "My brother leaves home at eight and rarely orders fast food.",
+        "My brother leave home at eight and rarely order fast food.",
+        "Mariam usually waking up at six thirty.",
+        "Tarek do not drives in traffic."
+      ],
+      "correctIndex": 0,
+      "explanationAr": "نضيف s للفعل بعد الفاعل المفرد الغائب My brother (leaves / orders).",
+      "explanationEn": "Add -s to Present Simple verbs after singular My brother (leaves, orders).",
+      "testsGrammar": true
+    },
+    {
+      "id": "a1-03-q5",
+      "questionEn": "Which question follows Present Simple grammar correctly?",
+      "questionAr": "أي سؤال يتبع قاعدة المضارع البسيط بشكل صحيح؟",
+      "options": [
+        "What time does he start work?",
+        "What time does he starts work?",
+        "What time do he start work?",
+        "What time he starts work?"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "بعد does يعود الفعل للمصدر المجرد بدون s.",
+      "explanationEn": "Use the base verb start (no -s) after does.",
+      "testsGrammar": true
+    }
+  ]
+}

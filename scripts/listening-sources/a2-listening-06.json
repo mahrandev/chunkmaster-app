@@ -1,0 +1,376 @@
+{
+  "id": "a2-listening-06",
+  "level": "A2",
+  "orderInLevel": 6,
+  "titleAr": "الاستعداد لرحلة الطقس المتقلب",
+  "titleEn": "Preparing for Unpredictable Weather",
+  "scenarioAr": "يخطط المرشد حسن وكاتبة السفر داليا مع محلل الطقس فادي لنزهة خارجية في الحديقة النباتية. يضعون بدائل دقيقة في حال تغيّر الجو أو هطول المطر مستخدمين الجملة الشرطية الأولى.",
+  "scenarioEn": "Outdoor guide Hassan, travel writer Dalia, and weather analyst Fady plan a picnic by the botanical garden. They map out practical rain and bus backups using the First Conditional (If + Present Simple, will / won't / might).",
+  "shortScenarioAr": "يخطط حسن وداليا مع فادي لبدائل الطقس المتقلب قبل النزهة.",
+  "shortScenarioEn": "Hassan, Dalia, and weather analyst Fady plan picnic backups for shifting weather.",
+  "topicAr": "الجملة الشرطية الأولى (If + Present, will)",
+  "shortTopicEn": "First Conditional",
+  "shortTopicAr": "الجملة الشرطية الأولى",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Hassan",
+      "roleEn": "Outdoor Guide",
+      "roleAr": "المرشد الميداني",
+      "voice": "mars",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Dalia",
+      "roleEn": "Travel Writer",
+      "roleAr": "كاتبة السفر",
+      "voice": "juno",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Fady",
+      "roleEn": "Weather Analyst",
+      "roleAr": "محلل الطقس",
+      "voice": "atlas",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a2-06-t1",
+      "speaker": "A",
+      "text": "Hey Fady, the forecast looks uncertain for tomorrow's picnic beside the botanical garden.",
+      "translationAr": "أهلاً فادي، نشرة الطقس تبدو غير مستقرة لنزهة الغد قرب الحديقة النباتية."
+    },
+    {
+      "id": "a2-06-t2",
+      "speaker": "C",
+      "text": "True—early morning looks dry, but wind picks up if warm clouds roll in near eleven.",
+      "translationAr": "صحيح — الصباح الباكر يبدو جافاً، لكن الرياح تشتد إذا دخلت سحب دافئة قرب الحادية عشرة."
+    },
+    {
+      "id": "a2-06-t3",
+      "speaker": "B",
+      "text": "Okay! If it stays sunny at nine, we'll set up near the cedar trees by ten.",
+      "translationAr": "حسناً! إذا بقي الجو مشمساً في التاسعة، سنجهّز جلستنا قرب أشجار الأرز بحلول العاشرة."
+    },
+    {
+      "id": "a2-06-t4",
+      "speaker": "A",
+      "text": "And what will we do if heavy rain starts before everyone finishes lunch?",
+      "translationAr": "وماذا سنفعل إذا بدأ المطر الغزير قبل أن ينهي الجميع الغداء؟"
+    },
+    {
+      "id": "a2-06-t5",
+      "speaker": "B",
+      "text": "If rain starts early, we'll move straight into the science museum across the street.",
+      "translationAr": "إذا بدأ المطر مبكراً، سننتقل مباشرة إلى متحف العلوم على الجانب الآخر من الشارع."
+    },
+    {
+      "id": "a2-06-t6",
+      "speaker": "C",
+      "text": "Good idea! The museum lobby is warm, and it won't close unless there's an emergency.",
+      "translationAr": "فكرة جيدة! بهو المتحف دافئ، ولن يغلق إلا إذا حدث طارئ."
+    },
+    {
+      "id": "a2-06-t7",
+      "speaker": "A",
+      "text": "Will our friends find us easily if we suddenly change locations mid-morning?",
+      "translationAr": "هل سيجدنا أصدقاؤنا بسهولة إذا غيّرنا المكان فجأة منتصف الصباح؟"
+    },
+    {
+      "id": "a2-06-t8",
+      "speaker": "B",
+      "text": "Yes. If we update the group chat by nine, everyone will check it before leaving home.",
+      "translationAr": "نعم. إذا حدّثنا مجموعة الدردشة بحلول التاسعة، سيتحقق الجميع منها قبل مغادرة منازلهم."
+    },
+    {
+      "id": "a2-06-t9",
+      "speaker": "C",
+      "text": "And I'll share live radar screenshots if the clouds darken after eight-thirty.",
+      "translationAr": "وسأشارك لقطات رادار مباشرة إذا أظلمت السحب بعد الثامنة والنصف."
+    },
+    {
+      "id": "a2-06-t10",
+      "speaker": "A",
+      "text": "Helpful! If we miss the early bus, we might arrive late with the fruit baskets.",
+      "translationAr": "مفيد جداً! إذا فاتتنا الحافلة المبكرة، فقد نصل متأخرين ومعنا سلال الفاكهة."
+    },
+    {
+      "id": "a2-06-t11",
+      "speaker": "B",
+      "text": "So if we pack the baskets tonight, we won't rush tomorrow morning at all.",
+      "translationAr": "لذا إذا جهّزنا السلال الليلة، فلن نستعجل صباح الغد إطلاقاً."
+    },
+    {
+      "id": "a2-06-t12",
+      "speaker": "C",
+      "text": "Wait—if it gets chilly inside the museum, should people bring light sweaters?",
+      "translationAr": "انتظرا — إذا صار الجو بارداً داخل المتحف، هل ينبغي أن يحضر الناس سترات خفيفة؟"
+    },
+    {
+      "id": "a2-06-t13",
+      "speaker": "A",
+      "text": "Definitely. I'll add a short packing note, and if someone forgets, I have two extra scarves.",
+      "translationAr": "بالتأكيد. سأضيف ملاحظة تجهيز قصيرة، وإذا نسي أحدهم فلدي وشاحان إضافيان."
+    },
+    {
+      "id": "a2-06-t14",
+      "speaker": "B",
+      "text": "If you handle cold water and mint tea, Hassan, I'll bring paper plates and napkins.",
+      "translationAr": "إذا تكفلت بالماء البارد والشاي بالنعناع يا حسن، فسأحضر الأطباق الورقية والمناديل."
+    },
+    {
+      "id": "a2-06-t15",
+      "speaker": "C",
+      "text": "And I'll grab three umbrellas from my hallway if the morning forecast drops below fifty percent.",
+      "translationAr": "وسآخذ ثلاث مظلات من ممري إذا هبط احتمال الجو الصافي عن خمسين بالمئة."
+    },
+    {
+      "id": "a2-06-t16",
+      "speaker": "A",
+      "text": "Awesome teamwork! Good thinking makes outdoor trips stress-free.",
+      "translationAr": "عمل جماعي رائع! التفكير المسبق يجعل الرحلات الخارجية خالية من التوتر."
+    },
+    {
+      "id": "a2-06-t17",
+      "speaker": "B",
+      "text": "I'll also write a short travel note about our backup museum visit if we go inside.",
+      "translationAr": "سأكتب أيضاً ملاحظة سفر قصيرة عن زيارتنا البديلة للمتحف إذا دخلناه."
+    },
+    {
+      "id": "a2-06-t18",
+      "speaker": "C",
+      "text": "Deal! Either way—garden or museum—tomorrow will be fun for everybody.",
+      "translationAr": "اتفقنا! في كلتا الحالتين — الحديقة أو المتحف — غداً سيكون ممتعاً للجميع."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Talk about realistic future possibilities and their likely results, including unless.",
+    "roleAr": "تُستخدم لربط شرط مستقبلي محتمل بنتيجته المتوقعة مع استعمال unless.",
+    "topicEn": "First Conditional (If + Present Simple, will / won't / might)",
+    "topicAr": "الشرطية الأولى للنتائج المحتملة في المستقبل",
+    "patternFormula": "If + Present Simple, subject + will / won't / might + base verb | unless = if not",
+    "explanationAr": "نستعمل الشرطية الأولى لربط شرط محتمل في المستقبل بنتيجته الواقعية. القاعدة الذهبية: جملة الشرط بعد If تأتي في المضارع البسيط (If it stays sunny / If we pack — بدون will)، وجواب الشرط يأخذ will أو won't أو might. كما تعني unless معنى if not (unless there's an emergency).",
+    "explanationEn": "Use the First Conditional to link a realistic future condition to its likely result. Put the present simple after If (never will!): If it stays sunny / If we pack. Use will, won't, or might plus the base verb in the result clause. Remember unless means if not.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 2,
+        "highlight": "If it stays sunny at nine, we'll set up",
+        "noteAr": "مضارع بسيط بعد If مع 'll (will) في جواب الشرط.",
+        "noteEn": "Present simple after If, with will ('ll) in the result clause."
+      },
+      {
+        "segmentIndex": 5,
+        "highlight": "it won't close unless there's an emergency",
+        "noteAr": "unless تعني 'ما لم' / 'إذا لم' ويتبعها مضارع بسيط.",
+        "noteEn": "Unless means if not and takes the present simple."
+      },
+      {
+        "segmentIndex": 9,
+        "highlight": "If we miss the early bus, we might arrive late",
+        "noteAr": "يمكن استخدام might في جواب الشرط للتعبير عن الاحتمال.",
+        "noteEn": "Might replaces will when the result is possible, not certain."
+      },
+      {
+        "segmentIndex": 10,
+        "highlight": "if we pack the baskets tonight, we won't rush",
+        "noteAr": "جواب شرط منفي باستخدام won't + المصدر.",
+        "noteEn": "Negative result clause with won't plus the base verb."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "botanical garden",
+      "ipa": "/bəˈtænɪkəl ˈɡɑːrdən/",
+      "meaningEn": "a public garden growing many kinds of plants and trees",
+      "meaningAr": "حديقة نباتية",
+      "wordType": "noun phrase",
+      "example": "Tomorrow's picnic is beside the botanical garden."
+    },
+    {
+      "chunk": "pick up",
+      "ipa": "/pɪk ʌp/",
+      "meaningEn": "increase in speed or strength (wind)",
+      "meaningAr": "تشتد (الرياح)",
+      "wordType": "phrasal verb",
+      "example": "The wind picks up if warm clouds roll in."
+    },
+    {
+      "chunk": "set up",
+      "ipa": "/set ʌp/",
+      "meaningEn": "arrange seating, blankets, or equipment",
+      "meaningAr": "يجهّز مكان الجلوس",
+      "wordType": "phrasal verb",
+      "example": "We'll set up near the cedar trees by ten."
+    },
+    {
+      "chunk": "across the street",
+      "ipa": "/əˈkrɔːs ðə striːt/",
+      "meaningEn": "on the opposite side of the road",
+      "meaningAr": "على الجانب الآخر من الشارع",
+      "wordType": "prepositional phrase",
+      "example": "The science museum is right across the street."
+    },
+    {
+      "chunk": "change locations",
+      "ipa": "/tʃeɪndʒ loʊˈkeɪʃənz/",
+      "meaningEn": "move an event to a different place",
+      "meaningAr": "يغيّر المكان",
+      "wordType": "verb phrase",
+      "example": "Text everyone if we change locations."
+    },
+    {
+      "chunk": "group chat",
+      "ipa": "/ɡruːp tʃæt/",
+      "meaningEn": "a messaging thread shared by several friends",
+      "meaningAr": "مجموعة الدردشة",
+      "wordType": "noun phrase",
+      "example": "Update the group chat by nine o'clock."
+    },
+    {
+      "chunk": "live radar",
+      "ipa": "/laɪv ˈreɪdɑːr/",
+      "meaningEn": "a real-time map showing rain and clouds",
+      "meaningAr": "خريطة رادار الطقس المباشرة",
+      "wordType": "noun phrase",
+      "example": "Fady will share live radar screenshots."
+    },
+    {
+      "chunk": "light sweaters",
+      "ipa": "/laɪt ˈswetərz/",
+      "meaningEn": "thin warm tops for cool weather",
+      "meaningAr": "سترات صوفية خفيفة",
+      "wordType": "noun phrase",
+      "example": "People should bring light sweaters just in case."
+    },
+    {
+      "chunk": "good thinking",
+      "ipa": "/ɡʊd ˈθɪŋkɪŋ/",
+      "meaningEn": "complimenting a smart practical plan",
+      "meaningAr": "تفكير ذكي / ممتاز",
+      "wordType": "expression",
+      "example": "Good thinking makes outdoor trips stress-free."
+    },
+    {
+      "chunk": "either way",
+      "ipa": "/ˈiːðər weɪ/",
+      "meaningEn": "regardless of which choice happens",
+      "meaningAr": "في كلتا الحالتين",
+      "wordType": "phrase",
+      "example": "Either way, tomorrow will be fun."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a2-06-q1",
+      "questionEn": "Where will they go if heavy rain starts early?",
+      "questionAr": "إلى أين سينتقلون إذا بدأ المطر الغزير مبكراً؟",
+      "options": [
+        "Back home",
+        "Inside the science museum across the street",
+        "To a bus station",
+        "Under the cedar trees"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت داليا إنهم سينتقلون مباشرة إلى متحف العلوم عبر الشارع.",
+      "explanationEn": "Dalia says they will move straight into the science museum across the street."
+    },
+    {
+      "id": "a2-06-q2",
+      "questionEn": "By what time will they update the group chat if plans change?",
+      "questionAr": "بحلول أي ساعة سيحدّثون مجموعة الدردشة؟",
+      "options": [
+        "By eight o'clock",
+        "By nine o'clock",
+        "At ten-thirty",
+        "At noon"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "سيحدّثون مجموعة الدردشة بحلول التاسعة قبل خروج الأصدقاء.",
+      "explanationEn": "They plan to update the group chat by nine so everyone checks it before leaving."
+    },
+    {
+      "id": "a2-06-q3",
+      "questionEn": "What will Fady share if clouds darken after eight-thirty?",
+      "questionAr": "ماذا سيشارك فادي إذا أظلمت السحب بعد الثامنة والنصف؟",
+      "options": [
+        "Live radar screenshots",
+        "Fruit baskets",
+        "Paper plates",
+        "Extra scarves"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "قال فادي إنه سيشارك لقطات رادار مباشرة.",
+      "explanationEn": "Fady promises to share live radar screenshots."
+    },
+    {
+      "id": "a2-06-q4",
+      "questionEn": "What will Hassan bring to the picnic?",
+      "questionAr": "ماذا سيحضر حسن إلى النزهة؟",
+      "options": [
+        "Three umbrellas",
+        "Paper plates and napkins",
+        "Cold water and mint tea",
+        "A travel notebook"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قالت داليا: If you handle cold water and mint tea, Hassan, I'll bring paper plates.",
+      "explanationEn": "Hassan handles cold water and mint tea (plus two extra scarves)."
+    },
+    {
+      "id": "a2-06-q5",
+      "questionEn": "Which First Conditional sentence places tenses correctly?",
+      "questionAr": "أي جملة شرطية أولى تضع الأزمنة في مكانها الصحيح؟",
+      "options": [
+        "If it will rain tomorrow, we stay inside.",
+        "If we pack tonight, we won't rush tomorrow morning.",
+        "If she updates the chat, everyone know.",
+        "We will move inside if heavy rain will start."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "مضارع بسيط بعد If (pack) و will/won't في جواب الشرط فقط.",
+      "explanationEn": "Use present simple after If (pack) and will/won't in the result clause.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-06-q6",
+      "questionEn": "What does 'unless' mean in 'It won't close unless there's an emergency'?",
+      "questionAr": "ماذا تعني unless في 'It won't close unless there's an emergency'؟",
+      "options": [
+        "because",
+        "if not / except if",
+        "after",
+        "even when"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "unless تعني 'إذا لم' أو 'ما لم' (except if).",
+      "explanationEn": "Unless means if not or except if.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-06-q7",
+      "questionEn": "Which modal works instead of 'will' for a possible result: 'We ___ arrive late'?",
+      "questionAr": "أي فعل ناقص يناسب بدلاً من will لنتيجة محتملة: 'We ___ arrive late'؟",
+      "options": [
+        "did",
+        "might",
+        "was",
+        "have"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "might تعبّر عن احتمال حدوث النتيجة وليس اليقين.",
+      "explanationEn": "Might replaces will in First Conditional to express possibility.",
+      "testsGrammar": true
+    }
+  ]
+}

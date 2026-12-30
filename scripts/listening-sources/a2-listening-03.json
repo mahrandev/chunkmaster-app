@@ -1,0 +1,376 @@
+{
+  "id": "a2-listening-03",
+  "level": "A2",
+  "orderInLevel": 3,
+  "titleAr": "التحقق من تجهيزات قائمة السفر",
+  "titleEn": "Packing Checklist Progress",
+  "scenarioAr": "تراجع رنا وطارق مع والدتهما هدى قائمة تجهيزات السفر لرحلة الغد. يتحققون مما انتهى بالفعل وما لم يُنجز بعد باستعمال المضارع التام (already / just / yet / ever / never).",
+  "scenarioEn": "Rana, her younger brother Tarek, and their mother Hoda go through their packing checklist before tomorrow night's flight. They check what is already done, what just arrived, and what still needs printing using Present Perfect.",
+  "shortScenarioAr": "تراجع رنا وطارق مع والدتهما هدى قائمة تجهيزات السفر.",
+  "shortScenarioEn": "Rana, Tarek, and Mom Hoda check their travel packing list before a flight.",
+  "topicAr": "المضارع التام مع ever / never / already / yet",
+  "shortTopicEn": "Present Perfect",
+  "shortTopicAr": "المضارع التام",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Rana",
+      "roleEn": "Older Sister",
+      "roleAr": "الأخت الكبرى",
+      "voice": "luna",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Tarek",
+      "roleEn": "Younger Brother",
+      "roleAr": "الأخ الأصغر",
+      "voice": "hermes",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Mom Hoda",
+      "roleEn": "Mother",
+      "roleAr": "الأم هدى",
+      "voice": "athena",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a2-03-t1",
+      "speaker": "A",
+      "text": "Our flight leaves tomorrow night, everyone! Have you packed your suitcases yet?",
+      "translationAr": "رحلتنا تغادر ليلة الغد يا جماعة! هل حزمتم حقائبكم بعد؟"
+    },
+    {
+      "id": "a2-03-t2",
+      "speaker": "B",
+      "text": "Yes, I have already folded my shirts and put my travel charger inside.",
+      "translationAr": "نعم، لقد طويت قمصاني بالفعل ووضعت شاحن السفر بالداخل."
+    },
+    {
+      "id": "a2-03-t3",
+      "speaker": "C",
+      "text": "Good job, Tarek! I've already packed my medicine bag and weighed the big case.",
+      "translationAr": "أحسنت يا طارق! لقد حزمت بالفعل حقيبة أدويتي ووزنت الحقيبة الكبيرة."
+    },
+    {
+      "id": "a2-03-t4",
+      "speaker": "A",
+      "text": "Awesome. What about the boarding passes? Have you printed them out yet, Tarek?",
+      "translationAr": "ممتاز. وماذا عن بطاقات الصعود للطائرة؟ هل طبعتها بعد يا طارق؟"
+    },
+    {
+      "id": "a2-03-t5",
+      "speaker": "B",
+      "text": "Not yet! I haven't connected the printer today, so I'll do that right after lunch.",
+      "translationAr": "ليس بعد! لم أوصل الطابعة اليوم، لذا سأفعل ذلك بعد الغداء مباشرة."
+    },
+    {
+      "id": "a2-03-t6",
+      "speaker": "C",
+      "text": "Make sure you also save a digital copy on your phone just to be safe.",
+      "translationAr": "تأكد أيضاً من حفظ نسخة رقمية على هاتفك احتياطياً فقط."
+    },
+    {
+      "id": "a2-03-t7",
+      "speaker": "A",
+      "text": "Wait—have you ever flown with this airline before, Tarek?",
+      "translationAr": "انتظر — هل سبق أن سافرت على متن هذه الشركة الجوية من قبل يا طارق؟"
+    },
+    {
+      "id": "a2-03-t8",
+      "speaker": "B",
+      "text": "Actually, I have never flown with them, so I don't know their cabin rules.",
+      "translationAr": "في الحقيقة، لم أسافر معهم من قبل أبداً، لذا لا أعرف قواعد مقصورتهم."
+    },
+    {
+      "id": "a2-03-t9",
+      "speaker": "C",
+      "text": "I've taken their route twice! Believe me, the air conditioning gets cold at night.",
+      "translationAr": "لقد سافرت على خطهم مرتين! صدقاني، التكييف يصبح بارداً في الليل."
+    },
+    {
+      "id": "a2-03-t10",
+      "speaker": "A",
+      "text": "Good reminder, Mom. I've already placed three light jackets beside the front door.",
+      "translationAr": "تذكير جيد يا أمي. لقد وضعت بالفعل ثلاث سترات خفيفة بجانب الباب الأمامي."
+    },
+    {
+      "id": "a2-03-t11",
+      "speaker": "B",
+      "text": "Smart! Has Dad confirmed our airport taxi yet, or should I text him?",
+      "translationAr": "ذكي! هل أكد أبي سيارة الأجرة للمطار بعد، أم أرسل له رسالة؟"
+    },
+    {
+      "id": "a2-03-t12",
+      "speaker": "C",
+      "text": "No need—he has just received a confirmation message from the driver two minutes ago.",
+      "translationAr": "لا داعي — لقد تلقى للتو رسالة تأكيد من السائق قبل دقيقتين."
+    },
+    {
+      "id": "a2-03-t13",
+      "speaker": "A",
+      "text": "Oh, perfect! Have we remembered to turn off the water heater before leaving?",
+      "translationAr": "أوه، ممتاز! هل تذكرنا إطفاء سخان الماء قبل المغادرة؟"
+    },
+    {
+      "id": "a2-03-t14",
+      "speaker": "B",
+      "text": "Not yet—let's put a sticky note on the door so nobody forgets tomorrow.",
+      "translationAr": "ليس بعد — لنضع ورقة ملاحظة على الباب حتى لا ينسى أحد غداً."
+    },
+    {
+      "id": "a2-03-t15",
+      "speaker": "C",
+      "text": "I've also asked our neighbor Nadia to water the balcony plants while we're away.",
+      "translationAr": "كما طلبت من جارتنا نادية أن تسقي نباتات الشرفة أثناء سفرنا."
+    },
+    {
+      "id": "a2-03-t16",
+      "speaker": "A",
+      "text": "Wait, has anyone checked our passports to make sure they're all together?",
+      "translationAr": "انتظروا، هل فحص أحد جوازات سفرنا للتأكد أنها كلها معاً؟"
+    },
+    {
+      "id": "a2-03-t17",
+      "speaker": "C",
+      "text": "Yes, I've just put all three passports inside the blue folder on the desk.",
+      "translationAr": "نعم، لقد وضعت الجوازات الثلاثة للتو داخل الملف الأزرق على المكتب."
+    },
+    {
+      "id": "a2-03-t18",
+      "speaker": "B",
+      "text": "Awesome! So the only thing left is printing those passes and zipping up my backpack.",
+      "translationAr": "رائع! إذاً الشيء الوحيد المتبقي هو طباعة البطاقات وإغلاق سحّاب حقيبتي."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Connect completed actions to the present and ask about life experience.",
+    "roleAr": "تُستخدم لربط إنجاز ماضٍ بأثره الحالي والسؤال عن الخبرات الحياتية.",
+    "topicEn": "Present Perfect (already / just / yet / ever / never)",
+    "topicAr": "المضارع التام مع already / just / yet / ever / never",
+    "patternFormula": "have / has + past participle | already / just (affirmative) | yet (questions & negatives) | ever (questions) / never (negative meaning)",
+    "explanationAr": "نستخدم المضارع التام (have/has + التصريف الثالث) للربط بين عمل مكتمل وأثره الآن. تأتي already في الجملة المثبتة للشيء المنجز بالفعل، و just لحدث انتهى للتو (has just received)، و yet في نهاية السؤال والنفي (haven't connected ... yet). أما ever فتأتي في السؤال عن الخبرة السابقة، و never لنفي الخبرة دون not.",
+    "explanationEn": "Use the present perfect (have or has plus past participle) to connect completed actions with the present. Use already for something finished earlier than expected, just for something finished moments ago, and yet at the end of questions and negatives. Use ever in questions about life experience, and never to give a negative meaning without not.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "I have already folded my shirts",
+        "noteAr": "already بين have والتصريف الثالث تدل على الإنجاز المسبق.",
+        "noteEn": "Already sits between have and the past participle to show completion."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "I haven't connected the printer today",
+        "noteAr": "نفي المضارع التام باستعمال haven't + التصريف الثالث.",
+        "noteEn": "Negative present perfect using haven't plus the past participle."
+      },
+      {
+        "segmentIndex": 6,
+        "highlight": "have you ever flown with this airline before",
+        "noteAr": "ever للسؤال عن خبرة سابقة في الحياة.",
+        "noteEn": "Ever asks about any life experience up to now."
+      },
+      {
+        "segmentIndex": 11,
+        "highlight": "he has just received a confirmation message",
+        "noteAr": "just تعني قبل لحظات قليلة فقط.",
+        "noteEn": "Just shows the action happened only moments ago."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "boarding passes",
+      "ipa": "/ˈbɔːrdɪŋ ˈpæsɪz/",
+      "meaningEn": "tickets or documents needed to enter an airplane",
+      "meaningAr": "بطاقات صعود الطائرة",
+      "wordType": "noun phrase",
+      "example": "Have you printed the boarding passes yet?"
+    },
+    {
+      "chunk": "not yet",
+      "ipa": "/nɑːt jet/",
+      "meaningEn": "still waiting to be completed up to now",
+      "meaningAr": "ليس بعد",
+      "wordType": "expression",
+      "example": "Have you packed the jackets? Not yet."
+    },
+    {
+      "chunk": "never flown",
+      "ipa": "/ˈnevər floʊn/",
+      "meaningEn": "having zero past experience flying on a plane or route",
+      "meaningAr": "لم يسافر جواً من قبل",
+      "wordType": "collocation",
+      "example": "I have never flown with this airline."
+    },
+    {
+      "chunk": "digital copy",
+      "ipa": "/ˈdɪdʒɪtəl ˈkɑːpi/",
+      "meaningEn": "a file saved on a phone or computer",
+      "meaningAr": "نسخة رقمية",
+      "wordType": "noun phrase",
+      "example": "Save a digital copy of your ticket on your phone."
+    },
+    {
+      "chunk": "light jackets",
+      "ipa": "/laɪt ˈdʒækɪts/",
+      "meaningEn": "thin coats suitable for cool air conditioning",
+      "meaningAr": "سترات خفيفة",
+      "wordType": "noun phrase",
+      "example": "She put three light jackets beside the front door."
+    },
+    {
+      "chunk": "confirmation message",
+      "ipa": "/ˌkɑːnfərˈmeɪʃən ˈmesɪdʒ/",
+      "meaningEn": "an official reply verifying a booking",
+      "meaningAr": "رسالة تأكيد الحجز",
+      "wordType": "noun phrase",
+      "example": "Dad received a confirmation message from the driver."
+    },
+    {
+      "chunk": "sticky note",
+      "ipa": "/ˈstɪki noʊt/",
+      "meaningEn": "a small paper square with glue on the back for reminders",
+      "meaningAr": "ورقة ملاحظة لاصقة",
+      "wordType": "noun phrase",
+      "example": "Put a sticky note on the door so nobody forgets."
+    },
+    {
+      "chunk": "while we're away",
+      "ipa": "/waɪl wɪr əˈweɪ/",
+      "meaningEn": "during the time we are traveling outside home",
+      "meaningAr": "أثناء غيابنا / سفرنا",
+      "wordType": "phrase",
+      "example": "Nadia will water the plants while we're away."
+    },
+    {
+      "chunk": "blue folder",
+      "ipa": "/bluː ˈfoʊldər/",
+      "meaningEn": "a cover for keeping important papers together",
+      "meaningAr": "ملف أزرق للأوراق",
+      "wordType": "noun phrase",
+      "example": "All three passports are inside the blue folder."
+    },
+    {
+      "chunk": "only thing left",
+      "ipa": "/ˈoʊnli θɪŋ left/",
+      "meaningEn": "the single remaining task to finish",
+      "meaningAr": "الشيء الوحيد المتبقي",
+      "wordType": "phrase",
+      "example": "Printing the passes is the only thing left."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a2-03-q1",
+      "questionEn": "Which task has Tarek NOT completed yet?",
+      "questionAr": "ما المهمة التي لم ينهها طارق بعد؟",
+      "options": [
+        "Folding his shirts",
+        "Packing his travel charger",
+        "Printing out the boarding passes",
+        "Talking to Mom about cabin rules"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قال: Not yet! I haven't connected the printer today.",
+      "explanationEn": "Tarek says he has not connected the printer yet to print the boarding passes."
+    },
+    {
+      "id": "a2-03-q2",
+      "questionEn": "Why did Rana put three light jackets beside the front door?",
+      "questionAr": "لماذا وضعت رنا ثلاث سترات خفيفة بجانب الباب؟",
+      "options": [
+        "Because Mom says the plane gets cold at night",
+        "Because it is snowing outside",
+        "Because they are giving them to Nadia",
+        "Because Tarek forgot his coat"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "قالت والدتهما إن التكييف يصبح بارداً في الليل.",
+      "explanationEn": "Mom Hoda reminds them that the air conditioning gets cold at night."
+    },
+    {
+      "id": "a2-03-q3",
+      "questionEn": "Where did Mom Hoda put all three passports?",
+      "questionAr": "أين وضعت الأم هدى الجوازات الثلاثة؟",
+      "options": [
+        "In Tarek's backpack",
+        "Inside the blue folder on the desk",
+        "With neighbor Nadia",
+        "In the medicine bag"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت: I've just put all three passports inside the blue folder on the desk.",
+      "explanationEn": "She says she just placed all three passports inside the blue folder on the desk."
+    },
+    {
+      "id": "a2-03-q4",
+      "questionEn": "How do they know the airport taxi is confirmed?",
+      "questionAr": "كيف عرفوا أن سيارة الأجرة للمطار مؤكدة؟",
+      "options": [
+        "The driver knocked outside",
+        "Dad just received a confirmation message",
+        "Rana called the airline",
+        "Tarek booked it last summer"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "تلقى والدهما للتو رسالة تأكيد من السائق قبل دقيقتين.",
+      "explanationEn": "Mom Hoda says Dad just received a confirmation message from the driver."
+    },
+    {
+      "id": "a2-03-q5",
+      "questionEn": "Which sentence uses Present Perfect adverbs correctly?",
+      "questionAr": "أي جملة تستخدم ظروف المضارع التام بشكل صحيح؟",
+      "options": [
+        "I have yet packed my clothes.",
+        "Have you already ever flew with them?",
+        "Has Dad confirmed our taxi yet?",
+        "She has never took that flight."
+      ],
+      "correctIndex": 2,
+      "explanationAr": "تأتي yet في نهاية السؤال في المضارع التام مع Has + فاعل + التصريف الثالث (confirmed).",
+      "explanationEn": "Yet belongs at the end of a question with Has + subject + past participle.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-03-q6",
+      "questionEn": "Which word means 'only moments ago' in 'He has ___ received a message'?",
+      "questionAr": "أي كلمة تعني 'قبل لحظات فقط' في 'He has ___ received a message'؟",
+      "options": [
+        "yet",
+        "ever",
+        "just",
+        "never"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "كلمة just تدل على حدث مكتمل قبل لحظات قليلة فقط.",
+      "explanationEn": "Just means the action finished only a moment ago.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-03-q7",
+      "questionEn": "Choose the accurate negative experience sentence:",
+      "questionAr": "اختر الجملة الصحيحة لنفي تجربة سابقة:",
+      "options": [
+        "I haven't never flown with them.",
+        "I have never flown with them.",
+        "I never flew with them yet.",
+        "I have never flew with them."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "نستخدم never مع فعل مثبت وتصريف ثالث (have never flown) دون نفي مزدوج.",
+      "explanationEn": "Use have never plus past participle (flown) without adding not.",
+      "testsGrammar": true
+    }
+  ]
+}

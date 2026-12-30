@@ -1,0 +1,146 @@
+{
+  "bookId": "aesop_fables_a1",
+  "mode": "book",
+  "questions": [
+    {
+      "id": "aesop_fables_a1_q1",
+      "questionEn": "Why did the tortoise win the race?",
+      "questionAr": "لماذا فازت السلحفاة في السباق؟",
+      "options": [
+        "He ran faster than the hare.",
+        "He never stopped walking.",
+        "The hare helped him walk.",
+        "He hid in the tree."
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The text states the tortoise never stops and moves step by step until he wins.",
+      "explanationAr": "يقول النص أن السلحفاة لا تتوقف أبداً وتتحرك خطوة بخطوة حتى تفوز."
+    },
+    {
+      "id": "aesop_fables_a1_q2",
+      "questionEn": "How did the mouse help the lion?",
+      "questionAr": "كيف ساعد الفأر الأسد؟",
+      "options": [
+        "He roared at the hunter.",
+        "He gave the lion food.",
+        "He chewed the ropes of the net.",
+        "He chased the hunters away."
+      ],
+      "correctIndex": 2,
+      "explanationEn": "The mouse saved the lion by chewing through the ropes of the hunter's net.",
+      "explanationAr": "أنقذ الفأر الأسد عن طريق قضم حبال شبكة الصياد."
+    },
+    {
+      "id": "aesop_fables_a1_q3",
+      "questionEn": "Why did the crow drop stones into the pitcher?",
+      "questionAr": "لماذا أسقط الغراب حجارة في الإبريق؟",
+      "options": [
+        "To make the water rise higher.",
+        "To break the heavy pitcher.",
+        "To clean the bottom of the pitcher.",
+        "To give the pitcher more weight."
+      ],
+      "correctIndex": 0,
+      "explanationEn": "The stones made the water level rise so the crow could reach it with his beak.",
+      "explanationAr": "جعلت الحجارة مستوى الماء يرتفع حتى يتمكن الغراب من الوصول إليه بمنقاره."
+    },
+    {
+      "id": "aesop_fables_a1_q4",
+      "questionEn": "What did the fox say about the grapes at the end?",
+      "questionAr": "ماذا قال الثعلب عن العنب في النهاية؟",
+      "options": [
+        "They are very sweet.",
+        "They are too small to eat.",
+        "They are probably sour.",
+        "They are not for foxes."
+      ],
+      "correctIndex": 2,
+      "explanationEn": "The fox said the grapes were likely sour to feel better about not reaching them.",
+      "explanationAr": "قال الثعلب أن العنب حامض على الأرجح ليشعر بتحسن لعدم قدرته على الوصول إليه."
+    },
+    {
+      "id": "aesop_fables_a1_q5",
+      "questionEn": "Why did the villagers stop helping the shepherd boy?",
+      "questionAr": "لماذا توقف القرويون عن مساعدة راعي الغنم؟",
+      "options": [
+        "They were afraid of the wolf.",
+        "They stopped believing his lies.",
+        "They were too busy with farm work.",
+        "They moved to a different village."
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The villagers stopped coming because the boy had lied to them twice before.",
+      "explanationAr": "توقف القرويون عن المجيء لأن الصبي كذب عليهم مرتين من قبل."
+    },
+    {
+      "id": "aesop_fables_a1_q6",
+      "questionEn": "What was the ant doing during the summer?",
+      "questionAr": "ماذا كانت النملة تفعل خلال الصيف؟",
+      "options": [
+        "Singing happy songs.",
+        "Sleeping under a tree.",
+        "Playing with the grasshopper.",
+        "Saving food for winter."
+      ],
+      "correctIndex": 3,
+      "explanationEn": "The ant was working hard to save food for the cold winter.",
+      "explanationAr": "كانت النملة تعمل بجد لتخزين الطعام لفصل الشتاء البارد."
+    },
+    {
+      "id": "aesop_fables_a1_q7",
+      "questionEn": "What happens to the grasshopper at the end of the story?",
+      "questionAr": "ماذا حدث للجندب في نهاية القصة؟",
+      "options": [
+        "He finds his own food.",
+        "He feels cold and hungry.",
+        "He decides to work in winter.",
+        "He moves to a sunny forest."
+      ],
+      "correctIndex": 1,
+      "explanationEn": "When winter comes, the grasshopper is cold and hungry because he did not store food.",
+      "explanationAr": "عندما جاء الشتاء، شعر الجندب بالبرد والجوع لأنه لم يخزن الطعام."
+    },
+    {
+      "id": "aesop_fables_a1_q8",
+      "questionEn": "Where was the lion sleeping at the start?",
+      "questionAr": "أين كان الأسد ينام في البداية؟",
+      "options": [
+        "Inside a hunter's net.",
+        "Under a big tree.",
+        "Beside a garden wall.",
+        "On a green hill."
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The story says a huge lion sleeps quietly under a tree.",
+      "explanationAr": "تقول القصة أن أسداً ضخماً كان ينام بهدوء تحت شجرة."
+    },
+    {
+      "id": "aesop_fables_a1_q9",
+      "questionEn": "Why did the fox jump for the grapes?",
+      "questionAr": "لماذا قفز الثعلب تجاه العنب؟",
+      "options": [
+        "He wanted to play a game.",
+        "He wanted to run away from a dog.",
+        "He was hungry and wanted to eat them.",
+        "He wanted to show he was strong."
+      ],
+      "correctIndex": 2,
+      "explanationEn": "The hungry fox jumped because he thought the grapes looked delicious.",
+      "explanationAr": "قفز الثعلب الجائع لأنه اعتقد أن العنب يبدو لذيذاً."
+    },
+    {
+      "id": "aesop_fables_a1_q10",
+      "questionEn": "Which word describes the tortoise best?",
+      "questionAr": "أي كلمة تصف السلحفاة بشكل أفضل؟",
+      "options": [
+        "Fast",
+        "Steady",
+        "Funny",
+        "Scary"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The text calls the tortoise 'steady' because he keeps walking slowly without stopping.",
+      "explanationAr": "يصف النص السلحفاة بأنها ثابتة لأنها تواصل المشي ببطء دون توقف."
+    }
+  ]
+}

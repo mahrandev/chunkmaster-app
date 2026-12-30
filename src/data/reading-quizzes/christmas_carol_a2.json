@@ -1,0 +1,146 @@
+{
+  "bookId": "christmas_carol_a2",
+  "mode": "book",
+  "questions": [
+    {
+      "id": "christmas_carol_a2_q1",
+      "questionEn": "Why was Bob Cratchit shivering at his desk on Christmas Eve?",
+      "questionAr": "لماذا كان بوب كراتشيت يرتجف عند مكتبه عشية عيد الميلاد؟",
+      "options": [
+        "The office window was broken and let in snow",
+        "He was allowed only one tiny lump of coal in his stove",
+        "He had forgotten to wear his winter coat to work",
+        "The heating stove had completely burned down"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Chapter 1 explains that Bob was allowed only one tiny lump of coal while Scrooge kept the coal box locked.",
+      "explanationAr": "يوضح الفصل الأول أنه لم يُسمح لبوب إلا بقطعة فحم صغيرة واحدة بينما احتفظ سكروج بصندوق الفحم مقفلاً."
+    },
+    {
+      "id": "christmas_carol_a2_q2",
+      "questionEn": "How did Scrooge respond when his nephew Fred invited him to Christmas dinner?",
+      "questionAr": "كيف رد سكروج عندما دعاه ابن أخته فريد لتناول عشاء عيد الميلاد؟",
+      "options": [
+        "He accepted the invitation with a smile",
+        "He asked Fred to pay him money first",
+        "He promised to come after finishing work",
+        "He frowned and called holidays a waste of time"
+      ],
+      "correctIndex": 3,
+      "explanationEn": "In Chapter 1, Scrooge frowned and said that keeping holidays is a waste of good working time.",
+      "explanationAr": "في الفصل الأول، عبس سكروج وقال إن الاحتفال بالأعياد مضيعة لوقت العمل الثمين."
+    },
+    {
+      "id": "christmas_carol_a2_q3",
+      "questionEn": "What were the heavy chains on Jacob Marley's ghost made of?",
+      "questionAr": "ممّ كانت السلاسل الثقيلة التي يرتديها شبح جيكوب مارلي مصنوعة؟",
+      "options": [
+        "Old church bells and rusty iron nails",
+        "Heavy stone rocks and broken wooden wheels",
+        "Cashboxes and business ledgers",
+        "Frozen ropes and keys from old houses"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Chapter 2 states that Marley's heavy chains were made of cashboxes and ledgers from his greedy life.",
+      "explanationAr": "يذكر الفصل الثاني أن سلاسل مارلي الثقيلة كانت مصنوعة من صناديق النقود ودفاتر الحسابات الناتجة عن جشعه في حياته."
+    },
+    {
+      "id": "christmas_carol_a2_q4",
+      "questionEn": "Who came to the empty schoolhouse to bring young Scrooge home for the holidays?",
+      "questionAr": "من جاء إلى المدرسة الفارغة ليعيد سكروج الصغير إلى المنزل لقضاء العطلة؟",
+      "options": [
+        "His kind little sister Fan",
+        "His joyful master Mr. Fezziwig",
+        "His business partner Jacob Marley",
+        "His nephew Fred"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "In Chapter 3, Scrooge remembered his kind sister Fan running in to take him home safely.",
+      "explanationAr": "في الفصل الثالث، تذكر سكروج أخته اللطيفة فان وهي تركض لتأخذه إلى المنزل بأمان."
+    },
+    {
+      "id": "christmas_carol_a2_q5",
+      "questionEn": "What did Scrooge realize while watching Mr. Fezziwig's holiday party?",
+      "questionAr": "ما الذي أدركه سكروج أثناء مشاهدة حفلة السيد فيزويغ في العطلة؟",
+      "options": [
+        "Parties are always foolish and waste money",
+        "Work should never stop before midnight",
+        "Making people happy costs less than gold",
+        "Workers should pay for their own holiday food"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "In Chapter 4, Scrooge admitted that Fezziwig made work feel light and that happiness costs less than gold.",
+      "explanationAr": "في الفصل الرابع، اعترف سكروج بأن فيزويغ جعل العمل خفيفاً وأن إسعاد الناس يكلف أقل من الذهب."
+    },
+    {
+      "id": "christmas_carol_a2_q6",
+      "questionEn": "What did the Ghost of Christmas Present look like?",
+      "questionAr": "كيف كان يبدو شبح عيد الميلاد الحاضر؟",
+      "options": [
+        "A pale child dressed in pure white clothes",
+        "A smiling giant wearing a green fur robe",
+        "A dark figure hidden under a deep black cloak",
+        "An old man covered in golden coins"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Chapter 5 describes the Spirit of the Present as a smiling giant wearing a green fur robe.",
+      "explanationAr": "يصف الفصل الخامس شبح الحاضر بأنه عملاق مبتسم يرتدي رداءً من الفرو الأخضر."
+    },
+    {
+      "id": "christmas_carol_a2_q7",
+      "questionEn": "What sad future did the Spirit show Scrooge about Tiny Tim?",
+      "questionAr": "ما المستقبل الحزين الذي أظهره الشبح لسكروج بخصوص تيمي الصغير؟",
+      "options": [
+        "Tiny Tim would move to another town alone",
+        "Tiny Tim would lose his little wooden crutch",
+        "Tiny Tim would have to work long hours in a warehouse",
+        "There would be an empty chair beside the fire next winter"
+      ],
+      "correctIndex": 3,
+      "explanationEn": "In Chapter 6, the Spirit warned that unless the future changes, there would be an empty chair beside the fire.",
+      "explanationAr": "في الفصل السادس، حذر الشبح من أنه ما لم يتغير المستقبل، سيكون هناك كرسي فارغ بجانب المدفأة."
+    },
+    {
+      "id": "christmas_carol_a2_q8",
+      "questionEn": "How did the Ghost of the Future communicate with Scrooge?",
+      "questionAr": "كيف تواصل شبح المستقبل مع سكروج؟",
+      "options": [
+        "It remained completely silent and only pointed",
+        "It spoke in a booming, cheerful voice",
+        "It wrote messages in a glowing ledger",
+        "It whispered softly into his ear"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "Chapter 7 states that the tall dark figure spoke not a single word, pointing only with a pale hand.",
+      "explanationAr": "يذكر الفصل السابع أن الشخصية المظلمة الطويلة لم تنطق بكلمة واحدة، بل أشارت فقط بيد شاحبة."
+    },
+    {
+      "id": "christmas_carol_a2_q9",
+      "questionEn": "What surprise did Scrooge secretly send to Bob Cratchit's family on Christmas morning?",
+      "questionAr": "ما المفاجأة التي أرسلها سكروج سرًا إلى عائلة بوب كراتشيت صباح عيد الميلاد؟",
+      "options": [
+        "A large box of fine warm clothes",
+        "A heavy iron stove full of coal",
+        "The biggest prize turkey in London",
+        "A sack of shiny golden coins"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "In Chapter 8, Scrooge paid a boy on the street to send the biggest prize turkey to Bob Cratchit's home.",
+      "explanationAr": "في الفصل الثامن، دفع سكروج لفتى في الشارع ليرسل أكبر ديك رومي ممتاز إلى منزل بوب كراتشيت."
+    },
+    {
+      "id": "christmas_carol_a2_q10",
+      "questionEn": "How did Scrooge's relationship with Tiny Tim change at the end of the story?",
+      "questionAr": "كيف تغيرت علاقة سكروج بتيمي الصغير في نهاية القصة؟",
+      "options": [
+        "He became like a second father to him",
+        "He hired him as his youngest clerk",
+        "He sent him away to study in another country",
+        "He only greeted him once a year on Christmas"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "Chapter 8 notes that Scrooge became like a second father to Tiny Tim, who grew strong and healthy.",
+      "explanationAr": "يوضح الفصل الثامن أن سكروج أصبح بمثابة أب ثانٍ لتيمي الصغير، الذي كبر بصحة وقوة."
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "id": "a1-listening-02",
+  "level": "A1",
+  "orderInLevel": 2,
+  "titleAr": "التسوق والسؤال عن الأسعار في المتجر",
+  "titleEn": "Shopping at the Market",
+  "scenarioAr": "يتسوق كريم من البقالة القريبة ويسأل البائعة سارة عن وجود بعض المنتجات وأسعارها.",
+  "scenarioEn": "Karim shops at a local grocery store and asks Sarah about available items and prices.",
+  "shortScenarioAr": "يتسوق كريم في البقالة ويسأل سارة عن المنتجات والأسعار.",
+  "shortScenarioEn": "Karim shops at a local grocery store and asks Sarah about items and prices.",
+  "topicAr": "التسوق والأسعار",
+  "shortTopicEn": "Articles & There is/are",
+  "shortTopicAr": "أدوات التعريف والوجود",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Karim",
+      "roleEn": "Customer",
+      "roleAr": "الزبون",
+      "voice": "orion",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Sarah",
+      "roleEn": "Shopkeeper",
+      "roleAr": "صاحبة المتجر",
+      "voice": "helena",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a1-02-t1",
+      "speaker": "B",
+      "text": "Hello! Welcome to Fresh Corner Market. How can I help you today?",
+      "translationAr": "مرحباً! أهلاً بك في متجر فريش كورنر. كيف أساعدك اليوم؟"
+    },
+    {
+      "id": "a1-02-t2",
+      "speaker": "A",
+      "text": "Hi! I need a loaf of bread and an apple for breakfast.",
+      "translationAr": "أهلاً! أحتاج إلى رغيف خبز وتفاحة للفطور."
+    },
+    {
+      "id": "a1-02-t3",
+      "speaker": "B",
+      "text": "Sure. The bread is on the top shelf, and there are fresh red apples right over here.",
+      "translationAr": "بالتأكيد. الخبز على الرف العلوي، ويوجد تفاح أحمر طازج هنا تماماً."
+    },
+    {
+      "id": "a1-02-t4",
+      "speaker": "A",
+      "text": "Is there any cold orange juice in the fridge?",
+      "translationAr": "هل يوجد أي عصير برتقال بارد في الثلاجة؟"
+    },
+    {
+      "id": "a1-02-t5",
+      "speaker": "B",
+      "text": "Yes, there is a small bottle next to the milk. Look on the left side.",
+      "translationAr": "نعم، توجد زجاجة صغيرة بجانب الحليب. انظر في الجانب الأيسر."
+    },
+    {
+      "id": "a1-02-t6",
+      "speaker": "A",
+      "text": "Found it! Also, are there any green bananas today?",
+      "translationAr": "وجدتها! وأيضاً، هل يوجد أي موز أخضر اليوم؟"
+    },
+    {
+      "id": "a1-02-t7",
+      "speaker": "B",
+      "text": "Sorry, there are not any green bananas right now, only yellow ones.",
+      "translationAr": "آسفة، لا يوجد موز أخضر الآن، فقط موز أصفر."
+    },
+    {
+      "id": "a1-02-t8",
+      "speaker": "A",
+      "text": "Yellow bananas are fine. How much is the orange juice?",
+      "translationAr": "الموز الأصفر ممتاز. بكم عصير البرتقال؟"
+    },
+    {
+      "id": "a1-02-t9",
+      "speaker": "B",
+      "text": "The juice is three dollars, and the bread is two dollars.",
+      "translationAr": "العصير بثلاثة دولارات، والخبز بدولارين."
+    },
+    {
+      "id": "a1-02-t10",
+      "speaker": "A",
+      "text": "And how much are all of these together with the bananas?",
+      "translationAr": "وكم سعر كل هذه الأغراض معاً مع الموز؟"
+    },
+    {
+      "id": "a1-02-t11",
+      "speaker": "B",
+      "text": "Your total is seven dollars. Do you need a bag?",
+      "translationAr": "إجمالي حسابك سبعة دولارات. هل تحتاج إلى كيس؟"
+    },
+    {
+      "id": "a1-02-t12",
+      "speaker": "A",
+      "text": "No thanks, I have my own bag. Here is ten dollars.",
+      "translationAr": "لا شكراً، معي حقيبتي الخاصة. تفضلي عشرة دولارات."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Talk about items you see, ask about prices, and say whether something exists.",
+    "roleAr": "تُستخدم للإشارة إلى الأشياء والسؤال عن الأسعار والإخبار بوجود شيء أو عدمه.",
+    "topicEn": "a/an/the, There is/are & How much",
+    "topicAr": "أدوات التعريف والتنكير (a/an/the)، التعبير عن الوجود (There is/are)، والسؤال عن السعر",
+    "patternFormula": "a + consonant / an + vowel | There is (singular) / There are (plural) | How much is/are...?",
+    "explanationAr": "نستخدم an قبل الاسم المفرد المبدوء بصوت متحرك مثل an apple، و a قبل الصوت الساكن مثل a bottle، و the للشيء المحدد الذي نعرفه. نستخدم There is للمفرد وغير المعدود، و There are للجمع. وللسؤال عن السعر نقول How much is للمفرد و How much are للجمع.",
+    "explanationEn": "Use an before vowel sounds (an apple), a before consonant sounds (a bottle), and the for a specific known item. Use There is for singular or uncountable nouns, and There are for plural nouns. Ask prices with How much is (singular) or How much are (plural).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "a loaf of bread and an apple",
+        "noteAr": "استخدام a قبل loaf و an قبل apple المبدوءة بصوت متحرك.",
+        "noteEn": "Use a before consonant sound loaf and an before vowel sound apple."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "Yes, there is a small bottle",
+        "noteAr": "استخدام There is لأن bottle مفرد.",
+        "noteEn": "Use there is because bottle is singular."
+      },
+      {
+        "segmentIndex": 9,
+        "highlight": "how much are all of these",
+        "noteAr": "استخدام How much are للسؤال عن سعر مجموعة أغراض.",
+        "noteEn": "Use how much are to ask the price of plural items."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "a loaf of bread",
+      "ipa": "/ə loʊf əv brɛd/",
+      "meaningEn": "one whole shaped unit of baked bread",
+      "meaningAr": "رغيف / قالب خبز",
+      "wordType": "noun phrase",
+      "example": "Please buy a loaf of bread on your way home."
+    },
+    {
+      "chunk": "on the top shelf",
+      "ipa": "/ɒn ðə tɒp ʃɛlf/",
+      "meaningEn": "on the highest horizontal board in a display",
+      "meaningAr": "على الرف العلوي",
+      "wordType": "prepositional phrase",
+      "example": "The cereal boxes are on the top shelf."
+    },
+    {
+      "chunk": "right over here",
+      "ipa": "/raɪt ˈoʊvər hɪr/",
+      "meaningEn": "in this nearby spot close to the speaker",
+      "meaningAr": "هنا مباشرةً",
+      "wordType": "adverbial phrase",
+      "example": "The fresh apples are right over here."
+    },
+    {
+      "chunk": "next to",
+      "ipa": "/nɛkst tuː/",
+      "meaningEn": "immediately beside something",
+      "meaningAr": "بجانب",
+      "wordType": "preposition",
+      "example": "The juice is next to the milk."
+    },
+    {
+      "chunk": "How much is",
+      "ipa": "/haʊ mʌtʃ ɪz/",
+      "meaningEn": "question used to ask the price of one item",
+      "meaningAr": "كم سعر...؟",
+      "wordType": "question phrase",
+      "example": "How much is the orange juice?"
+    },
+    {
+      "chunk": "Your total is",
+      "ipa": "/jʊr ˈtoʊtəl ɪz/",
+      "meaningEn": "the full amount you need to pay",
+      "meaningAr": "إجمالي حسابك هو",
+      "wordType": "phrase",
+      "example": "Your total is seven dollars."
+    },
+    {
+      "chunk": "my own bag",
+      "ipa": "/maɪ oʊn bæɡ/",
+      "meaningEn": "a personal reusable bag brought by the shopper",
+      "meaningAr": "حقيبتي الخاصة",
+      "wordType": "noun phrase",
+      "example": "I brought my own bag to the market."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a1-02-q1",
+      "questionEn": "Where is the bread located in the shop?",
+      "questionAr": "أين يوجد الخبز في المتجر؟",
+      "options": [
+        "On the top shelf",
+        "Inside the fridge",
+        "Next to the bananas",
+        "Outside the entrance"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "قالت البائعة: The bread is on the top shelf.",
+      "explanationEn": "Sarah says the bread is on the top shelf."
+    },
+    {
+      "id": "a1-02-q2",
+      "questionEn": "What kind of bananas are unavailable right now?",
+      "questionAr": "أي نوع من الموز غير متوفر الآن؟",
+      "options": [
+        "Green bananas",
+        "Yellow bananas",
+        "Small bananas",
+        "Cold bananas"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "أوضحت سارة أنه لا يوجد موز أخضر اليوم، فقط أصفر.",
+      "explanationEn": "Sarah explains there are no green bananas right now, only yellow ones."
+    },
+    {
+      "id": "a1-02-q3",
+      "questionEn": "How much is Karim's total bill?",
+      "questionAr": "كم يبلغ إجمالي فاتورة كريم؟",
+      "options": [
+        "Seven dollars",
+        "Five dollars",
+        "Three dollars",
+        "Ten dollars"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "الحساب الإجمالي 7 دولارات، دفع منها كريم 10 دولارات.",
+      "explanationEn": "Sarah says the total is seven dollars."
+    },
+    {
+      "id": "a1-02-q4",
+      "questionEn": "Which sentence uses a / an and There is / are correctly?",
+      "questionAr": "أي جملة تستخدم أدوات التنكير و There is/are بشكل صحيح؟",
+      "options": [
+        "There is an apple on the table and there are two bottles.",
+        "There are an apple on the table and there is two bottles.",
+        "There is a apple in a fridge.",
+        "There are a loaf of bread on the shelf."
+      ],
+      "correctIndex": 0,
+      "explanationAr": "نستخدم There is مع المفرد (an apple)، و There are مع الجمع (two bottles).",
+      "explanationEn": "Use There is with singular an apple and There are with plural two bottles.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a1-02-q5",
+      "questionEn": "Choose the right price question for multiple items:",
+      "questionAr": "اختر السؤال الصحيح عن سعر أكثر من غرض:",
+      "options": [
+        "How much are all of these together?",
+        "How much is all of these together?",
+        "How many is all of these together?",
+        "What cost is all of these?"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "مع الأسماء الجمع نستخدم How much are للسؤال عن السعر.",
+      "explanationEn": "Use How much are when asking the price of plural items.",
+      "testsGrammar": true
+    }
+  ]
+}

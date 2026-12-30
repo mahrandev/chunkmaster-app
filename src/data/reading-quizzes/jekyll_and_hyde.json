@@ -1,0 +1,726 @@
+{
+  "bookId": "jekyll_and_hyde",
+  "mode": "chapter",
+  "chapters": {
+    "0": [
+      {
+        "id": "jekyll_and_hyde_ch0_q1",
+        "questionEn": "What is Mr. Utterson’s main characteristic when he speaks?",
+        "questionAr": "ما هو سمة المظهر الرئيسية للموكل أترسون عندما يتحدث؟",
+        "options": [
+          "Always smiling",
+          "Very polite",
+          "Never smiles",
+          "Very loud"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "He is described as never lighting up with a smile during conversation.",
+        "explanationAr": "وصف موكل أترسون بأنه لا يضيء أي ابتسامة أثناء المحادثة."
+      },
+      {
+        "id": "jekyll_and_hyde_ch0_q2",
+        "questionEn": "Who is the man that Mr. Utterson meets on Sunday walks?",
+        "questionAr": "من هو الرجل الذي يقابل أترسون في تجواله يوم الأحد؟",
+        "options": [
+          "Mr. Enfield",
+          "Mr. Hyde",
+          "Dr. Jekyll",
+          "A stranger"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Mr. Utterson regularly walks with his distant cousin, Mr. Enfield.",
+        "explanationAr": "يتمشى أترسون بانتظام مع ابن عمّه البعيد، السيد إنفيلد."
+      },
+      {
+        "id": "jekyll_and_hyde_ch0_q3",
+        "questionEn": "What is unusual about the mysterious house Mr. Enfield describes?",
+        "questionAr": "ما الذي هو غير عادي في المنزل الغامض الذي يصفه إنفيلد؟",
+        "options": [
+          "It has many windows",
+          "It has no windows on the lower floor",
+          "It is a bright house",
+          "It has a garden"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The house has no windows on the lower floor, only a door.",
+        "explanationAr": "يحتوي المنزل على نافذة واحدة فقط في الطابق العلوي ولا يوجد أي نوافذ في الطابق السفلي."
+      },
+      {
+        "id": "jekyll_and_hyde_ch0_q4",
+        "questionEn": "According to Mr. Enfield, who used the key to the mysterious house?",
+        "questionAr": "وفقًا لإنفيلد، من الذي استخدم المفتاح للمنزل الغامض؟",
+        "options": [
+          "A child",
+          "Mr. Hyde",
+          "A policeman",
+          "An unknown man"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Mr. Enfield says the man who used the key is called Hyde.",
+        "explanationAr": "يقول إنفيلد إن الرجل الذي استخدم المفتاح يُدعى هيد."
+      },
+      {
+        "id": "jekyll_and_hyde_ch0_q5",
+        "questionEn": "What is Mr. Utterson’s attitude toward people who are “downgoing”?",
+        "questionAr": "ما هو موقف أترسون من الأشخاص الذين يصفهم بـ \"تخفيض\"؟",
+        "options": [
+          "He scolds them",
+          "He helps them",
+          "He ignores them",
+          "He dislikes them"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "He tends to help rather than criticize these people.",
+        "explanationAr": "يميل أترسون إلى مساعدة هؤلاء الأشخاص بدلاً من انتقادهم."
+      }
+    ],
+    "1": [
+      {
+        "id": "jekyll_and_hyde_ch1_q1",
+        "questionEn": "What did Mr. Utterson find in the safe?",
+        "questionAr": "ماذا وجد السيد يوترسون في الخزنة؟",
+        "options": [
+          "A letter from Dr. Jekyll",
+          "Dr. Jekyll's will",
+          "A portrait of Hyde",
+          "A list of debts"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "He opened the safe and saw Dr. Jekyll’s handwritten will.",
+        "explanationAr": "فتح الخزنة ورأى وصية الدكتور جايكل مكتوبة يدويًا."
+      },
+      {
+        "id": "jekyll_and_hyde_ch1_q2",
+        "questionEn": "According to the will, who would inherit Jekyll’s possessions if Jekyll disappeared for more than three months?",
+        "questionAr": "حسب الوصية، من سيستلم ممتلكات جايكل إذا اختفى جايكل لأكثر من ثلاثة أشهر؟",
+        "options": [
+          "His wife",
+          "His son",
+          "Edward Hyde",
+          "The city council"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The will names Edward Hyde as heir if Jekyll is absent for over three months.",
+        "explanationAr": "تُشير الوصية إلى إدوارد هايد كميرث إذا غاب جايكل لأكثر من ثلاثة أشهر."
+      },
+      {
+        "id": "jekyll_and_hyde_ch1_q3",
+        "questionEn": "Where did Mr. Utterson go after leaving his home?",
+        "questionAr": "إلى أين ذهبت السيد يوترسون بعد مغادرته منزله؟",
+        "options": [
+          "The city hall",
+          "Lanyon’s house in Cavendish Square",
+          "The church",
+          "The library"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "He went to Dr. Lanyon’s house in Cavendish Square.",
+        "explanationAr": "ذهب إلى منزل دكتور لاني في كافنديش سكوئر."
+      },
+      {
+        "id": "jekyll_and_hyde_ch1_q4",
+        "questionEn": "How does Dr. Lanyon describe his relationship with Jekyll in the conversation?",
+        "questionAr": "كيف يصف دكتور لاني العلاقة بينه وبين جايكل في المحادثة؟",
+        "options": [
+          "They are strangers",
+          "They are old friends",
+          "They are business partners",
+          "They are siblings"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Lanyon says they are old friends from school and college.",
+        "explanationAr": "يقول لاني إنهما أصدقاء قدامى من المدرسة والكليات."
+      },
+      {
+        "id": "jekyll_and_hyde_ch1_q5",
+        "questionEn": "What emotion does Mr. Utterson feel when he thinks about Hyde at the end of the chapter?",
+        "questionAr": "ما المشاعر التي يشعر بها السيد يوترسون عندما يفكر في هايد في نهاية الفصل؟",
+        "options": [
+          "Joy",
+          "Indifference",
+          "Fear",
+          "Surprise"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "He feels fear and unease about Hyde’s possible motives.",
+        "explanationAr": "يشعر بالخوف والقلق حول دوافع هايد المحتملة."
+      }
+    ],
+    "2": [
+      {
+        "id": "jekyll_and_hyde_ch2_q1",
+        "questionEn": "Who stays behind after the other guests have left the dinner?",
+        "questionAr": "من يبقى بعد أن يغادر الضيوف الآخرون العشاء؟",
+        "options": [
+          "Mr. Utterson",
+          "Dr. Jekyll",
+          "Mr. Hyde",
+          "Lanyon"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The text says Utterson contrived to remain after the others departed.",
+        "explanationAr": "النص يوضح أن أوترسون تَرتَّب للبقاء بعد رحيل الآخرين."
+      },
+      {
+        "id": "jekyll_and_hyde_ch2_q2",
+        "questionEn": "What does Dr. Jekyll promise Utterson he can do about Mr. Hyde?",
+        "questionAr": "ماذا يَعِدُ د. جيكل أوترسون أنه يستطيع فعله بخصوص السيد هايد؟",
+        "options": [
+          "He can get rid of Hyde",
+          "He can protect Hyde",
+          "He can make Hyde disappear forever",
+          "He can become Hyde himself"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Jekyll says, \"the moment I choose, I can be rid of Mr. Hyde.\"",
+        "explanationAr": "يقول جيكل: \"في اللحظة التي أختارها يمكنني التخلص من السيد هايد.\""
+      },
+      {
+        "id": "jekyll_and_hyde_ch2_q3",
+        "questionEn": "How does Dr. Jekyll describe his friend Lanyon?",
+        "questionAr": "كيف يصف د. جيكل صديقه لانيون؟",
+        "options": [
+          "a good fellow but hide‑bound pedant",
+          "a trusted ally",
+          "an unkind enemy",
+          "a careless scholar"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Jekyll calls Lanyon \"a hide‑bound pedant\" yet also \"an excellent fellow.\"",
+        "explanationAr": "يصف جيكل لانيون بأنه \"أستاذ متحجر\" لكنه يضيف \"رفيق ممتاز\"."
+      },
+      {
+        "id": "jekyll_and_hyde_ch2_q4",
+        "questionEn": "What does Utterson promise at the end of their conversation?",
+        "questionAr": "ماذا يَعِدُ أوترسون في ختام الحديث؟",
+        "options": [
+          "to keep the matter secret",
+          "to help Mr. Hyde get his rights",
+          "to confront Dr. Jekyll",
+          "to ignore the will"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Utterson says he promises to bear with Hyde and get his rights for him.",
+        "explanationAr": "يقول أوترسون إنه يَعِد بأن يساند هايد ويحصل له على حقوقه."
+      },
+      {
+        "id": "jekyll_and_hyde_ch2_q5",
+        "questionEn": "In this chapter, the phrase \"a private matter\" most closely means:",
+        "questionAr": "في هذا الفصل، العبارة \"مسألة خاصة\" تعني أقرب ما تكون إلى:",
+        "options": [
+          "something that should stay secret",
+          "a legal document",
+          "a public announcement",
+          "a medical condition"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Jekyll asks Utterson to let the issue \"sleep,\" indicating it should remain confidential.",
+        "explanationAr": "يطلب جيكل من أوترسون أن يترك المسألة \"نائمة\" مما يعني أنه يجب أن تظل سرية."
+      }
+    ],
+    "3": [
+      {
+        "id": "jekyll_and_hyde_ch3_q1",
+        "questionEn": "What event shocked London in October?",
+        "questionAr": "ما الحدث الذي صدم لندن في أكتوبر؟",
+        "options": [
+          "A fire",
+          "A robbery",
+          "The maid's murder",
+          "An explosion"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The chapter opens with the murder of a maid servant.",
+        "explanationAr": "يبدأ الفصل بقتل عاملة خادمة."
+      },
+      {
+        "id": "jekyll_and_hyde_ch3_q2",
+        "questionEn": "Who did the maid recognize as Mr. Hyde?",
+        "questionAr": "من الذي اعترفت به الخادمة على أنه سيد هيد؟",
+        "options": [
+          "The old gentleman",
+          "Mr. Hyde",
+          "The maid herself",
+          "Mr. Utterson"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "She spotted the small gentleman who was in fact Mr. Hyde.",
+        "explanationAr": "رأت الرجل الصغير الذي كان في الواقع سيد هيد."
+      },
+      {
+        "id": "jekyll_and_hyde_ch3_q3",
+        "questionEn": "What happened to the heavy cane used in the attack?",
+        "questionAr": "ماذا حدث للكأنس الثقيل المستخدم في الهجوم؟",
+        "options": [
+          "It burned in the gutter",
+          "It was broken in half",
+          "It was hidden in the house",
+          "It was kept by the maid"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The cane broke in half, one piece falling into the gutter.",
+        "explanationAr": "انكسر الكأنس في الوسط وسقوط قطعة منه في الخندق."
+      },
+      {
+        "id": "jekyll_and_hyde_ch3_q4",
+        "questionEn": "What did Inspector Newcomen discover in Hyde's rooms?",
+        "questionAr": "ماذا اكتشف المفتش نيوكومن في غرف سيد هيد؟",
+        "options": [
+          "A pile of ashes",
+          "A green cheque book",
+          "A locked diary",
+          "A suitcase of gold"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "He found the butt end of a green cheque book that had survived the fire.",
+        "explanationAr": "وجد نهاية جزء من دفتر شيكات أخضر الذي نجت من الحريق."
+      },
+      {
+        "id": "jekyll_and_hyde_ch3_q5",
+        "questionEn": "How did the inspector feel after finding evidence of Hyde?",
+        "questionAr": "كيف شعرت المفتش بعد العثور على دليل سيد هيد؟",
+        "options": [
+          "Relieved",
+          "Angry",
+          "Delighted",
+          "Indifferent"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The inspector was delighted when the evidence linked Hyde to the crime.",
+        "explanationAr": "أصبح المفتش مبتهجاً عندما ربط الدليل سيد هيد بالجريمة."
+      }
+    ],
+    "4": [
+      {
+        "id": "jekyll_and_hyde_ch4_q1",
+        "questionEn": "Where does Mr. Utterson first meet Dr. Jekyll in the chapter?",
+        "questionAr": "أين التقى السيد أوترسون بالدكتور جيكل لأول مرة في هذا الفصل؟",
+        "options": [
+          "In the laboratory",
+          "In the dining room",
+          "In the garden",
+          "In the courtroom"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Utterson meets Jekyll in the laboratory after being led through the kitchen and garden.",
+        "explanationAr": "التقى أوترسون بجايكل في المختبر بعد أن قاده عبر المطبخ والفناء."
+      },
+      {
+        "id": "jekyll_and_hyde_ch4_q2",
+        "questionEn": "What does Dr. Jekyll swear to Utterson regarding Mr. Hyde?",
+        "questionAr": "ماذا أقسم الدكتور جيكل للسيد أوترسون بخصوص السيد هايد؟",
+        "options": [
+          "He will help him",
+          "He will never see him again",
+          "He will hand him over to police",
+          "He will reveal his identity"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "He swears he will never set eyes on Hyde again.",
+        "explanationAr": "أقسم أنه لن يرى هايد مرة أخرى."
+      },
+      {
+        "id": "jekyll_and_hyde_ch4_q3",
+        "questionEn": "How does Utterson react when he sees the similarity between the two handwriting samples?",
+        "questionAr": "كيف رد أوترسون عندما لاحظ تشابه الخطوط بين الرسالتين؟",
+        "options": [
+          "He laughs",
+          "He feels indifferent",
+          "He is shocked and locks the note",
+          "He decides to ignore it"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "He is shocked and locks the note in his safe.",
+        "explanationAr": "شعر بالصدمة وأغلق الرسالة في خزانته."
+      },
+      {
+        "id": "jekyll_and_hyde_ch4_q4",
+        "questionEn": "What does the word \"dingy\" (used to describe the lab) most closely mean?",
+        "questionAr": "ما معنى كلمة \"dingy\" التي وُصفت بها المختبر؟",
+        "options": [
+          "Bright",
+          "Clean",
+          "Dark and dirty",
+          "Spacious"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "It means dark and dirty.",
+        "explanationAr": "تعني مظلم وقذر."
+      },
+      {
+        "id": "jekyll_and_hyde_ch4_q5",
+        "questionEn": "Which character is described as a \"great student and critic of handwriting\"?",
+        "questionAr": "أي شخصية وُصفت بأنها \"طالب كبير وناقد للخطوط اليدوية\"؟",
+        "options": [
+          "Mr. Utterson",
+          "Guest",
+          "Poole",
+          "Dr. Jekyll"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Guest is described as a great student and critic of handwriting.",
+        "explanationAr": "جست هو الوصف بأنه طالب كبير وناقد للخطوط."
+      }
+    ],
+    "5": [
+      {
+        "id": "jekyll_and_hyde_ch5_q1",
+        "questionEn": "What does Utterson notice about Dr. Jekyll's appearance when he visits him after Lanyon's illness?",
+        "questionAr": "ماذا يلاحظ أترسون في مظهر د. جكِل عندما يزوره بعد مرض لانيون؟",
+        "options": [
+          "He looks healthy",
+          "He appears pale and aged",
+          "He is smiling",
+          "He is missing"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Utterson sees Jekyll looking pale, thinner and older.",
+        "explanationAr": "يلاحظ أترسون أن مظهر د. جكِل شاحب وأصغر سنًا."
+      },
+      {
+        "id": "jekyll_and_hyde_ch5_q2",
+        "questionEn": "How long after his shock does Dr. Lanyon die?",
+        "questionAr": "كم من الوقت بعد صدمته يموت الدكتور لانيون؟",
+        "options": [
+          "A week",
+          "Two weeks",
+          "Less than a fortnight",
+          "A month"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The text says Lanyon dies in less than a fortnight after his shock.",
+        "explanationAr": "يموت الدكتور لانيون خلال أقل من أسبوعين بعد الصدمة."
+      },
+      {
+        "id": "jekyll_and_hyde_ch5_q3",
+        "questionEn": "What instruction is written on the envelope addressed to Utterson?",
+        "questionAr": "ما التعليمات المكتوبة على الظرف الموجه إلى أترسون؟",
+        "options": [
+          "Open immediately",
+          "Private: for the hands of G. J. Utterson ALONE, and in case of his predecease to be destroyed unread",
+          "Send to Dr. Jekyll",
+          "Destroy after reading"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The envelope bears the inscription ‘PRIVATE: for the hands of G. J. Utterson ALONE…’.",
+        "explanationAr": "الظرف مكتوب عليه: “خاص: لأيدي ج. ج. أترسون وحده…”. "
+      },
+      {
+        "id": "jekyll_and_hyde_ch5_q4",
+        "questionEn": "Why does Utterson feel fear about opening the sealed packet?",
+        "questionAr": "لماذا يشعر أترسون بالخوف من فتح الظرف المختوم؟",
+        "options": [
+          "He fears it contains a love letter",
+          "He worries it might cost him another friend's life",
+          "He wants to read it later",
+          "He dislikes paper"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "He thinks opening it could lead to the death of another friend.",
+        "explanationAr": "يخشى أن يفتح الظرف قد يسبب وفاة صديق آخر."
+      },
+      {
+        "id": "jekyll_and_hyde_ch5_q5",
+        "questionEn": "In the chapter, the word “vile” most closely means:",
+        "questionAr": "في الفصل، أقرب معنى لكلمة “vile” هو:",
+        "options": [
+          "pleasant",
+          "ugly",
+          "wicked",
+          "bright"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "‘Vile’ describes something morally wicked or disgusting.",
+        "explanationAr": "كلمة “vile” تعني شيئًا شريرًا أو مكروهًا."
+      }
+    ],
+    "6": [
+      {
+        "id": "jekyll_and_hyde_ch6_q1",
+        "questionEn": "What does Utterson see through the half‑open middle window?",
+        "questionAr": "ماذا رأى أوترسون من خلال النافذة الوسطى نصف المفتوحة؟",
+        "options": [
+          "Dr. Jekyll",
+          "Mr. Hyde",
+          "Mr. Enfield",
+          "a street vendor"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "He sees Dr. Jekyll sitting near the window.",
+        "explanationAr": "يرى الدكتور جكيل جالسًا بالقرب من النافذة."
+      },
+      {
+        "id": "jekyll_and_hyde_ch6_q2",
+        "questionEn": "How does Dr. Jekyll describe his current state?",
+        "questionAr": "كيف يصف الدكتور جكيل حالته الحالية؟",
+        "options": [
+          "very low",
+          "extremely happy",
+          "quite fine",
+          "very angry"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "He says he is \"very low\" and that it will not last long.",
+        "explanationAr": "يقول إنه \"في حالة منخفضة جدًا\" وأن ذلك لن يدوم طويلاً."
+      },
+      {
+        "id": "jekyll_and_hyde_ch6_q3",
+        "questionEn": "What does Utterson suggest Jekyll should do for his health?",
+        "questionAr": "ماذا يقترح أوترسون على جكيل أن يفعله من أجل صحته؟",
+        "options": [
+          "stay indoors",
+          "go for a walk",
+          "take medicine",
+          "call a doctor"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Utterson urges him to go outside and get fresh air like the others.",
+        "explanationAr": "يحثه أوترسون على الخروج والحصول على هواء نقي مثل الآخرين."
+      },
+      {
+        "id": "jekyll_and_hyde_ch6_q4",
+        "questionEn": "What is the men's reaction when Jekyll's smile disappears?",
+        "questionAr": "ما هو رد فعل الرجال عندما تختفي ابتسامة جكيل؟",
+        "options": [
+          "they laugh",
+          "they feel terror",
+          "they feel joy",
+          "they feel confusion"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "They are struck by terror and despair, freezing their blood.",
+        "explanationAr": "يشعرون بالرعب واليأس، فتتجمد دماؤهم."
+      },
+      {
+        "id": "jekyll_and_hyde_ch6_q5",
+        "questionEn": "Which word best matches the meaning of \"abject\" as used in the passage?",
+        "questionAr": "أي كلمة تتطابق أفضل مع معنى \"abject\" كما استُخدمت في الفقرة؟",
+        "options": [
+          "hopeful",
+          "humble",
+          "miserable",
+          "brave"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "\"Abject terror\" refers to a miserable, hopeless fear.",
+        "explanationAr": "\"رعب بائس\" يعني خوفًا بائسًا يائسًا."
+      }
+    ],
+    "7": [
+      {
+        "id": "jekyll_and_hyde_ch7_q1",
+        "questionEn": "Why did Poole visit Mr. Utterson late one evening?",
+        "questionAr": "لماذا زار بولي السيد أترسون في وقت متأخر من أحد الأمسيات؟",
+        "options": [
+          "To invite him to dinner",
+          "Because he was afraid and suspected foul play regarding Dr. Jekyll",
+          "To return a lost book",
+          "To ask for financial help"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Poole was terrified and believed something terrible had happened to Dr. Jekyll, who had locked himself in the cabinet.",
+        "explanationAr": "كان بولي مرعوباً ويعتقد أن شيئاً فظيعاً قد حدث للدكتور جيكل الذي أغلق على نفسه في الخزانة."
+      },
+      {
+        "id": "jekyll_and_hyde_ch7_q2",
+        "questionEn": "How did the other servants appear when Mr. Utterson arrived at Dr. Jekyll's house?",
+        "questionAr": "كيف بدا الخدم الآخرون عندما وصل السيد أترسون إلى منزل الدكتور جيكل؟",
+        "options": [
+          "Sleeping peacefully in their beds",
+          "Huddled together around the fire like a flock of sheep",
+          "Working busily in the kitchen",
+          "Running out of the house in panic"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The servants were frightened and huddled together around the brightly lighted hall fire.",
+        "explanationAr": "كان الخدم خائفين ومتجمعين معاً حول مدفأة الردهة المضاءة ببريق ساطع."
+      },
+      {
+        "id": "jekyll_and_hyde_ch7_q3",
+        "questionEn": "What unexpected name did Mr. Utterson find in the new will on the business table?",
+        "questionAr": "ما هو الاسم غير المتوقع الذي وجده السيد أترسون في الوصية الجديدة على طاولة العمل؟",
+        "options": [
+          "Dr. Lanyon",
+          "Mr. Edward Hyde",
+          "Gabriel John Utterson",
+          "Poole the butler"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Instead of Edward Hyde, the will left everything to Gabriel John Utterson.",
+        "explanationAr": "بدلاً من إدوارد هايد، تركت الوصية كل شيء لجابرييل جون أترسون."
+      },
+      {
+        "id": "jekyll_and_hyde_ch7_q4",
+        "questionEn": "What did Dr. Jekyll's note instruct Utterson to read first?",
+        "questionAr": "ماذا أمرت ملاحظة الدكتور جيكل أترسون بقراءته أولاً؟",
+        "options": [
+          "A police report",
+          "The narrative from Lanyon and then Jekyll's confession",
+          "A book of poetry",
+          "Old medical journals"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The note directed Utterson to read Lanyon's narrative and then Jekyll's own confession.",
+        "explanationAr": "وجهت الملاحظة أترسون لقراءة سرد لانيون ثم اعتراف جيكل نفسه."
+      },
+      {
+        "id": "jekyll_and_hyde_ch7_q5",
+        "questionEn": "What did Mr. Utterson decide to do with the documents before calling the police?",
+        "questionAr": "ماذا قرر السيد أترسون أن يفعل بالوثائق قبل استدعاء الشرطة؟",
+        "options": [
+          "Burn them immediately",
+          "Give them to the newspapers",
+          "Take them home to read in quiet to save his friend's credit",
+          "Hide them in the garden"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Utterson took the documents home to read them in quiet, hoping to protect Dr. Jekyll's reputation.",
+        "explanationAr": "أخذ أترسون الوثائق إلى منزله ليقراها بهدوء على أمل حماية سمعة الدكتور جيكل."
+      }
+    ],
+    "8": [
+      {
+        "id": "jekyll_and_hyde_ch8_q1",
+        "questionEn": "Why was Dr. Lanyon surprised to receive a registered letter from Dr. Jekyll?",
+        "questionAr": "لماذا تفاجأ الدكتور لانيون بتلقي رسالة مسجلة من الدكتور جيكل؟",
+        "options": [
+          "They had just dined together the night before and rarely corresponded.",
+          "Jekyll usually sent messages through Poole the butler.",
+          "The letter contained bad news about Lanyon's family.",
+          "Lanyon owed Jekyll money and feared a lawsuit."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Lanyon was surprised because they had dined together the night before and were not in the habit of corresponding formally.",
+        "explanationAr": "تفاجأ لانيون لأنهما تناولا العشاء معاً في الليلة السابقة ولم يكونا معتادين على مراسلة بعضهما البعض رسمياً."
+      },
+      {
+        "id": "jekyll_and_hyde_ch8_q2",
+        "questionEn": "What specific items did Jekyll ask Lanyon to bring from his cabinet?",
+        "questionAr": "ما هي الأشياء المحددة التي طلب جيكل من لانيون إحضارها من خزانة مكتبه؟",
+        "options": [
+          "A loaded pistol, a diary, and some gold coins",
+          "Some powders, a phial, and a paper book",
+          "Medical instruments and a bottle of wine",
+          "A sealed will and some old scientific journals"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Jekyll instructed Lanyon to retrieve a specific drawer containing powders, a phial, and a paper book.",
+        "explanationAr": "أمر جيكل لانيون بإحضار درج معين يحتوي على مساحيق، وقارورة، وكتاب ورقي."
+      },
+      {
+        "id": "jekyll_and_hyde_ch8_q3",
+        "questionEn": "Who was supposed to visit Lanyon at midnight to collect the drawer?",
+        "questionAr": "من كان مفروضاً أن يزور لانيون عند منتصف الليل لاستلام الدرج؟",
+        "options": [
+          "Mr. Utterson the lawyer",
+          "Poole the faithful butler",
+          "A strange man presenting himself in Jekyll's name",
+          "Inspecter Newcomen from Scotland Yard"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Jekyll asked Lanyon to admit a man who would come to his house at midnight in Jekyll's name.",
+        "explanationAr": "طلب جيكل من لانيون السماح لرجل بالدخول إلى منزله عند منتصف الليل باسم جيكل."
+      },
+      {
+        "id": "jekyll_and_hyde_ch8_q4",
+        "questionEn": "What choice did the mysterious visitor offer Lanyon before drinking the potion?",
+        "questionAr": "ما الخيار الذي عرضه الزائر الغامض على لانيون قبل شرب الجرعة؟",
+        "options": [
+          "To leave immediately without answers or to witness a groundbreaking and terrifying wonder",
+          "To buy the powders or return them to Jekyll",
+          "To keep the secret or report the visitor to the police",
+          "To drink half of the potion himself or leave the room"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The visitor gave Lanyon the choice to leave unchanged or stay and witness a prodigy that would stagger his disbelief.",
+        "explanationAr": "منح الزائر لانيون الخيار بالرحيل دون تغيير أو البقاء وشاهدة أععجوبة تذهل اعتماده."
+      },
+      {
+        "id": "jekyll_and_hyde_ch8_q5",
+        "questionEn": "What shocking truth did Lanyon discover after the visitor drank the potion?",
+        "questionAr": "ما هي الحقيقة الصادمة التي اكتشفها لانيون بعد أن شرب الزائر الجرعة؟",
+        "options": [
+          "The visitor was actually Jekyll's long-lost brother.",
+          "The visitor was Mr. Hyde, the hunted murderer of Carew.",
+          "The potion was a harmless colored liquid.",
+          "Jekyll had committed suicide earlier that evening."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The visitor transformed into Dr. Jekyll, revealing that the creature was Mr. Hyde, wanted for the murder of Sir Danvers Carew.",
+        "explanationAr": "تحول الزائر إلى الدكتور جيكل، كاشفاً أن المخلوق كان السيد هايد، المطلوب في جريمة قتل كارو."
+      }
+    ],
+    "9": [
+      {
+        "id": "jekyll_and_hyde_ch9_q1",
+        "questionEn": "What fault does Dr. Jekyll say he had from an early age?",
+        "questionAr": "ما هو العيب الذي يقول الدكتور جكيل إنه كان يتصف به منذ صغره؟",
+        "options": [
+          "A violent and criminal temper",
+          "A certain impatient gaiety of disposition",
+          "A total lack of intelligence",
+          "An excessive love for physical labor"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Jekyll mentions that the worst of his faults was a certain impatient gaiety of disposition.",
+        "explanationAr": "يُذكر أن أسوأ عيوب جكيل كانت ميلاً مرحاً وغير صبور بطبيعته."
+      },
+      {
+        "id": "jekyll_and_hyde_ch9_q2",
+        "questionEn": "What major truth about human nature did Jekyll's scientific studies help him discover?",
+        "questionAr": "ما هي الحقيقة الكبرى حول الطبيعة البشرية التي ساعدت دراسات جكيل العلمية في اكتشافها؟",
+        "options": [
+          "Man is not truly one, but truly two",
+          "Man is entirely good by nature",
+          "Man is solely driven by intellectual pursuits",
+          "Man has no inner conflicts"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Jekyll's studies led him to the truth that man is not truly one, but truly two.",
+        "explanationAr": "أدت دراسات جكيل إلى حقيقة أن الإنسان ليس واحداً حقاً، بل هو اثنان حقاً."
+      },
+      {
+        "id": "jekyll_and_hyde_ch9_q3",
+        "questionEn": "How did Hyde express his spite against Jekyll in the narrative?",
+        "questionAr": "كيف عبر هايد عن حقدها وضغينته ضد جكيل في الرواية؟",
+        "options": [
+          "By writing anonymous letters to the police",
+          "By giving away Jekyll's fortune to the poor",
+          "By scrawling blasphemies in Jekyll's books and destroying his father's portrait",
+          "By locking Jekyll out of the laboratory forever"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Hyde played ape-like tricks, scrawling blasphemies in Jekyll's books and destroying his father's portrait.",
+        "explanationAr": "مارس هايد حركات تشبه الحركات القردية، فكتب كلمات تدنيسية في كتب جكيل ودمر صورة والده."
+      },
+      {
+        "id": "jekyll_and_hyde_ch9_q4",
+        "questionEn": "Why did the final batch of the potion fail to work for Dr. Jekyll?",
+        "questionAr": "لماذا فشلت الدفعة الأخيرة من المشروب السحري في العمل مع الدكتور جكيل؟",
+        "options": [
+          "He forgot to add the salt",
+          "He boiled the mixture for too long",
+          "The new supply of salt lacked the unknown impurity of the first supply",
+          "He drank it at the wrong time of day"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Jekyll became persuaded that his first supply was impure, and that the unknown impurity gave the draught its efficacy.",
+        "explanationAr": "اقتنع جكيل بأن إمداداته الأولى كانت غير نقية، وأن الشائبة المجهولة هي التي أعطت المشروب فعاليته."
+      },
+      {
+        "id": "jekyll_and_hyde_ch9_q5",
+        "questionEn": "What is Dr. Jekyll doing as he writes the very end of his statement?",
+        "questionAr": "ماذا يفعل الدكتور جكيل وهو يكتب النهاية الحتمية لبيانه؟",
+        "options": [
+          "Waiting for the police to arrest him",
+          "Finishing the statement under the influence of the last of the old powders",
+          "Preparing a new batch of the secret potion",
+          "Packing his bags to leave London"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Jekyll states that he is finishing his confession under the influence of the last of the old powders.",
+        "explanationAr": "يذكر جكيل أنه ينهي اعترافه تحت تأثير آخر المساحيق القديمة."
+      }
+    ]
+  }
+}

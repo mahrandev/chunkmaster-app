@@ -1,0 +1,376 @@
+{
+  "id": "a2-listening-21",
+  "level": "A2",
+  "orderInLevel": 21,
+  "titleAr": "تأكيد التذاكر عند بوابة القطار السريع",
+  "titleEn": "Confirming Tickets at the Express Train Gate",
+  "scenarioAr": "تصل المحللة المالية هنا والمهندس المدني تامر إلى بوابة القطار السريع متأخرين قليلاً، ويتحققان مع موظفة التذاكر كلارا من رقم العربة وموعد المغادرة ومقعديهما. يكتشفان أن تامر حجز العودة ليوم مختلف قبل أن تعدّله كلارا لهم بسرعة.",
+  "scenarioEn": "Financial analyst Hana and civil engineer Tamer rush to the express train gate to check their car number, departure time, and seats with ticket agent Clara. They realize Tamer booked the return ticket for the wrong day, so Clara updates it before boarding closes.",
+  "shortScenarioAr": "تراجع هنا وتامر تفاصيل تذاكر القطار مع الموظفة كلارا عند البوابة.",
+  "shortScenarioEn": "Hana and Tamer double-check their train tickets with agent Clara at the gate.",
+  "topicAr": "الأسئلة المذيلة للتأكيد (isn't it? / don't you? / didn't they?)",
+  "shortTopicEn": "Basic Question Tags",
+  "shortTopicAr": "الأسئلة المذيلة للتأكيد",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Hana",
+      "roleEn": "Financial Analyst",
+      "roleAr": "محللة مالية",
+      "voice": "aurora",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Tamer",
+      "roleEn": "Civil Engineer",
+      "roleAr": "مهندس مدني",
+      "voice": "orpheus",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Clara",
+      "roleEn": "Ticket Agent",
+      "roleAr": "موظفة تذاكر",
+      "voice": "iris",
+      "provider": "cloudflare",
+      "ageGroup": "young",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a2-21-t1",
+      "speaker": "A",
+      "text": "Excuse me—this is the platform for the coastal express train, isn't it?",
+      "translationAr": "عفواً، هذا هو رصيف القطار السريع الساحلي، أليس كذلك؟"
+    },
+    {
+      "id": "a2-21-t2",
+      "speaker": "C",
+      "text": "Yes, platform three. You both have mobile tickets ready to scan, don't you?",
+      "translationAr": "نعم، الرصيف الثالث. كلاكما يملك تذاكر جوال جاهزة للمسح، أليس كذلك؟"
+    },
+    {
+      "id": "a2-21-t3",
+      "speaker": "B",
+      "text": "Right here! The train leaves at nine fifteen sharp, doesn't it?",
+      "translationAr": "ها هي هنا! يغادر القطار التاسعة والربع تماماً، أليس كذلك؟"
+    },
+    {
+      "id": "a2-21-t4",
+      "speaker": "C",
+      "text": "Actually, it's delayed by ten minutes because of track checks near the bridge.",
+      "translationAr": "في الواقع، تأخر عشر دقائق بسبب فحوصات المسار قرب الجسر."
+    },
+    {
+      "id": "a2-21-t5",
+      "speaker": "A",
+      "text": "Oh, what a relief! I'm still listed in car four near the window, aren't I?",
+      "translationAr": "يا له من ارتياح! ما زال اسمي في العربة الرابعة قرب النافذة، أليس كذلك؟"
+    },
+    {
+      "id": "a2-21-t6",
+      "speaker": "C",
+      "text": "Let me check. Yes, seat twelve A. Tamer checked his return date too, didn't he?",
+      "translationAr": "دعيني أتحقق. نعم، المقعد اثنا عشر أ. وقد راجع تامر تاريخ عودته أيضاً، ألم يفعل؟"
+    },
+    {
+      "id": "a2-21-t7",
+      "speaker": "B",
+      "text": "Hold on—my return ticket says Sunday! Wait, we aren't staying until Sunday, are we?",
+      "translationAr": "لحظة، تذكرة عودتي تقول الأحد! انتظروا، نحن لن نبقى حتى الأحد، أليس كذلك؟"
+    },
+    {
+      "id": "a2-21-t8",
+      "speaker": "A",
+      "text": "No! Our meeting ends Saturday afternoon. You didn't confirm the return screen, did you?",
+      "translationAr": "لا! ينتهي اجتماعنا ظهر السبت. أنت لم تؤكد شاشة العودة، أليس كذلك؟"
+    },
+    {
+      "id": "a2-21-t9",
+      "speaker": "B",
+      "text": "I rushed out of the office! Clara, you can move my seat to Saturday, can't you?",
+      "translationAr": "خرجت مسرعاً من المكتب! كلارا، يمكنكِ نقل مقعدي إلى السبت، أليس كذلك؟"
+    },
+    {
+      "id": "a2-21-t10",
+      "speaker": "C",
+      "text": "Sure, there are two open seats on the five o'clock train. That won't be a problem, will it?",
+      "translationAr": "بالتأكيد، يوجد مقعدان شاغران في قطار الخامسة. لن يكون ذلك مشكلة، أليس كذلك؟"
+    },
+    {
+      "id": "a2-21-t11",
+      "speaker": "A",
+      "text": "Not at all! Five o'clock gives us plenty of time after our workshop finishes.",
+      "translationAr": "على الإطلاق! الساعة الخامسة تمنحنا وقتاً كافياً بعد انتهاء ورشتنا."
+    },
+    {
+      "id": "a2-21-t12",
+      "speaker": "B",
+      "text": "Thank you so much, Clara! I've got the updated email now, haven't I?",
+      "translationAr": "شكراً جزيلاً يا كلارا! لقد وصلني البريد المحدّث الآن، أليس كذلك؟"
+    },
+    {
+      "id": "a2-21-t13",
+      "speaker": "C",
+      "text": "Wait five seconds and refresh your inbox. Your bags aren't over the weight limit, are they?",
+      "translationAr": "انتظر خمس ثوانٍ وحدّث بريدك. حقائبكما لا تتجاوز حد الوزن، أليس كذلك؟"
+    },
+    {
+      "id": "a2-21-t14",
+      "speaker": "A",
+      "text": "No, just two light carry-on cases. Oh—there's the updated email! That was fast.",
+      "translationAr": "لا، مجرد حقيبتي يد خفيفتين. أوه—ها هو البريد المحدّث! كان ذلك سريعاً."
+    },
+    {
+      "id": "a2-21-t15",
+      "speaker": "B",
+      "text": "And look, the boarding sign just turned green. They're opening the gate now, aren't they?",
+      "translationAr": "وانظرا، لافتة الصعود تحولت للأخضر للتو. هم يفتحون البوابة الآن، أليس كذلك؟"
+    },
+    {
+      "id": "a2-21-t16",
+      "speaker": "C",
+      "text": "Yes, please walk straight to car four. Have a smooth trip to the coast!",
+      "translationAr": "نعم، تفضلا بالمشي مباشرة إلى العربة الرابعة. أتمنى لكما رحلة مريحة إلى الساحل!"
+    },
+    {
+      "id": "a2-21-t17",
+      "speaker": "A",
+      "text": "Thanks again! Tamer, let's grab hot coffee in the dining car, shall we?",
+      "translationAr": "شكراً مجدداً! تامر، لنحضر قهوة ساخنة في عربة الطعام، ما رأيك؟"
+    },
+    {
+      "id": "a2-21-t18",
+      "speaker": "B",
+      "text": "Sounds great! And I promise I won't book return tickets in a hurry again.",
+      "translationAr": "يبدو رائعاً! وأعدكِ أنني لن أحجز تذاكر العودة على عجل مجدداً."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Check information you already know or invite confirmation with short tag questions.",
+    "roleAr": "تُستخدم للتأكد من معلومة معروفة أو طلب تأكيدها بأسئلة مذيلة قصيرة.",
+    "topicEn": "Basic Question Tags",
+    "topicAr": "الأسئلة المذيلة لتأكيد المعلومة",
+    "patternFormula": "Positive statement, negative tag (aux + n't + pronoun)? | Negative statement, positive tag (aux + pronoun)? | Special: I'm ..., aren't I? | Let's ..., shall we?",
+    "explanationAr": "الأسئلة المذيلة قصيرة وتوضع في نهاية الجملة للتأكيد أو للسؤال الحقيقي. القاعدة الأساسية هي القلب: الجملة المثبتة يتبعها ذيل منفي (This is ..., isn't it?، وThe train leaves ..., doesn't it?، وchecked ..., didn't he?)، والجملة المنفية يتبعها ذيل مثبت (We aren't staying ..., are we?، وYou didn't confirm ..., did you?). يجب دائماً استخدام ضمير فاعل في الذيل (he / she / it / we / they) وعدم تكرار الاسم، وتجنّب تعميم isn't it? على كل الجمل! احفظ الشذوذين الشائعين: I'm ... ← aren't I? وLet's ... ← shall we? ومع النبرة: نزول الصوت يعني تأكيد ما تعرفه، وصعود الصوت يعني أنك غير متأكد وتريد جواباً حقيقياً.",
+    "explanationEn": "Question tags sit at the end of a sentence to check or confirm information. Flip the positive/negative form: positive statement + negative tag (This is platform three, isn't it? / The train leaves at 9:15, doesn't it?). Negative statement + positive tag (You didn't confirm it, did you?). Always use a subject pronoun in the tag (he, she, we, they, it)—never a noun, and never use isn't it? for every sentence. Two special tags: I'm ..., aren't I? and Let's ..., shall we? Falling voice means you expect agreement; rising voice asks a real question.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 2,
+        "highlight": "leaves at nine fifteen sharp, doesn't it?",
+        "noteAr": "فعل مضارع بسيط (leaves) ← نستخدم doesn't مع الضمير it.",
+        "noteEn": "Present simple verb leaves takes doesn't and the pronoun it."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "I'm still listed in car four near the window, aren't I?",
+        "noteAr": "حالة شاذة مهمة: بعد I'm نستخدم aren't I? وليس amn't I.",
+        "noteEn": "Important special tag: after I'm, always use aren't I?"
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "You didn't confirm the return screen, did you?",
+        "noteAr": "جملة منفية (didn't) يتبعها ذيل مثبت (did you?).",
+        "noteEn": "A negative statement (didn't) flips to a positive tag (did you?)."
+      },
+      {
+        "segmentIndex": 16,
+        "highlight": "let's grab hot coffee in the dining car, shall we?",
+        "noteAr": "كل اقتراح يبدأ بـ Let's يأخذ الذيل shall we?",
+        "noteEn": "Suggestions with Let's always use the tag shall we?"
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "express train",
+      "ipa": "/ɪkˈspres treɪn/",
+      "meaningEn": "a fast train that makes only a few stops",
+      "meaningAr": "قطار سريع",
+      "wordType": "noun phrase",
+      "example": "They caught the coastal express train."
+    },
+    {
+      "chunk": "mobile tickets",
+      "ipa": "/ˈmoʊbəl ˈtɪkɪts/",
+      "meaningEn": "digital tickets shown on a phone screen",
+      "meaningAr": "تذاكر الجوال",
+      "wordType": "noun phrase",
+      "example": "Keep your mobile tickets ready to scan."
+    },
+    {
+      "chunk": "track checks",
+      "ipa": "/træk tʃeks/",
+      "meaningEn": "safety inspections on the railway lines",
+      "meaningAr": "فحوصات مسار السكة",
+      "wordType": "noun phrase",
+      "example": "The train stopped briefly for track checks."
+    },
+    {
+      "chunk": "what a relief",
+      "ipa": "/wʌt ə rɪˈliːf/",
+      "meaningEn": "said when you feel glad a worry is gone",
+      "meaningAr": "يا له من ارتياح",
+      "wordType": "phrase",
+      "example": "What a relief that we didn't miss the train!"
+    },
+    {
+      "chunk": "return date",
+      "ipa": "/rɪˈtɜːrn deɪt/",
+      "meaningEn": "the day you travel back home",
+      "meaningAr": "تاريخ العودة",
+      "wordType": "noun phrase",
+      "example": "Always double-check the return date before paying."
+    },
+    {
+      "chunk": "plenty of time",
+      "ipa": "/ˈplenti əv taɪm/",
+      "meaningEn": "more than enough time",
+      "meaningAr": "وقت كافٍ جداً",
+      "wordType": "phrase",
+      "example": "We have plenty of time before boarding."
+    },
+    {
+      "chunk": "weight limit",
+      "ipa": "/weɪt ˈlɪmɪt/",
+      "meaningEn": "the heaviest weight allowed for luggage",
+      "meaningAr": "حد الوزن المسموح",
+      "wordType": "noun phrase",
+      "example": "Check that your bags stay under the weight limit."
+    },
+    {
+      "chunk": "carry-on cases",
+      "ipa": "/ˈkæri ɑːn ˈkeɪsɪz/",
+      "meaningEn": "small suitcases you bring with you on board",
+      "meaningAr": "حقائب يد للسفر",
+      "wordType": "noun phrase",
+      "example": "They only carried two light carry-on cases."
+    },
+    {
+      "chunk": "boarding sign",
+      "ipa": "/ˈbɔːrdɪŋ saɪn/",
+      "meaningEn": "the light or screen showing when to get on",
+      "meaningAr": "لافتة الصعود",
+      "wordType": "noun phrase",
+      "example": "The boarding sign just turned green."
+    },
+    {
+      "chunk": "dining car",
+      "ipa": "/ˈdaɪnɪŋ kɑːr/",
+      "meaningEn": "the train car where snacks and drinks are served",
+      "meaningAr": "عربة الطعام",
+      "wordType": "noun phrase",
+      "example": "Let's grab coffee inside the dining car."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a2-21-q1",
+      "questionEn": "Why is the express train delayed by ten minutes?",
+      "questionAr": "لماذا تأخر القطار السريع عشر دقائق؟",
+      "options": [
+        "Heavy rain flooded the platform",
+        "Track checks near the bridge",
+        "The driver arrived late",
+        "Too many passengers had large bags"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت كلارا إن التأخير بسبب فحوصات المسار قرب الجسر.",
+      "explanationEn": "Clara says it is delayed because of track checks near the bridge."
+    },
+    {
+      "id": "a2-21-q2",
+      "questionEn": "What mistake did Tamer make when booking?",
+      "questionAr": "ما الخطأ الذي ارتكبه تامر عند الحجز؟",
+      "options": [
+        "He forgot Hana's seat",
+        "He booked the wrong platform",
+        "He booked his return ticket for Sunday instead of Saturday",
+        "He lost his mobile ticket"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "حجز تامر تذكرة العودة ليوم الأحد بدلاً من السبت بعد انتهاء اجتماعهم.",
+      "explanationEn": "Tamer booked his return ticket for Sunday even though their meeting ends on Saturday."
+    },
+    {
+      "id": "a2-21-q3",
+      "questionEn": "Who updates Tamer's return seat to the five o'clock train?",
+      "questionAr": "من الذي يغيّر مقعد عودة تامر إلى قطار الخامسة؟",
+      "options": [
+        "Hana",
+        "Tamer himself on his phone",
+        "Clara, the ticket agent",
+        "The dining car waiter"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "موظفة التذاكر كلارا هي التي حدّثت مقعد العودة وأرسلت البريد المحدّث.",
+      "explanationEn": "Clara, the ticket agent, moves Tamer's seat to the five o'clock train on Saturday."
+    },
+    {
+      "id": "a2-21-q4",
+      "questionEn": "What do Hana and Tamer plan to do after boarding?",
+      "questionAr": "ماذا يخطط هنا وتامر لفعله بعد صعود القطار؟",
+      "options": [
+        "Sleep until Saturday",
+        "Grab hot coffee in the dining car",
+        "Check their bags at the front gate",
+        "Wait in platform three"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "اقترحت هنا في النهاية أن يحضرا قهوة ساخنة في عربة الطعام.",
+      "explanationEn": "Hana suggests grabbing hot coffee in the dining car."
+    },
+    {
+      "id": "a2-21-q5",
+      "questionEn": "Complete the question tag: I'm in car four, ___?",
+      "questionAr": "أكمل السؤال المذيل: I'm in car four, ___?",
+      "options": [
+        "am I not",
+        "isn't it",
+        "aren't I",
+        "don't I"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "بعد I'm في الجملة المثبتة نستخدم السؤال المذيل الشاذ: aren't I?",
+      "explanationEn": "With a positive I'm statement, the correct question tag is aren't I?",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-21-q6",
+      "questionEn": "Choose the correct tag: The train leaves at 9:15, ___?",
+      "questionAr": "اختر الذيل الصحيح: The train leaves at 9:15, ___?",
+      "options": [
+        "isn't it",
+        "doesn't it",
+        "didn't it",
+        "don't train"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الجملة في المضارع البسيط مع مفرد (leaves)، فنستخدم doesn't مع الضمير it.",
+      "explanationEn": "Present simple with a singular subject (leaves) takes doesn't it?",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-21-q7",
+      "questionEn": "Complete the suggestion tag: Let's grab hot coffee, ___?",
+      "questionAr": "أكمل ذيل الاقتراح: Let's grab hot coffee, ___?",
+      "options": [
+        "do we",
+        "aren't we",
+        "shall we",
+        "won't we"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "كل جملة اقتراح تبدأ بـ Let's يتبعها الذيل shall we?",
+      "explanationEn": "Suggestions starting with Let's always use the tag shall we?",
+      "testsGrammar": true
+    }
+  ]
+}

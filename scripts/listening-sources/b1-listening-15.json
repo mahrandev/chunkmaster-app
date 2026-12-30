@@ -1,0 +1,376 @@
+{
+  "id": "b1-listening-15",
+  "level": "B1",
+  "orderInLevel": 15,
+  "titleAr": "التأقلم مع نظام المناوبة الليلية بالمستشفى",
+  "titleEn": "Adjusting to a Night-Shift Hospital Schedule",
+  "scenarioAr": "تتحدث الممرضة الشابة رانيا في أسبوعها الثاني بالمناوبة الليلية مع طبيب الطوارئ د. حازم والممرضة الكبيرة ويندي. يقارنون بين روتين حياتهم السابق قبل المناوبات وبين التأقلم التدريجي مع النوم نهاراً، ثم يحلّون ارتباك مواعيد الاستراحة.",
+  "scenarioEn": "Young clinic nurse Rania chats with emergency doctor Dr. Hazem and senior nurse Wendy during her second week on the night shift. They contrast past routines with getting used to daytime sleep, then adjust the break rotation after an unexpected ambulance rush.",
+  "shortScenarioAr": "تتحدث رانيا ود. حازم والممرضة ويندي عن التأقلم مع المناوبة الليلية.",
+  "shortScenarioEn": "Rania, Dr. Hazem, and Nurse Wendy discuss adapting to hospital night shifts.",
+  "topicAr": "الفرق بين (be/get used to + -ing / اسم) و(used to + المصدر)",
+  "shortTopicEn": "Be/Get Used to vs. Used to",
+  "shortTopicAr": "التعود التدريجي مقابل العادة السابقة",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Rania",
+      "roleEn": "Clinic Nurse",
+      "roleAr": "ممرضة عيادة",
+      "voice": "juno",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Dr. Hazem",
+      "roleEn": "Emergency Doctor",
+      "roleAr": "طبيب طوارئ",
+      "voice": "hermes",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Nurse Wendy",
+      "roleEn": "Senior Nurse",
+      "roleAr": "ممرضة أقدم",
+      "voice": "ophelia",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b1-15-t1",
+      "speaker": "A",
+      "text": "Good midnight, everyone! Honestly, I'm still getting used to waking up at eight in the evening.",
+      "translationAr": "منتصف ليل سعيد للجميع! بصراحة، ما زلت أتأقلم مع الاستيقاظ في الثامنة مساءً."
+    },
+    {
+      "id": "b1-15-t2",
+      "speaker": "B",
+      "text": "Totally normal, Rania! I used to sleep at ten every night before joining emergency medicine.",
+      "translationAr": "طبيعي تماماً يا رانيا! كنتُ أنام في العاشرة كل ليلة قبل أن أنضم لطب الطوارئ."
+    },
+    {
+      "id": "b1-15-t3",
+      "speaker": "C",
+      "text": "After twelve years here, I'm completely used to working overnight and enjoying the quiet hallways.",
+      "translationAr": "بعد اثني عشر عاماً هنا، أنا معتادة تماماً على العمل ليلاً والاستمتاع بالممرات الهادئة."
+    },
+    {
+      "id": "b1-15-t4",
+      "speaker": "A",
+      "text": "Really? How long did it take you to get used to sleeping while the street stays loud?",
+      "translationAr": "حقاً؟ كم استغرق منكِ الأمر لتعتادي على النوم بينما الشارع صاخب بالنهار؟"
+    },
+    {
+      "id": "b1-15-t5",
+      "speaker": "B",
+      "text": "About six weeks for me. Thick blackout curtains helped—now I'm used to the bright afternoon light outside.",
+      "translationAr": "حوالي ستة أسابيع بالنسبة لي. الستائر المعتمة السميكة ساعدت—والآن اعتدتُ على ضوء العصر الساطع بالخارج."
+    },
+    {
+      "id": "b1-15-t6",
+      "speaker": "C",
+      "text": "I also used to drink four coffees after midnight, which ruined my morning sleep completely.",
+      "translationAr": "كنتُ أيضاً أشرب أربعة أكواب قهوة بعد منتصف الليل، مما أفسد نومي الصباحي تماماً."
+    },
+    {
+      "id": "b1-15-t7",
+      "speaker": "A",
+      "text": "Wait—what do you drink instead? I'm not used to skipping caffeine during a long shift.",
+      "translationAr": "لحظة—ماذا تشربين بدلاً منها؟ أنا لست معتادة على الاستغناء عن الكافيين خلال مناوبة طويلة."
+    },
+    {
+      "id": "b1-15-t8",
+      "speaker": "B",
+      "text": "Herbal tea and cold water after two a.m.! You'll soon get used to the rhythm, trust me.",
+      "translationAr": "شاي أعشاب وماء بارد بعد الثانية فجراً! ستعتادين على الإيقاع قريباً، ثقي بي."
+    },
+    {
+      "id": "b1-15-t9",
+      "speaker": "C",
+      "text": "Oh! Hold on—two ambulances just pulled in early, so our meal break rotation needs a quick swap.",
+      "translationAr": "أوه! لحظة—سيارتا إسعاف وصلتا مبكراً، لذا فجدول استراحات الوجبات يحتاج إلى تبديل سريع."
+    },
+    {
+      "id": "b1-15-t10",
+      "speaker": "A",
+      "text": "I can take the second break slot! I'm getting used to staying sharp past three a.m.",
+      "translationAr": "يمكنني أخذ فترة الاستراحة الثانية! بدأتُ أعتاد على البقاء متيقظة بعد الثالثة فجراً."
+    },
+    {
+      "id": "b1-15-t11",
+      "speaker": "B",
+      "text": "Thanks, Rania! When I started, I used to feel dizzy around four, until I packed protein snacks.",
+      "translationAr": "شكراً يا رانيا! عندما بدأتُ كنت أشعر بالدوار قرب الرابعة، حتى أخذت وجبات غنية بالبروتين."
+    },
+    {
+      "id": "b1-15-t12",
+      "speaker": "C",
+      "text": "And look at the digital chart board—are you used to updating patient notes on the tablet yet?",
+      "translationAr": "وانظري إلى لوحة السجلات الرقمية—هل اعتدتِ على تحديث ملاحظات المرضى على الجهاز اللوحي بعد؟"
+    },
+    {
+      "id": "b1-15-t13",
+      "speaker": "A",
+      "text": "Almost! In my old clinic we used to write everything on blue paper folders by hand.",
+      "translationAr": "تقريباً! في عيادتي القديمة كنا نكتب كل شيء على ملفات ورقية زرقاء يدوياً."
+    },
+    {
+      "id": "b1-15-t14",
+      "speaker": "B",
+      "text": "Oh, I remember those folders! Nobody gets used to a new hospital tablet overnight, though.",
+      "translationAr": "أوه، أتذكر تلك الملفات! لا أحد يعتاد على جهاز مستشفى جديد بين ليلة وضحاها."
+    },
+    {
+      "id": "b1-15-t15",
+      "speaker": "C",
+      "text": "Well, the calm ambulance team is already here, and you're used to handling busy triage checks now.",
+      "translationAr": "حسناً، فريق الإسعاف الهادئ هنا بالفعل، وأنتِ معتادة الآن على التعامل مع فحوصات الفرز المزدحمة."
+    },
+    {
+      "id": "b1-15-t16",
+      "speaker": "A",
+      "text": "It feels good to hear that! My family is still getting used to eating dinner without me on weekdays.",
+      "translationAr": "من الرائع سماع ذلك! عائلتي ما زالت تتأقلم مع تناول العشاء بدوني في أيام الأسبوع."
+    },
+    {
+      "id": "b1-15-t17",
+      "speaker": "B",
+      "text": "Tell them Sunday brunch makes up for it—that's the tradition my wife and I used to miss most.",
+      "translationAr": "أخبريهم أن غداء الأحد يعوض ذلك—هذا التقليد الذي كنت أنا وزوجتي نفتقده أكثر."
+    },
+    {
+      "id": "b1-15-t18",
+      "speaker": "C",
+      "text": "Now let's greet the ambulance crew together—another smooth night shift is off to a strong start!",
+      "translationAr": "والآن لنرحّب بطاقم الإسعاف معاً—مناوبة ليلية سلسة أخرى تبدأ بقوة!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Distinguish a past habit from being familiar with something or gradually adapting to it.",
+    "roleAr": "تُستخدم للتفريق بين العادة الماضية والتعود المستقر أو التدريجي على شيء.",
+    "topicEn": "Be used to & Get used to vs. Used to",
+    "topicAr": "التعود التدريجي والمستمر (be/get used to + -ing) مقابل العادة الماضية (used to)",
+    "patternFormula": "Past habit (stopped): used to + base verb | Already familiar: be used to + noun / verb-ing | Becoming familiar: get used to + noun / verb-ing",
+    "explanationAr": "ثلاث تراكيب متشابهة شكلاً لكنها مختلفة جذرياً: (1) used to + المصدر المجرد للعادة الماضية التي انقطعت فقط: I used to sleep at ten / we used to write on paper. (2) be used to + اسم أو verb-ing للتعبير عن أنك معتاد بالفعل الآن: I'm used to working overnight / I'm used to the quiet hallways / I'm not used to skipping caffeine (هنا to حرف جر لذا يُمنع المصدر! خطأ شائع جداً: I am used to work). (3) get used to + اسم أو verb-ing لوصف عملية التأقلم التدريجي في أي زمن: I'm still getting used to waking up at eight / You'll soon get used to the rhythm.",
+    "explanationEn": "Three similar forms have very different meanings: (1) used to + base verb = a past habit that stopped (I used to sleep at ten). (2) be used to + noun or verb-ing = already familiar now (I'm used to working overnight / used to the noise). NEVER use the base verb after am used to! (3) get used to + noun or verb-ing = the process of becoming familiar (I'm getting used to waking up late / You'll soon get used to the rhythm).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "getting used to waking up",
+        "noteAr": "get used to يتبعها verb-ing لتدل على التأقلم التدريجي المستمر الآن.",
+        "noteEn": "Get used to + verb-ing describes the ongoing process of adapting."
+      },
+      {
+        "segmentIndex": 1,
+        "highlight": "I used to sleep at ten",
+        "noteAr": "عادة ماضية انتهت ← used to + الفعل المجرد (sleep).",
+        "noteEn": "Used to + base verb describes a past routine that changed."
+      },
+      {
+        "segmentIndex": 2,
+        "highlight": "I'm completely used to working overnight",
+        "noteAr": "be used to تعني معتاد بالفعل، وتأخذ verb-ing (لا نقول used to work هنا).",
+        "noteEn": "Be used to means already familiar and requires verb-ing (working)."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "get used to the rhythm",
+        "noteAr": "يمكن أيضاً وضع اسم مباشرة بعد get used to (the rhythm).",
+        "noteEn": "You can also put a noun directly after get used to (the rhythm)."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "night shift",
+      "ipa": "/ˈnaɪt ʃɪft/",
+      "meaningEn": "work hours that happen through the night",
+      "meaningAr": "مناوبة ليلية",
+      "wordType": "noun phrase",
+      "example": "Rania is in her second week on the night shift."
+    },
+    {
+      "chunk": "emergency medicine",
+      "ipa": "/ɪˈmɜːrdʒənsi ˈmedɪsɪn/",
+      "meaningEn": "hospital care for urgent illnesses and injuries",
+      "meaningAr": "طب الطوارئ",
+      "wordType": "noun phrase",
+      "example": "Dr. Hazem specializes in emergency medicine."
+    },
+    {
+      "chunk": "quiet hallways",
+      "ipa": "/ˈkwaɪət ˈhɔːlweɪz/",
+      "meaningEn": "empty, calm corridors during late hours",
+      "meaningAr": "ممرات هادئة",
+      "wordType": "noun phrase",
+      "example": "Wendy enjoys the quiet hallways at night."
+    },
+    {
+      "chunk": "blackout curtains",
+      "ipa": "/ˈblækaʊt ˈkɜːrtənz/",
+      "meaningEn": "heavy curtains that completely block daylight",
+      "meaningAr": "ستائر معتمة",
+      "wordType": "noun phrase",
+      "example": "Blackout curtains help night workers sleep during the day."
+    },
+    {
+      "chunk": "skipping caffeine",
+      "ipa": "/ˈskɪpɪŋ kæˈfiːn/",
+      "meaningEn": "avoiding coffee or tea with stimulants",
+      "meaningAr": "تجنّب الكافيين",
+      "wordType": "verb phrase",
+      "example": "She isn't used to skipping caffeine after midnight."
+    },
+    {
+      "chunk": "meal break rotation",
+      "ipa": "/miːl breɪk roʊˈteɪʃən/",
+      "meaningEn": "the turn-by-turn schedule for staff dinner breaks",
+      "meaningAr": "جدول استراحات الوجبات",
+      "wordType": "noun phrase",
+      "example": "Two early ambulances changed the meal break rotation."
+    },
+    {
+      "chunk": "staying sharp",
+      "ipa": "/ˈsteɪɪŋ ʃɑːrp/",
+      "meaningEn": "staying alert and focused when tired",
+      "meaningAr": "البقاء متيقظاً ومنتبهاً",
+      "wordType": "verb phrase",
+      "example": "Protein snacks help her keep staying sharp."
+    },
+    {
+      "chunk": "chart board",
+      "ipa": "/tʃɑːrt bɔːrd/",
+      "meaningEn": "the hospital screen tracking patient updates",
+      "meaningAr": "لوحة السجلات",
+      "wordType": "noun phrase",
+      "example": "They update notes on the digital chart board."
+    },
+    {
+      "chunk": "triage checks",
+      "ipa": "/ˈtriːɑːʒ tʃeks/",
+      "meaningEn": "quick checks deciding which patients need care first",
+      "meaningAr": "فحوصات الفرز الطبي",
+      "wordType": "noun phrase",
+      "example": "Rania handles busy triage checks calmly now."
+    },
+    {
+      "chunk": "makes up for it",
+      "ipa": "/meɪks ʌp fɔːr ɪt/",
+      "meaningEn": "balances out something you missed earlier",
+      "meaningAr": "يعوّض عن ذلك",
+      "wordType": "phrase",
+      "example": "Sunday brunch makes up for missing weekday dinners."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b1-15-q1",
+      "questionEn": "How long did it take Dr. Hazem to get used to daytime sleeping?",
+      "questionAr": "كم استغرق د. حازم ليعتاد على النوم نهاراً؟",
+      "options": [
+        "Two days",
+        "One week",
+        "About six weeks",
+        "Twelve years"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قال د. حازم إن الأمر استغرق منه حوالي ستة أسابيع بمساعدة الستائر المعتمة.",
+      "explanationEn": "Dr. Hazem says it took him about six weeks to get used to daytime sleep."
+    },
+    {
+      "id": "b1-15-q2",
+      "questionEn": "Why does the team change their meal break rotation?",
+      "questionAr": "لماذا غيّر الفريق جدول استراحات الوجبات؟",
+      "options": [
+        "The cafeteria closed",
+        "Two ambulances arrived early",
+        "The tablets broke down",
+        "Rania forgot her lunch"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت ويندي إن سيارتي إسعاف وصلتا مبكراً مما استدعى تبديل الاستراحات.",
+      "explanationEn": "Nurse Wendy notes two ambulances pulled in early, forcing a quick break swap."
+    },
+    {
+      "id": "b1-15-q3",
+      "questionEn": "Who used to drink four coffees after midnight?",
+      "questionAr": "من كان يشرب أربعة أكواب قهوة بعد منتصف الليل سابقاً؟",
+      "options": [
+        "Rania",
+        "Dr. Hazem",
+        "Nurse Wendy, the senior nurse",
+        "The ambulance driver"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "الممرضة ويندي قالت إنها كانت تشرب أربعة أكواب قهوة فأفسدت نومها الصباحي.",
+      "explanationEn": "Nurse Wendy says she used to drink four coffees after midnight."
+    },
+    {
+      "id": "b1-15-q4",
+      "questionEn": "How did Rania's old clinic record patient notes?",
+      "questionAr": "كيف كانت عيادة رانيا القديمة تسجّل ملاحظات المرضى؟",
+      "options": [
+        "On hospital tablets",
+        "On blue paper folders by hand",
+        "Through voice notes",
+        "On a wall whiteboard"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت رانيا إنهم في عيادتها القديمة كانوا يكتبون كل شيء يدوياً على ملفات ورقية زرقاء.",
+      "explanationEn": "Rania says they used to write everything on blue paper folders by hand."
+    },
+    {
+      "id": "b1-15-q5",
+      "questionEn": "Choose the correct sentence describing current familiarity:",
+      "questionAr": "اختر الجملة الصحيحة التي تصف الاعتياد الحالي:",
+      "options": [
+        "I am used to work overnight.",
+        "I am used to working overnight.",
+        "I used to working overnight.",
+        "I am use to working overnight."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "بعد be used to يأتي verb-ing دائماً (working) وليس المصدر.",
+      "explanationEn": "Be used to is followed by verb-ing (working), never the base verb.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-15-q6",
+      "questionEn": "Complete the past discontinued habit: I ___ at ten every night before this job.",
+      "questionAr": "أكمل العادة الماضية المنقطعة: I ___ at ten every night before this job.",
+      "options": [
+        "am used to sleeping",
+        "used to sleep",
+        "get used to sleep",
+        "used to sleeping"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "للعادة الماضية التي توقفت نستخدم used to + الفعل المجرد (sleep).",
+      "explanationEn": "Past discontinued habits use used to + base verb: used to sleep.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-15-q7",
+      "questionEn": "Which sentence shows the PROCESS of adapting?",
+      "questionAr": "أي جملة تصف عملية التأقلم التدريجي؟",
+      "options": [
+        "I used to wake up at eight.",
+        "I'm still getting used to waking up at eight.",
+        "I used to waking up at eight.",
+        "I'm get used to wake up at eight."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "التعبير get used to + verb-ing يصف عملية التأقلم المستمرة.",
+      "explanationEn": "Get used to + verb-ing expresses the gradual process of adapting.",
+      "testsGrammar": true
+    }
+  ]
+}

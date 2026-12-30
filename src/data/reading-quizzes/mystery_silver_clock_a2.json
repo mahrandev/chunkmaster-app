@@ -1,0 +1,146 @@
+{
+  "bookId": "mystery_silver_clock_a2",
+  "mode": "book",
+  "questions": [
+    {
+      "id": "mystery_silver_clock_a2_q1",
+      "questionEn": "What weather event was happening outside the Harbor View Hotel?",
+      "questionAr": "ما هي حالة الطقس التي كانت تحدث خارج فندق هاربور فيو؟",
+      "options": [
+        "A heavy snowstorm",
+        "A fierce autumn rainstorm",
+        "A hot sunny afternoon",
+        "A dry summer drought"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The text states that fierce autumn rain tapped against the windows while a coastal storm howled outside.",
+      "explanationAr": "يذكر النص أن مطر الخريف الشديد كان يقرع النوافذ بينما كانت العاصفة الساحلية تعوي في الخارج."
+    },
+    {
+      "id": "mystery_silver_clock_a2_q2",
+      "questionEn": "What famous treasure stood proudly in the center of the main lounge?",
+      "questionAr": "ما هو الكنز الشهير الذي وقف بفخر في وسط الصالة الرئيسية؟",
+      "options": [
+        "A gold painting",
+        "An antique silver table clock",
+        "A large diamond ring",
+        "A bronze statue"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The center of the main lounge held the hotel's famous treasure: an antique silver table clock.",
+      "explanationAr": "كان في وسط الصالة الرئيسية كنز الفندق الشهير: ساعة طاولة فضية أثرية."
+    },
+    {
+      "id": "mystery_silver_clock_a2_q3",
+      "questionEn": "Why did all the electric lamps flicker off during Chapter 2?",
+      "questionAr": "لماذا انطفأت جميع المصابيح الكهربائية أثناء الفصل الثاني؟",
+      "options": [
+        "Because someone turned off the main switch",
+        "Because of a sudden crash of thunder",
+        "Because the hotel ran out of money",
+        "Because the lightbulbs broke"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "A sudden crash of thunder shook the hotel roof, causing every electric lamp to flicker off for ten seconds.",
+      "explanationAr": "هزت ضربة رعد مفاجئة سقف الفندق، مما أدى إلى انطفاء كل مصباح كهربائي لمدة عشر ثوانٍ."
+    },
+    {
+      "id": "mystery_silver_clock_a2_q4",
+      "questionEn": "Who discovered the tiny wet footprints and flour dust near the side glass door?",
+      "questionAr": "من اكتشف آثار الأقدام الرطبة الصغيرة وغبار الدقيق بالقرب من باب الجانب الزجاجي؟",
+      "options": [
+        "Mr. Benson",
+        "Chef Marco",
+        "Detective Clara Wells",
+        "Dr. Sami"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Clara carefully walked around the ground floor and discovered the wet footprints and flour dust.",
+      "explanationAr": "تجولت كلارا بحذر في الطابق الأرضي واكتشفت آثار الأقدام الرطبة وغبار الدقيق."
+    },
+    {
+      "id": "mystery_silver_clock_a2_q5",
+      "questionEn": "What item did Clara find dropped under a fern leaf outside the greenhouse?",
+      "questionAr": "ما هو الغرض الذي وجدته كلارا ساقطاً تحت ورقة سرخس خارج الصوبة الزجاجية؟",
+      "options": [
+        "A small silver key",
+        "A gold coin",
+        "A pocket watch",
+        "A fountain pen"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "Clara found one small silver key dropped under a fern leaf outside the greenhouse.",
+      "explanationAr": "وجدت كلارا مفتاحاً فضياً صغيراً ساقطاً تحت ورقة سرخس خارج الصوبة الزجاجية."
+    },
+    {
+      "id": "mystery_silver_clock_a2_q6",
+      "questionEn": "Where did Chef Marco find half of a blue paper train ticket?",
+      "questionAr": "أين وجد الشيف ماركو نصف تذكرة قطار ورقية زرقاء؟",
+      "options": [
+        "Inside the refrigerator",
+        "Underneath a baking tray",
+        "Beside the flour bin in a trash basket",
+        "On the dining room floor"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "A small trash basket beside the flour bin contained half of a blue paper train ticket.",
+      "explanationAr": "احتوى سرس مهملات صغير بجوار صندوق الدقيق على نصف تذكرة قطار ورقية زرقاء."
+    },
+    {
+      "id": "mystery_silver_clock_a2_q7",
+      "questionEn": "What secret feature was discovered beneath the velvet cloth on the clock's stand?",
+      "questionAr": "ما هي الميزة السرية التي تم اكتشافها تحت قماش المخمل على حامل الساعة؟",
+      "options": [
+        "A hidden map",
+        "A watchmaker's serial card with numbers '1824 — J.W.'",
+        "A secret password",
+        "A box of diamonds"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Underneath the velvet cloth lay a crisp white paper slip with tiny engraved numbers: '1824 — J.W.'",
+      "explanationAr": "تحت قماش المخمل، كانت هناك قصاصة ورقية بيضاء نقشت عليها أرقام صغيرة: '1824 — J.W.'"
+    },
+    {
+      "id": "mystery_silver_clock_a2_q8",
+      "questionEn": "Why did Dr. Sami take the silver clock?",
+      "questionAr": "لماذا أخذ الدكتور سامي الساعة الفضية؟",
+      "options": [
+        "To sell it for a lot of money",
+        "To get a lost family letter sealed inside its base",
+        "To play a trick on the hotel manager",
+        "To give it to a museum in London"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Dr. Sami explained he wanted to retrieve a lost family letter since his great-grandfather was the watchmaker J.W.",
+      "explanationAr": "أوضح الدكتور سامي أنه أراد استرجاع رسالة عائلية ضائعة لأن جده الأكبر كان صانع الساعات J.W."
+    },
+    {
+      "id": "mystery_silver_clock_a2_q9",
+      "questionEn": "How did Dr. Sami open the antique silver clock to retrieve the item?",
+      "questionAr": "كيف فتح الدكتور سامي الساعة الفضية الأثرية لاسترجاع الغرض؟",
+      "options": [
+        "By breaking the glass with a hammer",
+        "By using the tiny silver key Clara found outside",
+        "By twisting the clock hands backwards",
+        "By asking Mr. Benson for the master code"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Dr. Sami used the tiny silver key that Clara had found outside to open the clock.",
+      "explanationAr": "استخدم الدكتور سامي المفتاح الفضي الصغير الذي وجدته كلارا في الخارج لفتح الساعة."
+    },
+    {
+      "id": "mystery_silver_clock_a2_q10",
+      "questionEn": "What happened at six o'clock as sunrise broke through the clouds?",
+      "questionAr": "ما الذي حدث في تمام الساعة السادسة عندما شروق الشمس عبر السحب؟",
+      "options": [
+        "The police arrived to arrest everyone",
+        "The hotel lost power again",
+        "The antique silver clock chimed six joyful notes",
+        "The storm started blowing harder"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "At six o'clock, the antique silver clock chimed six joyful notes while everyone shared croissants.",
+      "explanationAr": "في تمام الساعة السادسة، دقت الساعة الفضية الأثرية ست نغمات مبهجة بينما شارك الجميع الكرواسون."
+    }
+  ]
+}

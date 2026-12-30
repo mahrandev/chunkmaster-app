@@ -1,0 +1,376 @@
+{
+  "id": "b1-listening-01",
+  "level": "B1",
+  "orderInLevel": 1,
+  "titleAr": "الاستعداد لمعرض الابتكار",
+  "titleEn": "Preparing for the Innovation Fair",
+  "scenarioAr": "يتعاون قائد الفريق حازم والباحثة ندى ومصمم الجرافيك زياد لتجهيز مشروع الطاقة الشمسية قبل معرض يوم الجمعة. يتحدثون عن المدة التي قضوها في الاختبار والتصميم، ويكتشفون تقلّباً في قراءة البطارية وغياب إيصال الميزانية قبل أن يحلوها معاً.",
+  "scenarioEn": "Team lead Hazem, science researcher Nada, and graphic designer Ziad prepare their solar-sensor showcase ahead of Friday's innovation fair. After hours of testing and poster work, they spot a sudden battery drop and a missing hardware receipt and solve both problems together.",
+  "shortScenarioAr": "يعمل حازم وندى وزياد على حل أعطال المستشعر وإيصال الميزانية قبل المعرض.",
+  "shortScenarioEn": "Hazem, Nada, and Ziad rush to fix sensor and receipt issues before Friday's fair.",
+  "topicAr": "المضارع التام المستمر مع for و since",
+  "shortTopicEn": "Present Perfect Continuous",
+  "shortTopicAr": "المضارع التام المستمر",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Hazem",
+      "roleEn": "Team Lead",
+      "roleAr": "قائد الفريق",
+      "voice": "apollo",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Nada",
+      "roleEn": "Science Researcher",
+      "roleAr": "باحثة علمية",
+      "voice": "thalia",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Ziad",
+      "roleEn": "Graphic Designer",
+      "roleAr": "مصمم جرافيك",
+      "voice": "draco",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b1-01-t1",
+      "speaker": "A",
+      "text": "Nada, you look exhausted! How long have you been testing that solar sensor prototype today?",
+      "translationAr": "ندى، تبدين مرهقة! منذ متى وأنتِ تختبرين نموذج مستشعر الطاقة الشمسية اليوم؟"
+    },
+    {
+      "id": "b1-01-t2",
+      "speaker": "B",
+      "text": "I've been adjusting the sensor readings since seven o'clock this morning without a real break.",
+      "translationAr": "أقوم بضبط قراءات المستشعر منذ الساعة السابعة صباحاً دون استراحة حقيقية."
+    },
+    {
+      "id": "b1-01-t3",
+      "speaker": "C",
+      "text": "No wonder! I've been designing our display poster and rehearsing the pitch since Monday afternoon.",
+      "translationAr": "لا عجب! وأنا أصمم ملصق العرض وأتدرب على العرض التقديمي منذ عصر الإثنين."
+    },
+    {
+      "id": "b1-01-t4",
+      "speaker": "A",
+      "text": "You're both putting in huge effort. Have our efficiency numbers been climbing steadily this week?",
+      "translationAr": "كلاكما يبذل جهداً كبيراً. هل أرقام الكفاءة لدينا ترتفع بثبات هذا الأسبوع؟"
+    },
+    {
+      "id": "b1-01-t5",
+      "speaker": "B",
+      "text": "They've been climbing steadily for three days, though something odd started happening ten minutes ago.",
+      "translationAr": "ترتفع بثبات منذ ثلاثة أيام، رغم أن شيئاً غريباً بدأ يحدث قبل عشر دقائق."
+    },
+    {
+      "id": "b1-01-t6",
+      "speaker": "C",
+      "text": "Wait—why is the red battery warning blinking? Has the backup pack been draining too fast?",
+      "translationAr": "انتظرا، لماذا يومض تحذير البطارية الأحمر؟ هل البطارية الاحتياطية تستنزف بسرعة زائدة؟"
+    },
+    {
+      "id": "b1-01-t7",
+      "speaker": "A",
+      "text": "Yes, the voltage has been dropping since we plugged in the extra lamp on the bench.",
+      "translationAr": "نعم، الجهد ينخفض منذ أن وصلنا المصباح الإضافي على الطاولة."
+    },
+    {
+      "id": "b1-01-t8",
+      "speaker": "B",
+      "text": "Good catch! Also, I haven't been logging the shade tests properly because I kept rushing.",
+      "translationAr": "ملاحظة ممتازة! كما أنني لم أكن أسجل اختبارات الظل بدقة لأنني كنت أتعجل."
+    },
+    {
+      "id": "b1-01-t9",
+      "speaker": "C",
+      "text": "Hey, Hazem, the fair treasurer has been waiting for our hardware receipt for two hours!",
+      "translationAr": "يا حازم، أمين صندوق المعرض ينتظر إيصال الأجهزة منذ ساعتين!"
+    },
+    {
+      "id": "b1-01-t10",
+      "speaker": "A",
+      "text": "Oh no! I've been struggling to keep our budget spreadsheet updated and forgot that receipt inside my jacket.",
+      "translationAr": "يا إلهي! كنت أواجه صعوبة في تحديث جدول الميزانية ونسيت ذلك الإيصال داخل سترتي."
+    },
+    {
+      "id": "b1-01-t11",
+      "speaker": "B",
+      "text": "At least it's right here! Meanwhile, Ziad, have you been using the updated logo on the slides?",
+      "translationAr": "على الأقل هو هنا! وفي الوقت نفسه يا زياد، هل كنت تستخدم الشعار المحدّث في الشرائح؟"
+    },
+    {
+      "id": "b1-01-t12",
+      "speaker": "C",
+      "text": "Absolutely—I've been double-checking every slide and color code for the past hour.",
+      "translationAr": "بالتأكيد—كنت أراجع كل شريحة ورمز لون طوال الساعة الماضية."
+    },
+    {
+      "id": "b1-01-t13",
+      "speaker": "A",
+      "text": "I'll unplug that lamp now and photograph the receipt so I can email it immediately.",
+      "translationAr": "سأفصل ذلك المصباح الآن وأصوّر الإيصال كي أرسله بالبريد فوراً."
+    },
+    {
+      "id": "b1-01-t14",
+      "speaker": "B",
+      "text": "Look at the screen already—the battery level has been stabilizing since you switched off the lamp!",
+      "translationAr": "انظرا إلى الشاشة بالفعل—مستوى البطارية يستقر منذ أن أطفأت المصباح!"
+    },
+    {
+      "id": "b1-01-t15",
+      "speaker": "C",
+      "text": "Brilliant! I've been worried we'd miss Friday's setup slot, but we're back on track now.",
+      "translationAr": "رائع! كنت قلقاً أن يفوتنا موعد تجهيز الجمعة، لكننا عدنا إلى المسار الصحيح الآن."
+    },
+    {
+      "id": "b1-01-t16",
+      "speaker": "A",
+      "text": "Email sent! And notice how hard it has been raining outside for twenty minutes.",
+      "translationAr": "تم إرسال البريد! ولاحظا مدى غزارة المطر بالخارج منذ عشرين دقيقة."
+    },
+    {
+      "id": "b1-01-t17",
+      "speaker": "B",
+      "text": "Then we shouldn't walk across campus right now. Let's order warm tea and rehearse once more.",
+      "translationAr": "إذن لا ينبغي أن نمشي عبر الحرم الآن. لنطلب شاياً دافئاً ونتدرب مرة أخرى."
+    },
+    {
+      "id": "b1-01-t18",
+      "speaker": "C",
+      "text": "Sounds perfect—we've been preparing for this fair all month, and we're finally ready to shine!",
+      "translationAr": "يبدو مثالياً—نحن نستعد لهذا المعرض طوال الشهر، وأخيراً أصبحنا مستعدين للتألق!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Focus on an activity that began in the past and is still ongoing or just stopped, using for and since.",
+    "roleAr": "تُستخدم للتركيز على نشاط بدأ في الماضي وما زال مستمراً أو انتهى للتو مع for وsince.",
+    "topicEn": "Present Perfect Continuous (for / since)",
+    "topicAr": "المضارع التام المستمر لوصف نشاط بدأ في الماضي وما زال مستمراً",
+    "patternFormula": "have / has + been + verb-ing | hasn't / haven't been + verb-ing | How long have / has + subject + been + verb-ing? | for + duration / since + starting point",
+    "explanationAr": "نستخدم المضارع التام المستمر للتركيز على استمرار النشاط ومدته من الماضي حتى الآن، مع الصيغة have/has been + verb-ing. نضع for قبل المدة الزمنية المحسوبة (for three days, for two hours, for twenty minutes)، ونضع since قبل نقطة البداية الزمنية (since seven o'clock, since Monday afternoon, since you switched off the lamp). وفي النفي نستخدم haven't / hasn't been + verb-ing، وفي السؤال نستخدم How long have / has ... been + verb-ing?",
+    "explanationEn": "Use Present Perfect Continuous (have/has been + verb-ing) to focus on an activity that started in the past and is still happening now or just stopped. Use for before a length of time (for three days, for two hours). Use since before a starting point (since seven o'clock, since Monday). In negatives use haven't/hasn't been + verb-ing; in questions ask How long have/has you been + verb-ing?",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "How long have you been testing",
+        "noteAr": "سؤال عن مدة النشاط المستمر بصيغة How long have you been + -ing.",
+        "noteEn": "Ask about ongoing duration with How long have you been + verb-ing."
+      },
+      {
+        "segmentIndex": 1,
+        "highlight": "I've been adjusting the sensor readings since seven o'clock",
+        "noteAr": "نستخدم since قبل نقطة بداية محددة (السابعة صباحاً).",
+        "noteEn": "Use since before a specific starting point (seven o'clock)."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "They've been climbing steadily for three days",
+        "noteAr": "نستخدم for قبل المدة الزمنية المحسوبة (ثلاثة أيام).",
+        "noteEn": "Use for before a period of time (three days)."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "I haven't been logging",
+        "noteAr": "صيغة النفي: haven't + been + verb-ing.",
+        "noteEn": "Negative form uses haven't + been + verb-ing."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "solar sensor prototype",
+      "ipa": "/ˈsoʊlər ˈsensər ˈproʊtətaɪp/",
+      "meaningEn": "an early test model of a light-powered sensor",
+      "meaningAr": "نموذج مستشعر طاقة شمسية",
+      "wordType": "noun phrase",
+      "example": "Nada tested the solar sensor prototype all morning."
+    },
+    {
+      "chunk": "without a real break",
+      "ipa": "/wɪðˈaʊt ə rɪəl breɪk/",
+      "meaningEn": "working continuously without resting properly",
+      "meaningAr": "دون استراحة حقيقية",
+      "wordType": "phrase",
+      "example": "She worked since seven without a real break."
+    },
+    {
+      "chunk": "display poster",
+      "ipa": "/dɪˈspleɪ ˈpoʊstər/",
+      "meaningEn": "a large printed board explaining a project",
+      "meaningAr": "ملصق العرض",
+      "wordType": "noun phrase",
+      "example": "Ziad finished designing the display poster."
+    },
+    {
+      "chunk": "rehearsing the pitch",
+      "ipa": "/rɪˈhɜːrsɪŋ ðə pɪtʃ/",
+      "meaningEn": "practicing a short project presentation aloud",
+      "meaningAr": "يتدرّب على العرض التقديمي",
+      "wordType": "verb phrase",
+      "example": "He has been rehearsing the pitch since Monday."
+    },
+    {
+      "chunk": "climbing steadily",
+      "ipa": "/ˈklaɪmɪŋ ˈstedɪli/",
+      "meaningEn": "rising smoothly and consistently over time",
+      "meaningAr": "يرتفع بثبات",
+      "wordType": "verb phrase",
+      "example": "Our efficiency numbers have been climbing steadily."
+    },
+    {
+      "chunk": "draining too fast",
+      "ipa": "/ˈdreɪnɪŋ tuː fæst/",
+      "meaningEn": "losing battery power much quicker than expected",
+      "meaningAr": "يستنزف الطاقة بسرعة زائدة",
+      "wordType": "verb phrase",
+      "example": "The extra lamp caused the battery to start draining too fast."
+    },
+    {
+      "chunk": "hardware receipt",
+      "ipa": "/ˈhɑːrdwer rɪˈsiːt/",
+      "meaningEn": "the proof of payment for bought parts or equipment",
+      "meaningAr": "إيصال شراء الأجهزة",
+      "wordType": "noun phrase",
+      "example": "The treasurer waited two hours for the hardware receipt."
+    },
+    {
+      "chunk": "budget spreadsheet",
+      "ipa": "/ˈbʌdʒɪt ˈspredʃiːt/",
+      "meaningEn": "a table tracking costs and remaining money",
+      "meaningAr": "جدول الميزانية",
+      "wordType": "noun phrase",
+      "example": "Hazem struggled to update the budget spreadsheet."
+    },
+    {
+      "chunk": "back on track",
+      "ipa": "/bæk ɑːn træk/",
+      "meaningEn": "returning to good progress after a setback",
+      "meaningAr": "العودة للمسار الصحيح",
+      "wordType": "idiom",
+      "example": "Once the warning stopped, they were back on track."
+    },
+    {
+      "chunk": "ready to shine",
+      "ipa": "/ˈredi tə ʃaɪn/",
+      "meaningEn": "fully prepared to perform really well",
+      "meaningAr": "مستعد للتألق",
+      "wordType": "phrase",
+      "example": "After a month of work, the team is ready to shine."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b1-01-q1",
+      "questionEn": "What caused the battery voltage to drop suddenly?",
+      "questionAr": "ما الذي سبّب انخفاض جهد البطارية فجأة؟",
+      "options": [
+        "Rain entered the lab",
+        "They plugged in the extra lamp on the bench",
+        "Nada dropped the sensor",
+        "Ziad edited the slides"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال حازم إن الجهد بدأ ينخفض منذ توصيل المصباح الإضافي على الطاولة.",
+      "explanationEn": "Hazem says the voltage dropped after plugging in the extra lamp on the bench."
+    },
+    {
+      "id": "b1-01-q2",
+      "questionEn": "Where did Hazem leave the missing hardware receipt?",
+      "questionAr": "أين ترك حازم إيصال الأجهزة المفقود؟",
+      "options": [
+        "At the treasurer's desk",
+        "Inside his jacket",
+        "Under the display poster",
+        "Beside the solar bench"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "اعترف حازم أنه نسي الإيصال داخل سترته.",
+      "explanationEn": "Hazem realizes he forgot the hardware receipt inside his jacket."
+    },
+    {
+      "id": "b1-01-q3",
+      "questionEn": "Who has been designing the display poster since Monday afternoon?",
+      "questionAr": "من كان يصمم ملصق العرض منذ عصر الإثنين؟",
+      "options": [
+        "Hazem",
+        "Nada",
+        "Ziad, the graphic designer",
+        "The fair treasurer"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "زياد مصمم الجرافيك هو من صمم ملصق العرض وتدرّب على التقديم منذ الإثنين.",
+      "explanationEn": "Ziad says he has been designing the display poster and rehearsing the pitch since Monday."
+    },
+    {
+      "id": "b1-01-q4",
+      "questionEn": "Why do they decide to stay inside and rehearse once more?",
+      "questionAr": "لماذا قرروا البقاء بالداخل والتدرب مرة أخرى؟",
+      "options": [
+        "The email failed to send",
+        "It has been raining heavily outside for twenty minutes",
+        "The treasurer closed the hall",
+        "The poster tore"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "لاحظ حازم أن المطر يهطل بغزارة منذ عشرين دقيقة فقرروا طلب الشاي والبقاء بالداخل.",
+      "explanationEn": "Hazem notes it has been raining heavily outside for twenty minutes."
+    },
+    {
+      "id": "b1-01-q5",
+      "questionEn": "Which sentence uses 'for' or 'since' correctly?",
+      "questionAr": "أي جملة تستخدم for أو since بشكل صحيح؟",
+      "options": [
+        "It has been raining since twenty minutes.",
+        "She has been testing it for seven o'clock.",
+        "Our readings have been climbing steadily for three days.",
+        "He has been rehearse since Monday."
+      ],
+      "correctIndex": 2,
+      "explanationAr": "نستخدم for قبل المدة المحسوبة (three days) ونضع -ing بعد been.",
+      "explanationEn": "Use for before a duration (three days) and verb-ing after been.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-01-q6",
+      "questionEn": "Choose the correct question form:",
+      "questionAr": "اختر صيغة السؤال الصحيحة:",
+      "options": [
+        "How long you have been testing the sensor?",
+        "How long have you been testing the sensor?",
+        "How many have you been testing the sensor?",
+        "How long have you tested been the sensor?"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "في السؤال عن مدة النشاط نضع have قبل الفاعل: How long have you been + -ing?",
+      "explanationEn": "Place have before the subject: How long have you been testing?",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-01-q7",
+      "questionEn": "Complete the negative sentence: I ___ logging the shade tests properly.",
+      "questionAr": "أكمل الجملة المنفية: I ___ logging the shade tests properly.",
+      "options": [
+        "haven't been",
+        "hasn't been",
+        "haven't be",
+        "didn't been"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "الفاعل I يأخذ haven't been متبوعاً بـ verb-ing.",
+      "explanationEn": "With I, the negative form is haven't been + verb-ing.",
+      "testsGrammar": true
+    }
+  ]
+}

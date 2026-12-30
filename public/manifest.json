@@ -1,0 +1,79 @@
+{
+  "id": "/",
+  "name": "ChunkMaster",
+  "short_name": "Chunk",
+  "description": "Master English vocabulary forever with FSRS spaced repetition, Gemini Neural TTS, CEFR level assessments, 8 career tracks, and 30s animation shadowing.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "categories": ["education", "productivity", "books"],
+  "icons": [
+    {
+      "src": "/pwa/icon-192.png?v=7",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa/icon-512.png?v=7",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa/icon-maskable-512.png?v=7",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/pwa/screenshot-mobile.png?v=7",
+      "sizes": "750x1334",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "ChunkMaster FSRS Flashcards & CEFR Level Test"
+    },
+    {
+      "src": "/pwa/screenshot-wide.png?v=7",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "ChunkMaster Career Vocabulary Tracks & Animation Shadowing"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Study Flashcards",
+      "short_name": "Study",
+      "description": "Review due flashcards with FSRS spaced repetition",
+      "url": "/study",
+      "icons": [{ "src": "/pwa/icon-192.png?v=7", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "CEFR Level Test",
+      "short_name": "Tests",
+      "description": "Measure your English CEFR level (A1-B2) free",
+      "url": "/tests",
+      "icons": [{ "src": "/pwa/icon-192.png?v=7", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Animation Shadowing",
+      "short_name": "Shadowing",
+      "description": "30-second animated pronunciation drills",
+      "url": "/practice/shadowing",
+      "icons": [{ "src": "/pwa/icon-192.png?v=7", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Guided Listening",
+      "short_name": "Listening",
+      "description": "Guided A1-B2 English dialogues with grammar in context",
+      "url": "/listening",
+      "icons": [{ "src": "/pwa/icon-192.png?v=7", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

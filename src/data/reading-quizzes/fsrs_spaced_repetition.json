@@ -1,0 +1,146 @@
+{
+  "bookId": "fsrs_spaced_repetition",
+  "mode": "book",
+  "questions": [
+    {
+      "id": "fsrs_spaced_repetition_q1",
+      "questionEn": "According to Hermann Ebbinghaus, what happens to memory retention over time without active reinforcement?",
+      "questionAr": "وفقاً لهيرمان إبنجهاوس، ماذا يحدث للاحتفاظ بالذاكرة بمرور الوقت دون تعزيز نشط؟",
+      "options": [
+        "It decays exponentially over time.",
+        "It remains completely stable indefinitely.",
+        "It improves through natural subconscious reflection.",
+        "It fluctuates randomly based on daily stress."
+      ],
+      "correctIndex": 0,
+      "explanationEn": "The text states that memory retention decays exponentially over time without active reinforcement.",
+      "explanationAr": "ينص النص على أن الاحتفاظ بالذاكرة يتلاشى بشكل أسي بمرور الوقت دون تعزيز نشط."
+    },
+    {
+      "id": "fsrs_spaced_repetition_q2",
+      "questionEn": "What was the main limitation of the SM-2 algorithm regarding user feedback?",
+      "questionAr": "ما هو القيد الرئيسي لخوارزمية SM-2 فيما يتعلق بتعليقات المستخدمين؟",
+      "options": [
+        "It increased review intervals too rapidly for hard cards.",
+        "It ignored user feedback completely.",
+        "It trapped the Ease Factor permanently low if a card was rated difficult once.",
+        "It required internet connectivity to calculate intervals."
+      ],
+      "correctIndex": 2,
+      "explanationEn": "SM-2 suffered from the Ease Factor trap where rating a card difficult dropped the factor permanently, causing review fatigue.",
+      "explanationAr": "عانت خوارزمية SM-2 من فخ عامل السهولة حيث كان تقييم البطاقة بأنها صعبة يخفض العامل بشكل دائم، مما يسبب إرهاق المراجعة."
+    },
+    {
+      "id": "fsrs_spaced_repetition_q3",
+      "questionEn": "Who introduced the Free Spaced Repetition Scheduler (FSRS) in 2022?",
+      "questionAr": "من الذي قدم مجدول التكرار المتباعد الحر (FSRS) في عام 2022؟",
+      "options": [
+        "Hermann Ebbinghaus",
+        "Piotr Wozniak",
+        "Jarrett Ye",
+        "An anonymous cognitive scientist"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Open-source developer Jarrett Ye introduced the Free Spaced Repetition Scheduler (FSRS) in 2022.",
+      "explanationAr": "قدم المطور مفتوح المصدر جاريت يي مجدول التكرار المتباعد الحر (FSRS) في عام 2022."
+    },
+    {
+      "id": "fsrs_spaced_repetition_q4",
+      "questionEn": "What are the three components of the DSR memory model used by FSRS?",
+      "questionAr": "ما هي المكونات الثلاثة لنموذج ذاكرة DSR الذي يستخدمه FSRS؟",
+      "options": [
+        "Speed, Capacity, and Retrieval",
+        "Difficulty, Stability, and Retrievability",
+        "Duration, Strength, and Recall",
+        "Depth, Simplicity, and Retention"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The DSR model represents memory using Difficulty, Stability, and Retrievability.",
+      "explanationAr": "يمثل نموذج DSR الذاكرة باستخدام الصعوبة والاستقرار وقابلية الاسترجاع."
+    },
+    {
+      "id": "fsrs_spaced_repetition_q5",
+      "questionEn": "In the FSRS decay formula R = 2^(-t/S), what does the variable 't' represent?",
+      "questionAr": "في صيغة الاضمحلال لـ FSRS، R = 2^(-t/S)، ماذا يمثل المتغير 't'؟",
+      "options": [
+        "Target retention rate",
+        "Total number of reviews",
+        "Elapsed time in days since the last review",
+        "Temporary stability coefficient"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "The text defines 't' as the elapsed time in days since the last review.",
+      "explanationAr": "يعرف النص الحرف 't' بأنه الوقت المنقضي بالأيام منذ المراجعة الأخيرة."
+    },
+    {
+      "id": "fsrs_spaced_repetition_q6",
+      "questionEn": "At what typical target rate of Retrievability does the system schedule the next review?",
+      "questionAr": "عند أي معدل مستهدف نموذجي لقابلية الاسترجاع يجدول النظام المراجعة التالية؟",
+      "options": [
+        "50 percent",
+        "75 percent",
+        "90 percent",
+        "99 percent"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "The system schedules the next review when Retrievability drops to a target rate typically set at 90 percent.",
+      "explanationAr": "يجدول النظام المراجعة التالية عندما تنخفض قابلية الاسترجاع إلى معدل مستهدف يحدد عادة بنسبة 90 بالمائة."
+    },
+    {
+      "id": "fsrs_spaced_repetition_q7",
+      "questionEn": "What happens to a card's Stability when a user successfully reviews it?",
+      "questionAr": "ماذا يحدث لاستقرار البطاقة عندما يراجعها المستخدم بنجاح؟",
+      "options": [
+        "Stability increases, causing the memory to decay slower.",
+        "Stability drops to zero for immediate relearning.",
+        "Stability remains completely unchanged.",
+        "Stability converts into Difficulty."
+      ],
+      "correctIndex": 0,
+      "explanationEn": "If the review is successful, Stability increases, meaning the memory decays slower.",
+      "explanationAr": "إذا كانت المراجعة ناجحة، يزداد الاستقرار، مما يعني أن الذاكرة تتلاشى بشكل أبطأ."
+    },
+    {
+      "id": "fsrs_spaced_repetition_q8",
+      "questionEn": "Which metrics were used by researchers in comparison benchmarks to evaluate schedulers?",
+      "questionAr": "ما هي المقاييس التي استخدمها الباحثون في معايير المقارنة لتقييم المجدولات؟",
+      "options": [
+        "Processing speed and memory consumption",
+        "Logarithmic Loss (LogLoss) and Root Mean Square Error (RMSE)",
+        "User satisfaction score and daily login frequency",
+        "Flashcard creation time and deletion rate"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Researchers evaluated schedulers using Logarithmic Loss (LogLoss) and Root Mean Square Error (RMSE).",
+      "explanationAr": "قام الباحثون بتقييم المجدولات باستخدام الخسارة اللوغاريتمية (LogLoss) وجذر متوسط مربع الخطأ (RMSE)."
+    },
+    {
+      "id": "fsrs_spaced_repetition_q9",
+      "questionEn": "By what percentage does FSRS reduce LogLoss compared to SM-2?",
+      "questionAr": "بأي نسبة يقلل FSRS من الخسارة اللوغاريتمية مقارنة بـ SM-2؟",
+      "options": [
+        "Ten to twenty percent",
+        "Thirty to forty percent",
+        "Fifty to sixty percent",
+        "Seventy to eighty percent"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The results showed that FSRS reduces LogLoss by thirty to forty percent compared to SM-2.",
+      "explanationAr": "أظهرت النتائج أن FSRS يقلل من الخسارة اللوغاريتمية بنسبة ثلاثين إلى أربعين بالمائة مقارنة بـ SM-2."
+    },
+    {
+      "id": "fsrs_spaced_repetition_q10",
+      "questionEn": "What is one major practical benefit of transitioning from SM-2 to FSRS for learners?",
+      "questionAr": "ما هي إحدى الفوائد العملية الرئيسية للانتقال من SM-2 إلى FSRS للمتعلمين؟",
+      "options": [
+        "It completely eliminates the need to review vocabulary.",
+        "It reduces the daily review workload by up to thirty percent while maintaining retention.",
+        "It forces users to memorize words twice as fast.",
+        "It automatically translates foreign words into native languages."
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Transitioning from SM-2 to FSRS can reduce the daily review workload by up to thirty percent while maintaining retention.",
+      "explanationAr": "يمكن أن يؤدي الانتقال من SM-2 إلى FSRS إلى تقليل عبء عمل المراجعة اليومية بنسبة تصل إلى ثلاثين بالمائة مع الحفاظ على الاحتفاظ."
+    }
+  ]
+}

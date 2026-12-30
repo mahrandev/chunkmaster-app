@@ -1,0 +1,32 @@
+name: Content or Translation Fix
+description: Fix an English/Arabic translation, word type badge, dialogue line, or quiz item
+labels: ["content"]
+body:
+  - type: dropdown
+    id: section
+    attributes:
+      label: Course or section
+      options:
+        - Vocabulary (A1–B2)
+        - Guided Listening
+        - Graded Reading
+        - Shadowing
+        - Career Tracks
+        - Podcasts
+        - Dictionary
+        - UI Translation (EN/AR)
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Page URL or item ID
+      placeholder: "e.g. /listening/a1-listening-04 or /dictionary?q=..."
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Current text vs. suggested correction
+    validations:
+      required: true

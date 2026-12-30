@@ -1,0 +1,146 @@
+{
+  "bookId": "habit_loops_spaced_repetition",
+  "mode": "book",
+  "questions": [
+    {
+      "id": "habit_loops_spaced_repetition_q1",
+      "questionEn": "Why do the majority of language learners abandon their goals early?",
+      "questionAr": "لماذا يتخلى غالبية متعلمي اللغة عن أهدافهم مبكرًا؟",
+      "options": [
+        "They rely on temporary motivation instead of building automatic habits.",
+        "They lack the financial resources to buy study materials.",
+        "They are forced to study too many languages at the same time.",
+        "Their brains are not capable of learning new vocabulary."
+      ],
+      "correctIndex": 0,
+      "explanationEn": "The text explains that learners fail because they depend on motivation and willpower, which are transient emotional states, rather than automatic habits.",
+      "explanationAr": "يوضح النص أن المتعلمين يفشلون لأنهم يعتمدون على الدافع وقوة الإرادة، وهما حالتان عاطفيتان مؤقتتان، بدلًا من بناء عادات تلقائية."
+    },
+    {
+      "id": "habit_loops_spaced_repetition_q2",
+      "questionEn": "According to Charles Duhigg, which three components form the Habit Loop?",
+      "questionAr": "وفقًا لتشارلز دوهيج، ما هي المكونات الثلاثة التي تشكل حلقة العادة؟",
+      "options": [
+        "Input, Output, and Memory",
+        "Cue, Routine, and Reward",
+        "Desire, Action, and Result",
+        "Planning, Execution, and Review"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The text states that the habit loop is a three-step cycle consisting of a Cue, a Routine, and a Reward.",
+      "explanationAr": "يذكر النص أن حلقة العادة هي دورة من ثلاث خطوات تتكون من الإشارة (Cue)، والروتين (Routine)، والمكافأة (Reward)."
+    },
+    {
+      "id": "habit_loops_spaced_repetition_q3",
+      "questionEn": "What does BJ Fogg's method of 'habit stacking' involve?",
+      "questionAr": "ما الذي تتضمنه طريقة 'تراكم العادات' (habit stacking) لبي جيه فوغ؟",
+      "options": [
+        "Doing several difficult tasks at the exact same moment",
+        "Studying continuously for hours without taking a break",
+        "Connecting a new habit to an already established routine",
+        "Replacing all of your old hobbies with study sessions"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Habit stacking involves linking a new habit to an existing routine, such as opening ChunkMaster right after pouring morning coffee.",
+      "explanationAr": "يتضمن تراكم العادات ربط عادة جديدة بروتين موجود مسبقًا، مثل فتح تطبيق ChunkMaster مباشرة بعد صب قهوة الصباح."
+    },
+    {
+      "id": "habit_loops_spaced_repetition_q4",
+      "questionEn": "How does James Clear's 'Two-Minute Rule' help learners maintain a routine?",
+      "questionAr": "كيف تساعد 'قاعدة الدقيقتين' لجيمس كلير المتعلمين في الحفاظ على الروتين؟",
+      "options": [
+        "It limits all language study to a maximum of two weeks.",
+        "It tests how quickly a student can read foreign text.",
+        "It requires students to learn two hundred words in two minutes.",
+        "It makes starting a habit so easy that saying no is nearly impossible."
+      ],
+      "correctIndex": 3,
+      "explanationEn": "The Two-Minute Rule suggests making a new routine so simple and easy to begin that a learner cannot say no to it.",
+      "explanationAr": "تقترح قاعدة الدقيقتين جعل الروتين الجديد بسيطًا وسهل البدء للغاية لدرجة أن المتعلم لا يستطيع رفضه."
+    },
+    {
+      "id": "habit_loops_spaced_repetition_q5",
+      "questionEn": "How does the FSRS algorithm assist learners in ChunkMaster?",
+      "questionAr": "كيف تساعد خوارزمية FSRS المتعلمين في تطبيق ChunkMaster؟",
+      "options": [
+        "By scheduling only due cards to prevent redundant reviews",
+        "By automatically translating foreign texts into your native language",
+        "By increasing the study session time to several hours each day",
+        "By correcting pronunciation mistakes using artificial intelligence"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "The text states that the FSRS algorithm schedules only cards that are due, ensuring time is not wasted on unnecessary reviews.",
+      "explanationAr": "يوضح النص أن خوارزمية FSRS تجدول البطاقات المستحقة فقط، مما يضمن عدم إضاعة الوقت في مراجعات غير ضرورية."
+    },
+    {
+      "id": "habit_loops_spaced_repetition_q6",
+      "questionEn": "Which psychological theory by B.F. Skinner explains why immediate rewards reinforce behaviors?",
+      "questionAr": "أي نظرية نفسية لـ ب. ف. سكينر تفسر سبب تعزيز المكافآت الفورية للسلوكيات؟",
+      "options": [
+        "Cognitive dissonance",
+        "Operant conditioning",
+        "Social learning",
+        "Classical psychoanalysis"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The passage references B.F. Skinner's operant conditioning, which explains that behaviors followed by immediate rewards are repeated.",
+      "explanationAr": "يشير النص إلى نظرية الإشراط الإجرائي لـ ب. ف. سكينر، والتي توضح أن السلوكيات المتبوعة بمكافآت فورية تتكرر."
+    },
+    {
+      "id": "habit_loops_spaced_repetition_q7",
+      "questionEn": "Which visual feature in ChunkMaster provides a dopamine release to reinforce learning?",
+      "questionAr": "ما هي الميزة المرئية في ChunkMaster التي تفرز الدوبامين لتعزيز التعلم؟",
+      "options": [
+        "A timer that forces you to read quickly",
+        "A list of grammar rules to memorize",
+        "A daily streak counter that increases with practice",
+        "A penalty counter that deducts points for wrong answers"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "The text mentions that watching your daily streak counter increment triggers small dopamine releases that reinforce the habit.",
+      "explanationAr": "يذكر النص أن مشاهدة عداد التتابع اليومي وهو يزداد تطلق دفعات صغيرة من الدوبامين التي تعزز العادة."
+    },
+    {
+      "id": "habit_loops_spaced_repetition_q8",
+      "questionEn": "What is the primary benefit of developing 'identity-based habits'?",
+      "questionAr": "ما هي الفائدة الأساسية لتطوير 'العادات القائمة على الهوية'؟",
+      "options": [
+        "It guarantees instant language fluency without practice.",
+        "It allows you to study only when you feel highly motivated.",
+        "It helps you compete against other learners on public leaderboards.",
+        "Consistency becomes part of who you are, requiring less willpower."
+      ],
+      "correctIndex": 3,
+      "explanationEn": "James Clear explains that adopting an identity such as 'I am a consistent learner' makes consistency an innate trait rather than an effort of willpower.",
+      "explanationAr": "يوضح جيمس كلير أن تبني هوية مثل 'أنا متعلم متسق' يجعل الاستمرارية جزءًا من ذاتك ولا تتطلب قوة إرادة."
+    },
+    {
+      "id": "habit_loops_spaced_repetition_q9",
+      "questionEn": "In the text, what does the word 'transient' mean when describing motivation?",
+      "questionAr": "في النص، ماذا تعني كلمة 'transient' عند وصف الدافع والحافز؟",
+      "options": [
+        "Lasting for only a short period of time",
+        "Extremely strong and permanent",
+        "Completely useless and harmful",
+        "Easy to maintain over many years"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "'Transient' means temporary and fleeting, contrasting with stable, sustainable habits.",
+      "explanationAr": "كلمة 'transient' تعني مؤقت وسريع الزوال، على عكس العادات المستقرة والمستدامة."
+    },
+    {
+      "id": "habit_loops_spaced_repetition_q10",
+      "questionEn": "According to the final paragraph, how is language fluency actually achieved?",
+      "questionAr": "وفقًا للفقرة الأخيرة، كيف تتحقق الطلاقة اللغوية في الواقع؟",
+      "options": [
+        "Through occasional marathon cramming sessions before exams",
+        "Through the compound effect of small, daily consistency",
+        "By spending six hours studying once every weekend",
+        "By relying purely on natural talent and good luck"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The author concludes that fluency is the compound interest of daily consistency rather than marathon cramming sessions.",
+      "explanationAr": "يخلص الكاتب إلى أن الطلاقة هي الفائدة التراكمية للاتساق اليومي وليست ناتجة عن جلسات الحشو المكثفة العرضية."
+    }
+  ]
+}

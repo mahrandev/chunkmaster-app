@@ -1,0 +1,376 @@
+{
+  "id": "b2-listening-14",
+  "level": "B2",
+  "orderInLevel": 14,
+  "titleAr": "توضيح سوء فهم في مراجعة المنتج",
+  "titleEn": "Clarifying a Miscommunication in a Product Review",
+  "scenarioAr": "يتقابل قائد المنتج حسام ومصممة التجربة ميار والمدير المالي آرثر لتصحيح سوء فهم أُثير بعد مراجعة المنتج ربع السنوية. يوضحون جوهر الخلاف باستخدام تراكيب التوكيد الدقيقة، ويؤكدون الرسائل التي أُرسلت بالفعل، ويتفقون على مهلة قصيرة لحسم التسعير.",
+  "scenarioEn": "Product lead Hossam, UX designer Mayar, and finance director Arthur clear up a misunderstanding following their quarterly product review. Using sharp clefts, emphatic 'do', and fronting, they pinpoint the real blocker, confirm which emails were actually sent, and agree on a brief pricing buffer.",
+  "shortScenarioAr": "يوضح حسام وميار وآرثر سوء فهم حول التسعير خلال مراجعة المنتج.",
+  "shortScenarioEn": "Hossam, Mayar, and Arthur resolve a pricing misunderstanding after a review.",
+  "topicAr": "أساليب التوكيد البلاغي (It-cleft / All-cleft / Emphatic do / Fronting)",
+  "shortTopicEn": "Advanced Emphasis & Clefts",
+  "shortTopicAr": "أساليب التوكيد والتقديم البلاغي",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Hossam",
+      "roleEn": "Product Lead",
+      "roleAr": "قائد منتج",
+      "voice": "hermes",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Mayar",
+      "roleEn": "UX Designer",
+      "roleAr": "مصممة تجربة مستخدم",
+      "voice": "cora",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Arthur",
+      "roleEn": "Finance Director",
+      "roleAr": "مدير مالي",
+      "voice": "jupiter",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b2-14-t1",
+      "speaker": "A",
+      "text": "Thanks for sitting down quickly. I want to clear the air—it was the pricing tier that sparked yesterday's debate, not the timeline.",
+      "translationAr": "شكراً لجلوسكما سريعاً. أريد تصفية الأجواء—إن شريحة التسعير هي التي أشعلت نقاش أمس، وليس الجدول الزمني."
+    },
+    {
+      "id": "b2-14-t2",
+      "speaker": "B",
+      "text": "Exactly! And for the record, I did send the updated checkout mockups to everyone on Tuesday morning.",
+      "translationAr": "بالضبط! وللعلم، لقد أرسلتُ بالفعل النماذج المحدثة لصفحة الدفع للجميع صباح الثلاثاء."
+    },
+    {
+      "id": "b2-14-t3",
+      "speaker": "C",
+      "text": "Wait, I see them in the shared folder now! Clearly it was my outdated email filter that hid your thread.",
+      "translationAr": "انتظرا، أراها في المجلد المشترك الآن! من الواضح أن مرشح بريدي القديم هو الذي أخفى سلسلتكِ."
+    },
+    {
+      "id": "b2-14-t4",
+      "speaker": "A",
+      "text": "Good—glad that's solved! All we need right now is a clean two-day buffer to test annual vs. monthly cards.",
+      "translationAr": "جيد—يسعدني حل ذلك! كل ما نحتاجه الآن هو مهلة يومين نظيفة لاختبار البطاقات السنوية مقابل الشهرية."
+    },
+    {
+      "id": "b2-14-t5",
+      "speaker": "B",
+      "text": "Hard though it was to cut two optional widgets, the simplified page does look dramatically calmer on phones.",
+      "translationAr": "ورغم صعوبة حذف أداتين اختياريتين، فإن الصفحة المبسّطة تبدو بالفعل أكثر هدوءاً بكثير على الهواتف."
+    },
+    {
+      "id": "b2-14-t6",
+      "speaker": "C",
+      "text": "Agreed! What the prototype lacked in flashy charts, it more than made up for in clarity.",
+      "translationAr": "متفق! وما افتقده النموذج الأولي من رسوم مبهرجة، عوّضه وأكثر في الوضوح."
+    },
+    {
+      "id": "b2-14-t7",
+      "speaker": "A",
+      "text": "Wait—Arthur, was it our legal team who flagged the automatic renewal sentence on mobile?",
+      "translationAr": "لحظة—آرثر، هل فريقنا القانوني هو من نبّه على جملة التجديد التلقائي في الهاتف؟"
+    },
+    {
+      "id": "b2-14-t8",
+      "speaker": "C",
+      "text": "No, it was actually compliance in London that asked for bolder reminder text before payment.",
+      "translationAr": "لا، بل فريق الامتثال في لندن هو من طلب نص تذكير أوضح قبل الدفع."
+    },
+    {
+      "id": "b2-14-t9",
+      "speaker": "B",
+      "text": "Oh! Easy fix. All that users want is one unmistakable line explaining how to pause a plan.",
+      "translationAr": "أوه! إصلاح سهل. كل ما يريده المستخدمون هو سطر واحد واضح يفسّر كيفية إيقاف الخطة مؤقتاً."
+    },
+    {
+      "id": "b2-14-t10",
+      "speaker": "A",
+      "text": "And we do owe our beta testers an apology for changing the preview price twice last week.",
+      "translationAr": "ونحن مدينون فعلاً لمختبري النسخة التجريبية باعتذار عن تغيير سعر المعاينة مرتين الأسبوع الماضي."
+    },
+    {
+      "id": "b2-14-t11",
+      "speaker": "C",
+      "text": "Fair point—confusing as that discount experiment was, it proved buyers ignore hidden annual savings.",
+      "translationAr": "نقطة عادلة—ورغم ما سببته تجربة الخصم من ارتباك، فإنها أثبتت أن المشترين يتجاهلون التوفير السنوي المخفي."
+    },
+    {
+      "id": "b2-14-t12",
+      "speaker": "B",
+      "text": "Right! It's showing the exact monthly equivalent beside the yearly total that finally made conversions rise.",
+      "translationAr": "صحيح! إن عرض المعادل الشهري الدقيق بجانب الإجمالي السنوي هو ما رفع التحويلات أخيراً."
+    },
+    {
+      "id": "b2-14-t13",
+      "speaker": "A",
+      "text": "Then let's lock that layout today. All I ask is that finance approve the rounded €19 figure by four.",
+      "translationAr": "إذن لنثبّت ذلك التصميم اليوم. كل ما أطلبه هو أن تعتمد المالية رقم 19 يورو المقرّب قبل الرابعة."
+    },
+    {
+      "id": "b2-14-t14",
+      "speaker": "C",
+      "text": "Consider it done—I really do appreciate how transparently both of you handled this follow-up.",
+      "translationAr": "اعتبره منجزاً—أنا أقدّر بالفعل مدى الشفافية التي تعاملتما بها في هذه المتابعة."
+    },
+    {
+      "id": "b2-14-t15",
+      "speaker": "B",
+      "text": "And next quarter, let's share a one-page pricing memo first—it's early alignment that prevents tense review calls.",
+      "translationAr": "وفي الربع القادم لنشارك مذكرة تسعير من صفحة واحدة أولاً—إن التوافق المبكر هو ما يمنع مكالمات المراجعة المتوترة."
+    },
+    {
+      "id": "b2-14-t16",
+      "speaker": "A",
+      "text": "Couldn't agree more. Strange though it sounds, clearing this up took ten minutes instead of ten emails!",
+      "translationAr": "لا أستطيع الاتفاق أكثر. ورغم غرابة ذلك، فقد استغرق توضيح الأمر عشر دقائق بدلاً من عشر رسائل بريد!"
+    },
+    {
+      "id": "b2-14-t17",
+      "speaker": "C",
+      "text": "Haha, always true! I'll circulate the signed €19 memo right after lunch so engineering can ship cleanly.",
+      "translationAr": "صحيح دائماً! سأعمم مذكرة الـ19 يورو الموقّعة بعد الغداء مباشرة كي يطلق فريق الهندسة التحديث بنظافة."
+    },
+    {
+      "id": "b2-14-t18",
+      "speaker": "B",
+      "text": "And I'll upload the bolder renewal text before three—smooth ending to a bumpy morning!",
+      "translationAr": "وسأرفع نص التجديد الأوضح قبل الثالثة—نهاية سلسة لصباح متعثر!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Spotlight the exact point of focus, correct misunderstandings forcefully, and open sentences persuasively.",
+    "roleAr": "تُستخدم لإبراز العنصر المحوري وتصحيح سوء الفهم بتأكيد واضح وتقديم العبارات ببلاغة.",
+    "topicEn": "Advanced Emphasis (It-clefts, All-clefts, Emphatic do & Fronting)",
+    "topicAr": "أساليب التوكيد البلاغي (It-cleft / All-cleft / Emphatic do / Fronting)",
+    "patternFormula": "It is/was + FOCUS + that/who + clause | All (that) + S + verb + is/was ... | S + do/does/did + base verb | Fronting: Adj + though/as + S + be | What + S + lacked..., S + made up for...",
+    "explanationAr": "أربع أدوات توكيد رفيعة في B2: (1) جملة It-cleft: لإبراز فكرة واحدة مقابل غيرها: It was the pricing tier that sparked the debate (للأشياء نستخدم that لا which!). (2) جملة All-cleft: لحصر المطلوب: All we need is a two-day buffer / All that users want is... (3) التأكيد بـ do / does / did في الجملة المثبتة لتصحيح سوء فهم أو إبراز الصدق: I DID send the mockups (ويجب إعادة الفعل للمصدر: خطأ I did sent!). (4) التقديم الأسلوبي (Fronting): Hard though it was... / Confusing as that experiment was... لنبرة إقناعية متوازنة.",
+    "explanationEn": "Four persuasive B2 emphasis tools: (1) It-cleft: 'It is/was + FOCUS + that/who + clause' (use 'that' for things/events, not 'which'). (2) All-cleft: 'All (that) + clause + is/was...' narrows down to the ONE thing needed. (3) Emphatic 'do/does/did + BASE VERB' affirms truth or corrects doubt (I DID send — NEVER 'I did sent'). (4) Fronting puts an adjective before 'though/as' for crisp contrast (Hard though it was...).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "it was the pricing tier that sparked",
+        "noteAr": "جملة It-cleft لتركيز الانتباه على السبب الحقيقي (شريحة التسعير) باستخدام that.",
+        "noteEn": "It-cleft spotlights 'the pricing tier' using 'that' rather than 'which'."
+      },
+      {
+        "segmentIndex": 1,
+        "highlight": "I did send",
+        "noteAr": "did التوكيدية في الجملة المثبتة + المصدر المجرد (send) لتصحيح سوء الفهم.",
+        "noteEn": "Emphatic 'did' + base verb firmly corrects a misunderstanding."
+      },
+      {
+        "segmentIndex": 3,
+        "highlight": "All we need right now is",
+        "noteAr": "All-cleft تحصر الاحتياج الوحيد وتبرزه في نهاية الجملة.",
+        "noteEn": "All-cleft narrows focus to the single thing required."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "Hard though it was",
+        "noteAr": "أسلوب التقديم (Fronting): صفة + though + فاعل + فعل لبلاغة التباين.",
+        "noteEn": "Concessive fronting places the adjective before 'though' for emphasis."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "clear the air",
+      "ipa": "/klɪr ði er/",
+      "meaningEn": "talk openly to remove tension or misunderstanding",
+      "meaningAr": "تصفية الأجواء وحل سوء الفهم",
+      "wordType": "idiom",
+      "example": "Hossam called a quick meeting to clear the air."
+    },
+    {
+      "chunk": "pricing tier",
+      "ipa": "/ˈpraɪsɪŋ tɪr/",
+      "meaningEn": "a specific price level offering a defined set of features",
+      "meaningAr": "شريحة تسعير",
+      "wordType": "noun phrase",
+      "example": "The pricing tier caused yesterday's lively debate."
+    },
+    {
+      "chunk": "for the record",
+      "ipa": "/fɔːr ðə ˈrekərd/",
+      "meaningEn": "said to make a fact officially clear to everyone",
+      "meaningAr": "للتوضيح وللعلم الرسمي",
+      "wordType": "phrase",
+      "example": "For the record, Mayar sent the mockups Tuesday."
+    },
+    {
+      "chunk": "two-day buffer",
+      "ipa": "/ˌtuː deɪ ˈbʌfər/",
+      "meaningEn": "two extra safe days built into a schedule for testing",
+      "meaningAr": "مهلة أمان ليومين",
+      "wordType": "noun phrase",
+      "example": "They asked for a two-day buffer before launch."
+    },
+    {
+      "chunk": "flashy charts",
+      "ipa": "/ˈflæʃi tʃɑːrts/",
+      "meaningEn": "eye-catching decorative graphs designed mainly for show",
+      "meaningAr": "رسوم بيانية مبهرجة",
+      "wordType": "noun phrase",
+      "example": "Clarity mattered more than flashy charts."
+    },
+    {
+      "chunk": "automatic renewal",
+      "ipa": "/ˌɔːtəˈmætɪk rɪˈnuːəl/",
+      "meaningEn": "a subscription setting that charges again without asking",
+      "meaningAr": "التجديد التلقائي للاشتراك",
+      "wordType": "noun phrase",
+      "example": "Compliance flagged the automatic renewal note."
+    },
+    {
+      "chunk": "monthly equivalent",
+      "ipa": "/ˈmʌnθli ɪˈkwɪvələnt/",
+      "meaningEn": "an annual plan's price divided by twelve months",
+      "meaningAr": "المعادل الشهري للسعر",
+      "wordType": "noun phrase",
+      "example": "Showing the monthly equivalent boosted conversions."
+    },
+    {
+      "chunk": "early alignment",
+      "ipa": "/ˈɜːrli əˈlaɪnmənt/",
+      "meaningEn": "agreeing on goals across teams before work begins",
+      "meaningAr": "التوافق المبكر بين الفرق",
+      "wordType": "noun phrase",
+      "example": "Early alignment prevents tense review calls."
+    },
+    {
+      "chunk": "circulate",
+      "ipa": "/ˈsɜːrkjəleɪt/",
+      "meaningEn": "send a document officially to everyone involved",
+      "meaningAr": "يعمّم وثيقة على الفريق",
+      "wordType": "verb",
+      "example": "Arthur will circulate the signed pricing memo."
+    },
+    {
+      "chunk": "bumpy morning",
+      "ipa": "/ˈbʌmpi ˈmɔːrnɪŋ/",
+      "meaningEn": "a morning full of small disruptions and friction",
+      "meaningAr": "صباح متعثر ومضطرب",
+      "wordType": "noun phrase",
+      "example": "Aligning on €19 gave a bumpy morning a smooth ending."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b2-14-q1",
+      "questionEn": "Why hadn't Arthur seen Mayar's updated checkout mockups earlier?",
+      "questionAr": "لماذا لم يرَ آرثر النماذج المحدثة لصفحة الدفع في وقت أبكر؟",
+      "options": [
+        "Mayar forgot to upload them",
+        "Arthur's outdated email filter hid the thread",
+        "Hossam deleted the shared folder",
+        "They were sent to legal only"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "اكتشف آرثر أن مرشح بريده القديم هو الذي أخفى سلسلة الرسائل.",
+      "explanationEn": "Arthur realizes it was his outdated email filter that hid Mayar's thread."
+    },
+    {
+      "id": "b2-14-q2",
+      "questionEn": "Who requested bolder reminder text about automatic renewal before payment?",
+      "questionAr": "من طلب نص تذكير أوضح بشأن التجديد التلقائي قبل الدفع؟",
+      "options": [
+        "The legal team",
+        "Beta testers",
+        "Compliance in London",
+        "Marketing interns"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "صحّح آرثر ظن حسام قائلاً إن فريق الامتثال في لندن هو من طلب النص الأوضح.",
+      "explanationEn": "Arthur clarifies that compliance in London requested bolder reminder text."
+    },
+    {
+      "id": "b2-14-q3",
+      "questionEn": "Who points out that showing the exact monthly equivalent beside the yearly total raised conversions?",
+      "questionAr": "من تشير إلى أن عرض المعادل الشهري الدقيق بجانب الإجمالي السنوي رفع التحويلات؟",
+      "options": [
+        "Hossam",
+        "Mayar, the UX designer",
+        "Arthur",
+        "A London lawyer"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "ميار هي التي أوضحت أن إظهار المعادل الشهري رفع التحويلات أخيراً.",
+      "explanationEn": "Mayar explains that displaying the exact monthly equivalent lifted conversions."
+    },
+    {
+      "id": "b2-14-q4",
+      "questionEn": "What final price figure does Hossam ask finance to approve by four o'clock?",
+      "questionAr": "ما رقم السعر النهائي الذي يطلب حسام من المالية اعتماده قبل الرابعة؟",
+      "options": [
+        "€9",
+        "€15",
+        "€19",
+        "€29"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "طلب حسام اعتماد رقم 19 يورو المقرّب قبل الساعة الرابعة.",
+      "explanationEn": "Hossam asks finance to approve the rounded €19 figure by four."
+    },
+    {
+      "id": "b2-14-q5",
+      "questionEn": "Choose the grammatically correct emphatic 'did' sentence:",
+      "questionAr": "اختر الجملة الصحيحة لاستخدام did التوكيدية:",
+      "options": [
+        "I did sent the mockups on Tuesday.",
+        "I did send the mockups on Tuesday.",
+        "I did sending the mockups on Tuesday.",
+        "I sent did the mockups on Tuesday."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "بعد did التوكيدية يعود الفعل إلى المصدر المجرد دائماً (did send).",
+      "explanationEn": "Emphatic 'did' must always be followed by the base verb: did send.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-14-q6",
+      "questionEn": "Which It-cleft sentence is formed accurately for an object/concept?",
+      "questionAr": "أي جملة توكيد بـ It مصاغة بشكل صحيح لغير العاقل؟",
+      "options": [
+        "It was the pricing tier which sparked debate.",
+        "It was the pricing tier that sparked debate.",
+        "Was the pricing tier that sparked debate.",
+        "It the pricing tier that sparked debate."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "في جملة It-cleft للأشياء والمفاهيم نستخدم It was + الشيء + that.",
+      "explanationEn": "Standard It-cleft sentences use 'that' (not 'which') after the focused thing.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-14-q7",
+      "questionEn": "Choose the correct concessive fronting structure:",
+      "questionAr": "اختر صيغة التقديم البلاغي الصحيحة للتباين:",
+      "options": [
+        "Though hard it was, the page looked calmer.",
+        "Hard though it was, the page looked calmer.",
+        "Hard although it was, the page looked calmer.",
+        "Was hard though it, the page looked calmer."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "في التقديم البلاغي تأتي الصفة أولاً ثم though أو as ثم الفاعل والفعل (Hard though it was).",
+      "explanationEn": "Concessive fronting places the adjective before 'though/as': Hard though it was.",
+      "testsGrammar": true
+    }
+  ]
+}

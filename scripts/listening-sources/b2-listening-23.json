@@ -1,0 +1,376 @@
+{
+  "id": "b2-listening-23",
+  "level": "B2",
+  "orderInLevel": 23,
+  "titleAr": "تقييم افتتاح معرض العمارة المستدامة",
+  "titleEn": "Reviewing an Architecture Exhibition Opening",
+  "scenarioAr": "تتأمل الصحفية هبة والمهندس المعماري عادل وأمينة المتحف ليلى ليلة افتتاح معرض العمارة المستدامة. يصفون النماذج المبهرة والتعب الشديد والطقس البارد والقاعات النظيفة باستخدام الصفات المتدرجة والقصوى ومعدلات الدرجة الدقيقة.",
+  "scenarioEn": "Arts journalist Heba, architect Adel, and museum curator Leila decompress after opening night at a sustainable architecture exhibition. Pairing gradable and extreme adjectives precisely—'very tired' vs. 'utterly exhausted', 'quite impossible' vs. 'fairly warm'—they celebrate hits and fix a tiny hallway lighting flaw.",
+  "shortScenarioAr": "يقيّم هبة وعادل وليلى ليلة افتتاح معرض العمارة المستدامة.",
+  "shortScenarioEn": "Heba, Adel, and Leila review opening night at an architecture exhibition.",
+  "topicAr": "الصفات المتدرجة مقابل القصوى ومعدلاتها (very مقابل absolutely وquite/rather)",
+  "shortTopicEn": "Gradable vs. Extreme Adjectives",
+  "shortTopicAr": "الصفات المتدرجة والقصوى ومعدلاتها",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Heba",
+      "roleEn": "Arts Journalist",
+      "roleAr": "صحفية فنية",
+      "voice": "cora",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Adel",
+      "roleEn": "Architect",
+      "roleAr": "مهندس معماري",
+      "voice": "draco",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Leila",
+      "roleEn": "Museum Curator",
+      "roleAr": "أمينة متحف",
+      "voice": "juno",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b2-23-t1",
+      "speaker": "A",
+      "text": "What an opening night! Honestly, I'm utterly exhausted, yet the timber pavilion looked absolutely breathtaking.",
+      "translationAr": "يا لها من ليلة افتتاح! بصراحة، أنا منهكة تماماً، لكن الجناح الخشبي بدا مذهلاً بكل معنى الكلمة."
+    },
+    {
+      "id": "b2-23-t2",
+      "speaker": "B",
+      "text": "Thank you, Heba! I'm very tired too, and honestly it felt completely impossible to finish assembling on Monday.",
+      "translationAr": "شكراً يا هبة! أنا متعب جداً أيضاً، وبصراحة بدا من المستحيل تماماً إنهاء التركيب يوم الإثنين."
+    },
+    {
+      "id": "b2-23-t3",
+      "speaker": "C",
+      "text": "And look how spotless the atrium still is—our cleaning crew did a brilliant job after three hundred guests!",
+      "translationAr": "وانظرا كم ما زال الفناء ناصع النظافة—لقد أدى طاقم النظافة عملاً رائعاً بعد ثلاثمئة ضيف!"
+    },
+    {
+      "id": "b2-23-t4",
+      "speaker": "A",
+      "text": "Wait, was the north courtyard freezing around eight, or was it just the stone breeze?",
+      "translationAr": "لحظة، هل كان الفناء الشمالي متجمداً من البرد قرب الثامنة، أم كان مجرد نسيم الحجر؟"
+    },
+    {
+      "id": "b2-23-t5",
+      "speaker": "B",
+      "text": "Oh, it was genuinely freezing out there—whereas inside the mud-brick dome it stayed fairly warm all evening.",
+      "translationAr": "أوه، كان قارس البرد حقاً بالخارج—بينما بقي الجو دافئاً نوعاً ما طوال المساء داخل قبة الطوب اللبن."
+    },
+    {
+      "id": "b2-23-t6",
+      "speaker": "C",
+      "text": "Right! Visitors were quite fascinated by that passive cooling trick; several students stayed nearly an hour.",
+      "translationAr": "صحيح! كان الزوار مفتونين تماماً بحيلة التبريد السلبي تلك؛ وبقي عدة طلاب قرابة ساعة."
+    },
+    {
+      "id": "b2-23-t7",
+      "speaker": "A",
+      "text": "I'm not surprised—the solar roof model was truly fascinating! Wait, the printed map was rather small though.",
+      "translationAr": "لستُ مندهشة—نموذج السقف الشمسي كان مذهلاً حقاً! لحظة، لكن الخريطة المطبوعة كانت صغيرة نوعاً ما."
+    },
+    {
+      "id": "b2-23-t8",
+      "speaker": "C",
+      "text": "Fair criticism! Our graphics team was furious when the print shop delivered undersized legends on Friday.",
+      "translationAr": "نقد عادل! كان فريق التصميم لدينا غاضباً جداً عندما سلّمت المطبعة مفاتيح خرائط صغيرة الجمعة."
+    },
+    {
+      "id": "b2-23-t9",
+      "speaker": "B",
+      "text": "I remember—I stayed quite calm, though honestly it looked totally absurd next to an enormous wall!",
+      "translationAr": "أتذكر—بقيتُ هادئاً نوعاً ما، رغم أن الأمر بدا سخيفاً تماماً بجانب جدار ضخم!"
+    },
+    {
+      "id": "b2-23-t10",
+      "speaker": "A",
+      "text": "Quick note for my review: were those recycled glass tiles expensive, or surprisingly affordable?",
+      "translationAr": "ملاحظة سريعة لمقالي: هل كانت بلاطات الزجاج المعاد تدويره باهظة أم ميسورة التكلفة بشكل مفاجئ؟"
+    },
+    {
+      "id": "b2-23-t11",
+      "speaker": "B",
+      "text": "Really affordable—in fact, they're slightly cheaper than imported marble and utterly waterproof outdoors.",
+      "translationAr": "ميسورة التكلفة حقاً—في الواقع هي أرخص قليلاً من الرخام المستورد ومقاومة للماء تماماً في الخارج."
+    },
+    {
+      "id": "b2-23-t12",
+      "speaker": "C",
+      "text": "Wait, Heba, I noticed you sounded quite worried about the dim lighting near the ramp exit.",
+      "translationAr": "انتظري يا هبة، لاحظتُ أنكِ بدوتِ قلقة نوعاً ما بشأن الإضاءة الخافتة قرب مخرج المنحدر."
+    },
+    {
+      "id": "b2-23-t13",
+      "speaker": "A",
+      "text": "Just slightly! An elderly couple looked pretty nervous walking down toward the dark cloakroom corridor.",
+      "translationAr": "قليلاً فقط! بدا زوجان كبيران في السن متوترَين بعض الشيء وهما ينزلان نحو ممر غرفة المعاطف المظلم."
+    },
+    {
+      "id": "b2-23-t14",
+      "speaker": "C",
+      "text": "Thank you for catching that! It's absolutely essential that we add two floor LEDs before doors open tomorrow.",
+      "translationAr": "شكراً لالتقاطكِ ذلك! من الضروري للغاية أن نضيف مصباحي LED أرضيين قبل فتح الأبواب غداً."
+    },
+    {
+      "id": "b2-23-t15",
+      "speaker": "B",
+      "text": "I'll bring warm battery strips at eight a.m.—zero drilling required, and totally safe on heritage stone.",
+      "translationAr": "سأحضر شرائط بطارية دافئة في الثامنة صباحاً—دون أي ثقب، وآمنة تماماً على الحجر التراثي."
+    },
+    {
+      "id": "b2-23-t16",
+      "speaker": "A",
+      "text": "And I'll photograph the enlarged wall maps too, once the printer drops off the giant vinyl copies.",
+      "translationAr": "وسأصوّر خرائط الجدران المكبّرة أيضاً بمجرد أن توصل المطبعة النسخ الضخمة."
+    },
+    {
+      "id": "b2-23-t17",
+      "speaker": "C",
+      "text": "Wonderful! Honestly, seeing children thrilled by clay bricks makes every late rehearsal completely worthwhile.",
+      "translationAr": "رائع! بصراحة، رؤية الأطفال مبهورين بطوب الطين تجعل كل بروفة متأخرة تستحق العناء تماماً."
+    },
+    {
+      "id": "b2-23-t18",
+      "speaker": "B",
+      "text": "Couldn't agree more—now let's go home and catch some extremely deep sleep!",
+      "translationAr": "لا أستطيع الاتفاق أكثر—الآن لنعد للمنزل وننعم بنوم عميق للغاية!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Pair normal gradable adjectives with 'very/fairly' and extreme adjectives with 'absolutely/utterly/totally'.",
+    "roleAr": "تُستخدم لمطابقة الصفات المتدرجة والقصوى مع معدلات الدرجة الصحيحة والتمييز بين quite وrather.",
+    "topicEn": "Gradable vs. Extreme Adjectives & Intensifiers",
+    "topicAr": "الصفات المتدرجة مقابل القصوى ومعدلاتها (very مقابل absolutely وquite/rather)",
+    "patternFormula": "Gradable (tired, warm, small, worried) + very / extremely / fairly / rather | Extreme (exhausted, breathtaking, impossible, essential, freezing, enormous) + absolutely / utterly / completely / totally | really / pretty (BOTH)",
+    "explanationAr": "أكثر خطأ لغوي ينتشر حتى بين المتقدمين هو الخلط بين معدّلات الصفتين: (1) **الصفات المتدرجة** (لها درجات: tired, warm, small, cheap, worried, deep) تأخذ `very / extremely / fairly / slightly`. (2) **الصفات القصوى / غير المتدرجة** (تحمل معنى 'جداً' أصلاً داخلها: exhausted, breathtaking, impossible, freezing, enormous, fascinating, furious, spotless, essential) تأخذ `absolutely / utterly / completely / totally` (**تحذير:** يُمنع قول very exhausted أو very enormous أو very essential أو absolutely tired!). (3) الكلمتان `really` و`pretty` تصلحان للاثنين. (4) `quite` مع المتدرجة = 'نوعاً ما' (quite worried)، ومع القصوى = 'تماماً' (quite fascinated / quite impossible).",
+    "explanationEn": "Never mismatch intensity adverbs: (1) GRADABLE adjectives (tired, warm, small, worried, cheap) take 'very / extremely / fairly / rather'. (2) EXTREME adjectives (exhausted, freezing, enormous, spotless, fascinating, impossible, essential, furious) ALREADY mean 'very + X', so pair them with 'absolutely / utterly / completely / totally'—NEVER 'very exhausted' or 'very essential'! (3) 'really / pretty' work with BOTH. (4) 'quite' = 'fairly' with gradable, 'completely' with extreme (quite fascinated).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "utterly exhausted ... absolutely breathtaking",
+        "noteAr": "exhausted وbreathtaking صفتان قصويتان فتقترنان بـ utterly وabsolutely (لا very).",
+        "noteEn": "Extreme adjectives take 'utterly / absolutely', never 'very'."
+      },
+      {
+        "segmentIndex": 1,
+        "highlight": "very tired ... completely impossible",
+        "noteAr": "tired متدرجة (تأخذ very)، بينما impossible قصوى (تأخذ completely).",
+        "noteEn": "Contrast: gradable 'very tired' vs. non-gradable 'completely impossible'."
+      },
+      {
+        "segmentIndex": 5,
+        "highlight": "quite fascinated",
+        "noteAr": "مع الصفة القصوى (fascinated) تعني quite 'تماماً / كلياً' وليس 'قليلاً'.",
+        "noteEn": "With extreme adjectives, 'quite' means 'completely', not 'fairly'."
+      },
+      {
+        "segmentIndex": 13,
+        "highlight": "absolutely essential",
+        "noteAr": "essential صفة قصوى لا تقبل التدرج (يُمنع very essential).",
+        "noteEn": "'Essential' is non-gradable, so pair it with 'absolutely' (never 'very')."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "timber pavilion",
+      "ipa": "/ˈtɪmbər pəˈvɪljən/",
+      "meaningEn": "an open showcase building crafted mainly from wood",
+      "meaningAr": "جناح عرض خشبي",
+      "wordType": "noun phrase",
+      "example": "The timber pavilion looked absolutely breathtaking."
+    },
+    {
+      "chunk": "spotless",
+      "ipa": "/ˈspɑːtləs/",
+      "meaningEn": "completely clean without a single mark or speck",
+      "meaningAr": "ناصع النظافة تماماً",
+      "wordType": "adjective",
+      "example": "The atrium stayed spotless after three hundred guests."
+    },
+    {
+      "chunk": "mud-brick dome",
+      "ipa": "/ˌmʌd ˈbrɪk doʊm/",
+      "meaningEn": "a curved roof constructed using sun-dried earth bricks",
+      "meaningAr": "قبة من الطوب اللبن",
+      "wordType": "noun phrase",
+      "example": "The mud-brick dome stayed fairly warm all night."
+    },
+    {
+      "chunk": "passive cooling",
+      "ipa": "/ˈpæsɪv ˈkuːlɪŋ/",
+      "meaningEn": "keeping buildings cool naturally without electric AC",
+      "meaningAr": "التبريد الطبيعي السلبي",
+      "wordType": "noun phrase",
+      "example": "Students admired the passive cooling design."
+    },
+    {
+      "chunk": "undersized legends",
+      "ipa": "/ˈʌndərsaɪzd ˈledʒəndz/",
+      "meaningEn": "map symbol keys printed far too tiny to read comfortably",
+      "meaningAr": "مفاتيح خرائط صغيرة جداً",
+      "wordType": "noun phrase",
+      "example": "Undersized legends frustrated the graphics team."
+    },
+    {
+      "chunk": "recycled glass tiles",
+      "ipa": "/riˈsaɪkəld ɡlæs taɪlz/",
+      "meaningEn": "decorative wall or floor squares made from reused glass",
+      "meaningAr": "بلاطات زجاج معاد تدويره",
+      "wordType": "noun phrase",
+      "example": "Recycled glass tiles proved affordable and waterproof."
+    },
+    {
+      "chunk": "cloakroom corridor",
+      "ipa": "/ˈkloʊkruːm ˈkɔːrɪdɔːr/",
+      "meaningEn": "the hallway leading to the coat-storage counter",
+      "meaningAr": "ممر غرفة المعاطف",
+      "wordType": "noun phrase",
+      "example": "The cloakroom corridor needed two extra floor LEDs."
+    },
+    {
+      "chunk": "heritage stone",
+      "ipa": "/ˈherɪtɪdʒ stoʊn/",
+      "meaningEn": "protected historic stonework inside a landmark building",
+      "meaningAr": "حجر تراثي تاريخي",
+      "wordType": "noun phrase",
+      "example": "Battery strips avoid drilling into heritage stone."
+    },
+    {
+      "chunk": "completely worthwhile",
+      "ipa": "/kəmˈpliːtli ˌwɜːrθˈwaɪl/",
+      "meaningEn": "fully rewarding and deserving all the hard effort",
+      "meaningAr": "يستحق العناء تماماً",
+      "wordType": "adjective phrase",
+      "example": "Smiling kids made rehearsals completely worthwhile."
+    },
+    {
+      "chunk": "deep sleep",
+      "ipa": "/diːp sliːp/",
+      "meaningEn": "heavy, restful sleep that restores full energy",
+      "meaningAr": "نوم عميق ومريح",
+      "wordType": "noun phrase",
+      "example": "After opening night, everyone craved deep sleep."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b2-23-q1",
+      "questionEn": "Why was the graphics team furious on Friday?",
+      "questionAr": "لماذا غضب فريق التصميم يوم الجمعة؟",
+      "options": [
+        "The pavilion arrived late",
+        "The print shop delivered undersized map legends",
+        "The glass tiles broke",
+        "Nobody booked tickets"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "ذكرت ليلى أن المطبعة سلّمت مفاتيح خرائط صغيرة جداً يوم الجمعة.",
+      "explanationEn": "Leila says the print shop delivered undersized map legends on Friday."
+    },
+    {
+      "id": "b2-23-q2",
+      "questionEn": "Who points out the dim lighting near the ramp exit after noticing an elderly couple looked nervous?",
+      "questionAr": "من أشارت إلى الإضاءة الخافتة قرب مخرج المنحدر بعد ملاحظة توتر زوجين مسنين؟",
+      "options": [
+        "Heba, the arts journalist",
+        "Adel",
+        "Leila",
+        "The cleaning crew"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "هبة هي التي لاحظت توتر الزوجين المسنين عند النزول نحو ممر غرفة المعاطف المظلم.",
+      "explanationEn": "Heba spotted an elderly couple looking pretty nervous near the dark cloakroom corridor."
+    },
+    {
+      "id": "b2-23-q3",
+      "questionEn": "How will Adel fix the dim hallway without harming heritage stone?",
+      "questionAr": "كيف سيصلح عادل الممر المظلم دون الإضرار بالحجر التراثي؟",
+      "options": [
+        "Drilling heavy spotlights",
+        "Bringing warm battery strips at eight a.m.",
+        "Closing the cloakroom",
+        "Moving the exhibition outdoors"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "وعد عادل بإحضار شرائط بطارية دافئة في الثامنة صباحاً دون أي ثقب.",
+      "explanationEn": "Adel will bring warm battery strips at eight a.m. requiring zero drilling."
+    },
+    {
+      "id": "b2-23-q4",
+      "questionEn": "How did the recycled glass tiles compare in price with imported marble?",
+      "questionAr": "كيف يُقارن سعر بلاطات الزجاج المعاد تدويره بالرخام المستورد؟",
+      "options": [
+        "Double the cost",
+        "Slightly cheaper",
+        "Ten times pricier",
+        "Free from the museum"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "أوضح عادل أنها أرخص قليلاً من الرخام المستورد ومقاومة للماء تماماً.",
+      "explanationEn": "Adel says they are slightly cheaper than imported marble and utterly waterproof."
+    },
+    {
+      "id": "b2-23-q5",
+      "questionEn": "Choose the grammatically natural pairing with an extreme adjective:",
+      "questionAr": "اختر الاقتران الطبيعي الصحيح مع الصفة القصوى:",
+      "options": [
+        "very exhausted",
+        "utterly exhausted",
+        "very enormous",
+        "very essential"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الصفات القصوى (exhausted, enormous, essential) تقترن بـ utterly/absolutely وليس very.",
+      "explanationEn": "Extreme adjectives pair with 'utterly / absolutely', never 'very'.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-23-q6",
+      "questionEn": "Which adverb works cleanly with BOTH gradable ('tired') and extreme ('exhausted') adjectives?",
+      "questionAr": "أي معدّل درجة يصلح لكل من الصفات المتدرجة والقصوى؟",
+      "options": [
+        "very",
+        "absolutely",
+        "really",
+        "utterly"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "الكلمتان really وpretty تصلحان مع الصفات المتدرجة والقصوى معاً.",
+      "explanationEn": "'Really' (and 'pretty') can modify both gradable and extreme adjectives.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-23-q7",
+      "questionEn": "In 'Visitors were quite fascinated', what does 'quite' mean?",
+      "questionAr": "ماذا تعني كلمة quite في جملة 'Visitors were quite fascinated'؟",
+      "options": [
+        "Slightly / a little bit",
+        "Completely / totally",
+        "Rarely / almost never",
+        "Hardly at all"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "أمام الصفات القصوى (fascinated) تعني quite 'تماماً / كلياً'.",
+      "explanationEn": "Before an extreme adjective, 'quite' means 'completely / totally'.",
+      "testsGrammar": true
+    }
+  ]
+}

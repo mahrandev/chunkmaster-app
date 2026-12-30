@@ -1,0 +1,377 @@
+{
+  "id": "a2-listening-23",
+  "level": "A2",
+  "orderInLevel": 23,
+  "titleAr": "تغليف هدية عيد الميلاد المفاجئة في المنزل",
+  "titleEn": "Wrapping a Surprise Birthday Gift at Home",
+  "scenarioAr": "يتعاون مدير المنتجات شريف وأخته الصغيرة لينا والجدة أمينة في تجهيز وتغليف هدية عيد ميلاد والدتهم في المنزل. ينسقون إرسال الرسائل وشراء الشريط الزخرفي، ويتداركون الخطأ عندما تلصق لينا البطاقة قبل وضع الرسالة بداخلها.",
+  "scenarioEn": "Product manager Sherif, his young sister Lina, and Grandma Amina wrap a surprise birthday gift for their mom at home. They coordinate buying ribbons and texting relatives, then fix a quick slip when Lina seals the card envelope before placing the note inside.",
+  "shortScenarioAr": "يغلّف شريف والصغيرة لينا والجدة أمينة هدية عيد ميلاد مفاجئة في المنزل.",
+  "shortScenarioEn": "Sherif, young Lina, and Grandma Amina wrap a surprise birthday gift at home.",
+  "topicAr": "ترتيب الجملة: المفعولين (to/for) والحال-المكان-الزمان وترتيب الصفات الأساسي",
+  "shortTopicEn": "Sentence Word Order",
+  "shortTopicAr": "ترتيب عناصر الجملة الإنجليزية",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Sherif",
+      "roleEn": "Product Manager",
+      "roleAr": "مدير منتجات",
+      "voice": "jupiter",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Lina",
+      "roleEn": "Young Sister",
+      "roleAr": "الأخت الصغيرة",
+      "voice": "en-US-AnaNeural",
+      "provider": "edge",
+      "ageGroup": "child",
+      "gender": "female",
+      "rate": "-5%"
+    },
+    {
+      "id": "C",
+      "name": "Grandma Amina",
+      "roleEn": "Retired Grandmother",
+      "roleAr": "الجدة المتقاعدة",
+      "voice": "theia",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a2-23-t1",
+      "speaker": "A",
+      "text": "Good thing Mom is still at the dentist. Let's wrap her gift quickly here before dinner.",
+      "translationAr": "من الجيد أن أمي لا تزال عند طبيب الأسنان. لنغلّف هديتها بسرعة هنا قبل العشاء."
+    },
+    {
+      "id": "a2-23-t2",
+      "speaker": "B",
+      "text": "Look! Grandma bought a lovely small blue scarf for Mom at the market yesterday.",
+      "translationAr": "انظر! اشترت جدتي وشاحاً أزرق صغيراً جميلاً لأمي من السوق أمس."
+    },
+    {
+      "id": "a2-23-t3",
+      "speaker": "C",
+      "text": "Yes, and I also found a pretty little old wooden box to keep it safe inside.",
+      "translationAr": "نعم، ووجدت أيضاً صندوقاً خشبياً قديماً صغيراً جميلاً لحفظه بأمان بداخله."
+    },
+    {
+      "id": "a2-23-t4",
+      "speaker": "A",
+      "text": "That box is gorgeous! Please explain the hiding plan to me so Mom doesn't see anything.",
+      "translationAr": "ذلك الصندوق رائع! من فضلكما اشرحا لي خطة الإخفاء حتى لا ترى أمي شيئاً."
+    },
+    {
+      "id": "a2-23-t5",
+      "speaker": "C",
+      "text": "We spoke quietly in the kitchen yesterday and chose the top shelf in my closet.",
+      "translationAr": "تحدثنا بهدوء في المطبخ أمس واخترنا الرف العلوي في خزانتي."
+    },
+    {
+      "id": "a2-23-t6",
+      "speaker": "B",
+      "text": "Sherif, please lend me the silver scissors. I folded the paper neatly on the table tonight.",
+      "translationAr": "شريف، من فضلك أعرني المقص الفضي. لقد طويت الورق بدقة على الطاولة الليلة."
+    },
+    {
+      "id": "a2-23-t7",
+      "speaker": "A",
+      "text": "Sure! Wait—I sent Uncle Kareem a map to our house this morning, didn't I?",
+      "translationAr": "بالتأكيد! لحظة، لقد أرسلت للعم كريم خريطة لمنزلنا هذا الصباح، أليس كذلك؟"
+    },
+    {
+      "id": "a2-23-t8",
+      "speaker": "C",
+      "text": "Yes, you sent the map to him at ten, and I baked a cake for the family right after.",
+      "translationAr": "نعم، أرسلت الخريطة له في العاشرة، وخبزتُ كعكة للعائلة مباشرة بعدها."
+    },
+    {
+      "id": "a2-23-t9",
+      "speaker": "B",
+      "text": "Oh no! I sealed the birthday envelope, and my special poem is still beside my cup!",
+      "translationAr": "يا إلهي! لقد أغلقت مظروف عيد الميلاد، وقصيدتي الخاصة لا تزال بجانب كوبي!"
+    },
+    {
+      "id": "a2-23-t10",
+      "speaker": "A",
+      "text": "Don't panic, Lina. Give me the envelope carefully—I'll slip a fresh one from my desk drawer.",
+      "translationAr": "لا تقلقي يا لينا. أعطيني المظروف بحذر، وسأحضر واحداً جديداً من درج مكتبي."
+    },
+    {
+      "id": "a2-23-t11",
+      "speaker": "C",
+      "text": "That's smart. Lina, show your poem to Sherif before we tape the card on top.",
+      "translationAr": "هذا ذكي. يا لينا، أري قصيدتكِ لشريف قبل أن نلصق البطاقة في الأعلى."
+    },
+    {
+      "id": "a2-23-t12",
+      "speaker": "B",
+      "text": "Here it is! I wrote every line carefully in my bedroom this afternoon.",
+      "translationAr": "ها هي هنا! لقد كتبت كل سطر بعناية في غرفتي بعد ظهر اليوم."
+    },
+    {
+      "id": "a2-23-t13",
+      "speaker": "A",
+      "text": "Aw, Mom is going to love this! Let me make a neat bow for the lid right now.",
+      "translationAr": "أوه، ستحب أمي هذا كثيراً! دعيني أصنع شريطة أنيقة للغطاء الآن."
+    },
+    {
+      "id": "a2-23-t14",
+      "speaker": "C",
+      "text": "I can cook a warm soup for everyone later while you place the gift upstairs.",
+      "translationAr": "يمكنني طهو حساء دافئ للجميع لاحقاً بينما تضع الهدية في الطابق العلوي."
+    },
+    {
+      "id": "a2-23-t15",
+      "speaker": "B",
+      "text": "Wait! Mom just parked her car outside! She walked happily up the porch steps!",
+      "translationAr": "انتظرا! أمي ركنت سيارتها بالخارج للتو! وهي تصعد درج الشرفة بسعادة!"
+    },
+    {
+      "id": "a2-23-t16",
+      "speaker": "A",
+      "text": "Quick! Pass the nice shiny gold ribbon to me, and grab the loose tape off the rug.",
+      "translationAr": "بسرعة! مرري لي الشريطة الذهبية اللامعة اللطيفة، واجمعي الشريط اللاصق من فوق السجادة."
+    },
+    {
+      "id": "a2-23-t17",
+      "speaker": "C",
+      "text": "Got it all! I'll hide the box upstairs in my closet, and you two greet her at the door.",
+      "translationAr": "أخذت كل شيء! سأخفي الصندوق في خزانتي بالأعلى، وأنتما استقبلاها عند الباب."
+    },
+    {
+      "id": "a2-23-t18",
+      "speaker": "B",
+      "text": "We made it just in time! Tomorrow morning we will give Mom her surprise gift together.",
+      "translationAr": "نجحنا في الوقت المناسب تماماً! غداً صباحاً سنعطي أمي هديتها المفاجئة معاً."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Arrange two objects, manner-place-time adverbs, and multiple adjectives in natural English order.",
+    "roleAr": "تُستخدم لترتيب المفعولين والظروف والصفات المتعددة وفق الترتيب الطبيعي في الإنجليزية.",
+    "topicEn": "Sentence Word Order: Objects, Manner-Place-Time & Adj Order",
+    "topicAr": "ترتيب الجملة: المفعولين (to/for)، الحال-المكان-الزمان، وترتيب الصفات",
+    "patternFormula": "Verb + person + thing OR Verb + thing + to/for + person | Verb + Manner + Place + Time | Opinion + Size + Age + Color + Material + Noun",
+    "explanationAr": "ثلاث قواعد أساسية لترتيب الجملة الإنجليزية: أولاً تبديل المفعولين: مع أفعال مثل give وsend وshow وlend نقول sent Uncle Kareem a map أو sent the map to him، لكن الفعل explain لا يقبل المفعول البشري مباشرة فنقول explain the hiding plan to me (وليس explain me). ومع أفعال buy وmake وcook نستخدم for عند تأخير الشخص (bought a scarf for Mom، وbaked a cake for the family). ثانياً ترتيب الظروف: الكيفية أولاً ثم المكان ثم الزمان: spoke quietly in the kitchen yesterday، ولا نضع الزمان أبداً بين الفعل والمفعول. ثالثاً ترتيب الصفات: الرأي ← الحجم ← العمر ← اللون ← المادة ← الاسم: a lovely small blue scarf، وa pretty little old wooden box.",
+    "explanationEn": "Three key word-order rules: (1) Objects: with give, send, show, and lend, say sent Uncle Kareem a map OR sent the map to him. Remember explain ALWAYS needs to: explain the plan to me (never explain me). With buy, make, and cook, use for: baked a cake for the family. (2) Adverb order: Manner + Place + Time at the end: spoke quietly in the kitchen yesterday. Never put time between the verb and the object. (3) Adjective order: Opinion + Size + Age + Color + Material + Noun: a lovely small blue scarf.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "a lovely small blue scarf",
+        "noteAr": "ترتيب الصفات: رأي (lovely) ← حجم (small) ← لون (blue) ← الاسم.",
+        "noteEn": "Adjective order: opinion (lovely) + size (small) + color (blue) + noun."
+      },
+      {
+        "segmentIndex": 3,
+        "highlight": "explain the hiding plan to me",
+        "noteAr": "الفعل explain يتبعه الشيء ثم to + الشخص (وليس explain me).",
+        "noteEn": "Explain needs the thing first, then to + person (never explain me)."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "spoke quietly in the kitchen yesterday",
+        "noteAr": "ترتيب الظروف الطبيعي: حال (quietly) ← مكان (in the kitchen) ← زمان (yesterday).",
+        "noteEn": "Natural adverb order: Manner (quietly) + Place (in the kitchen) + Time (yesterday)."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "sent the map to him ... baked a cake for the family",
+        "noteAr": "send يأخذ to عند تأخير الشخص، وbake يأخذ for عند تأخير الشخص.",
+        "noteEn": "Use to with send and for with bake when the person comes after the object."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "blue scarf",
+      "ipa": "/bluː skɑːrf/",
+      "meaningEn": "a piece of blue cloth worn around the neck",
+      "meaningAr": "وشاح أزرق",
+      "wordType": "noun phrase",
+      "example": "Grandma bought a lovely small blue scarf."
+    },
+    {
+      "chunk": "wooden box",
+      "ipa": "/ˈwʊdən bɑːks/",
+      "meaningEn": "a box made of wood",
+      "meaningAr": "صندوق خشبي",
+      "wordType": "noun phrase",
+      "example": "She placed the scarf inside an old wooden box."
+    },
+    {
+      "chunk": "hiding plan",
+      "ipa": "/ˈhaɪdɪŋ plæn/",
+      "meaningEn": "a plan for keeping a surprise gift secret",
+      "meaningAr": "خطة الإخفاء",
+      "wordType": "noun phrase",
+      "example": "Explain the hiding plan to Sherif before Mom returns."
+    },
+    {
+      "chunk": "top shelf",
+      "ipa": "/tɑːp ʃelf/",
+      "meaningEn": "the highest flat board inside a closet or bookcase",
+      "meaningAr": "الرف العلوي",
+      "wordType": "noun phrase",
+      "example": "They chose the top shelf in Grandma's closet."
+    },
+    {
+      "chunk": "silver scissors",
+      "ipa": "/ˈsɪlvər ˈsɪzərz/",
+      "meaningEn": "shiny gray-colored cutting tool for paper",
+      "meaningAr": "مقص فضي",
+      "wordType": "noun phrase",
+      "example": "Lina borrowed the silver scissors to cut the paper."
+    },
+    {
+      "chunk": "birthday envelope",
+      "ipa": "/ˈbɜːrθdeɪ ˈenvəloʊp/",
+      "meaningEn": "the paper cover holding a birthday card",
+      "meaningAr": "مظروف عيد الميلاد",
+      "wordType": "noun phrase",
+      "example": "She sealed the birthday envelope too early."
+    },
+    {
+      "chunk": "desk drawer",
+      "ipa": "/desk drɔːr/",
+      "meaningEn": "a sliding box inside a desk for supplies",
+      "meaningAr": "درج المكتب",
+      "wordType": "noun phrase",
+      "example": "Sherif grabbed a fresh envelope from his desk drawer."
+    },
+    {
+      "chunk": "neat bow",
+      "ipa": "/niːt boʊ/",
+      "meaningEn": "a tidy ribbon tied into two loops on a gift",
+      "meaningAr": "شريطة أنيقة معقودة",
+      "wordType": "noun phrase",
+      "example": "He made a neat bow for the top of the box."
+    },
+    {
+      "chunk": "porch steps",
+      "ipa": "/pɔːrtʃ steps/",
+      "meaningEn": "the outdoor stairs leading to a front door",
+      "meaningAr": "درج الشرفة",
+      "wordType": "noun phrase",
+      "example": "Mom walked happily up the porch steps."
+    },
+    {
+      "chunk": "just in time",
+      "ipa": "/dʒʌst ɪn taɪm/",
+      "meaningEn": "at the very last moment before it is too late",
+      "meaningAr": "في الوقت المناسب تماماً",
+      "wordType": "phrase",
+      "example": "They hid the box just in time!"
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a2-23-q1",
+      "questionEn": "What did Grandma Amina buy at the market for Mom?",
+      "questionAr": "ماذا اشترت الجدة أمينة لأم الأولاد من السوق؟",
+      "options": [
+        "A wooden clock",
+        "A lovely small blue scarf",
+        "Silver scissors",
+        "A warm soup pot"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت لينا إن الجدة اشترت وشاحاً أزرق صغيراً جميلاً لأمهم.",
+      "explanationEn": "Lina says Grandma bought a lovely small blue scarf for Mom."
+    },
+    {
+      "id": "a2-23-q2",
+      "questionEn": "What problem happens while Lina wraps the birthday card?",
+      "questionAr": "ما المشكلة التي تحدث أثناء تغليف لينا لبطاقة عيد الميلاد؟",
+      "options": [
+        "She tore the blue scarf",
+        "She sealed the envelope before putting her poem inside",
+        "She lost Uncle Kareem's address",
+        "She dropped the cake"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "أغلقت لينا المظروف بينما كانت قصيدتها الخاصة لا تزال بجانب كوبها.",
+      "explanationEn": "Lina sealed the birthday envelope while her special poem was still outside beside her cup."
+    },
+    {
+      "id": "a2-23-q3",
+      "questionEn": "Who hides the wrapped box upstairs at the end?",
+      "questionAr": "من الذي يخفي الصندوق المغلّف في الطابق العلوي في النهاية؟",
+      "options": [
+        "Sherif",
+        "Lina",
+        "Grandma Amina",
+        "Uncle Kareem"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قالت الجدة أمينة إنها ستخفي الصندوق في خزانتها بالأعلى بينما يستقبلان الأم عند الباب.",
+      "explanationEn": "Grandma Amina says she will hide the box upstairs in her closet."
+    },
+    {
+      "id": "a2-23-q4",
+      "questionEn": "When do they plan to give Mom her surprise gift?",
+      "questionAr": "متى يخططون لإعطاء الأم هديتها المفاجئة؟",
+      "options": [
+        "At the dentist's office",
+        "Before dinner tonight",
+        "Tomorrow morning",
+        "Next weekend"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قالت لينا في الجملة الأخيرة إنهم سيعطونها الهدية غداً صباحاً معاً.",
+      "explanationEn": "Lina says they will give Mom her surprise gift together tomorrow morning."
+    },
+    {
+      "id": "a2-23-q5",
+      "questionEn": "Which sentence has the correct Manner-Place-Time word order?",
+      "questionAr": "أي جملة تتبع الترتيب الصحيح: حال ← مكان ← زمان؟",
+      "options": [
+        "We spoke yesterday quietly in the kitchen.",
+        "We spoke quietly in the kitchen yesterday.",
+        "We spoke in the kitchen yesterday quietly.",
+        "We yesterday spoke quietly in the kitchen."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الترتيب الطبيعي في نهاية الجملة هو: الكيفية (quietly) ثم المكان (in the kitchen) ثم الزمان (yesterday).",
+      "explanationEn": "Natural English order is Manner (quietly) + Place (in the kitchen) + Time (yesterday).",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-23-q6",
+      "questionEn": "Choose the correct sentence using 'explain':",
+      "questionAr": "اختر الجملة الصحيحة باستخدام الفعل 'explain':",
+      "options": [
+        "Please explain me the hiding plan.",
+        "Please explain the hiding plan to me.",
+        "Please explain for me the hiding plan.",
+        "Please explain to the hiding plan me."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الفعل explain لا يأخذ الشخص مباشرةً؛ نقول explain the hiding plan to me.",
+      "explanationEn": "Explain needs the thing first, followed by to + person: explain the hiding plan to me.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-23-q7",
+      "questionEn": "Which noun phrase follows natural adjective order?",
+      "questionAr": "أي عبارة اسمية تتبع الترتيب الطبيعي للصفات؟",
+      "options": [
+        "a blue small lovely scarf",
+        "a small blue lovely scarf",
+        "a lovely small blue scarf",
+        "a blue lovely small scarf"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "الترتيب الطبيعي: رأي (lovely) ← حجم (small) ← لون (blue) ← الاسم (scarf).",
+      "explanationEn": "Natural adjective order is Opinion (lovely) + Size (small) + Color (blue) + Noun.",
+      "testsGrammar": true
+    }
+  ]
+}

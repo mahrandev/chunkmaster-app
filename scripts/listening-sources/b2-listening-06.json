@@ -1,0 +1,376 @@
+{
+  "id": "b2-listening-06",
+  "level": "B2",
+  "orderInLevel": 6,
+  "titleAr": "تخطيط الممر الأخضر داخل المدينة",
+  "titleEn": "Curating an Urban Green Corridor",
+  "scenarioAr": "يتعاون المخطط الحضري عادل وعالمة النبات منى والمهندس المدني طارق لتصميم ممر أخضر يظلل حيّاً سكنياً. تظهر عقبة بسبب أنبوب مياه قديم أسفل الطريق الرئيسي، فيتفقون على مسار بديل وأشجار أصلية متحملة للجفاف.",
+  "scenarioEn": "Urban planner Adel, senior botanist Mona, and civil engineer Tariq design a shaded green corridor linking three city parks. When an aging water pipe blocks tree roots along the main block, they reroute plantings and pick drought-tolerant native species.",
+  "shortScenarioAr": "يصمم عادل ومنى وطارق ممراً أخضر مظللاً ويتجاوزون عقبة أنبوب مياه.",
+  "shortScenarioEn": "Adel, Mona, and Tariq design a green corridor and reroute around a pipe.",
+  "topicAr": "جمل الوصل غير المحددة (Non-defining Relative Clauses) وجمل اسم الفاعل/المفعول",
+  "shortTopicEn": "Relative & Participle Clauses",
+  "shortTopicAr": "جمل الوصل واسم الفاعل والمفعول",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Adel",
+      "roleEn": "Urban Planner",
+      "roleAr": "مخطط حضري",
+      "voice": "hermes",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Mona",
+      "roleEn": "Senior Botanist",
+      "roleAr": "عالمة نبات أولى",
+      "voice": "juno",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Tariq",
+      "roleEn": "Civil Engineer",
+      "roleAr": "مهندس مدني",
+      "voice": "hyperion",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b2-06-t1",
+      "speaker": "A",
+      "text": "Standing here along Elm Avenue, which connects three neighborhood parks, you can already feel how exposed the pavement is.",
+      "translationAr": "بالوقوف هنا على طول شارع إلم، الذي يربط ثلاث حدائق سكنية، يمكننا بالفعل الشعور بمدى تعرّض الرصيف للشمس."
+    },
+    {
+      "id": "b2-06-t2",
+      "speaker": "B",
+      "text": "Definitely! Having mapped the hottest blocks last July, our team recommends dense shade canopies every fifteen meters.",
+      "translationAr": "بالتأكيد! بعد رسم خريطة أشد المربعات حرارة يوليو الماضي، يوصي فريقنا بمظلات شجرية كثيفة كل خمسة عشر متراً."
+    },
+    {
+      "id": "b2-06-t3",
+      "speaker": "C",
+      "text": "Hold on—before planting deep roots, inspect this blueprint. That aging pipe, which was laid in 1968, sits barely one meter below.",
+      "translationAr": "انتظرا—قبل غرس جذور عميقة، افحصا هذا المخطط. ذلك الأنبوب القديم، الذي مُدّ عام 1968، يقع بالكاد على عمق متر واحد."
+    },
+    {
+      "id": "b2-06-t4",
+      "speaker": "A",
+      "text": "Whoa, good catch! Damaged by invasive roots, older cast-iron pipes cost a fortune to dig up later.",
+      "translationAr": "يا إلهي، ملاحظة ذكية! الأنابيب الحديدية القديمة المتضررة من الجذور المتوغلة تكلف ثروة لحفرها لاحقاً."
+    },
+    {
+      "id": "b2-06-t5",
+      "speaker": "B",
+      "text": "Agreed. Native olive and acacia trees, whose root systems grow slowly and downwards, pose far less risk.",
+      "translationAr": "متفقون. أشجار الزيتون والأكاسيا المحلية، التي تنمو جذورها ببطء وللأسفل، تشكل خطراً أقل بكثير."
+    },
+    {
+      "id": "b2-06-t6",
+      "speaker": "C",
+      "text": "Even smarter, we can shift the big canopy row onto the south lane, where no main water lines run.",
+      "translationAr": "والأذكى أن ننقل صف الأشجار الكبير إلى الحارة الجنوبية، حيث لا تمر خطوط مياه رئيسية."
+    },
+    {
+      "id": "b2-06-t7",
+      "speaker": "A",
+      "text": "Designed for heavy foot traffic, that permeable stone pavement will also guide rainwater straight into the soil.",
+      "translationAr": "وبتصميمه لتحمّل حركة المشاة الكثيفة، سيوجّه ذلك الرصيف الحجري المسامي مياه الأمطار مباشرة نحو التربة."
+    },
+    {
+      "id": "b2-06-t8",
+      "speaker": "B",
+      "text": "Watered naturally by seasonal runoff, drought-tolerant shrubs along the north edge will need almost no summer irrigation.",
+      "translationAr": "ومع ريّها طبيعياً بجريان الأمطار الموسمية، لن تحتاج الشجيرات المتحملة للجفاف بالحافة الشمالية إلى ري صيفي تقريباً."
+    },
+    {
+      "id": "b2-06-t9",
+      "speaker": "C",
+      "text": "Our municipal grant, which covers phase one fully, requires accessible curb ramps at every single crossing.",
+      "translationAr": "منحتنا البلدية، التي تغطي المرحلة الأولى بالكامل، تشترط منحدرات رصيف مهيأة عند كل تقاطع."
+    },
+    {
+      "id": "b2-06-t10",
+      "speaker": "A",
+      "text": "Already planned! Having spoken with local shopkeepers last week, we also added shaded benches outside the bakery.",
+      "translationAr": "مخطط لها بالفعل! وبعد التحدث مع أصحاب المتاجر الأسبوع الماضي، أضفنا مقاعد مظللة خارج المخبز أيضاً."
+    },
+    {
+      "id": "b2-06-t11",
+      "speaker": "B",
+      "text": "That'll please older residents, who often struggled to find resting spots during afternoon walks.",
+      "translationAr": "سيسرّ ذلك السكان الكبار، الذين كانوا يعانون غالباً لإيجاد أماكن استراحة خلال مشي العصر."
+    },
+    {
+      "id": "b2-06-t12",
+      "speaker": "C",
+      "text": "Wait—check the delivery curve by the corner clinic. Ambulances turning rapidly need at least four clear meters.",
+      "translationAr": "لحظة—تحققا من منحنى الدخول قرب عيادة الناصية. سيارات الإسعاف المنعطفة بسرعة تحتاج أربعة أمتار صافية على الأقل."
+    },
+    {
+      "id": "b2-06-t13",
+      "speaker": "A",
+      "text": "Good eye, Tariq! We'll trim back two planter beds there, leaving wide clearance for emergency vehicles.",
+      "translationAr": "نظرة دقيقة يا طارق! سنقلّص حوضَي زرع هناك، تاركين مسافة واسعة لمركبات الطوارئ."
+    },
+    {
+      "id": "b2-06-t14",
+      "speaker": "B",
+      "text": "Planting flowering rosemary borders along those trimmed beds will keep color lively without blocking sightlines.",
+      "translationAr": "زراعة حدود إكليل الجبل المزهرة على تلك الأحواض المقلّصة ستُبقي الألوان حيوية دون حجب الرؤية."
+    },
+    {
+      "id": "b2-06-t15",
+      "speaker": "C",
+      "text": "The final blueprint, revised today to protect both pipes and ambulances, goes to city review Monday morning.",
+      "translationAr": "المخطط النهائي، المعدَّل اليوم لحماية الأنابيب وسيارات الإسعاف معاً، يُرسل لمراجعة المدينة صباح الإثنين."
+    },
+    {
+      "id": "b2-06-t16",
+      "speaker": "A",
+      "text": "And once approved, volunteers living nearby can join our community planting weekend next month.",
+      "translationAr": "وبمجرد الاعتماد، يمكن للمتطوعين الساكنين بالجوار الانضمام إلى عطلة الغرس المجتمعية الشهر القادم."
+    },
+    {
+      "id": "b2-06-t17",
+      "speaker": "B",
+      "text": "Having spent months staring at heat maps, I can't wait to finally hear birds nesting along Elm Avenue.",
+      "translationAr": "بعد قضاء أشهر في التحديق بخرائط الحرارة، لا أطيق الانتظار لسماع الطيور تعشش أخيراً على طول شارع إلم."
+    },
+    {
+      "id": "b2-06-t18",
+      "speaker": "C",
+      "text": "Same here—combining solid engineering with smart ecology makes the whole neighborhood noticeably cooler.",
+      "translationAr": "وأنا أيضاً—الجمع بين الهندسة المتينة والبيئة الذكية يجعل الحي كله أبرد بشكل ملحوظ."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Add extra information between commas and condense ideas with active, passive, or perfect participle clauses.",
+    "roleAr": "تُستخدم لإضافة معلومات جانبية بين فاصلتين وتكثيف الأفكار بجمل اسم الفاعل والمفعول.",
+    "topicEn": "Non-defining Relative Clauses & Participle Clauses",
+    "topicAr": "جمل الوصل غير المحددة وجمل اسم الفاعل والمفعول",
+    "patternFormula": "Non-defining (between commas, NO 'that'!): , who / which / whose / where ..., | Active participle: -ing | Passive participle: -ed / PP | Earlier action: Having + PP",
+    "explanationAr": "قواعد الربط الأنيق في B2: (1) جمل الوصل غير المحددة تضيف معلومة جانبية وتوضع دائماً بين فاصلتين، ويُمنع منعاً باتاً استخدام that بدلاً من which أو who (Elm Avenue, which connects... / older residents, who struggled... / trees, whose roots...). (2) جمل اسم الفاعل/المفعول تختصر الجمل وتمنح انسيابية احترافية: صيغة -ing للمعلوم (Standing here... / leaving wide clearance)، والتصريف الثالث للمجهول (Damaged by roots... / Designed for heavy traffic...)، وHaving + التصريف الثالث لإبراز أن الحدث تم قبل الفعل الرئيسي (Having mapped the blocks... / Having spoken with shopkeepers...).",
+    "explanationEn": "Non-defining relative clauses add extra info between COMMAS—NEVER use that (Elm Avenue, which connects... / trees, whose roots...). Participle clauses make sentences concise and fluent: -ing for active (Standing here... / leaving wide clearance), past participle (-ed) for passive (Damaged by roots... / Designed for traffic...), and Having + past participle for an earlier action (Having mapped the blocks...).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "Elm Avenue, which connects three neighborhood parks,",
+        "noteAr": "جملة وصل غير محددة بين فاصلتين بـ which (ممنوع that).",
+        "noteEn": "Non-defining relative clause inside commas—never use that."
+      },
+      {
+        "segmentIndex": 1,
+        "highlight": "Having mapped the hottest blocks last July,",
+        "noteAr": "Having + التصريف الثالث تدل على اكتمال رسم الخرائط قبل التوصية.",
+        "noteEn": "Having + past participle highlights an action completed before the main verb."
+      },
+      {
+        "segmentIndex": 3,
+        "highlight": "Damaged by invasive roots,",
+        "noteAr": "اسم مفعول مبني للمجهول يختصر (When they are damaged by...).",
+        "noteEn": "Passive participle clause shortening When they are damaged by..."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "whose root systems grow slowly",
+        "noteAr": "whose للملكية غير العاقلة أيضاً داخل جملة وصل غير محددة.",
+        "noteEn": "Whose expresses possession inside a non-defining clause (also for things/trees)."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "green corridor",
+      "ipa": "/ɡriːn ˈkɔːrɪdɔːr/",
+      "meaningEn": "a connected line of trees and plants linking city areas",
+      "meaningAr": "ممر أخضر متصل",
+      "wordType": "noun phrase",
+      "example": "The green corridor cools three neighborhood blocks."
+    },
+    {
+      "chunk": "shade canopies",
+      "ipa": "/ʃeɪd ˈkænəpiz/",
+      "meaningEn": "wide leafy treetops blocking harsh sunlight",
+      "meaningAr": "مظلات شجرية مظللة",
+      "wordType": "noun phrase",
+      "example": "Dense shade canopies lower street temperatures."
+    },
+    {
+      "chunk": "invasive roots",
+      "ipa": "/ɪnˈveɪsɪv ruːts/",
+      "meaningEn": "aggressive tree roots that damage underground pipes",
+      "meaningAr": "جذور متوغلة ضارة",
+      "wordType": "noun phrase",
+      "example": "Older iron pipes crack under invasive roots."
+    },
+    {
+      "chunk": "permeable stone pavement",
+      "ipa": "/ˈpɜːrmiəbəl stoʊn ˈpeɪvmənt/",
+      "meaningEn": "stone paving that lets rainwater soak through",
+      "meaningAr": "رصيف حجري مسامي",
+      "wordType": "noun phrase",
+      "example": "Permeable stone pavement guides water to the soil."
+    },
+    {
+      "chunk": "seasonal runoff",
+      "ipa": "/ˈsiːzənəl ˈrʌnɔːf/",
+      "meaningEn": "rainwater flowing off streets during wet months",
+      "meaningAr": "جريان الأمطار الموسمية",
+      "wordType": "noun phrase",
+      "example": "Shrubs along the edge absorb seasonal runoff."
+    },
+    {
+      "chunk": "drought-tolerant shrubs",
+      "ipa": "/draʊt ˈtɑːlərənt ʃrʌbz/",
+      "meaningEn": "low plants that survive with very little water",
+      "meaningAr": "شجيرات متحملة للجفاف",
+      "wordType": "noun phrase",
+      "example": "Drought-tolerant shrubs require minimal watering."
+    },
+    {
+      "chunk": "curb ramps",
+      "ipa": "/kɜːrb ræmps/",
+      "meaningEn": "sloped sidewalk edges for wheelchairs and strollers",
+      "meaningAr": "منحدرات الأرصفة",
+      "wordType": "noun phrase",
+      "example": "Every crossing requires accessible curb ramps."
+    },
+    {
+      "chunk": "planter beds",
+      "ipa": "/ˈplæntər bedz/",
+      "meaningEn": "raised soil boxes built along streets for plants",
+      "meaningAr": "أحواض زرع جانبية",
+      "wordType": "noun phrase",
+      "example": "They trimmed two planter beds for wider turns."
+    },
+    {
+      "chunk": "clear sightlines",
+      "ipa": "/klɪr ˈsaɪtlaɪnz/",
+      "meaningEn": "open views letting drivers and walkers see ahead",
+      "meaningAr": "رؤية واضحة غير محجوبة",
+      "wordType": "noun phrase",
+      "example": "Low rosemary borders keep sightlines open."
+    },
+    {
+      "chunk": "wide clearance",
+      "ipa": "/waɪd ˈklɪrəns/",
+      "meaningEn": "plenty of open space for large vehicles to pass",
+      "meaningAr": "مساحة مرور واسعة",
+      "wordType": "noun phrase",
+      "example": "Ambulances need wide clearance at the clinic corner."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b2-06-q1",
+      "questionEn": "Why can't they plant large deep-rooted trees directly over the main block?",
+      "questionAr": "لماذا لا يستطيعون غرس أشجار كبيرة ذات جذور عميقة مباشرة فوق المربع الرئيسي؟",
+      "options": [
+        "Shopkeepers objected",
+        "An aging 1968 water pipe lies barely one meter below",
+        "The soil is completely rock",
+        "The grant ran out"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "أوضح طارق أن أنبوب مياه قديماً مُد عام 1968 يقع بالكاد على عمق متر واحد.",
+      "explanationEn": "Tariq flags an aging cast-iron water pipe laid in 1968 just one meter down."
+    },
+    {
+      "id": "b2-06-q2",
+      "questionEn": "Which trees does Mona recommend as safer around underground pipes?",
+      "questionAr": "أي أشجار توصي بها منى لأنها أكثر أماناً حول الأنابيب؟",
+      "options": [
+        "Fast-spreading pine trees",
+        "Native olive and acacia trees",
+        "Tall riverside willows",
+        "Imported palm trees"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت منى إن أشجار الزيتون والأكاسيا المحلية جذورها تنمو ببطء وللأسفل.",
+      "explanationEn": "Mona recommends native olive and acacia trees whose roots grow slowly downward."
+    },
+    {
+      "id": "b2-06-q3",
+      "questionEn": "Who catches the emergency vehicle turning-space issue near the corner clinic?",
+      "questionAr": "من انتبه لمشكلة مساحة انعطاف سيارات الإسعاف قرب عيادة الناصية؟",
+      "options": [
+        "Adel",
+        "Mona",
+        "Tariq, the civil engineer",
+        "A local shopkeeper"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "المهندس المدني طارق هو من أشار لأن سيارات الإسعاف تحتاج أربعة أمتار صافية.",
+      "explanationEn": "Tariq catches that ambulances turning near the clinic need at least four clear meters."
+    },
+    {
+      "id": "b2-06-q4",
+      "questionEn": "What do they plant along the trimmed corner beds to preserve sightlines?",
+      "questionAr": "ماذا يزرعون على الأحواض المقلصة بالناصية للحفاظ على وضوح الرؤية؟",
+      "options": [
+        "Dense hedges",
+        "Flowering rosemary borders",
+        "Large acacia trees",
+        "Tall bamboo"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت منى إن حدود إكليل الجبل المزهرة تبقي الألوان دون حجب الرؤية.",
+      "explanationEn": "Mona suggests flowering rosemary borders so sightlines remain open."
+    },
+    {
+      "id": "b2-06-q5",
+      "questionEn": "Which non-defining relative clause is correct?",
+      "questionAr": "أي جملة وصل غير محددة صحيحة نحوياً؟",
+      "options": [
+        "That aging pipe, that was laid in 1968, sits below.",
+        "That aging pipe, which was laid in 1968, sits below.",
+        "That aging pipe which was laid in 1968 sits below.",
+        "That aging pipe, who was laid in 1968, sits below."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "في جمل الوصل غير المحددة نستخدم الفواصل مع which (ممنوع استخدام that).",
+      "explanationEn": "Non-defining clauses sit inside commas and use which—NEVER that.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-06-q6",
+      "questionEn": "Complete the earlier-action participle clause: ___ the blocks last July, we suggested shade.",
+      "questionAr": "أكمل جملة الحدث الأسبق: ___ the blocks last July, we suggested shade.",
+      "options": [
+        "Mapped",
+        "Having mapped",
+        "Map",
+        "To mapped"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "لإظهار حدث معلوم تم قبل الفعل الرئيسي نستخدم Having + التصريف الثالث.",
+      "explanationEn": "Use Having + past participle for an earlier active action.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-06-q7",
+      "questionEn": "Choose the correct PASSIVE participle clause: ___ by invasive roots, pipes crack.",
+      "questionAr": "اختر جملة اسم المفعول للمجهول: ___ by invasive roots, pipes crack.",
+      "options": [
+        "Damaging",
+        "Damaged",
+        "Having damaging",
+        "Damage"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الأنابيب تتضرر (مبني للمجهول) فنستخدم التصريف الثالث Damaged.",
+      "explanationEn": "Pipes receive the damage (passive), so use the past participle Damaged.",
+      "testsGrammar": true
+    }
+  ]
+}

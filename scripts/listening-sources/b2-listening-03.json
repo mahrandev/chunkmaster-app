@@ -1,0 +1,376 @@
+{
+  "id": "b2-listening-03",
+  "level": "B2",
+  "orderInLevel": 3,
+  "titleAr": "استعراض مراحل المشروع القادمة",
+  "titleEn": "Project Milestones Ahead",
+  "scenarioAr": "يجتمع مدير العمليات باسل ومصممة المناهج هند والمطور وائل لمراجعة معالم إطلاق المنصة في الخريف. يقارنون ما سيكون قد اكتمل بحلول كل تاريخ بما سيكون جارياً تنفيذه حينها، ويتداركون تعارضاً في موعد نقل الخادم.",
+  "scenarioEn": "Operations director Basel, curriculum designer Hend, and software developer Wael map out autumn milestones for their learning platform. They separate tasks that will be finished by each deadline from work that will be in progress, and reschedule a conflicting server migration.",
+  "shortScenarioAr": "يراجع باسل وهند ووائل جدول إنجازات المنصة ومواعيدها في الخريف.",
+  "shortScenarioEn": "Basel, Hend, and Wael map autumn platform milestones and fix a clash.",
+  "topicAr": "المستقبل التام (will have + PP) مقابل المستقبل المستمر (will be + -ing)",
+  "shortTopicEn": "Future Perfect vs. Continuous",
+  "shortTopicAr": "المستقبل التام والمستمر",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Basel",
+      "roleEn": "Operations Director",
+      "roleAr": "مدير العمليات",
+      "voice": "odysseus",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Hend",
+      "roleEn": "Curriculum Designer",
+      "roleAr": "مصممة المناهج",
+      "voice": "athena",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Wael",
+      "roleEn": "Software Developer",
+      "roleAr": "مطور برمجيات",
+      "voice": "hyperion",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b2-03-t1",
+      "speaker": "A",
+      "text": "Let's check our autumn roadmap. By September thirtieth, will we have finalized every audio script?",
+      "translationAr": "دعونا نراجع خارطة طريق الخريف. بحلول الثلاثين من سبتمبر، هل سنكون قد أنهينا كل النصوص الصوتية؟"
+    },
+    {
+      "id": "b2-03-t2",
+      "speaker": "B",
+      "text": "Yes—we'll have finalized all B1 scripts by then, and our editors will be polishing the B2 quizzes.",
+      "translationAr": "نعم—سنكون قد أنهينا كل نصوص B1 بحلول ذلك الوقت، وسيكون محررونا يصقلون اختبارات B2."
+    },
+    {
+      "id": "b2-03-t3",
+      "speaker": "C",
+      "text": "Great, because this time next Tuesday I'll be running automated accessibility checks across all mobile screens.",
+      "translationAr": "رائع، لأن في مثل هذا الوقت الثلاثاء القادم سأكون أجري فحوصات إتاحة تلقائية عبر كل شاشات الجوال."
+    },
+    {
+      "id": "b2-03-t4",
+      "speaker": "A",
+      "text": "Smart pacing. How many beta learners will have tested the new reader before October tenth?",
+      "translationAr": "إيقاع ذكي. كم متعلماً تجريبياً سيكون قد اختبر القارئ الجديد قبل العاشر من أكتوبر؟"
+    },
+    {
+      "id": "b2-03-t5",
+      "speaker": "B",
+      "text": "Roughly three hundred learners will have completed at least five chapters by October tenth.",
+      "translationAr": "حوالي ثلاثمئة متعلم سيكونون قد أكملوا خمسة فصول على الأقل بحلول العاشر من أكتوبر."
+    },
+    {
+      "id": "b2-03-t6",
+      "speaker": "C",
+      "text": "Wait—hold on! Check the calendar for October twelfth! Aren't we supposed to migrate the main database then?",
+      "translationAr": "لحظة—انتظرا! راجعا التقويم ليوم الثاني عشر من أكتوبر! أليس مفترضاً أن ننقل قاعدة البيانات الرئيسية حينها؟"
+    },
+    {
+      "id": "b2-03-t7",
+      "speaker": "A",
+      "text": "Whoa, good catch! At nine a.m. on October twelfth, teachers will be hosting live onboarding calls!",
+      "translationAr": "يا إلهي، ملاحظة ذكية! في التاسعة صباحاً من يوم 12 أكتوبر، سيكون المعلمون يستضيفون مكالمات تأهيل مباشرة!"
+    },
+    {
+      "id": "b2-03-t8",
+      "speaker": "B",
+      "text": "If the database goes down while they're demonstrating the dashboard, nobody will have access for an hour.",
+      "translationAr": "إذا توقفت قاعدة البيانات أثناء عرضهم لوحة التحكم، فلن يملك أحد صلاحية دخول لمدة ساعة."
+    },
+    {
+      "id": "b2-03-t9",
+      "speaker": "C",
+      "text": "I can move the migration to Sunday midnight—by seven a.m. Monday, everything will have synced smoothly.",
+      "translationAr": "يمكنني نقل الترحيل إلى منتصف ليل الأحد—وبحلول السابعة صباح الإثنين سيكون كل شيء قد تزامن بسلاسة."
+    },
+    {
+      "id": "b2-03-t10",
+      "speaker": "A",
+      "text": "Huge relief. That way, by the time teachers log in Tuesday, we won't be scrambling to fix downtime.",
+      "translationAr": "ارتياح كبير. هكذا، بحلول دخول المعلمين الثلاثاء لن نكون نتسابق لإصلاح أي توقف."
+    },
+    {
+      "id": "b2-03-t11",
+      "speaker": "B",
+      "text": "And don't forget: during the second week of October, I'll be attending the Cairo EdTech summit.",
+      "translationAr": "ولا تنسيا: خلال الأسبوع الثاني من أكتوبر، سأكون أحضر قمة تكنولوجيا التعليم بالقاهرة."
+    },
+    {
+      "id": "b2-03-t12",
+      "speaker": "C",
+      "text": "No worries—by the time you fly home, I'll have deployed the new bookmark shortcuts and shared demo clips.",
+      "translationAr": "لا تقلقي—بحلول عودتكِ بالطائرة سأكون قد أطلقت اختصارات الإشارات المرجعية وشاركت مقاطع العرض."
+    },
+    {
+      "id": "b2-03-t13",
+      "speaker": "A",
+      "text": "Speaking of demos, by November first our marketing team will have published twenty short video guides.",
+      "translationAr": "بالحديث عن العروض، بحلول الأول من نوفمبر سيكون فريق التسويق قد نشر عشرين دليلاً مرئياً قصيراً."
+    },
+    {
+      "id": "b2-03-t14",
+      "speaker": "B",
+      "text": "Nice! And I hope most early reviewers won't have finished our entire reading shelf too quickly.",
+      "translationAr": "جميل! وآمل ألا يكون معظم المراجعين الأوائل قد أنهوا رف القراءة كاملاً بسرعة زائدة."
+    },
+    {
+      "id": "b2-03-t15",
+      "speaker": "C",
+      "text": "Unlikely—by year's end we'll be rolling out eight more graded novellas with synced narration!",
+      "translationAr": "مستبعد—بحلول نهاية العام سنكون نطرح ثماني روايات قصيرة متدرجة إضافية بسرد متزامن!"
+    },
+    {
+      "id": "b2-03-t16",
+      "speaker": "A",
+      "text": "Awesome energy, team. Will you have circulated the updated migration window notice before Friday noon?",
+      "translationAr": "طاقة رائعة يا فريق. هل ستكونان قد وزعتما إشعار نافذة الترحيل المحدثة قبل ظهر الجمعة؟"
+    },
+    {
+      "id": "b2-03-t17",
+      "speaker": "C",
+      "text": "Definitely—by noon Friday everyone on the ops list will have received the Sunday schedule.",
+      "translationAr": "بالتأكيد—بحلول ظهر الجمعة سيكون كل من بقائمة العمليات قد استلم جدول الأحد."
+    },
+    {
+      "id": "b2-03-t18",
+      "speaker": "B",
+      "text": "Perfect! This time next month, we'll be celebrating our cleanest autumn release yet!",
+      "translationAr": "مثالي! في مثل هذا الوقت الشهر القادم، سنكون نحتفل بأنظف إطلاق خريفي لنا حتى الآن!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Say what will be finished before a future deadline versus what will be in progress at a future moment.",
+    "roleAr": "تُستخدم للتفريق بين ما سيكتمل قبل موعد مستقبلي وما سيكون جارياً في لحظة مستقبلية.",
+    "topicEn": "Future Perfect vs. Future Continuous",
+    "topicAr": "المستقبل التام مقابل المستقبل المستمر",
+    "patternFormula": "Future Perfect (completed BEFORE a time): will (+ not) have + PP (by / before / by the time) | Future Continuous (IN PROGRESS at a time): will (+ not) be + verb-ing (at 9 a.m. / this time next week)",
+    "explanationAr": "قارن الزمنين بدقة: (1) المستقبل التام (will have + التصريف الثالث) يُستخدم لما سيكون قد اكتمل قبل نقطة زمنية محددة، وغالباً ما يرتبط بـ by / before / by the time: By September 30th, we'll have finalized all B1 scripts / By noon Friday, everyone will have received the schedule. (2) المستقبل المستمر (will be + verb-ing) يُستخدم لنشاط سيكون جارياً في لحظة مستقبلية معينة، مثل at 9 a.m. / this time next Tuesday / during the second week: This time next week, I'll be running checks / At 9 a.m., teachers will be hosting calls. احذر: لا تخلط بينهما بقول will have running أو will be finalized عند قصد النشاط المستمر.",
+    "explanationEn": "Use Future Perfect (will have + past participle) for an action FINISHED before a future point, often with by / before / by the time: By September 30th, we'll have finalized every script. Use Future Continuous (will be + verb-ing) for an action IN PROGRESS at a specific future moment (at 9 a.m., this time next Tuesday): At 9 a.m., teachers will be hosting live calls.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "we'll have finalized all B1 scripts by then ... will be polishing the B2 quizzes",
+        "noteAr": "مقارنة مباشرة: اكتمال قبل الموعد (will have finalized) مقابل عمل جارٍ حينها (will be polishing).",
+        "noteEn": "Direct contrast: finished by then (will have finalized) vs. ongoing then (will be polishing)."
+      },
+      {
+        "segmentIndex": 2,
+        "highlight": "this time next Tuesday I'll be running",
+        "noteAr": "نشاط سيكون مستمراً في لحظة مستقبلية محددة (this time next Tuesday).",
+        "noteEn": "Action in progress at a specific future time."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "will have completed at least five chapters by October tenth",
+        "noteAr": "اكتمال عدد معين من الفصول قبل العاشر من أكتوبر.",
+        "noteEn": "Completed count before a deadline (by October tenth)."
+      },
+      {
+        "segmentIndex": 11,
+        "highlight": "by the time you fly home, I'll have deployed",
+        "noteAr": "بعد by the time نضع مضارعاً بسيطاً (fly)، وفي الجواب مستقبلاً تاماً (will have deployed).",
+        "noteEn": "By the time takes Present Simple (fly), paired with Future Perfect (will have deployed)."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "autumn roadmap",
+      "ipa": "/ˈɔːtəm ˈroʊdmæp/",
+      "meaningEn": "a timeline listing autumn goals and deadlines",
+      "meaningAr": "خارطة طريق الخريف",
+      "wordType": "noun phrase",
+      "example": "Basel opened the autumn roadmap during stand-up."
+    },
+    {
+      "chunk": "smart pacing",
+      "ipa": "/smɑːrt ˈpeɪsɪŋ/",
+      "meaningEn": "setting a realistic, balanced work speed",
+      "meaningAr": "تنظيم إيقاع العمل بذكاء",
+      "wordType": "noun phrase",
+      "example": "Smart pacing prevents burnout before launch."
+    },
+    {
+      "chunk": "accessibility checks",
+      "ipa": "/əkˌsesəˈbɪləti tʃeks/",
+      "meaningEn": "tests ensuring an app works for everyone including screen readers",
+      "meaningAr": "فحوصات إتاحة الوصول",
+      "wordType": "noun phrase",
+      "example": "Wael ran automated accessibility checks on mobile."
+    },
+    {
+      "chunk": "beta learners",
+      "ipa": "/ˈbeɪtə ˈlɜːrnərz/",
+      "meaningEn": "early testers trying a new learning feature before release",
+      "meaningAr": "المتعلمون التجريبيون",
+      "wordType": "noun phrase",
+      "example": "Three hundred beta learners tested the reader."
+    },
+    {
+      "chunk": "migrate the database",
+      "ipa": "/ˈmaɪɡreɪt ðə ˈdeɪtəbeɪs/",
+      "meaningEn": "move stored data safely to a new server or format",
+      "meaningAr": "نقل قاعدة البيانات",
+      "wordType": "verb phrase",
+      "example": "They moved the plan to migrate the database to Sunday."
+    },
+    {
+      "chunk": "live onboarding calls",
+      "ipa": "/laɪv ˈɑːnbɔːrdɪŋ kɔːlz/",
+      "meaningEn": "real-time video sessions introducing new users",
+      "meaningAr": "مكالمات تأهيل مباشرة",
+      "wordType": "noun phrase",
+      "example": "Teachers hosted live onboarding calls on Tuesday."
+    },
+    {
+      "chunk": "scrambling to fix",
+      "ipa": "/ˈskræmblɪŋ tə fɪks/",
+      "meaningEn": "rushing in panic to repair an urgent error",
+      "meaningAr": "يتسابق لإصلاح عطل",
+      "wordType": "verb phrase",
+      "example": "Early prep stops teams scrambling to fix downtime."
+    },
+    {
+      "chunk": "bookmark shortcuts",
+      "ipa": "/ˈbʊkmɑːrk ˈʃɔːrtkʌts/",
+      "meaningEn": "quick links saving spots inside lessons or books",
+      "meaningAr": "اختصارات الإشارات المرجعية",
+      "wordType": "noun phrase",
+      "example": "Wael deployed bookmark shortcuts before Hend returned."
+    },
+    {
+      "chunk": "rolling out",
+      "ipa": "/ˈroʊlɪŋ aʊt/",
+      "meaningEn": "gradually releasing a new product or feature to users",
+      "meaningAr": "طرح تدريجي للمزايا",
+      "wordType": "phrasal verb",
+      "example": "They will be rolling out eight more novellas."
+    },
+    {
+      "chunk": "migration window",
+      "ipa": "/maɪˈɡreɪʃən ˈwɪndoʊ/",
+      "meaningEn": "the scheduled quiet hours set aside for moving servers",
+      "meaningAr": "نافذة الترحيل المحددة",
+      "wordType": "noun phrase",
+      "example": "Ops received the Sunday migration window notice."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b2-03-q1",
+      "questionEn": "Why do they cancel the October twelfth morning database migration?",
+      "questionAr": "لماذا ألغوا ترحيل قاعدة البيانات صباح 12 أكتوبر؟",
+      "options": [
+        "No beta learners signed up",
+        "Teachers will be hosting live onboarding calls at 9 a.m.",
+        "The summit moved to October twelfth",
+        "Wael is flying abroad"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "اكتشف باسل أن المعلمين سيستضيفون مكالمات تأهيل مباشرة الساعة 9 صباحاً.",
+      "explanationEn": "Basel catches that teachers will be hosting live onboarding calls at 9 a.m."
+    },
+    {
+      "id": "b2-03-q2",
+      "questionEn": "When does Wael reschedule the database migration?",
+      "questionAr": "إلى متى أعاد وائل جدولة ترحيل قاعدة البيانات؟",
+      "options": [
+        "Friday afternoon",
+        "Sunday midnight",
+        "Monday noon",
+        "November first"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال وائل إنه سينقلها إلى منتصف ليل الأحد ليتزامن كل شيء قبل السابعة صباح الإثنين.",
+      "explanationEn": "Wael moves the migration to Sunday midnight so it finishes before 7 a.m. Monday."
+    },
+    {
+      "id": "b2-03-q3",
+      "questionEn": "Who will be attending the Cairo EdTech summit during the second week of October?",
+      "questionAr": "من ستحضر قمة تكنولوجيا التعليم بالقاهرة خلال الأسبوع الثاني من أكتوبر؟",
+      "options": [
+        "Basel",
+        "Hend, the curriculum designer",
+        "Wael",
+        "A beta learner"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "هند مصممة المناهج هي من ستكون تحضر قمة تكنولوجيا التعليم بالقاهرة.",
+      "explanationEn": "Hend says she will be attending the Cairo EdTech summit."
+    },
+    {
+      "id": "b2-03-q4",
+      "questionEn": "How many short video guides will marketing have published by November first?",
+      "questionAr": "كم دليلاً مرئياً قصيراً سيكون التسويق قد نشره بحلول الأول من نوفمبر؟",
+      "options": [
+        "Eight",
+        "Twelve",
+        "Twenty",
+        "Three hundred"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قال باسل إن فريق التسويق سيكون قد نشر عشرين دليلاً مرئياً قصيراً.",
+      "explanationEn": "Basel notes marketing will have published twenty short video guides."
+    },
+    {
+      "id": "b2-03-q5",
+      "questionEn": "Choose the Future Perfect form for a finished deadline: By Friday noon, everyone ___ the notice.",
+      "questionAr": "اختر المستقبل التام لحدث مكتمل قبل موعد: By Friday noon, everyone ___ the notice.",
+      "options": [
+        "will be receiving",
+        "will have received",
+        "will received",
+        "is having received"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "مع By Friday noon والاكتمال نستخدم will have + التصريف الثالث (received).",
+      "explanationEn": "Completed before a deadline uses Future Perfect: will have received.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-03-q6",
+      "questionEn": "Choose Future Continuous for an ongoing moment: This time next Tuesday, I ___ checks.",
+      "questionAr": "اختر المستقبل المستمر للحظة مستقبلية: This time next Tuesday, I ___ checks.",
+      "options": [
+        "will have run",
+        "will be running",
+        "will running",
+        "am run"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "مع This time next Tuesday نستخدم المستقبل المستمر: will be + verb-ing.",
+      "explanationEn": "Ongoing activity at a future point uses will be + verb-ing.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-03-q7",
+      "questionEn": "Complete the time clause: By the time you ___ home, I'll have deployed the update.",
+      "questionAr": "أكمل جملة الوقت: By the time you ___ home, I'll have deployed the update.",
+      "options": [
+        "will fly",
+        "fly",
+        "will have flown",
+        "flying"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "بعد by the time نستخدم المضارع البسيط (fly) وليس will.",
+      "explanationEn": "Time clauses with by the time take Present Simple (fly), never will.",
+      "testsGrammar": true
+    }
+  ]
+}

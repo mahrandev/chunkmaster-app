@@ -1,0 +1,376 @@
+{
+  "id": "a2-listening-04",
+  "level": "A2",
+  "orderInLevel": 4,
+  "titleAr": "تنظيم عشاء وداع مفاجئ",
+  "titleEn": "Organizing a Surprise Farewell Dinner",
+  "scenarioAr": "ينسق عادل مع الطاهية دينا والزميل كريم ترتيبات عشاء وداع مفاجئ لزميلهم المغادر يوم الأربعاء. يفرّقون بين الخطط المرتبة مسبقاً والدلائل المرئية وبين القرارات والوعود الفورية أثناء المكالمة.",
+  "scenarioEn": "Event organizer Adel, pastry chef Dina, and office colleague Karim plan a surprise farewell dinner for a departing teammate on Wednesday. They balance prior arrangements and weather evidence against quick, on-the-spot promises using will and be going to.",
+  "shortScenarioAr": "ينسق عادل ودينا وكريم تفاصيل عشاء وداع مفاجئ لزميلهم.",
+  "shortScenarioEn": "Adel, Dina, and Karim coordinate a surprise farewell dinner for a coworker.",
+  "topicAr": "المقارنة بين will و going to",
+  "shortTopicEn": "Will vs. Be going to",
+  "shortTopicAr": "خطط المستقبل والقرارات الفورية",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Adel",
+      "roleEn": "Event Organizer",
+      "roleAr": "منظم الفعاليات",
+      "voice": "odysseus",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Dina",
+      "roleEn": "Pastry Chef",
+      "roleAr": "شيف الحلويات",
+      "voice": "aurora",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Karim",
+      "roleEn": "Office Colleague",
+      "roleAr": "زميل المكتب",
+      "voice": "orpheus",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a2-04-t1",
+      "speaker": "A",
+      "text": "Thanks for meeting, everyone! Sami's farewell dinner is Wednesday, so let's confirm our schedule.",
+      "translationAr": "شكراً للاجتماع يا جماعة! عشاء وداع سامي يوم الأربعاء، فلنؤكد جدولنا."
+    },
+    {
+      "id": "a2-04-t2",
+      "speaker": "B",
+      "text": "I'm going to bake a lemon cake on Wednesday morning and frost it right before noon.",
+      "translationAr": "سأخبز كعكة ليمون صباح الأربعاء وأزيّنها بالكريمة قبل الظهر مباشرة."
+    },
+    {
+      "id": "a2-04-t3",
+      "speaker": "C",
+      "text": "Yum! And our team is going to arrive early at five-thirty to hang the welcome banner.",
+      "translationAr": "لذيذ! وفريقنا سيصل مبكراً في الخامسة والنصف لتعليق لافتة الترحيب."
+    },
+    {
+      "id": "a2-04-t4",
+      "speaker": "A",
+      "text": "Wait—look at the signup list! Forty people added their names instead of twenty!",
+      "translationAr": "انتظروا — انظروا إلى قائمة التسجيل! أضاف أربعون شخصاً أسماءهم بدلاً من عشرين!"
+    },
+    {
+      "id": "a2-04-t5",
+      "speaker": "B",
+      "text": "Whoa, forty guests? In that case, I'll bake a second tray of cookies right now!",
+      "translationAr": "أوه، أربعون ضيفاً؟ في هذه الحالة، سأخبز صينية ثانية من البسكويت فوراً!"
+    },
+    {
+      "id": "a2-04-t6",
+      "speaker": "C",
+      "text": "And I'll call the restaurant manager right after this meeting to ask for two extra tables.",
+      "translationAr": "وسأتصل بمدير المطعم بعد هذا الاجتماع مباشرة لطلب طاولتين إضافيتين."
+    },
+    {
+      "id": "a2-04-t7",
+      "speaker": "A",
+      "text": "Awesome! Look out the window, though—those dark gray clouds are moving fast.",
+      "translationAr": "رائع! لكن انظروا من النافذة — تلك السحب الرمادية الداكنة تتحرك بسرعة."
+    },
+    {
+      "id": "a2-04-t8",
+      "speaker": "B",
+      "text": "Good catch! It's going to rain heavily if Wednesday looks like this afternoon.",
+      "translationAr": "ملاحظة ذكية! ستمطر بغزارة إذا بدا الأربعاء مثل ظهر اليوم."
+    },
+    {
+      "id": "a2-04-t9",
+      "speaker": "C",
+      "text": "Right, let's reserve the indoor room instead of the garden patio just to stay dry.",
+      "translationAr": "صحيح، لنحجز القاعة الداخلية بدلاً من فناء الحديقة فقط لنبقى جافين."
+    },
+    {
+      "id": "a2-04-t10",
+      "speaker": "A",
+      "text": "My sister is going to print forty small thank-you cards tomorrow evening as arranged.",
+      "translationAr": "أختي ستطبع أربعين بطاقة شكر صغيرة مساء الغد كما اتفقنا."
+    },
+    {
+      "id": "a2-04-t11",
+      "speaker": "B",
+      "text": "That sounds lovely! Does Sami suspect anything yet about Wednesday's surprise?",
+      "translationAr": "هذا يبدو جميلاً! هل يشك سامي في أي شيء بعد بخصوص مفاجأة الأربعاء؟"
+    },
+    {
+      "id": "a2-04-t12",
+      "speaker": "C",
+      "text": "Not at all! He thinks we're just having a quick team coffee in the break room.",
+      "translationAr": "على الإطلاق! يظن أننا سنشرب قهوة سريعة فقط مع الفريق في غرفة الاستراحة."
+    },
+    {
+      "id": "a2-04-t13",
+      "speaker": "A",
+      "text": "Good! I won't put the dinner invite on the shared calendar so it stays secret.",
+      "translationAr": "جيد! لن أضع دعوة العشاء على التقويم المشترك حتى تبقى سراً."
+    },
+    {
+      "id": "a2-04-t14",
+      "speaker": "B",
+      "text": "Smart move! Wait—who is going to pick up the cold juice bottles from the store?",
+      "translationAr": "خطوة ذكية! لحظة — من سيحضر زجاجات العصير الباردة من المتجر؟"
+    },
+    {
+      "id": "a2-04-t15",
+      "speaker": "C",
+      "text": "No problem—I'll swing by the grocery store on my way over at five o'clock.",
+      "translationAr": "لا مشكلة — سأمر على متجر البقالة في طريقي عند الساعة الخامسة."
+    },
+    {
+      "id": "a2-04-t16",
+      "speaker": "A",
+      "text": "Perfect! I'll message you both the final guest count tonight after six.",
+      "translationAr": "ممتاز! سأرسل لكما العدد النهائي للضيوف الليلة بعد السادسة."
+    },
+    {
+      "id": "a2-04-t17",
+      "speaker": "B",
+      "text": "Deal! I promise I won't forget the candles or the cake knife either.",
+      "translationAr": "اتفقنا! أعدكم أنني لن أنسى الشموع أو سكين الكعكة أيضاً."
+    },
+    {
+      "id": "a2-04-t18",
+      "speaker": "C",
+      "text": "Sami is going to love this surprise! Let's double-check every name before tomorrow afternoon.",
+      "translationAr": "سيحب سامي هذه المفاجأة جداً! لنتحقق من كل اسم مرتين قبل ظهر الغد."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Distinguish spontaneous decisions and promises from prior plans and evidence-based predictions.",
+    "roleAr": "تُستخدم للتفريق بين القرارات الفورية والوعود والخطط المسبقة والتنبؤات المبنية على دليل.",
+    "topicEn": "Will vs. Be going to (Spontaneous Decisions vs. Prior Plans)",
+    "topicAr": "الفرق بين will (القرار الفوري والوعد) و going to (الخطة المسبقة والدليل المرئي)",
+    "patternFormula": "be going to + verb (prior plan / visual evidence) | will / won't + verb (instant decision / offer / promise)",
+    "explanationAr": "نستعمل be going to للخطط المرتبة قبل لحظة الكلام (I'm going to bake a lemon cake) وللتنبؤ المبني على دليل مرئي الآن مثل السحب الداكنة (It's going to rain heavily). ونستعمل will أو won't للقرار اللحظي وقت الكلام (I'll bake a second tray!) والعروض والوعود (I won't forget).",
+    "explanationEn": "Use be going to for plans decided before speaking (I'm going to bake a lemon cake) and predictions based on visible evidence now (dark clouds -> It's going to rain). Use will or won't for quick decisions made at the moment of speaking (I'll bake a second tray!), offers, and promises (I won't forget).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "I'm going to bake a lemon cake",
+        "noteAr": "خطة مسبقة قررتها دينا قبل الاجتماع.",
+        "noteEn": "A prior plan Dina decided before the meeting."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "I'll bake a second tray of cookies right now",
+        "noteAr": "قرار فوري اتخذته لحظة معرفة عدد الضيوف.",
+        "noteEn": "A quick decision made immediately after hearing forty guests signed up."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "It's going to rain heavily",
+        "noteAr": "تنبؤ مستقبلي مبني على دليل مرئي (السحب الرمادية).",
+        "noteEn": "A prediction based on present visual evidence (dark gray clouds)."
+      },
+      {
+        "segmentIndex": 16,
+        "highlight": "I promise I won't forget the candles",
+        "noteAr": "وعد باستخدام won't + المصدر.",
+        "noteEn": "A promise using won't plus the base verb."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "farewell dinner",
+      "ipa": "/ˌferˈwel ˈdɪnər/",
+      "meaningEn": "a special meal held to say goodbye to someone leaving",
+      "meaningAr": "عشاء وداع",
+      "wordType": "noun phrase",
+      "example": "Sami's farewell dinner is on Wednesday."
+    },
+    {
+      "chunk": "welcome banner",
+      "ipa": "/ˈwelkəm ˈbænər/",
+      "meaningEn": "a wide decorative sign hung up for a guest",
+      "meaningAr": "لافتة ترحيب",
+      "wordType": "noun phrase",
+      "example": "The team will hang the welcome banner at five-thirty."
+    },
+    {
+      "chunk": "signup list",
+      "ipa": "/ˈsaɪnʌp lɪst/",
+      "meaningEn": "a sheet where people write their names to attend",
+      "meaningAr": "قائمة التسجيل",
+      "wordType": "noun phrase",
+      "example": "Forty people added their names to the signup list."
+    },
+    {
+      "chunk": "in that case",
+      "ipa": "/ɪn ðæt keɪs/",
+      "meaningEn": "given this new fact or situation",
+      "meaningAr": "في هذه الحالة",
+      "wordType": "discourse marker",
+      "example": "Forty guests? In that case, I'll make extra cookies."
+    },
+    {
+      "chunk": "good catch",
+      "ipa": "/ɡʊd kætʃ/",
+      "meaningEn": "praise for noticing an easy-to-miss problem",
+      "meaningAr": "ملاحظة ذكية",
+      "wordType": "expression",
+      "example": "Noticing those dark clouds was a good catch!"
+    },
+    {
+      "chunk": "garden patio",
+      "ipa": "/ˈɡɑːrdən ˈpætioʊ/",
+      "meaningEn": "an outdoor paved seating area beside a garden",
+      "meaningAr": "فناء الحديقة الخارجي",
+      "wordType": "noun phrase",
+      "example": "We moved inside from the garden patio."
+    },
+    {
+      "chunk": "as arranged",
+      "ipa": "/æz əˈreɪndʒd/",
+      "meaningEn": "following the plan agreed earlier",
+      "meaningAr": "كما هو متفق عليه",
+      "wordType": "phrase",
+      "example": "She will print the cards tomorrow as arranged."
+    },
+    {
+      "chunk": "shared calendar",
+      "ipa": "/ʃerd ˈkæləndər/",
+      "meaningEn": "an online schedule everyone on the team can see",
+      "meaningAr": "التقويم المشترك للفريق",
+      "wordType": "noun phrase",
+      "example": "Keep the surprise off the shared calendar."
+    },
+    {
+      "chunk": "swing by",
+      "ipa": "/swɪŋ baɪ/",
+      "meaningEn": "make a quick stop somewhere along your way",
+      "meaningAr": "يمر سريعاً بـ",
+      "wordType": "phrasal verb",
+      "example": "I'll swing by the grocery store at five."
+    },
+    {
+      "chunk": "double-check",
+      "ipa": "/ˌdʌbəl ˈtʃek/",
+      "meaningEn": "verify details a second time carefully",
+      "meaningAr": "يراجع بدقة مرتين",
+      "wordType": "verb",
+      "example": "Let's double-check every name before tomorrow."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a2-04-q1",
+      "questionEn": "Why does Dina suddenly offer to bake a second tray of cookies?",
+      "questionAr": "لماذا عرضت دينا فجأة خبز صينية ثانية من البسكويت؟",
+      "options": [
+        "She burned the lemon cake",
+        "Forty people signed up instead of twenty",
+        "Adel asked for fewer drinks",
+        "The restaurant closed early"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قائمة التسجيل ضمت أربعين شخصاً بدلاً من عشرين.",
+      "explanationEn": "Forty guests added their names to the signup list instead of twenty."
+    },
+    {
+      "id": "a2-04-q2",
+      "questionEn": "Why do they decide to book the indoor room instead of the garden patio?",
+      "questionAr": "لماذا قرروا حجز القاعة الداخلية بدلاً من فناء الحديقة؟",
+      "options": [
+        "It is cheaper",
+        "Dark gray clouds suggest it may rain heavily",
+        "The banner doesn't fit outside",
+        "Sami works indoors"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "لاحظوا سحباً رمادية داكنة تتحرك بسرعة وقد تمطر بغزارة.",
+      "explanationEn": "Dark gray clouds indicate heavy rain is coming."
+    },
+    {
+      "id": "a2-04-q3",
+      "questionEn": "Why won't Adel put the dinner on the shared calendar?",
+      "questionAr": "لماذا لن يضع عادل العشاء على التقويم المشترك؟",
+      "options": [
+        "The calendar is broken",
+        "To keep the surprise dinner secret from Sami",
+        "Only Karim uses the calendar",
+        "It starts next month"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "حتى لا يراه سامي وتبقى الحفلة مفاجأة سرية.",
+      "explanationEn": "He leaves it off the shared calendar so the surprise stays secret."
+    },
+    {
+      "id": "a2-04-q4",
+      "questionEn": "What will Karim pick up on his way over at five o'clock?",
+      "questionAr": "ماذا سيحضر كريم في طريقه الساعة الخامسة؟",
+      "options": [
+        "Thank-you cards",
+        "Cold juice bottles from the grocery store",
+        "Candles and a cake knife",
+        "A welcome banner"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال كريم: I'll swing by the grocery store on my way over at five.",
+      "explanationEn": "Karim offers to pick up the cold juice bottles on his way at five."
+    },
+    {
+      "id": "a2-04-q5",
+      "questionEn": "Which sentence expresses a quick, on-the-spot offer using 'will'?",
+      "questionAr": "أي جملة تعبّر عن عرض فوري باستخدام will؟",
+      "options": [
+        "I going to open the hall tomorrow.",
+        "Forty guests? In that case, I'll bake another tray right now!",
+        "We already planned it: I will visiting tomorrow.",
+        "Look at those clouds; it will going to rain."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "القرار السريع لحظة الكلام يستخدم will ('ll) + المصدر.",
+      "explanationEn": "Instant decisions and offers use will ('ll) plus the base verb.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-04-q6",
+      "questionEn": "Choose the right form for a weather prediction with dark clouds right now:",
+      "questionAr": "اختر الصيغة الصحيحة للتنبؤ بالطقس مع وجود سحب داكنة الآن:",
+      "options": [
+        "It's going to rain heavily.",
+        "It rains going to heavily.",
+        "It will going rain.",
+        "It is rain heavily."
+      ],
+      "correctIndex": 0,
+      "explanationAr": "مع الدليل المرئي الحاضر نستخدم be going to + المصدر.",
+      "explanationEn": "Predictions based on clear visible evidence use be going to plus base verb.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-04-q7",
+      "questionEn": "Which sentence describes a prior plan already agreed before speaking?",
+      "questionAr": "أي جملة تصف خطة مسبقة تم الاتفاق عليها قبل الحديث؟",
+      "options": [
+        "My sister is going to print forty cards as arranged.",
+        "Wait—I drop my pen! I am going pick it up.",
+        "She going to prints cards tomorrow.",
+        "I promise I going to not forget."
+      ],
+      "correctIndex": 0,
+      "explanationAr": "الخطة المسبقة تستخدم am/is/are + going to + المصدر.",
+      "explanationEn": "Prior plans use am/is/are + going to + base verb.",
+      "testsGrammar": true
+    }
+  ]
+}

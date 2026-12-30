@@ -1,0 +1,376 @@
+{
+  "id": "b2-listening-10",
+  "level": "B2",
+  "orderInLevel": 10,
+  "titleAr": "تقييم توجهات السوق قبل المؤتمر السنوي",
+  "titleEn": "Assessing Industry Trends Before an Annual Summit",
+  "scenarioAr": "يلتقي كبير الاقتصاديين شريف ومحللة البيانات رنا والصحفية هانا في صالة الأبحاث قبل المؤتمر السنوي للتقنية النظيفة. يقيّمون التغيرات المؤكدة، والقرارات الوشيك صدورها، والتشريعات المقررة، ويحددون أخطر نقطة قد يغفلها المستثمرون.",
+  "scenarioEn": "Chief economist Sherif, data analyst Rana, and tech reporter Hannah compare forecasts in a research lounge before an annual clean-tech summit. They distinguish near-certain market shifts from scheduled regulations and imminent mergers that investors are likely to debate onstage.",
+  "shortScenarioAr": "يقيّم شريف ورنا وهانا التحولات المؤكدة والوشيكة قبل المؤتمر السنوي.",
+  "shortScenarioEn": "Sherif, Rana, and Hannah assess likely and imminent trends before a summit.",
+  "topicAr": "تعبيرات الاحتمال واليقين والوشك في المستقبل (bound to / due to / on the verge of)",
+  "shortTopicEn": "Future Probability & Imminence",
+  "shortTopicAr": "الاحتمال واليقين والوشك مستقبلاً",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Sherif",
+      "roleEn": "Chief Economist",
+      "roleAr": "كبير الاقتصاديين",
+      "voice": "hyperion",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Rana",
+      "roleEn": "Data Analyst",
+      "roleAr": "محللة بيانات",
+      "voice": "thalia",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Hannah",
+      "roleEn": "Tech Reporter",
+      "roleAr": "صحفية تقنية",
+      "voice": "aurora",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b2-10-t1",
+      "speaker": "A",
+      "text": "Good morning, you two! Tomorrow's summit is bound to draw intense debate over grid battery prices.",
+      "translationAr": "صباح الخير لكما! من المؤكد أن قمة الغد ستثير نقاشاً محتدماً حول أسعار بطاريات الشبكة."
+    },
+    {
+      "id": "b2-10-t2",
+      "speaker": "B",
+      "text": "Definitely, Sherif—our latest survey shows mid-size utilities are likely to double storage spending next year.",
+      "translationAr": "بالتأكيد يا شريف—يُظهر استطلاعنا الأخير أن شركات المرافق المتوسطة من المرجح أن تضاعف إنفاق التخزين العام القادم."
+    },
+    {
+      "id": "b2-10-t3",
+      "speaker": "C",
+      "text": "Wait, isn't the energy ministry due to release revised solar licensing rules on Thursday morning?",
+      "translationAr": "انتظرا، أليس من المقرر أن تصدر وزارة الطاقة قواعد تراخيص الطاقة الشمسية المعدّلة صباح الخميس؟"
+    },
+    {
+      "id": "b2-10-t4",
+      "speaker": "A",
+      "text": "Yes, right at ten! And the keynote board is to meet privately beforehand to review regional tariffs.",
+      "translationAr": "نعم، في العاشرة تماماً! ومن المقرر رسمياً أن يجتمع مجلس القمة بشكل خاص مسبقاً لمراجعة التعريفات الإقليمية."
+    },
+    {
+      "id": "b2-10-t5",
+      "speaker": "B",
+      "text": "Speaking of announcements, rumor says two Baltic turbine makers are on the verge of merging.",
+      "translationAr": "وبالحديث عن الإعلانات، تقول الشائعات إن شركتين من البلطيق لصناعة التوربينات على وشك الاندماج."
+    },
+    {
+      "id": "b2-10-t6",
+      "speaker": "C",
+      "text": "I can half-confirm that! Their CEOs are on the brink of signing a joint factory deal in Gdańsk.",
+      "translationAr": "أستطيع تأكيد ذلك جزئياً! رئيساهما التنفيذيان على أعتاب توقيع صفقة مصنع مشترك في غدانسك."
+    },
+    {
+      "id": "b2-10-t7",
+      "speaker": "A",
+      "text": "Still, let's temper hype carefully: rural microgrids are unlikely to break even without multi-year grants.",
+      "translationAr": "ومع ذلك لنضبط الحماس بحذر: الشبكات المصغرة الريفية مستبعد أن تصل لنقطة التعادل بلا منح متعددة السنوات."
+    },
+    {
+      "id": "b2-10-t8",
+      "speaker": "B",
+      "text": "Right—and any startup relying on volatile lithium imports is certain to face squeezed margins this winter.",
+      "translationAr": "صحيح—وأي شركة ناشئة تعتمد على واردات الليثيوم المتقلبة من المؤكد أنها ستواجه تقلصاً في الهوامش هذا الشتاء."
+    },
+    {
+      "id": "b2-10-t9",
+      "speaker": "C",
+      "text": "Wait, Rana—if battery chemistry shifts toward sodium, won't shipping startups be on the point of scaling faster?",
+      "translationAr": "لحظة يا رنا—إذا تحولت كيمياء البطاريات للصوديوم، ألن تكون شركات الشحن الناشئة على وشك التوسع أسرع؟"
+    },
+    {
+      "id": "b2-10-t10",
+      "speaker": "B",
+      "text": "Possibly by twenty twenty-eight, though early prototypes are still due to undergo six months of cold-weather trials.",
+      "translationAr": "ربما بحلول عام ٢٠٢٨، رغم أن النماذج الأولية ما زال مقرراً خضوعها لستة أشهر من اختبارات البرد."
+    },
+    {
+      "id": "b2-10-t11",
+      "speaker": "A",
+      "text": "Exactly the point investors forget! Cheap lab breakthroughs are bound to hit factory bottlenecks first.",
+      "translationAr": "تلك هي النقطة التي ينساها المستثمرون! الاختراقات المخبرية الرخيصة حتماً ستصطدم بعقبات التصنيع أولاً."
+    },
+    {
+      "id": "b2-10-t12",
+      "speaker": "C",
+      "text": "Great angle for my column! And is the summit panel sure to address water recycling in chip plants?",
+      "translationAr": "زاوية رائعة لمقالي! وهل من المؤكد أن تتناول ندوة القمة إعادة تدوير المياه في مصانع الرقائق؟"
+    },
+    {
+      "id": "b2-10-t13",
+      "speaker": "A",
+      "text": "Pretty sure—in fact, the trade minister is to unveil a municipal water-sharing charter during lunch.",
+      "translationAr": "شبه مؤكد—في الواقع، سيكشف وزير التجارة رسمياً عن ميثاق لتقاسم المياه البلدية أثناء الغداء."
+    },
+    {
+      "id": "b2-10-t14",
+      "speaker": "B",
+      "text": "Oh, that could be huge! Cities facing drought are likely to adopt closed-loop cooling ahead of schedule.",
+      "translationAr": "أوه، قد يكون ذلك ضخماً! المدن التي تواجه الجفاف مرجّح أن تعتمد التبريد المغلق قبل الجدول الزمني."
+    },
+    {
+      "id": "b2-10-t15",
+      "speaker": "C",
+      "text": "One last check: aren't analysts also expecting a surprise hydrogen bus order from Rotterdam?",
+      "translationAr": "تحقق أخير: ألا يتوقع المحللون أيضاً طلبية مفاجئة لحافلات الهيدروجين من روتردام؟"
+    },
+    {
+      "id": "b2-10-t16",
+      "speaker": "A",
+      "text": "Unlikely to close this week—their council is on the verge of delaying the tender until March.",
+      "translationAr": "من المستبعد إغلاقها هذا الأسبوع—فمجلسهم على وشك تأجيل المناقصة حتى مارس."
+    },
+    {
+      "id": "b2-10-t17",
+      "speaker": "B",
+      "text": "Good catch! Better we stay cautious than publish a headline that's bound to need a correction.",
+      "translationAr": "ملاحظة ممتازة! الأفضل أن نبقى حذرين بدلاً من نشر عنوان رئيسي سيتطلب تصحيحاً بكل تأكيد."
+    },
+    {
+      "id": "b2-10-t18",
+      "speaker": "C",
+      "text": "Couldn't agree more—let's grab our press badges before the opening briefing begins!",
+      "translationAr": "لا يمكنني الاتفاق أكثر—لنأخذ بطاقات الصحافة قبل بدء الإحاطة الافتتاحية!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Express exact levels of certainty, official schedules, and actions about to happen right away.",
+    "roleAr": "تُستخدم للتعبير الدقيق عن درجات اليقين والاحتمال والمواعيد الرسمية والأحداث الوشيكة.",
+    "topicEn": "Advanced Future Probability & Imminence",
+    "topicAr": "تعبيرات الاحتمال واليقين والوشك في المستقبل (bound to / due to / on the verge of)",
+    "patternFormula": "be bound / certain / sure to + verb (99%) | be likely / unlikely to + verb | be due to + verb (scheduled) | be to + verb (formal) | be on the verge / brink / point of + noun / verb-ing",
+    "explanationAr": "بدائل B2 الاحترافية بدلاً من تكرار will وmaybe: (1) اليقين شبه المطلق: be bound to / be certain to / be sure to + المصدر (bound to draw debate). (2) الاحتمال والترجيح: be likely to / be unlikely to + المصدر (likely to double / unlikely to break even). (3) المواعيد المقررة والأحداث الرسمية: be due to + المصدر (due to release on Thursday) وصيغة الأخبار الرسمية be to + المصدر (is to meet / is to unveil). (4) الحدث الوشيك جداً: on the verge of / on the brink of / on the point of + اسم أو verb-ing (خطأ شائع: وضع المصدر بعد of مثل on the verge of merge!).",
+    "explanationEn": "Replace repetitive 'will' and 'maybe' with precise B2 forms: (1) Near certainty: be bound / certain / sure to + base verb. (2) Probability: be likely / unlikely to + base verb. (3) Scheduled / official events: be due to + base verb (timetabled) and formal 'be to + base verb' (news/announcements). (4) Imminent action: be on the verge / brink / point of + NOUN or VERB-ING (NEVER base verb after 'of'!).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "is bound to draw",
+        "noteAr": "be bound to + المصدر تعبّر عن نتيجة شبه حتمية (99%).",
+        "noteEn": "Be bound to + base verb signals near-certainty."
+      },
+      {
+        "segmentIndex": 2,
+        "highlight": "due to release",
+        "noteAr": "be due to تشير لحدث مجدول زمنياً ومقرر صدوره.",
+        "noteEn": "Be due to marks an officially scheduled future event."
+      },
+      {
+        "segmentIndex": 3,
+        "highlight": "is to meet privately",
+        "noteAr": "صيغة be to + المصدر أسلوب رسمي للأحداث المقررة والأخبار.",
+        "noteEn": "Formal 'be to + base verb' announces official arrangements."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "on the verge of merging",
+        "noteAr": "بعد حرف الجر of في تعبيرات الوشك يجب استخدام verb-ing (merging).",
+        "noteEn": "Always use verb-ing (merging) after 'on the verge of'—never the base verb."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "grid battery prices",
+      "ipa": "/ɡrɪd ˈbætəri ˈpraɪsɪz/",
+      "meaningEn": "the cost of large batteries storing electricity for city networks",
+      "meaningAr": "أسعار بطاريات شبكات الكهرباء",
+      "wordType": "noun phrase",
+      "example": "Grid battery prices sparked intense debate onstage."
+    },
+    {
+      "chunk": "storage spending",
+      "ipa": "/ˈstɔːrɪdʒ ˈspendɪŋ/",
+      "meaningEn": "budget invested in energy-storage systems",
+      "meaningAr": "الإنفاق على تخزين الطاقة",
+      "wordType": "noun phrase",
+      "example": "Utilities are likely to double storage spending."
+    },
+    {
+      "chunk": "regional tariffs",
+      "ipa": "/ˈriːdʒənəl ˈtærɪfs/",
+      "meaningEn": "official taxes or pricing rates across regions",
+      "meaningAr": "التعريفات الجمركية أو السعرية الإقليمية",
+      "wordType": "noun phrase",
+      "example": "The board met early to review regional tariffs."
+    },
+    {
+      "chunk": "temper hype",
+      "ipa": "/ˈtempər haɪp/",
+      "meaningEn": "reduce exaggerated excitement to stay realistic",
+      "meaningAr": "تهدئة المبالغة والحماس المفرط",
+      "wordType": "verb phrase",
+      "example": "Economists temper hype with realistic cost numbers."
+    },
+    {
+      "chunk": "break even",
+      "ipa": "/ˌbreɪk ˈiːvən/",
+      "meaningEn": "earn just enough money to cover costs without profit or loss",
+      "meaningAr": "تحقيق نقطة التعادل المالي",
+      "wordType": "verb phrase",
+      "example": "Rural microgrids need grants to break even."
+    },
+    {
+      "chunk": "squeezed margins",
+      "ipa": "/skwiːzd ˈmɑːrdʒɪnz/",
+      "meaningEn": "narrowed profit gaps caused by rising costs",
+      "meaningAr": "هوامش ربح متقلصة",
+      "wordType": "noun phrase",
+      "example": "Volatile imports cause squeezed margins for startups."
+    },
+    {
+      "chunk": "factory bottlenecks",
+      "ipa": "/ˈfæktəri ˈbɑːtəlneks/",
+      "meaningEn": "production slowdowns blocking large-scale manufacturing",
+      "meaningAr": "عقبات التصنيع",
+      "wordType": "noun phrase",
+      "example": "New prototypes often hit factory bottlenecks first."
+    },
+    {
+      "chunk": "water-sharing charter",
+      "ipa": "/ˈwɔːtər ˈʃerɪŋ ˈtʃɑːrtər/",
+      "meaningEn": "an official agreement governing shared water usage",
+      "meaningAr": "ميثاق تقاسم المياه",
+      "wordType": "noun phrase",
+      "example": "The minister will unveil a water-sharing charter."
+    },
+    {
+      "chunk": "closed-loop cooling",
+      "ipa": "/ˌkloʊzd ˈluːp ˈkuːlɪŋ/",
+      "meaningEn": "a system recycling the same water continuously for cooling",
+      "meaningAr": "التبريد بدورة مغلقة",
+      "wordType": "noun phrase",
+      "example": "Drought-hit cities adopt closed-loop cooling fast."
+    },
+    {
+      "chunk": "press badges",
+      "ipa": "/pres ˈbædʒɪz/",
+      "meaningEn": "official entry cards identifying accredited journalists",
+      "meaningAr": "بطاقات اعتماد الصحافة",
+      "wordType": "noun phrase",
+      "example": "They picked up their press badges before the briefing."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b2-10-q1",
+      "questionEn": "When is the energy ministry due to release revised solar licensing rules?",
+      "questionAr": "متى من المقرر أن تصدر وزارة الطاقة قواعد تراخيص الطاقة الشمسية المعدّلة؟",
+      "options": [
+        "Tuesday afternoon",
+        "Thursday morning at ten",
+        "Friday evening",
+        "Next March"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت هانا إنها صباح الخميس، وأكد شريف أنها في العاشرة تماماً.",
+      "explanationEn": "Hannah asks about Thursday morning, and Sherif confirms right at ten."
+    },
+    {
+      "id": "b2-10-q2",
+      "questionEn": "Who warns that rural microgrids are unlikely to break even without multi-year grants?",
+      "questionAr": "من يحذر من أن الشبكات المصغرة الريفية مستبعد أن تحقق نقطة التعادل بلا منح متعددة السنوات؟",
+      "options": [
+        "Sherif, the chief economist",
+        "Rana",
+        "Hannah",
+        "The trade minister"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "شريف كبير الاقتصاديين هو من نبّه إلى ضرورة المنح متعددة السنوات للشبكات الريفية.",
+      "explanationEn": "Sherif urges caution, noting rural microgrids need multi-year grants to break even."
+    },
+    {
+      "id": "b2-10-q3",
+      "questionEn": "What will the trade minister unveil during lunch?",
+      "questionAr": "عمّ سيكشف وزير التجارة خلال الغداء؟",
+      "options": [
+        "A Baltic factory merger",
+        "A hydrogen bus contract",
+        "A municipal water-sharing charter",
+        "A sodium battery grant"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قال شريف إن الوزير سيكشف رسمياً عن ميثاق لتقاسم المياه البلدية أثناء الغداء.",
+      "explanationEn": "Sherif says the trade minister is to unveil a municipal water-sharing charter during lunch."
+    },
+    {
+      "id": "b2-10-q4",
+      "questionEn": "What is Rotterdam's council on the verge of doing with the hydrogen bus tender?",
+      "questionAr": "ماذا يوشك مجلس روتردام أن يفعل بمناقصة حافلات الهيدروجين؟",
+      "options": [
+        "Doubling the order",
+        "Delaying the tender until March",
+        "Signing it this morning",
+        "Moving it to Gdańsk"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال شريف إن المجلس على وشك تأجيل المناقصة حتى مارس.",
+      "explanationEn": "Sherif says Rotterdam's council is on the verge of delaying the tender until March."
+    },
+    {
+      "id": "b2-10-q5",
+      "questionEn": "Choose the grammatically correct sentence with 'on the verge of':",
+      "questionAr": "اختر الجملة الصحيحة باستخدام on the verge of:",
+      "options": [
+        "Two turbine makers are on the verge of merge.",
+        "Two turbine makers are on the verge of merging.",
+        "Two turbine makers are on the verge to merge.",
+        "Two turbine makers are on the verge merging."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "بعد حرف الجر of في عبارة on the verge of نستخدم verb-ing (merging).",
+      "explanationEn": "'On the verge of' must be followed by a noun or verb-ing (merging).",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-10-q6",
+      "questionEn": "Which phrase expresses a near-certain prediction (about 99%)?",
+      "questionAr": "أي عبارة تعبّر عن توقع شبه حتمي (حوالي 99%)؟",
+      "options": [
+        "be unlikely to",
+        "be bound to",
+        "might possibly",
+        "could rarely"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "be bound to + المصدر تعبّر عن نتيجة شبه مؤكدة أو حتمية.",
+      "explanationEn": "'Be bound to' expresses very strong certainty about a future outcome.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-10-q7",
+      "questionEn": "Which sentence uses formal news-style scheduling correctly?",
+      "questionAr": "أي جملة تستخدم الصيغة الرسمية للمواعيد المقررة بشكل صحيح؟",
+      "options": [
+        "The minister is to unveil the charter during lunch.",
+        "The minister is to unveiling the charter during lunch.",
+        "The minister to unveil the charter during lunch.",
+        "The minister is unveil to the charter during lunch."
+      ],
+      "correctIndex": 0,
+      "explanationAr": "الصيغة الرسمية هي be to + الفعل المصدري المجرد (is to unveil).",
+      "explanationEn": "Formal arrangements use 'be to' + base verb: is to unveil.",
+      "testsGrammar": true
+    }
+  ]
+}

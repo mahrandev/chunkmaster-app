@@ -1,0 +1,376 @@
+{
+  "id": "b2-listening-08",
+  "level": "B2",
+  "orderInLevel": 8,
+  "titleAr": "نقاش إذاعي حول الإضاءة الليلية الذكية",
+  "titleEn": "Debating Smarter Night Lighting on Air",
+  "scenarioAr": "تستضيف مذيعة العلوم نورا الباحث في الطاقة د. كريم ومهندسة التخطيط الحضري سلمى في حوار إذاعي حول ترشيد الإضاءة الليلية بالمدن. يناقشون تقليل الهدر وحماية النجوم، ويختلفون حول كلفة التحديث قبل الوصول إلى خطة مرحلية واقعية.",
+  "scenarioEn": "Science host Nora welcomes energy researcher Dr. Kareem and urban planner Eng. Salma for an on-air discussion about smarter city street lighting. While all three highlight wasted glare and night-sky protection, Salma raises upfront budget hurdles and they explore a practical phased rollout.",
+  "shortScenarioAr": "تحاور نورا د. كريم والمهندسة سلمى إذاعياً حول الإضاءة الليلية الذكية.",
+  "shortScenarioEn": "Nora interviews Dr. Kareem and Eng. Salma on air about smart night lighting.",
+  "topicAr": "جمل التوكيد (Cleft Sentences) والقلب النفيّ (Negative Inversion)",
+  "shortTopicEn": "Clefts & Negative Inversion",
+  "shortTopicAr": "جمل التوكيد والقلب النفيّ",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Nora",
+      "roleEn": "Science Host",
+      "roleAr": "مقدمة علمية",
+      "voice": "cora",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Dr. Kareem",
+      "roleEn": "Energy Researcher",
+      "roleAr": "باحث طاقة",
+      "voice": "mars",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Eng. Salma",
+      "roleEn": "Urban Planner",
+      "roleAr": "مخططة حضرية",
+      "voice": "ophelia",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b2-08-t1",
+      "speaker": "A",
+      "text": "Good evening, listeners! Tonight we ask: what truly wastes city electricity after midnight?",
+      "translationAr": "مساء الخير أيها المستمعون! نسأل الليلة: ما الذي يهدر كهرباء المدن حقاً بعد منتصف الليل؟"
+    },
+    {
+      "id": "b2-08-t2",
+      "speaker": "B",
+      "text": "Thank you for having me, Nora. Seldom do residents realize how much light escapes uselessly upward into empty clouds.",
+      "translationAr": "شكراً لاستضافتي يا نورا. نادراً ما يدرك السكان مقدار الضوء الذي يتبدد بلا فائدة صعوداً نحو السحب الفارغة."
+    },
+    {
+      "id": "b2-08-t3",
+      "speaker": "C",
+      "text": "That's exactly right. What bothers planners most is outdated glass globes glaring into apartment windows.",
+      "translationAr": "هذا صحيح تماماً. أكثر ما يزعج المخططين هو المصابيح الزجاجية القديمة التي تسطع مباشرة داخل نوافذ الشقق."
+    },
+    {
+      "id": "b2-08-t4",
+      "speaker": "A",
+      "text": "So it's poor fixture design—not the idea of safe streets—that drives up municipal energy bills?",
+      "translationAr": "إذن فإن سوء تصميم الوحدات—لا فكرة الشوارع الآمنة—هو ما يرفع فواتير طاقة البلدية؟"
+    },
+    {
+      "id": "b2-08-t5",
+      "speaker": "B",
+      "text": "Precisely! Not only do downward shields cut glare dramatically, but they also lower power use by thirty percent.",
+      "translationAr": "بالضبط! لا تكتفي الأغطية الموجَّهة للأسفل بتقليل الوهج بشكل كبير، بل تخفّض استهلاك الطاقة بنسبة ثلاثين بالمئة أيضاً."
+    },
+    {
+      "id": "b2-08-t6",
+      "speaker": "C",
+      "text": "Still, let's be realistic—never have smaller towns faced tighter budgets for replacing thousands of poles overnight.",
+      "translationAr": "ومع ذلك، لنكن واقعيين—لم يسبق أن واجهت البلدات الأصغر ميزانيات أشد ضيقاً لاستبدال آلاف الأعمدة بين ليلة وضحاها."
+    },
+    {
+      "id": "b2-08-t7",
+      "speaker": "A",
+      "text": "Fair pushback, Salma! What role do motion sensors play if a town cannot upgrade every street at once?",
+      "translationAr": "اعتراض عادل يا سلمى! ما الدور الذي تلعبه مستشعرات الحركة إذا لم تستطع البلدة تحديث كل شارع دفعة واحدة؟"
+    },
+    {
+      "id": "b2-08-t8",
+      "speaker": "B",
+      "text": "It's smart dimming—rather than total darkness—that keeps quiet lanes safe while saving massive power.",
+      "translationAr": "إن التعتيم الذكي—بدلاً من الظلام التام—هو ما يُبقي الأزقة الهادئة آمنة مع توفير طاقة هائلة."
+    },
+    {
+      "id": "b2-08-t9",
+      "speaker": "C",
+      "text": "True! Only when we piloted motion lamps along the river walk did nighttime complaints drop noticeably.",
+      "translationAr": "صحيح! لم تنخفض شكاوى الليل بشكل ملحوظ إلا عندما جرّبنا مصابيح الحركة على ممشى النهر."
+    },
+    {
+      "id": "b2-08-t10",
+      "speaker": "A",
+      "text": "Wait—did cyclists and late commuters feel comfortable on that dimmed river path?",
+      "translationAr": "لحظة—هل شعر راكبو الدراجات والعائدون ليلاً بالراحة على مسار النهر المعتّم جزئياً ذاك؟"
+    },
+    {
+      "id": "b2-08-t11",
+      "speaker": "C",
+      "text": "Very comfortable! Because lamps brighten smoothly well ahead of anyone walking, nobody stepped into sudden shadows.",
+      "translationAr": "مرتاحون جداً! لأن المصابيح تضيء بسلاسة قبل أي شخص يسير بمسافة كافية، فلم يخطُ أحد في ظلال مفاجئة."
+    },
+    {
+      "id": "b2-08-t12",
+      "speaker": "B",
+      "text": "And rarely do people mention sleep health! Warm amber LEDs protect circadian rhythms better than harsh blue glare.",
+      "translationAr": "ونادراً ما يذكر الناس صحة النوم! مصابيح LED الكهرمانية الدافئة تحمي الساعة البيولوجية أفضل من الوهج الأزرق القاسي."
+    },
+    {
+      "id": "b2-08-t13",
+      "speaker": "A",
+      "text": "What listeners often ask is how quickly cities recover the upfront cost of those warmer LED retrofits.",
+      "translationAr": "ما يسأله المستمعون غالباً هو مدى سرعة استرداد المدن للتكلفة المبدئية لتلك التعديلات الدافئة."
+    },
+    {
+      "id": "b2-08-t14",
+      "speaker": "B",
+      "text": "Under three years in most districts—and after that, every kilowatt saved goes straight back into local budgets.",
+      "translationAr": "أقل من ثلاث سنوات في معظم الأحياء—وبعد ذلك يعود كل كيلوواط مُوفَّر مباشرة للميزانيات المحلية."
+    },
+    {
+      "id": "b2-08-t15",
+      "speaker": "C",
+      "text": "So what I always recommend is starting with one busy boulevard, proving the savings, and expanding block by block.",
+      "translationAr": "لذا أكثر ما أوصي به دائماً هو البدء بجادة مزدحمة واحدة، وإثبات التوفير، ثم التوسع مربعاً تلو الآخر."
+    },
+    {
+      "id": "b2-08-t16",
+      "speaker": "A",
+      "text": "No sooner did our pilot town publish its energy bill than three neighboring councils requested the blueprint!",
+      "translationAr": "ما إن نشرت بلدتنا التجريبية فاتورة الطاقة حتى طلبت ثلاثة مجالس مجاورة المخطط!"
+    },
+    {
+      "id": "b2-08-t17",
+      "speaker": "B",
+      "text": "Not until residents actually see the stars again do they realize how much beauty excessive glare hides.",
+      "translationAr": "لا يدرك السكان مقدار الجمال الذي يخفيه الوهج المفرط إلا عندما يرون النجوم مجدداً بالفعل."
+    },
+    {
+      "id": "b2-08-t18",
+      "speaker": "C",
+      "text": "Well said, Dr. Kareem—what matters most is balancing bright safety, calmer sleep, and lasting savings.",
+      "translationAr": "أحسنتَ قولاً يا د. كريم—أهم ما في الأمر هو الموازنة بين السلامة المضيئة والنوم الأهدأ والتوفير المستدام."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Emphasize key information with cleft sentences and add rhetorical force using negative inversion.",
+    "roleAr": "تُستخدم لإبراز المعلومات المهمة بجمل التوكيد وإضافة قوة بلاغية بالقلب النفيّ.",
+    "topicEn": "Cleft Sentences & Negative Inversion",
+    "topicAr": "جمل التوكيد (Cleft) والقلب النفيّ (Negative Inversion)",
+    "patternFormula": "It-cleft: It is/was + FOCUS + that/who + clause | Wh-cleft: What + clause + is/was + FOCUS | Negative Inversion: Seldom / Rarely / Never / Not only / Only when / Not until + aux + Subject + Verb",
+    "explanationAr": "أسلوبان بلاغيان قويان في B2 للتوكيد: (1) جمل التوكيد (Cleft Sentences): بـ It is/was ... that لإبراز جزء معين (It's smart dimming—not darkness—that keeps lanes safe)، أو بـ What ... is لتركيز الانتباه على الجوهر (What bothers planners most is outdated glass globes / What matters most is balancing...). (2) القلب النفيّ (Negative Inversion): عند بدء الجملة بظرف نفي أو تقييد مثل Seldom وRarely وNever وNot only وOnly when وNot until وNo sooner، نقلب الفعل المساعد قبل الفاعل كترتيب السؤال: Seldom do residents realize... / Never have smaller towns faced... / Not only do shields cut glare, but they also lower...",
+    "explanationEn": "Two high-impact B2 emphasis tools: (1) Cleft sentences spotlight one idea: It is/was + focus + that (It's smart dimming that keeps lanes safe), or What + clause + is (What bothers planners most is old globes). (2) Negative Inversion puts a negative/limiting adverb FIRST and flips the helper verb before the subject: Seldom do residents realize... / Not only do shields cut glare, but they also... / Only when we piloted lamps did complaints drop.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "Seldom do residents realize",
+        "noteAr": "قلب الفعل المساعد (do) قبل الفاعل (residents) بعد Seldom.",
+        "noteEn": "Negative inversion: do comes before residents after Seldom."
+      },
+      {
+        "segmentIndex": 2,
+        "highlight": "What bothers planners most is",
+        "noteAr": "جملة توكيد بـ What لإبراز الفكرة المحورية في نهاية الجملة.",
+        "noteEn": "Wh-cleft sentence spotlighting the main frustration."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "Not only do downward shields cut glare dramatically, but they also lower",
+        "noteAr": "بعد Not only يأتي قلب (do + فاعل + مصدر) ثم but ... also.",
+        "noteEn": "Not only triggers subject-verb inversion followed by but ... also."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "It's smart dimming—rather than total darkness—that keeps",
+        "noteAr": "جملة توكيد بـ It is ... that لتمييز السبب الحقيقي عن غيره.",
+        "noteEn": "It-cleft sentence contrasting smart dimming against total darkness."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "poor fixture design",
+      "ipa": "/pʊr ˈfɪkstʃər dɪˈzaɪn/",
+      "meaningEn": "badly shaped lamp covers that waste light upward",
+      "meaningAr": "سوء تصميم وحدات الإضاءة",
+      "wordType": "noun phrase",
+      "example": "Poor fixture design causes light pollution."
+    },
+    {
+      "chunk": "downward shields",
+      "ipa": "/ˈdaʊnwərd ʃiːldz/",
+      "meaningEn": "metal hoods directing streetlight beams toward the road",
+      "meaningAr": "أغطية إضاءة موجَّهة للأسفل",
+      "wordType": "noun phrase",
+      "example": "Downward shields reduce glare and save thirty percent."
+    },
+    {
+      "chunk": "fair pushback",
+      "ipa": "/fer ˈpʊʃbæk/",
+      "meaningEn": "a reasonable objection or concern in a discussion",
+      "meaningAr": "اعتراض عادل ومنطقي",
+      "wordType": "noun phrase",
+      "example": "Nora welcomed Salma's fair pushback on costs."
+    },
+    {
+      "chunk": "smart dimming",
+      "ipa": "/smɑːrt ˈdɪmɪŋ/",
+      "meaningEn": "lowering street brightness gently when roads are empty",
+      "meaningAr": "التعتيم الذكي التدريجي",
+      "wordType": "noun phrase",
+      "example": "Smart dimming protects safety while saving energy."
+    },
+    {
+      "chunk": "river walk",
+      "ipa": "/ˈrɪvər wɔːk/",
+      "meaningEn": "a paved footpath running alongside a river",
+      "meaningAr": "ممشى النهر",
+      "wordType": "noun phrase",
+      "example": "Motion lamps were piloted along the river walk."
+    },
+    {
+      "chunk": "sudden shadows",
+      "ipa": "/ˈsʌdən ˈʃædoʊz/",
+      "meaningEn": "unexpected dark patches that startle walkers",
+      "meaningAr": "ظلال مفاجئة",
+      "wordType": "noun phrase",
+      "example": "Early brightening prevents people stepping into sudden shadows."
+    },
+    {
+      "chunk": "circadian rhythms",
+      "ipa": "/sərˈkeɪdiən ˈrɪðəmz/",
+      "meaningEn": "the body's natural daily sleep-and-wake clock",
+      "meaningAr": "الساعة البيولوجية للجسم",
+      "wordType": "noun phrase",
+      "example": "Warm amber LEDs protect circadian rhythms."
+    },
+    {
+      "chunk": "upfront cost",
+      "ipa": "/ˈʌpfrʌnt kɔːst/",
+      "meaningEn": "the money paid at the very start of a project",
+      "meaningAr": "التكلفة المبدئية",
+      "wordType": "noun phrase",
+      "example": "Districts recover the upfront cost under three years."
+    },
+    {
+      "chunk": "LED retrofits",
+      "ipa": "/ˌel iː ˈdiː ˈretroʊfɪts/",
+      "meaningEn": "replacing old bulbs inside existing poles with LEDs",
+      "meaningAr": "تحديثات إضاءة LED",
+      "wordType": "noun phrase",
+      "example": "LED retrofits cut power bills across whole blocks."
+    },
+    {
+      "chunk": "excessive glare",
+      "ipa": "/ɪkˈsesɪv ɡler/",
+      "meaningEn": "uncomfortably bright harsh light shining in eyes",
+      "meaningAr": "الوهج الضوئي المفرط",
+      "wordType": "noun phrase",
+      "example": "Excessive glare hides the night sky from residents."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b2-08-q1",
+      "questionEn": "By how much do downward shields lower electricity use, according to Dr. Kareem?",
+      "questionAr": "بكم تخفّض الأغطية الموجَّهة للأسفل استهلاك الكهرباء وفقاً لـ د. كريم؟",
+      "options": [
+        "Ten percent",
+        "Thirty percent",
+        "Sixty percent",
+        "Ninety percent"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال د. كريم إنها تقلل استهلاك الطاقة بنسبة ثلاثين بالمئة.",
+      "explanationEn": "Dr. Kareem says downward shields lower power use by thirty percent."
+    },
+    {
+      "id": "b2-08-q2",
+      "questionEn": "How quickly do most districts recover the upfront cost of warm LED retrofits?",
+      "questionAr": "كم من الوقت تستغرق معظم الأحياء لاسترداد التكلفة المبدئية لتحديثات LED الدافئة؟",
+      "options": [
+        "Three months",
+        "Under three years",
+        "Ten years",
+        "Fifteen years"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "ذكر د. كريم أن الاسترداد يتم في أقل من ثلاث سنوات بمعظم الأحياء.",
+      "explanationEn": "Dr. Kareem says most districts recover the upfront cost in under three years."
+    },
+    {
+      "id": "b2-08-q3",
+      "questionEn": "Who warns that smaller towns face tight budgets for replacing poles overnight?",
+      "questionAr": "من تحذر من أن البلدات الصغيرة تواجه ميزانيات ضيقة لاستبدال الأعمدة دفعة واحدة؟",
+      "options": [
+        "Nora",
+        "Dr. Kareem",
+        "Eng. Salma, the urban planner",
+        "A listener"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "المخططة الحضرية سلمى هي التي أثارت واقعية الميزانية الضيقة للبلدات الصغيرة.",
+      "explanationEn": "Eng. Salma raises the realistic pushback about tight municipal budgets."
+    },
+    {
+      "id": "b2-08-q4",
+      "questionEn": "What approach does Eng. Salma recommend for upgrading city streets?",
+      "questionAr": "ما الأسلوب الذي توصي به المهندسة سلمى لتحديث شوارع المدينة؟",
+      "options": [
+        "Turn off all lights at midnight",
+        "Start with one busy boulevard, prove savings, and expand block by block",
+        "Wait ten years for cheaper bulbs",
+        "Keep old glass globes everywhere"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت إن أكثر ما توصي به هو البدء بجادة مزدحمة واحدة والتوسع مربعاً تلو الآخر.",
+      "explanationEn": "Salma recommends starting with one busy boulevard and expanding block by block."
+    },
+    {
+      "id": "b2-08-q5",
+      "questionEn": "Choose the correct Negative Inversion sentence:",
+      "questionAr": "اختر جملة القلب النفيّ الصحيحة:",
+      "options": [
+        "Seldom residents realize how much light escapes.",
+        "Seldom do residents realize how much light escapes.",
+        "Seldom residents do realize how much light escapes.",
+        "Seldom realize residents do how much light escapes."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "عند بدء الجملة بـ Seldom يجب قلب الفعل المساعد do قبل الفاعل residents.",
+      "explanationEn": "After initial Seldom, invert the auxiliary: Seldom do residents realize.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-08-q6",
+      "questionEn": "Which sentence is a correct It-cleft for emphasis?",
+      "questionAr": "أي جملة توكيد بـ It صحيحة؟",
+      "options": [
+        "It's smart dimming that keeps quiet lanes safe.",
+        "It's smart dimming who keeps quiet lanes safe.",
+        "Is smart dimming that keeps quiet lanes safe.",
+        "It smart dimming keeps quiet lanes safe."
+      ],
+      "correctIndex": 0,
+      "explanationAr": "للأشياء أو المفاهيم نستخدم It is/was + الشيء + that.",
+      "explanationEn": "Use It is + concept + that to spotlight smart dimming.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-08-q7",
+      "questionEn": "Complete the inversion after 'Not only': Not only ___ glare, but they also save power.",
+      "questionAr": "أكمل القلب بعد Not only: Not only ___ glare, but they also save power.",
+      "options": [
+        "downward shields cut",
+        "do downward shields cut",
+        "downward shields do cut",
+        "cut downward shields do"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "بعد Not only في بداية الجملة نقلب الفعل المساعد do قبل الفاعل.",
+      "explanationEn": "Initial Not only requires do + subject + base verb: do downward shields cut.",
+      "testsGrammar": true
+    }
+  ]
+}

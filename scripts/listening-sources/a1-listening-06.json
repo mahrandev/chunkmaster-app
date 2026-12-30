@@ -1,0 +1,289 @@
+{
+  "id": "a1-listening-06",
+  "level": "A1",
+  "orderInLevel": 6,
+  "titleAr": "مكالمة سريعة من حديقة المدينة",
+  "titleEn": "Checking In From the City Park",
+  "scenarioAr": "يتصل طارق بصديقه عمر في نهاية الأسبوع للاطمئنان عليه ومعرفة ما يفعله في الحديقة، وينضم سامي بالمكالمة ليروي أنه يساعد جده في طلاء سياج المنزل.",
+  "scenarioEn": "Tarek calls his friend Omar on the weekend to hear what is happening at the city park right now. Their friend Sami joins briefly on speakerphone to explain why he is staying home painting his grandfather's fence.",
+  "shortScenarioAr": "يتصل طارق بعمر وسامي ليسألهما عما يفعلانه الآن في العطلة.",
+  "shortScenarioEn": "Tarek calls Omar and Sami to check what they are doing right now.",
+  "topicAr": "الأنشطة اللحظية والمضارع المستمر",
+  "shortTopicEn": "Present Continuous",
+  "shortTopicAr": "المضارع المستمر",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Tarek",
+      "roleEn": "Caller",
+      "roleAr": "المتصل",
+      "voice": "apollo",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Omar",
+      "roleEn": "Park Visitor",
+      "roleAr": "الصديق في الحديقة",
+      "voice": "orion",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Sami",
+      "roleEn": "Painter Helper",
+      "roleAr": "الصديق في المنزل",
+      "voice": "arcas",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a1-06-t1",
+      "speaker": "A",
+      "text": "Hi Omar! It is Tarek. Are you busy right now?",
+      "translationAr": "أهلاً يا عمر! أنا طارق. هل أنت مشغول الآن؟"
+    },
+    {
+      "id": "a1-06-t2",
+      "speaker": "B",
+      "text": "Hey Tarek! Not really. I am sitting on a wooden bench in the city park.",
+      "translationAr": "أهلاً طارق! ليس تماماً. أنا أجلس على مقعد خشبي في حديقة المدينة."
+    },
+    {
+      "id": "a1-06-t3",
+      "speaker": "A",
+      "text": "Nice! Why is it loud in the background? Are kids playing near you?",
+      "translationAr": "جميل! لماذا الصوت عالٍ في الخلفية؟ هل يلعب الأطفال بالقرب منك؟"
+    },
+    {
+      "id": "a1-06-t4",
+      "speaker": "B",
+      "text": "Yes, some children are playing football on the green grass! Wait—I am adding Sami to our call now.",
+      "translationAr": "نعم، بعض الأطفال يلعبون كرة القدم على العشب الأخضر! انتظر — سأضيف سامي إلى مكالمتنا الآن."
+    },
+    {
+      "id": "a1-06-t5",
+      "speaker": "C",
+      "text": "Hey guys! Sorry I am not coming to the park today.",
+      "translationAr": "أهلاً يا شباب! آسف لأنني لن آتي إلى الحديقة اليوم."
+    },
+    {
+      "id": "a1-06-t6",
+      "speaker": "A",
+      "text": "No problem, Sami! Are you working at your office this afternoon?",
+      "translationAr": "لا مشكلة يا سامي! هل تعمل في مكتبك بعد ظهر اليوم؟"
+    },
+    {
+      "id": "a1-06-t7",
+      "speaker": "C",
+      "text": "No, I am helping my grandfather paint the garden fence at home.",
+      "translationAr": "لا، أنا أساعد جدي في طلاء سياج الحديقة في المنزل."
+    },
+    {
+      "id": "a1-06-t8",
+      "speaker": "B",
+      "text": "Oh, nice! Right now I am reading a short story and drinking hot tea.",
+      "translationAr": "أوه، جميل! الآن أنا أقرأ قصة قصيرة وأشرب شاياً ساخناً."
+    },
+    {
+      "id": "a1-06-t9",
+      "speaker": "C",
+      "text": "That sounds peaceful! My grandfather is making sandwiches for lunch right now.",
+      "translationAr": "يبدو ذلك هادئاً! جدي يعدّ الساندويتشات للغداء الآن."
+    },
+    {
+      "id": "a1-06-t10",
+      "speaker": "A",
+      "text": "Got it! I am walking to the bakery now. See you in twenty minutes, Omar!",
+      "translationAr": "فهمت! أنا أمشي إلى المخبز الآن. أراك بعد عشرين دقيقة يا عمر!"
+    },
+    {
+      "id": "a1-06-t11",
+      "speaker": "B",
+      "text": "Great! Bring two cold water bottles, and we can walk around the lake.",
+      "translationAr": "رائع! أحضر زجاجتي ماء بارد، ويمكننا المشي حول البحيرة."
+    },
+    {
+      "id": "a1-06-t12",
+      "speaker": "C",
+      "text": "Have a great walk, both of you! I am picking up my paintbrush again now.",
+      "translationAr": "أتمنى لكما نزهة رائعة! سآخذ فرشاة الطلاء مرة أخرى الآن."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Describe actions happening right now at the moment of speaking.",
+    "roleAr": "تُستخدم لوصف الأفعال التي تحدث الآن في لحظة الكلام.",
+    "topicEn": "Present Continuous (am / is / are + verb-ing)",
+    "topicAr": "المضارع المستمر للأحداث الجارية الآن",
+    "patternFormula": "Subject + am / is / are + verb-ing | Am / Is / Are + subject + verb-ing?",
+    "explanationAr": "نستخدم المضارع المستمر لوصف فعل يحدث الآن في لحظة الكلام: I am sitting، و he is helping، و children are playing. في السؤال نعكس am / is / are قبل الفاعل مثل Are you working؟",
+    "explanationEn": "Use Present Continuous for actions happening right now: I am sitting, he is helping, children are playing. In questions, put am, is, or are before the subject: Are you working?",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "I am sitting on a wooden bench",
+        "noteAr": "فعل يحدث الآن أثناء المكالمة (am + verb-ing).",
+        "noteEn": "An action happening right now during the phone call."
+      },
+      {
+        "segmentIndex": 3,
+        "highlight": "some children are playing football",
+        "noteAr": "مع الجمع (children) نستخدم are + verb-ing.",
+        "noteEn": "Use are plus verb-ing with plural subjects like children."
+      },
+      {
+        "segmentIndex": 6,
+        "highlight": "I am helping my grandfather paint",
+        "noteAr": "وصف النشاط الذي يقوم به سامي في المنزل الآن.",
+        "noteEn": "Describes what Sami is actively doing at home right now."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "right now",
+      "ipa": "/raɪt naʊ/",
+      "meaningEn": "at this exact moment",
+      "meaningAr": "الآن / في هذه اللحظة",
+      "wordType": "adverbial phrase",
+      "example": "Are you busy right now?"
+    },
+    {
+      "chunk": "wooden bench",
+      "ipa": "/ˈwʊdən bentʃ/",
+      "meaningEn": "a long seat made of wood in a park",
+      "meaningAr": "مقعد خشبي",
+      "wordType": "noun phrase",
+      "example": "I am sitting on a wooden bench."
+    },
+    {
+      "chunk": "in the background",
+      "ipa": "/ɪn ðə ˈbækɡraʊnd/",
+      "meaningEn": "behind the main sound or speaker",
+      "meaningAr": "في الخلفية",
+      "wordType": "prepositional phrase",
+      "example": "Why is it loud in the background?"
+    },
+    {
+      "chunk": "garden fence",
+      "ipa": "/ˈɡɑːrdən fens/",
+      "meaningEn": "a wooden or metal wall around a yard",
+      "meaningAr": "سياج الحديقة",
+      "wordType": "noun phrase",
+      "example": "He is painting the garden fence."
+    },
+    {
+      "chunk": "short story",
+      "ipa": "/ʃɔːrt ˈstɔːri/",
+      "meaningEn": "a brief piece of fiction easy to finish quickly",
+      "meaningAr": "قصة قصيرة",
+      "wordType": "noun phrase",
+      "example": "Omar is reading a short story."
+    },
+    {
+      "chunk": "hot tea",
+      "ipa": "/hɑːt tiː/",
+      "meaningEn": "warm brewed tea",
+      "meaningAr": "شاي ساخن",
+      "wordType": "noun phrase",
+      "example": "He is drinking hot tea in the park."
+    },
+    {
+      "chunk": "got it",
+      "ipa": "/ɡɑːt ɪt/",
+      "meaningEn": "I understand clearly",
+      "meaningAr": "فهمت / وصلت الفكرة",
+      "wordType": "expression",
+      "example": "Got it! See you in twenty minutes."
+    },
+    {
+      "chunk": "in twenty minutes",
+      "ipa": "/ɪn ˈtwenti ˈmɪnɪts/",
+      "meaningEn": "twenty minutes from now",
+      "meaningAr": "خلال عشرين دقيقة",
+      "wordType": "time phrase",
+      "example": "See you in twenty minutes at the gate!"
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a1-06-q1",
+      "questionEn": "Where is Omar sitting when Tarek calls?",
+      "questionAr": "أين يجلس عمر عندما اتصل طارق؟",
+      "options": [
+        "At the bakery",
+        "On a wooden bench in the city park",
+        "Inside Sami's house",
+        "At an office desk"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال عمر إنه يجلس على مقعد خشبي في حديقة المدينة.",
+      "explanationEn": "Omar says he is sitting on a wooden bench in the city park."
+    },
+    {
+      "id": "a1-06-q2",
+      "questionEn": "Why is Sami staying home today?",
+      "questionAr": "لماذا يبقى سامي في المنزل اليوم؟",
+      "options": [
+        "He is working at his office",
+        "He is sleeping",
+        "He is helping his grandfather paint the garden fence",
+        "He is reading a short story"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قال سامي إنه يساعد جده في طلاء سياج الحديقة.",
+      "explanationEn": "Sami says he is helping his grandfather paint the garden fence."
+    },
+    {
+      "id": "a1-06-q3",
+      "questionEn": "Where is Tarek walking right now?",
+      "questionAr": "إلى أين يمشي طارق الآن؟",
+      "options": [
+        "To the bakery",
+        "To the office",
+        "To Sami's house",
+        "To the library"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "قال طارق: I am walking to the bakery now.",
+      "explanationEn": "Tarek says he is walking to the bakery now."
+    },
+    {
+      "id": "a1-06-q4",
+      "questionEn": "Which sentence uses the Present Continuous correctly?",
+      "questionAr": "أي جملة تستخدم المضارع المستمر بشكل صحيح؟",
+      "options": [
+        "I am walking to the bakery now.",
+        "I walking to the bakery now.",
+        "He are helping his grandfather.",
+        "Are you wait for Sami?"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "مع الفاعل I نستخدم am + الفعل + ing.",
+      "explanationEn": "With I, use am plus verb-ing: I am walking.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a1-06-q5",
+      "questionEn": "Complete: 'My grandfather ___ making sandwiches right now.'",
+      "questionAr": "أكمل: 'My grandfather ___ making sandwiches right now.'",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "do"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الفاعل مفرد غائب (grandfather) لذلك نستخدم is.",
+      "explanationEn": "Grandfather is singular, so use is plus verb-ing.",
+      "testsGrammar": true
+    }
+  ]
+}

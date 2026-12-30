@@ -1,0 +1,376 @@
+{
+  "id": "b1-listening-17",
+  "level": "B1",
+  "orderInLevel": 17,
+  "titleAr": "تجاوز عقبة تقنية في نقل البيانات",
+  "titleEn": "Completing a Challenging Data Migration",
+  "scenarioAr": "يستعرض المطور زياد ومهندسة السحابة سيلين ومحلل النظم جمال ليلة نقل بيانات العملاء الصعبة إلى الخوادم الجديدة. يشرحون كيف تمكنوا أخيراً من إنقاذ النسخة الاحتياطية رغم انقطاع الاتصال، وما سيتمكنون من أتمتته خلال الربع القادم.",
+  "scenarioEn": "Backend developer Ziad, cloud architect Celine, and systems analyst Gamal review a tough overnight data migration. After a sudden connection drop blocked the transfer, they recount how they managed to save the backup and what the team will be able to automate next quarter.",
+  "shortScenarioAr": "يراجع زياد وسيلين وجمال كيف أنقذوا نقل البيانات بعد عطل مفاجئ.",
+  "shortScenarioEn": "Ziad, Celine, and Gamal review saving a tough overnight data migration.",
+  "topicAr": "القدرة والاستطاعة عبر الأزمنة (can / could / be able to / manage to / succeed in)",
+  "shortTopicEn": "Ability Across Tenses",
+  "shortTopicAr": "القدرة والاستطاعة عبر الأزمنة",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Ziad",
+      "roleEn": "Backend Developer",
+      "roleAr": "مطور أنظمة خلفية",
+      "voice": "apollo",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Celine",
+      "roleEn": "Cloud Architect",
+      "roleAr": "مهندسة سحابة",
+      "voice": "pandora",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Gamal",
+      "roleEn": "Systems Analyst",
+      "roleAr": "محلل نظم",
+      "voice": "hyperion",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b1-17-t1",
+      "speaker": "A",
+      "text": "Good morning, team. After last night's outage, I can hardly believe the migration is finally live.",
+      "translationAr": "صباح الخير أيها الفريق. بعد انقطاع الليلة الماضية، لا أكاد أصدق أن النقل أصبح مباشراً أخيراً."
+    },
+    {
+      "id": "b1-17-t2",
+      "speaker": "B",
+      "text": "Same here, Ziad. At two a.m., I wasn't sure we'd be able to restore the billing tables before dawn.",
+      "translationAr": "وأنا أيضاً يا زياد. في الثانية فجراً لم أكن متأكدة أننا سنتمكن من استعادة جداول الفواتير قبل الفجر."
+    },
+    {
+      "id": "b1-17-t3",
+      "speaker": "C",
+      "text": "Right—I haven't been able to sleep properly since Tuesday because the old server kept throwing timeouts.",
+      "translationAr": "صحيح—لم أتمكن من النوم جيداً منذ الثلاثاء لأن الخادم القديم كان يظهر أخطاء انتهاء مهلة باستمرار."
+    },
+    {
+      "id": "b1-17-t4",
+      "speaker": "A",
+      "text": "When the network dropped, we couldn't reach the primary cluster at all for nearly twenty minutes.",
+      "translationAr": "عندما انقطعت الشبكة، لم نستطع الوصول إلى المجموعة الرئيسية نهائياً لقرابة عشرين دقيقة."
+    },
+    {
+      "id": "b1-17-t5",
+      "speaker": "B",
+      "text": "Thankfully, Gamal managed to locate an intact snapshot stored in the Frankfurt backup vault.",
+      "translationAr": "ولحسن الحظ، تمكّن جمال من العثور على لقطة سليمة مخزنة في خزنة النسخ الاحتياطي بفرانكفورت."
+    },
+    {
+      "id": "b1-17-t6",
+      "speaker": "C",
+      "text": "Honestly, I used to think we could handle massive transfers manually without automated checks.",
+      "translationAr": "بصراحة، كنت أظن سابقاً أننا نستطيع إدارة عمليات النقل الضخمة يدوياً بلا فحوصات آلية."
+    },
+    {
+      "id": "b1-17-t7",
+      "speaker": "A",
+      "text": "Even with that snapshot, we still had to rewrite three scripts to read the older index format.",
+      "translationAr": "حتى مع تلك اللقطة، اضطررنا لإعادة كتابة ثلاثة نصوص برمجية لقراءة تنسيق الفهرس الأقدم."
+    },
+    {
+      "id": "b1-17-t8",
+      "speaker": "B",
+      "text": "And I wasn't alone—Ziad succeeded in verifying every customer invoice without a single duplicate!",
+      "translationAr": "ولم أكن وحدي—لقد نجح زياد في التحقق من كل فاتورة عميل دون نسخة مكررة واحدة!"
+    },
+    {
+      "id": "b1-17-t9",
+      "speaker": "C",
+      "text": "Wait, I noticed a tiny glitch: export buttons on older tablets might not be able to load CSV files.",
+      "translationAr": "انتظرا، لاحظت خللاً صغيراً: أزرار التصدير في الأجهزة اللوحية القديمة قد لا تتمكن من تحميل ملفات CSV."
+    },
+    {
+      "id": "b1-17-t10",
+      "speaker": "A",
+      "text": "Good catch, Gamal. Once we patch that parser, clients will be able to download monthly reports smoothly.",
+      "translationAr": "ملاحظة ممتازة يا جمال. بمجرد إصلاح ذلك المحلل، سيتمكن العملاء من تنزيل التقارير الشهرية بسلاسة."
+    },
+    {
+      "id": "b1-17-t11",
+      "speaker": "B",
+      "text": "And by next quarter, we'll be able to run full rollback drills automatically in ten minutes.",
+      "translationAr": "وبحلول الربع القادم، سنتمكن من تشغيل تجارب التراجع الكامل تلقائياً في عشر دقائق."
+    },
+    {
+      "id": "b1-17-t12",
+      "speaker": "C",
+      "text": "That sounds huge. I'd really love to be able to test peak traffic safely before busy seasons.",
+      "translationAr": "ذلك يبدو رائعاً. أود حقاً أن أتمكن من اختبار ذروة الحركة بأمان قبل المواسم المزدحمة."
+    },
+    {
+      "id": "b1-17-t13",
+      "speaker": "A",
+      "text": "Did customer support manage to answer all the delayed tickets before nine o'clock?",
+      "translationAr": "هل تمكن دعم العملاء من الرد على جميع التذاكر المتأخرة قبل التاسعة؟"
+    },
+    {
+      "id": "b1-17-t14",
+      "speaker": "B",
+      "text": "Yes, they succeeded in clearing the whole queue twenty minutes ago and sent out status updates.",
+      "translationAr": "نعم، نجحوا في إنهاء قائمة الانتظار كاملة قبل عشرين دقيقة وأرسلوا تحديثات الحالة."
+    },
+    {
+      "id": "b1-17-t15",
+      "speaker": "C",
+      "text": "I'm genuinely proud of how calmly everyone worked. Years ago, I could never stay calm under outages.",
+      "translationAr": "أنا فخور حقاً بالهدوء الذي عمل به الجميع. قبل سنوات، لم أكن أستطيع أبداً أن أبقى هادئاً أثناء الانقطاعات."
+    },
+    {
+      "id": "b1-17-t16",
+      "speaker": "A",
+      "text": "Same! Let's write a quick post-mortem guide so junior engineers will be able to repeat these steps.",
+      "translationAr": "وأنا أيضاً! لنكتب دليلاً مختصراً لما بعد الحادث كي يتمكن المهندسون الجدد من تكرار هذه الخطوات."
+    },
+    {
+      "id": "b1-17-t17",
+      "speaker": "B",
+      "text": "Agreed. I've been able to draft the rollback checklist already—just add your invoice script notes.",
+      "translationAr": "متفقون. تمكنت بالفعل من إعداد مسودة قائمة التراجع—فقط أضف ملاحظاتك عن نص الفواتير."
+    },
+    {
+      "id": "b1-17-t18",
+      "speaker": "C",
+      "text": "Brilliant! Then let's grab a long lunch—we definitely earned a break after succeeding in pulling that off.",
+      "translationAr": "رائع! إذن لنأخذ استراحة غداء طويلة—لقد استحقينا راحة بكل تأكيد بعد نجاحنا في إنجاز ذلك."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Talk about general ability, future or perfect ability, and hard-won single achievements in the past.",
+    "roleAr": "تُستخدم للتعبير عن القدرة في المستقبل والمضارع التام، والنجاح في إنجاز ماضٍ محدد.",
+    "topicEn": "Ability Across Tenses (can / could / be able to / manage to / succeed in)",
+    "topicAr": "القدرة والاستطاعة عبر الأزمنة (can / could / be able to / manage to / succeed in)",
+    "patternFormula": "Future: will be able to + verb | Present Perfect: have/has been able to + verb | After modals/to: to be able to / might be able to | Single past success: managed to + verb / succeeded in + verb-ing",
+    "explanationAr": "لا يقبل الفعل الناقص can / could التصريف في المستقبل أو المضارع التام أو بعد الأفعال الناقصة الأخرى، لذلك نستخدم be able to: في المستقبل (will be able to run — يُمنع will can)، وفي المضارع التام (I haven't been able to sleep / I've been able to draft)، وبعد المودال أو to (might not be able to load / love to be able to test). أما في الماضي فنفرّق بين القدرة العامة (could handle) وبين النجاح الصعب في موقف واحد محدد فنستخدم managed to + المصدر (managed to locate) أو succeeded in + verb-ing (succeeded in verifying — يُمنع succeeded to).",
+    "explanationEn": "Because can and could have no future, perfect, or infinitive forms, use be able to instead: future (will be able to run, NEVER will can), present perfect (I haven't been able to sleep), and after modals or to (might not be able to load, love to be able to test). For one difficult past success, use managed to + base verb (managed to locate) or succeeded in + verb-ing (succeeded in verifying, NEVER succeeded to).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 2,
+        "highlight": "haven't been able to sleep",
+        "noteAr": "في المضارع التام نستخدم have/has been able to لأن can ليس له تصريف ثالث.",
+        "noteEn": "Present perfect uses have/has been able to because can has no participle."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "managed to locate",
+        "noteAr": "إنجاز صعب محدد في الماضي: managed to + المصدر المجرد.",
+        "noteEn": "Specific difficult past success uses managed to + base verb."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "succeeded in verifying",
+        "noteAr": "بعد succeeded in يجب استخدام verb-ing وليس to + المصدر.",
+        "noteEn": "Succeeded in must be followed by verb-ing, never to + verb."
+      },
+      {
+        "segmentIndex": 9,
+        "highlight": "will be able to download",
+        "noteAr": "للمستقبل نستخدم will be able to (ويُمنع تماماً قول will can).",
+        "noteEn": "Future ability always uses will be able to, never will can."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "data migration",
+      "ipa": "/ˈdeɪtə maɪˈɡreɪʃən/",
+      "meaningEn": "moving digital records from an old system to a new one",
+      "meaningAr": "نقل البيانات",
+      "wordType": "noun phrase",
+      "example": "The data migration finished just before morning."
+    },
+    {
+      "chunk": "billing tables",
+      "ipa": "/ˈbɪlɪŋ ˈteɪbəlz/",
+      "meaningEn": "database tables that store customer payment records",
+      "meaningAr": "جداول الفواتير",
+      "wordType": "noun phrase",
+      "example": "They worried about restoring the billing tables in time."
+    },
+    {
+      "chunk": "throwing timeouts",
+      "ipa": "/ˈθroʊɪŋ ˈtaɪmaʊts/",
+      "meaningEn": "repeatedly failing to respond within the allowed wait time",
+      "meaningAr": "تظهر أخطاء انتهاء المهلة",
+      "wordType": "verb phrase",
+      "example": "The old server kept throwing timeouts all week."
+    },
+    {
+      "chunk": "primary cluster",
+      "ipa": "/ˈpraɪmeri ˈklʌstər/",
+      "meaningEn": "the main group of connected servers running a service",
+      "meaningAr": "مجموعة الخوادم الرئيسية",
+      "wordType": "noun phrase",
+      "example": "Nobody could reach the primary cluster during the drop."
+    },
+    {
+      "chunk": "intact snapshot",
+      "ipa": "/ɪnˈtækt ˈsnæpʃɑːt/",
+      "meaningEn": "a complete, undamaged saved copy of a system",
+      "meaningAr": "لقطة احتياطية سليمة",
+      "wordType": "noun phrase",
+      "example": "Gamal found an intact snapshot in Frankfurt."
+    },
+    {
+      "chunk": "tiny glitch",
+      "ipa": "/ˈtaɪni ɡlɪtʃ/",
+      "meaningEn": "a small, sudden technical error",
+      "meaningAr": "خلل تقني بسيط",
+      "wordType": "noun phrase",
+      "example": "He spotted a tiny glitch on older tablets."
+    },
+    {
+      "chunk": "rollback drills",
+      "ipa": "/ˈroʊlbæk drɪlz/",
+      "meaningEn": "practice tests for safely returning to a previous version",
+      "meaningAr": "تجارب التراجع الآمن",
+      "wordType": "noun phrase",
+      "example": "Automated rollback drills will take ten minutes."
+    },
+    {
+      "chunk": "peak traffic",
+      "ipa": "/piːk ˈtræfɪk/",
+      "meaningEn": "the busiest moment of user visits on a website",
+      "meaningAr": "ذروة حركة المستخدمين",
+      "wordType": "noun phrase",
+      "example": "They want to test peak traffic before holidays."
+    },
+    {
+      "chunk": "post-mortem guide",
+      "ipa": "/ˌpoʊst ˈmɔːrtəm ɡaɪd/",
+      "meaningEn": "a written summary of lessons learned after an incident",
+      "meaningAr": "دليل ما بعد الحادث",
+      "wordType": "noun phrase",
+      "example": "A post-mortem guide helps junior engineers learn fast."
+    },
+    {
+      "chunk": "pulling that off",
+      "ipa": "/ˈpʊlɪŋ ðæt ɔːf/",
+      "meaningEn": "succeeding at something very difficult",
+      "meaningAr": "إنجاز أمر صعب بنجاح",
+      "wordType": "phrasal verb",
+      "example": "The team earned a break after pulling that off."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b1-17-q1",
+      "questionEn": "Where did Gamal find the intact backup snapshot?",
+      "questionAr": "أين عثر جمال على اللقطة الاحتياطية السليمة؟",
+      "options": [
+        "On his personal laptop",
+        "In the Frankfurt backup vault",
+        "Inside an email attachment",
+        "On a USB drive"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت سيلين إن جمال عثر على نسخة سليمة في خزنة النسخ الاحتياطي بفرانكفورت.",
+      "explanationEn": "Celine says Gamal located an intact snapshot in the Frankfurt backup vault."
+    },
+    {
+      "id": "b1-17-q2",
+      "questionEn": "Who succeeded in checking every customer invoice with zero duplicates?",
+      "questionAr": "من نجح في التحقق من كل فاتورة عميل دون أي نسخة مكررة؟",
+      "options": [
+        "Gamal",
+        "Celine",
+        "Ziad, the backend developer",
+        "Customer support"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "أشادت سيلين بزياد لنجاحه في التحقق من جميع الفواتير دون تكرار واحد.",
+      "explanationEn": "Celine credits Ziad with verifying every customer invoice without a single duplicate."
+    },
+    {
+      "id": "b1-17-q3",
+      "questionEn": "What tiny glitch does Gamal notice after the migration goes live?",
+      "questionAr": "ما الخلل الصغير الذي لاحظه جمال بعد تشغيل النظام؟",
+      "options": [
+        "Invoices have wrong names",
+        "Export buttons on older tablets might not load CSV files",
+        "Frankfurt servers are offline",
+        "Passwords stopped working"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "لاحظ جمال أن أزرار التصدير على الأجهزة اللوحية القديمة قد لا تحمّل ملفات CSV.",
+      "explanationEn": "Gamal warns that export buttons on older tablets might not be able to load CSV files."
+    },
+    {
+      "id": "b1-17-q4",
+      "questionEn": "What will the team automate by next quarter?",
+      "questionAr": "ماذا سيؤتمت الفريق بحلول الربع القادم؟",
+      "options": [
+        "Full rollback drills in ten minutes",
+        "Hiring new interns",
+        "Printing monthly bills",
+        "Closing old offices"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "أوضحت سيلين أنهم سيتمكنون من تشغيل تجارب التراجع الكامل تلقائياً في عشر دقائق.",
+      "explanationEn": "Celine says they will be able to run full rollback drills automatically in ten minutes."
+    },
+    {
+      "id": "b1-17-q5",
+      "questionEn": "Choose the grammatically correct future-ability sentence:",
+      "questionAr": "اختر الجملة الصحيحة للتعبير عن القدرة في المستقبل:",
+      "options": [
+        "Clients will can download reports smoothly.",
+        "Clients will be able to download reports smoothly.",
+        "Clients will able download reports smoothly.",
+        "Clients can will download reports smoothly."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "لا يجتمع will مع can أبداً؛ الصيغة الصحيحة هي will be able to + المصدر.",
+      "explanationEn": "Never say will can; future ability uses will be able to + base verb.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-17-q6",
+      "questionEn": "Complete the sentence: They succeeded ___ the whole queue in twenty minutes.",
+      "questionAr": "أكمل الجملة: They succeeded ___ the whole queue in twenty minutes.",
+      "options": [
+        "to clear",
+        "clearing",
+        "in clearing",
+        "for clear"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "التعبير الصحيح هو succeeded in + verb-ing (وليس succeeded to).",
+      "explanationEn": "Always use succeeded in + verb-ing to express a past achievement.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-17-q7",
+      "questionEn": "Complete the present perfect sentence: I ___ sleep properly since Tuesday.",
+      "questionAr": "أكمل جملة المضارع التام: I ___ sleep properly since Tuesday.",
+      "options": [
+        "haven't could",
+        "haven't been able to",
+        "didn't can",
+        "wasn't can to"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "في المضارع التام نستخدم have/has (not) been able to + المصدر.",
+      "explanationEn": "Use have/has been able to in the present perfect because can has no participle.",
+      "testsGrammar": true
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "id": "a1-listening-15",
+  "level": "A1",
+  "orderInLevel": 15,
+  "titleAr": "اختيار قائمة العشاء الأسبوعي مع الأصدقاء",
+  "titleEn": "Planning a Shared Weekend Meal",
+  "scenarioAr": "ينسّق صديقان قائمة عشاء نهاية الأسبوع مع الأصدقاء بمراعاة ما يحبه ويكرهه كل شخص.",
+  "scenarioEn": "Two friends plan a weekend dinner menu together based on what everyone likes, dislikes, and enjoys doing.",
+  "shortScenarioAr": "يخطط صديقان لقائمة عشاء العطلة حسب ما يحبه الأصدقاء ويكرهونه.",
+  "shortScenarioEn": "Two friends plan a weekend dinner menu around what everyone likes and dislikes.",
+  "topicAr": "نفي المضارع البسيط والإجابات المختصرة وأفعال الميول",
+  "shortTopicEn": "Present Simple & Likes",
+  "shortTopicAr": "المضارع البسيط وأفعال الميول",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Nadia",
+      "roleEn": "Host",
+      "roleAr": "المضيفة",
+      "voice": "theia",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Farid",
+      "roleEn": "Friend",
+      "roleAr": "الصديق",
+      "voice": "mars",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a1-15-t1",
+      "speaker": "A",
+      "text": "Hey Farid, let's plan our Friday dinner menu. Do you like cooking pasta?",
+      "translationAr": "أهلاً فريد، هيا نخطط لقائمة عشاء الجمعة. هل تحب طبخ المعكرونة؟"
+    },
+    {
+      "id": "a1-15-t2",
+      "speaker": "B",
+      "text": "Yes, I do! I love cooking tomato pasta, but I don't eat heavy cream sauces.",
+      "translationAr": "نعم! أحب طبخ معكرونة الطماطم، لكني لا آكل صلصات الكريمة الثقيلة."
+    },
+    {
+      "id": "a1-15-t3",
+      "speaker": "A",
+      "text": "Good to know. Does your cousin Rami eat seafood? I enjoy making grilled fish.",
+      "translationAr": "جيد أني عرفت. هل يأكل ابن عمك رامي المأكولات البحرية؟ أنا أستمتع بإعداد السمك المشوي."
+    },
+    {
+      "id": "a1-15-t4",
+      "speaker": "B",
+      "text": "No, he doesn't. He doesn't like seafood at all, and he hates waiting for slow oven dishes.",
+      "translationAr": "لا. هو لا يحب المأكولات البحرية إطلاقاً، ويكره الانتظار لأطباق الفرن البطيئة."
+    },
+    {
+      "id": "a1-15-t5",
+      "speaker": "A",
+      "text": "Okay, no fish then! What about roast chicken with rice and a fresh salad?",
+      "translationAr": "حسناً، لا سمك إذاً! ما رأيك في دجاج مشوي مع أرز وسلطة طازجة؟"
+    },
+    {
+      "id": "a1-15-t6",
+      "speaker": "B",
+      "text": "That sounds great! Do your sisters like spicy food?",
+      "translationAr": "هذا يبدو رائعاً! هل تحب أخواتكِ الطعام الحار؟"
+    },
+    {
+      "id": "a1-15-t7",
+      "speaker": "A",
+      "text": "No, they don't. My younger sister doesn't eat chili peppers, so let's keep the food mild.",
+      "translationAr": "لا. أختي الصغرى لا تأكل الفلفل الحار، لذا لنجعل الطعام غير حار."
+    },
+    {
+      "id": "a1-15-t8",
+      "speaker": "B",
+      "text": "Deal! Also, I don't mind washing the dishes after dinner if you bake a lemon cake.",
+      "translationAr": "اتفقنا! وأيضاً، لا أمانع غسل الأطباق بعد العشاء إذا خبزتِ كعكة الليمون."
+    },
+    {
+      "id": "a1-15-t9",
+      "speaker": "A",
+      "text": "Of course! I love baking desserts, and I don't drink soda, so I will make mint lemonade.",
+      "translationAr": "بالطبع! أحب خَبز الحلويات، ولا أشرب الصودا، لذا سأصنع عصير ليمون بالنعناع."
+    },
+    {
+      "id": "a1-15-t10",
+      "speaker": "B",
+      "text": "Perfect! Everyone likes homemade lemonade, and nobody hates fresh cake!",
+      "translationAr": "ممتاز! الجميع يحبون عصير الليمون البيتي، ولا أحد يكره الكعكة الطازجة!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Say what people do not do, answer yes/no briefly, and express likes and dislikes.",
+    "roleAr": "تُستخدم للنفي في المضارع البسيط والإجابة المختصرة والتعبير عن الميول والتفضيلات.",
+    "topicEn": "Present Simple Negatives, Short Answers & Like / Love / Hate + -ing",
+    "topicAr": "نفي المضارع البسيط والإجابات المختصرة وأفعال الميول",
+    "patternFormula": "Subject + don't / doesn't + base verb | Yes, I do / No, he doesn't | like / love / enjoy / hate + noun / verb-ing",
+    "explanationAr": "لنفي المضارع البسيط نستخدم don't مع (I/you/we/they) و doesn't مع المفرد الغائب (he/she/it) مع بقاء الفعل في المصدر دائماً بلا s (نقول He doesn't like وليس likes). وفي الإجابة المختصرة نستخدم Yes, I do أو No, he doesn't / No, they don't بدلاً من الاكتفاء بكلمة واحدة. وعند ذكر النشاط الذي نحبه أو نكرهه بعد like / love / enjoy / don't mind / hate نضيف -ing للفعل (cooking, waiting, baking).",
+    "explanationEn": "Use don't with I, you, we, they and doesn't with he, she, it to make negative Present Simple sentences, keeping the main verb in base form (doesn't eat, never doesn't eats). Give polite short answers like Yes, I do or No, he doesn't. After like, love, enjoy, don't mind, and hate, use a noun or verb-ing.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "Yes, I do ... love cooking ... don't eat",
+        "noteAr": "إجابة مختصرة قياسية (Yes, I do)، وفعل + -ing بعد love، ونفي بـ don't + مصدر.",
+        "noteEn": "Short answer Yes, I do, love + verb-ing, and negative don't eat."
+      },
+      {
+        "segmentIndex": 3,
+        "highlight": "No, he doesn't ... doesn't like ... hates waiting",
+        "noteAr": "نفي المفرد بـ doesn't + المصدر المجرد، وفعل + -ing بعد hate.",
+        "noteEn": "He doesn't takes base like, while hates takes waiting."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "don't mind washing",
+        "noteAr": "تعبير don't mind يتبعه فعل مضاف إليه -ing.",
+        "noteEn": "Use verb-ing after the expression don't mind."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "dinner menu",
+      "ipa": "/ˈdɪnər ˈmɛnjuː/",
+      "meaningEn": "the list of dishes planned for the evening meal",
+      "meaningAr": "قائمة العشاء",
+      "wordType": "noun phrase",
+      "example": "We picked pasta and salad for our Friday dinner menu."
+    },
+    {
+      "chunk": "good to know",
+      "ipa": "/ɡʊd tuː noʊ/",
+      "meaningEn": "used to thank someone for sharing helpful information",
+      "meaningAr": "جيد أني عرفت ذلك",
+      "wordType": "expression",
+      "example": "The cafe closes at nine? Good to know!"
+    },
+    {
+      "chunk": "not at all",
+      "ipa": "/nɑːt æt ɔːl/",
+      "meaningEn": "completely not; in no way",
+      "meaningAr": "على الإطلاق",
+      "wordType": "adverbial phrase",
+      "example": "He doesn't like spicy food at all."
+    },
+    {
+      "chunk": "spicy food",
+      "ipa": "/ˈspaɪsi fuːd/",
+      "meaningEn": "food with a strong hot flavor from chilies or spices",
+      "meaningAr": "الطعام الحار / المتبّل",
+      "wordType": "noun phrase",
+      "example": "My sister avoids spicy food at dinner."
+    },
+    {
+      "chunk": "don't mind",
+      "ipa": "/doʊnt maɪnd/",
+      "meaningEn": "to be okay or happy to do something without annoyance",
+      "meaningAr": "لا يمانع",
+      "wordType": "verb phrase",
+      "example": "I don't mind washing the dishes tonight."
+    },
+    {
+      "chunk": "homemade",
+      "ipa": "/ˌhoʊmˈmeɪd/",
+      "meaningEn": "made at home rather than bought from a store",
+      "meaningAr": "مصنوع في المنزل / بيتي",
+      "wordType": "adjective",
+      "example": "Everyone enjoys homemade lemonade in summer."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a1-15-q1",
+      "questionEn": "Why do Nadia and Farid take grilled fish off the menu?",
+      "questionAr": "لماذا أزال نادية وفريد السمك المشوي من القائمة؟",
+      "options": [
+        "Nadia does not know how to cook fish",
+        "Rami does not like seafood at all",
+        "The grocery store has no fish today",
+        "Farid hates eating fish on Fridays"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "أوضح فريد أن ابن عمه رامي لا يحب المأكولات البحرية على الإطلاق.",
+      "explanationEn": "Farid says his cousin Rami doesn't like seafood at all."
+    },
+    {
+      "id": "a1-15-q2",
+      "questionEn": "What job does Farid offer to do after dinner?",
+      "questionAr": "ما المهمة التي يعرض فريد القيام بها بعد العشاء؟",
+      "options": [
+        "Baking the lemon cake",
+        "Making mint lemonade",
+        "Washing the dishes",
+        "Buying chili peppers"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قال فريد: I don't mind washing the dishes after dinner.",
+      "explanationEn": "Farid says he doesn't mind washing the dishes after dinner."
+    },
+    {
+      "id": "a1-15-q3",
+      "questionEn": "Why does Nadia decide to make homemade mint lemonade?",
+      "questionAr": "لماذا قررت نادية تحضير عصير الليمون بالنعناع في المنزل؟",
+      "options": [
+        "Because she does not drink soda",
+        "Because Farid hates lemon cake",
+        "Because her sister loves spicy drinks",
+        "Because they do not have water"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "قالت نادية إنها لا تشرب الصودا (I don't drink soda)، لذا ستحضر عصير ليمون بالنعناع.",
+      "explanationEn": "Nadia says she doesn't drink soda, so she will make mint lemonade."
+    },
+    {
+      "id": "a1-15-q4",
+      "questionEn": "Choose the grammatically correct Present Simple negative sentence:",
+      "questionAr": "اختر جملة النفي الصحيحة في زمن المضارع البسيط:",
+      "options": [
+        "My sister not eats spicy chili peppers.",
+        "My sister doesn't eats spicy chili peppers.",
+        "My sister doesn't eat spicy chili peppers.",
+        "My sister don't eat spicy chili peppers."
+      ],
+      "correctIndex": 2,
+      "explanationAr": "الفاعل المفرد الغائب يأخذ doesn't متبوعاً بالفعل المجرد eat بدون s.",
+      "explanationEn": "My sister takes doesn't + base verb eat without -s.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a1-15-q5",
+      "questionEn": "Which sentence uses a short answer and preference verb correctly?",
+      "questionAr": "أي جملة تستخدم الإجابة المختصرة وفعل الميول بشكل صحيح؟",
+      "options": [
+        "Does Rami like pasta? — Yes, he does, and he enjoys cooking.",
+        "Does Rami like pasta? — Yes, he like, and he enjoys cook.",
+        "Do your sisters like fish? — No, they doesn't.",
+        "Do you enjoy to bake cakes? — Yes, I am."
+      ],
+      "correctIndex": 0,
+      "explanationAr": "نرد على Does Rami بـ Yes, he does، وبعد enjoy نضع الفعل مضافاً إليه -ing (cooking).",
+      "explanationEn": "Use Yes, he does to match Does Rami, and verb-ing (cooking) after enjoys.",
+      "testsGrammar": true
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "id": "a2-listening-01",
+  "level": "A2",
+  "orderInLevel": 1,
+  "titleAr": "رحلة غير متوقعة في نهاية الأسبوع",
+  "titleEn": "An Unexpected Weekend Trip",
+  "scenarioAr": "يروي وليد لصديقه سامي ووكيلة السياحة نهى تفاصيل رحلته المفاجئة إلى الفيوم. يشارك كيف استيقظ مبكراً وقاد إلى البحيرة وماذا اشتروا وأكلوا هناك، ثم يناقشون ترتيب جولة جماعية الشهر القادم.",
+  "scenarioEn": "Walid shares the story of his surprise weekend trip to Fayoum with his photo designer friend Sami and tour agent Noha. They talk through what he saw, ate, and bought using irregular Past Simple verbs before planning a small group trip next month.",
+  "shortScenarioAr": "يحكي وليد لسامي ونهى قصة رحلته المفاجئة إلى بحيرة الفيوم.",
+  "shortScenarioEn": "Walid tells Sami and Noha about his surprise weekend trip to Lake Fayoum.",
+  "topicAr": "الماضي البسيط مع الأفعال الشاذة",
+  "shortTopicEn": "Past Simple",
+  "shortTopicAr": "الماضي البسيط",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Walid",
+      "roleEn": "Traveler",
+      "roleAr": "المسافر",
+      "voice": "apollo",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Sami",
+      "roleEn": "Photo Designer",
+      "roleAr": "مصمم الصور",
+      "voice": "arcas",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Noha",
+      "roleEn": "Tour Agent",
+      "roleAr": "وكيلة السياحة",
+      "voice": "thalia",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a2-01-t1",
+      "speaker": "B",
+      "text": "Hey Walid! Why didn't you come to the gym on Friday morning? Everyone asked about you.",
+      "translationAr": "أهلاً وليد! لماذا لم تأتِ إلى النادي صباح الجمعة؟ الجميع سأل عنك."
+    },
+    {
+      "id": "a2-01-t2",
+      "speaker": "A",
+      "text": "Oh, I woke up early and drove to Fayoum with my cousin at short notice.",
+      "translationAr": "أوه، استيقظت مبكراً وقدت السيارة إلى الفيوم مع ابن عمي على نحو مفاجئ."
+    },
+    {
+      "id": "a2-01-t3",
+      "speaker": "C",
+      "text": "No way! When did you leave the city, and how long did the whole drive take?",
+      "translationAr": "غير معقول! متى غادرتم المدينة، وكم استغرقت القيادة كلها؟"
+    },
+    {
+      "id": "a2-01-t4",
+      "speaker": "A",
+      "text": "We left before six in the morning, and the trip took less than two hours.",
+      "translationAr": "غادرنا قبل السادسة صباحاً، واستغرقت الرحلة أقل من ساعتين."
+    },
+    {
+      "id": "a2-01-t5",
+      "speaker": "B",
+      "text": "Nice! What did you do first once you got near the quiet lake?",
+      "translationAr": "جميل! ماذا فعلتم أولاً بمجرد وصولكم قرب البحيرة الهادئة؟"
+    },
+    {
+      "id": "a2-01-t6",
+      "speaker": "A",
+      "text": "We bought warm flatbread from a village bakery and ate breakfast right beside the water.",
+      "translationAr": "اشترينا خبزاً دافئاً من مخبز القرية وتناولنا الفطور بجانب الماء مباشرة."
+    },
+    {
+      "id": "a2-01-t7",
+      "speaker": "C",
+      "text": "That village bakery makes amazing cheese pies! Did you swim, or was it too windy?",
+      "translationAr": "مخبز تلك القرية يصنع فطائر جبن رائعة! هل سبحتم، أم كان الجو عاصفاً جداً؟"
+    },
+    {
+      "id": "a2-01-t8",
+      "speaker": "A",
+      "text": "The wind blew strongly all morning, so nobody swam. Instead, we saw desert birds and took photos.",
+      "translationAr": "هبت الرياح بقوة طوال الصباح، لذا لم يسبح أحد. بدلاً من ذلك رأينا طيور صحراء والتقطنا صوراً."
+    },
+    {
+      "id": "a2-01-t9",
+      "speaker": "B",
+      "text": "Wait, I bet the light looked incredible! Did you meet any local artists there?",
+      "translationAr": "لحظة، أراهن أن الإضاءة بدت رائعة! هل قابلت أي فنانين محليين هناك؟"
+    },
+    {
+      "id": "a2-01-t10",
+      "speaker": "A",
+      "text": "Yes, we met a pottery teacher who showed us how he made painted cups by hand.",
+      "translationAr": "نعم، قابلنا معلم فخار أرانا كيف يصنع الأكواب الملونة يدوياً."
+    },
+    {
+      "id": "a2-01-t11",
+      "speaker": "C",
+      "text": "Oh, I know his studio! Last spring my tour group went there and spent two hours.",
+      "translationAr": "أوه، أعرف ورشته! في الربيع الماضي ذهبت مجموعتي السياحية إلى هناك وقضينا ساعتين."
+    },
+    {
+      "id": "a2-01-t12",
+      "speaker": "B",
+      "text": "Did you bring back anything special from the studio or the village market, Walid?",
+      "translationAr": "هل أحضرت معك شيئاً مميزاً من الورشة أو سوق القرية يا وليد؟"
+    },
+    {
+      "id": "a2-01-t13",
+      "speaker": "A",
+      "text": "I found a handmade pottery mug at the local market and bought one for you too!",
+      "translationAr": "وجدت كوباً فخارياً مصنوعاً يدوياً في السوق المحلي واشتريت واحداً لك أيضاً!"
+    },
+    {
+      "id": "a2-01-t14",
+      "speaker": "C",
+      "text": "How thoughtful! Did your cousin drive back before dark, or did you stay overnight?",
+      "translationAr": "ما ألطفك! هل قاد ابن عمك عائداً قبل الظلام، أم بقيتم للمبيت؟"
+    },
+    {
+      "id": "a2-01-t15",
+      "speaker": "B",
+      "text": "I didn't know you liked quiet day trips. We should really plan a Saturday drive together.",
+      "translationAr": "لم أكن أعلم أنك تحب الرحلات اليومية الهادئة. يجب فعلاً أن نخطط لرحلة سبت معاً."
+    },
+    {
+      "id": "a2-01-t16",
+      "speaker": "C",
+      "text": "Count me in! I can book a clean van if six friends decide to go next month.",
+      "translationAr": "احسبوني معكم! أستطيع حجز حافلة صغيرة نظيفة إذا قرر ستة أصدقاء الذهاب الشهر القادم."
+    },
+    {
+      "id": "a2-01-t17",
+      "speaker": "B",
+      "text": "Thanks, Noha! I'll bring my camera and print a small photo booklet after the trip.",
+      "translationAr": "شكراً يا نهى! سأحضر كاميرتي وأطبع كتيّب صور صغيراً بعد الرحلة."
+    },
+    {
+      "id": "a2-01-t18",
+      "speaker": "C",
+      "text": "Awesome! Text me your free dates tonight, and I'll send everyone a simple morning schedule.",
+      "translationAr": "رائع! أرسلا لي المواعيد المناسبة لكما الليلة، وسأرسل للجميع جدولاً صباحياً بسيطاً."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Tell a past story using common irregular verbs and form past questions and negatives with did.",
+    "roleAr": "تُستخدم لسرد أحداث الماضي بالأفعال الشاذة الشائعة وتكوين السؤال والنفي باستخدام did.",
+    "topicEn": "Past Simple (Irregular Verbs)",
+    "topicAr": "الماضي البسيط مع الأفعال الشاذة (غير المنتظمة)",
+    "patternFormula": "Subject + irregular past (woke, drove, left, took, bought, ate, blew, saw, met, made, went, spent, found) | Did + subject + base verb?",
+    "explanationAr": "كثير من الأفعال الشائعة لا تقبل إضافة -ed في الماضي، بل يتغير شكلها مثل wake → woke و drive → drove و leave → left و buy → bought و eat → ate و take → took و meet → met و find → found. أما في السؤال والنفي فنستخدم Did / didn't مع الفعل في المصدر: When did you leave? و I didn't know.",
+    "explanationEn": "Many common verbs do not take -ed in the past simple. Instead, their form changes: wake -> woke, drive -> drove, leave -> left, buy -> bought, eat -> ate, take -> took, meet -> met, go -> went, spend -> spent, and find -> found. In questions and negatives, use did or didn't plus the base verb: When did you leave? and I didn't know.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "woke up early and drove",
+        "noteAr": "الماضي الشاذ من wake up و drive بدون إضافة -ed.",
+        "noteEn": "Irregular past forms of wake up and drive with no -ed ending."
+      },
+      {
+        "segmentIndex": 5,
+        "highlight": "bought warm flatbread from a village bakery and ate",
+        "noteAr": "الماضي الشاذ من buy (bought) ومن eat (ate).",
+        "noteEn": "Irregular past forms: buy becomes bought and eat becomes ate."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "The wind blew strongly",
+        "noteAr": "الفعل الشاذ blow يصبح blew في الماضي البسيط.",
+        "noteEn": "The irregular verb blow changes to blew in the past simple."
+      },
+      {
+        "segmentIndex": 10,
+        "highlight": "went there and spent two hours",
+        "noteAr": "went ماضي go، و spent ماضي spend.",
+        "noteEn": "Went is the past of go, and spent is the past of spend."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "at short notice",
+      "ipa": "/æt ʃɔːrt ˈnoʊtɪs/",
+      "meaningEn": "decided or arranged very close to the event time",
+      "meaningAr": "على نحو مفاجئ / بإشعار قصير",
+      "wordType": "prepositional phrase",
+      "example": "We booked the train tickets at short notice."
+    },
+    {
+      "chunk": "no way",
+      "ipa": "/noʊ weɪ/",
+      "meaningEn": "used to express pleasant surprise or disbelief",
+      "meaningAr": "غير معقول! / لا أصدق!",
+      "wordType": "expression",
+      "example": "You finished the whole drive in two hours? No way!"
+    },
+    {
+      "chunk": "less than",
+      "ipa": "/les ðæn/",
+      "meaningEn": "under a stated amount or time",
+      "meaningAr": "أقل من",
+      "wordType": "phrase",
+      "example": "The trip took less than two hours."
+    },
+    {
+      "chunk": "instead",
+      "ipa": "/ɪnˈsted/",
+      "meaningEn": "as an alternative to something else",
+      "meaningAr": "بدلاً من ذلك",
+      "wordType": "adverb",
+      "example": "Nobody swam, so we took photos instead."
+    },
+    {
+      "chunk": "by hand",
+      "ipa": "/baɪ hænd/",
+      "meaningEn": "made using your hands rather than a machine",
+      "meaningAr": "يدوياً / باليد",
+      "wordType": "phrase",
+      "example": "The teacher made painted cups by hand."
+    },
+    {
+      "chunk": "bring back",
+      "ipa": "/brɪŋ bæk/",
+      "meaningEn": "return carrying something from a trip",
+      "meaningAr": "يحضر معه عند العودة",
+      "wordType": "phrasal verb",
+      "example": "Did you bring back anything special from the market?"
+    },
+    {
+      "chunk": "local market",
+      "ipa": "/ˈloʊkəl ˈmɑːrkɪt/",
+      "meaningEn": "a neighborhood open-air shop area",
+      "meaningAr": "سوق محلي",
+      "wordType": "noun phrase",
+      "example": "We bought fresh honey at the local market."
+    },
+    {
+      "chunk": "stay overnight",
+      "ipa": "/steɪ ˌoʊvərˈnaɪt/",
+      "meaningEn": "sleep in a place for one night during a trip",
+      "meaningAr": "يبقى للمبيت ليلة",
+      "wordType": "verb phrase",
+      "example": "Did you drive home or stay overnight?"
+    },
+    {
+      "chunk": "count me in",
+      "ipa": "/kaʊnt miː ɪn/",
+      "meaningEn": "include me in the group plan",
+      "meaningAr": "احسبوني معكم",
+      "wordType": "expression",
+      "example": "A Saturday drive to the lake? Count me in!"
+    },
+    {
+      "chunk": "photo booklet",
+      "ipa": "/ˈfoʊtoʊ ˈbʊklət/",
+      "meaningEn": "a small printed book filled with pictures",
+      "meaningAr": "كتيّب صور صغير",
+      "wordType": "noun phrase",
+      "example": "Sami wants to print a small photo booklet after the trip."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a2-01-q1",
+      "questionEn": "Why did Walid miss Friday gym practice?",
+      "questionAr": "لماذا تغيب وليد عن تمرين النادي يوم الجمعة؟",
+      "options": [
+        "He went on a sudden trip to Fayoum",
+        "He overslept past noon",
+        "He stayed home to repair his car",
+        "He got caught in heavy traffic"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "استيقظ مبكراً وقاد السيارة إلى الفيوم مع ابن عمه.",
+      "explanationEn": "He woke up early and drove to Fayoum with his cousin at short notice."
+    },
+    {
+      "id": "a2-01-q2",
+      "questionEn": "Why did nobody swim in the lake?",
+      "questionAr": "لماذا لم يسبح أحد في البحيرة؟",
+      "options": [
+        "The lake was closed for repairs",
+        "They forgot their towels at home",
+        "The wind blew strongly all morning",
+        "Boats filled the area"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قال وليد: The wind blew strongly all morning, so nobody swam.",
+      "explanationEn": "Walid says the wind blew strongly all morning, so nobody swam."
+    },
+    {
+      "id": "a2-01-q3",
+      "questionEn": "What did Walid buy for his friend Sami?",
+      "questionAr": "ماذا اشترى وليد لصديقه سامي؟",
+      "options": [
+        "A basket of warm flatbread",
+        "A handmade pottery mug",
+        "A cheese pie from the bakery",
+        "A photo booklet"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "اشترى كوباً فخارياً مصنوعاً يدوياً لسامي أيضاً.",
+      "explanationEn": "He found a handmade pottery mug at the local market and bought one for Sami too."
+    },
+    {
+      "id": "a2-01-q4",
+      "questionEn": "What does Noha offer to do for next month's group trip?",
+      "questionAr": "ماذا تعرض نهى أن تفعل لرحلة المجموعة الشهر القادم؟",
+      "options": [
+        "Drive her own small car",
+        "Book a clean van and send a morning schedule",
+        "Make painted cups by hand",
+        "Print a photo booklet"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت نهى إنها تستطيع حجز حافلة صغيرة نظيفة وإرسال جدول صباحي بسيط للجميع.",
+      "explanationEn": "Noha offers to book a clean van if six friends go and send everyone a morning schedule."
+    },
+    {
+      "id": "a2-01-q5",
+      "questionEn": "Which sentence uses irregular Past Simple verbs correctly?",
+      "questionAr": "أي جملة تستخدم الأفعال الشاذة في الماضي بشكل صحيح؟",
+      "options": [
+        "We leaved early and drived two hours.",
+        "They buyed bread and eated beside the lake.",
+        "We left before six and bought warm bread.",
+        "Did you brought back a gift?"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "الماضي الصحيح من leave هو left ومن buy هو bought (دون إضافة -ed).",
+      "explanationEn": "The correct irregular past forms are left (from leave) and bought (from buy).",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-01-q6",
+      "questionEn": "Choose the correct Past Simple question form:",
+      "questionAr": "اختر صيغة السؤال الصحيحة في الماضي البسيط:",
+      "options": [
+        "When did you left the city?",
+        "When did you leave the city?",
+        "When you left the city?",
+        "When do you left the city?"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "مع did في السؤال يعود الفعل إلى مصدره: leave لا left.",
+      "explanationEn": "After did in a question, use the base form leave, not left.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-01-q7",
+      "questionEn": "What is the correct Past Simple of 'spend' and 'find'?",
+      "questionAr": "ما هو الماضي البسيط الصحيح للفعلين spend و find؟",
+      "options": [
+        "spended / finded",
+        "spent / found",
+        "spent / find",
+        "spend / founded"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الفعلان شاذان: spend يصبح spent، و find يصبح found.",
+      "explanationEn": "Both verbs are irregular: spend becomes spent, and find becomes found.",
+      "testsGrammar": true
+    }
+  ]
+}

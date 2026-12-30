@@ -1,0 +1,251 @@
+{
+  "id": "a1-listening-21",
+  "level": "A1",
+  "orderInLevel": 21,
+  "titleAr": "الاتفاق على خطة يوم الجمعة",
+  "titleEn": "Choosing How to Spend a Free Friday",
+  "scenarioAr": "يناقش صديقان أين يقضيان يوم الجمعة باستخدام أدوات الربط للجمع والتناقض والاختيار والسبب والنتيجة.",
+  "scenarioEn": "Two friends decide between the park and the library for Friday using conjunctions to connect choices, reasons, and results.",
+  "shortScenarioAr": "يختار صديقان بين الحديقة والمكتبة لقضاء يوم الجمعة.",
+  "shortScenarioEn": "Two friends choose between the park and the library for their Friday outing.",
+  "topicAr": "أدوات الربط الأساسية للجمع والتناقض والسبب والنتيجة",
+  "shortTopicEn": "Basic Conjunctions",
+  "shortTopicAr": "أدوات الربط الأساسية",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Hadi",
+      "roleEn": "Friend",
+      "roleAr": "صديق",
+      "voice": "hermes",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Mazen",
+      "roleEn": "Friend",
+      "roleAr": "صديق",
+      "voice": "apollo",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a1-21-t1",
+      "speaker": "A",
+      "text": "Hey Mazen, we have a free Friday tomorrow! Do you want to visit the park or the museum?",
+      "translationAr": "أهلاً مازن، لدينا يوم جمعة فارغ غداً! هل تريد زيارة الحديقة أم المتحف؟"
+    },
+    {
+      "id": "a1-21-t2",
+      "speaker": "B",
+      "text": "Well, the park is sunny and green, but the forecast says tomorrow will be very hot.",
+      "translationAr": "حسناً، الحديقة مشمسة وخضراء، لكن النشرة الجوية تقول إن الجو غداً سيكون حاراً جداً."
+    },
+    {
+      "id": "a1-21-t3",
+      "speaker": "A",
+      "text": "True! I want to stay inside because the afternoon sun is too strong.",
+      "translationAr": "صحيح! أريد البقاء في الداخل لأن شمس الظهيرة قوية جداً."
+    },
+    {
+      "id": "a1-21-t4",
+      "speaker": "B",
+      "text": "Good point. The public library is quiet and cool, so we can study and read there.",
+      "translationAr": "نقطة وجيهة. المكتبة العامة هادئة ومكيّفة، لذا يمكننا المذاكرة والقراءة هناك."
+    },
+    {
+      "id": "a1-21-t5",
+      "speaker": "A",
+      "text": "Nice! Should we bring snacks, or is food forbidden inside the reading hall?",
+      "translationAr": "جميل! هل نحضر وجبات خفيفة، أم أن الطعام ممنوع داخل قاعة القراءة؟"
+    },
+    {
+      "id": "a1-21-t6",
+      "speaker": "B",
+      "text": "There is no food or coffee allowed inside the main hall, but there is a small cafe downstairs.",
+      "translationAr": "لا يُسمح بأي طعام أو قهوة داخل القاعة الرئيسية، لكن يوجد مقهى صغير في الطابق السفلي."
+    },
+    {
+      "id": "a1-21-t7",
+      "speaker": "A",
+      "text": "Okay, so we can grab sandwiches downstairs first, and then go upstairs to read.",
+      "translationAr": "حسناً، إذاً يمكننا تناول الساندويتشات في الطابق السفلي أولاً، ثم الصعود للقراءة."
+    },
+    {
+      "id": "a1-21-t8",
+      "speaker": "B",
+      "text": "Sounds great! Let's leave at ten in the morning because the good window seats fill up quickly.",
+      "translationAr": "يبدو رائعاً! لننطلق الساعة العاشرة صباحاً لأن المقاعد الجيدة قرب النوافذ تمتلئ بسرعة."
+    },
+    {
+      "id": "a1-21-t9",
+      "speaker": "A",
+      "text": "Right! Also, my backpack is heavy, so I am bringing only two notebooks and my tablet.",
+      "translationAr": "صحيح! وأيضاً، حقيبتي ثقيلة، لذا سأحضر دفترين وجهازي اللوحي فقط."
+    },
+    {
+      "id": "a1-21-t10",
+      "speaker": "B",
+      "text": "Smart move! I am bringing my notebook too, and I will meet you outside the metro at nine thirty.",
+      "translationAr": "خطوة ذكية! سأحضر دفتري أيضاً، وسأقابلك خارج محطة المترو الساعة التاسعة والنصف."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Join ideas to add information, contrast points, offer choices, or show reasons and results.",
+    "roleAr": "تُستخدم لربط الأفكار والإضافة والمقارنة والاختيار وبيان السبب والنتيجة.",
+    "topicEn": "Basic Conjunctions (and / but / or / because / so)",
+    "topicAr": "أدوات الربط الأساسية للجمع والتناقض والسبب والنتيجة",
+    "patternFormula": "Clause 1 + and (addition) / but (contrast) / or (choice) / because (reason) / so (result) + Clause 2",
+    "explanationAr": "تربط أدوات الربط بين فكرتين أو جملتين بعلاقة منطقية واضحة: نستخدم and للإضافة والجمع (sunny and green)، و but للتناقض، و or للاختيار أو النفي المزدوج (no food or coffee). أما السبب والنتيجة فيجب التفريق بينهما بدقة: because يأتي بعدها السبب، بينما so يأتي بعدها النتيجة. ومن الأخطاء الشائعة عند المتعلم العربي الجمع بينهما في جملة واحدة مثل Because it is hot, so I stay inside — والصواب اختيار واحدة منهما فقط.",
+    "explanationEn": "Use basic conjunctions to connect ideas clearly: and adds similar ideas, but shows contrast, and or gives a choice (or joins items after no/not). Use because before a reason, and use so before a result. Never put both because and so in the same sentence.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "sunny and green, but",
+        "noteAr": "استخدام and للربط بين صفتين متوافقتين، و but لإبراز التناقض التالي.",
+        "noteEn": "And joins two positive ideas, while but introduces a contrast."
+      },
+      {
+        "segmentIndex": 2,
+        "highlight": "stay inside because",
+        "noteAr": "أداة السبب because يرد بعدها مباشرة سبب البقاء في الداخل.",
+        "noteEn": "Because comes right before the reason for staying inside."
+      },
+      {
+        "segmentIndex": 3,
+        "highlight": "quiet and cool, so",
+        "noteAr": "أداة النتيجة so تأتي قبل النتيجة المترتبة على هدوء المكتبة وبرودتها.",
+        "noteEn": "So introduces the result after explaining the library is quiet and cool."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "public library",
+      "ipa": "/ˈpʌblɪk ˈlaɪbrɛri/",
+      "meaningEn": "a community library open to everyone for reading and study",
+      "meaningAr": "المكتبة العامة",
+      "wordType": "noun phrase",
+      "example": "The public library has quiet rooms on the second floor."
+    },
+    {
+      "chunk": "good point",
+      "ipa": "/ɡʊd pɔɪnt/",
+      "meaningEn": "an expression agreeing that someone's argument makes sense",
+      "meaningAr": "نقطة وجيهة / ملاحظة صائبة",
+      "wordType": "expression",
+      "example": "Good point—it will be too hot at noon."
+    },
+    {
+      "chunk": "reading hall",
+      "ipa": "/ˈriːdɪŋ hɔːl/",
+      "meaningEn": "the large quiet room inside a library for reading",
+      "meaningAr": "قاعة القراءة / المطالعة",
+      "wordType": "noun phrase",
+      "example": "Please turn off phone sounds inside the reading hall."
+    },
+    {
+      "chunk": "fill up quickly",
+      "ipa": "/fɪl ʌp ˈkwɪkli/",
+      "meaningEn": "to have all seats or spaces taken in a short time",
+      "meaningAr": "يمتلئ بسرعة",
+      "wordType": "verb phrase",
+      "example": "Window tables fill up quickly after ten o'clock."
+    },
+    {
+      "chunk": "smart move",
+      "ipa": "/smɑːrt muːv/",
+      "meaningEn": "a wise or practical decision",
+      "meaningAr": "خطوة ذكية / قرار صائب",
+      "wordType": "expression",
+      "example": "Taking a light bag today was a smart move."
+    },
+    {
+      "chunk": "outside the metro",
+      "ipa": "/ˌaʊtˈsaɪd ðə ˈmɛtroʊ/",
+      "meaningEn": "just beyond the exit of the subway station",
+      "meaningAr": "خارج محطة المترو",
+      "wordType": "prepositional phrase",
+      "example": "Let's meet outside the metro at nine thirty."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a1-21-q1",
+      "questionEn": "Why do Hadi and Mazen decide NOT to go to the park?",
+      "questionAr": "لماذا قرر هادي ومازن عدم الذهاب إلى الحديقة؟",
+      "options": [
+        "Because the park is closed on Fridays",
+        "Because the weather will be very hot",
+        "Because the metro station is broken",
+        "Because Mazen hates green parks"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "ذكرا أن النشرة تتوقع طقساً حاراً جداً والشمس قوية في الظهيرة.",
+      "explanationEn": "Mazen says the forecast predicts very hot weather tomorrow."
+    },
+    {
+      "id": "a1-21-q2",
+      "questionEn": "Where can they eat sandwiches before going to the reading hall?",
+      "questionAr": "أين يمكنهما تناول الساندويتشات قبل الصعود إلى قاعة القراءة؟",
+      "options": [
+        "Inside the reading hall",
+        "At a small cafe downstairs",
+        "On the metro train",
+        "In the public park"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الطعام ممنوع داخل القاعة الرئيسية، لكن يوجد مقهى صغير في الطابق السفلي.",
+      "explanationEn": "Mazen mentions a small cafe downstairs where they can eat."
+    },
+    {
+      "id": "a1-21-q3",
+      "questionEn": "Why does Hadi bring only two notebooks and a tablet?",
+      "questionAr": "لماذا يحضر هادي دفترين وجهازاً لوحياً فقط؟",
+      "options": [
+        "Because his backpack is heavy",
+        "Because he lost his other books",
+        "Because tablets are forbidden in the library",
+        "Because they are only staying for ten minutes"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "قال هادي: my backpack is heavy, so I am bringing only two notebooks and my tablet.",
+      "explanationEn": "Hadi says his backpack is heavy, so he is packing light."
+    },
+    {
+      "id": "a1-21-q4",
+      "questionEn": "Choose the sentence that joins cause and result correctly:",
+      "questionAr": "اختر الجملة التي تربط بين السبب والنتيجة بشكل صحيح:",
+      "options": [
+        "Because the library is cool, so we can study there.",
+        "The library is cool because we can study there.",
+        "We chose the library because it is quiet and cool.",
+        "It is hot outside, because we are staying inside."
+      ],
+      "correctIndex": 2,
+      "explanationAr": "تأتي because قبل السبب مباشرة ولا نجمعها أبداً مع so في الجملة نفسها.",
+      "explanationEn": "Because introduces the reason and is never combined with so.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a1-21-q5",
+      "questionEn": "Complete the sentence: 'There is no food ___ coffee allowed in the hall, ___ you can eat downstairs.'",
+      "questionAr": "أكمل الجملة: 'لا يُسمح بطعام ... قهوة في القاعة، ... يمكنك الأكل في الطابق السفلي.'",
+      "options": [
+        "and ... because",
+        "or ... but",
+        "so ... or",
+        "but ... so"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "في النفي المزدوج نربط بـ or (no food or coffee)، وللتناقض مع وجود مقهى نستخدم but.",
+      "explanationEn": "Use or after negative no, and but for the contrast in the second clause.",
+      "testsGrammar": true
+    }
+  ]
+}

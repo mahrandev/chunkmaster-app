@@ -1,0 +1,376 @@
+{
+  "id": "b1-listening-22",
+  "level": "B1",
+  "orderInLevel": 22,
+  "titleAr": "التحضير لحلقة بودكاست جغرافية وتطوعية",
+  "titleEn": "Planning a Geography Podcast Episode",
+  "scenarioAr": "يجهّز مذيع البودكاست مازن والمتطوعة الخيرية ملك وأستاذ الجغرافيا بروف غراهام مسار حلقتهم القادمة. يراجعون الأنهار والبحار والجبال والدول التي سيزورونها، ويتفقون على الفرق بين زيارة المستشفى والجامعة كمبنى مقابل الغرض الأساسي، مع تسليط الضوء على دعم كبار السن.",
+  "scenarioEn": "Podcast host Mazen, charity volunteer Malak, and geography professor Prof. Graham map out an upcoming travel-and-service episode. They trace rivers, seas, lakes, and peaks across several countries, then clarify hospital visits and community projects helping the elderly.",
+  "shortScenarioAr": "يخطط مازن وملك وبروف غراهام لمحطات حلقة بودكاست جغرافية وتطوعية.",
+  "shortScenarioEn": "Mazen, Malak, and Prof. Graham plan stops for a geography and charity podcast.",
+  "topicAr": "إتقان أدوات التعريف والتنكير (الجغرافيا والمؤسسات وthe + الصفة)",
+  "shortTopicEn": "Articles: Places & Institutions",
+  "shortTopicAr": "أدوات التعريف: الجغرافيا والمؤسسات",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Mazen",
+      "roleEn": "Podcast Host",
+      "roleAr": "مذيع بودكاست",
+      "voice": "atlas",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Malak",
+      "roleEn": "Charity Volunteer",
+      "roleAr": "متطوعة خيرية",
+      "voice": "cora",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Prof. Graham",
+      "roleEn": "Geography Professor",
+      "roleAr": "أستاذ جغرافيا",
+      "voice": "draco",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b1-22-t1",
+      "speaker": "A",
+      "text": "Welcome back to our planning desk! Let's finalize the route for our new geography podcast episode.",
+      "translationAr": "أهلاً بكم مجدداً إلى مكتب التخطيط! لنثبّت مسار حلقة البودكاست الجغرافية الجديدة."
+    },
+    {
+      "id": "b1-22-t2",
+      "speaker": "B",
+      "text": "Great! We're starting in Egypt, recording right along the Nile before heading east to the Red Sea.",
+      "translationAr": "رائع! سنبدأ من مصر، ونسجل على ضفاف النيل مباشرة قبل التوجه شرقاً إلى البحر الأحمر."
+    },
+    {
+      "id": "b1-22-t3",
+      "speaker": "C",
+      "text": "Wonderful route! Do stop near Mount Sinai too, since hikers love comparing dry peaks with Lake Nasser.",
+      "translationAr": "مسار رائع! توقفا قرب جبل سيناء أيضاً، لأن المتنزهين يحبون مقارنة القمم الجافة ببحيرة ناصر."
+    },
+    {
+      "id": "b1-22-t4",
+      "speaker": "A",
+      "text": "Good idea. Later in the series, we'll interview partners in the United Arab Emirates and the United Kingdom.",
+      "translationAr": "فكرة جيدة. لاحقاً في السلسلة سنجري مقابلات مع شركاء في الإمارات العربية المتحدة والمملكة المتحدة."
+    },
+    {
+      "id": "b1-22-t5",
+      "speaker": "B",
+      "text": "And I'd love to highlight our youth clinic—Wait, isn't my cousin still in hospital recovering from his ankle sprain?",
+      "translationAr": "وأود تسليط الضوء على عيادة الشباب—لحظة، أليس ابن عمي ما زال في المستشفى يتعافى من التواء كاحله؟"
+    },
+    {
+      "id": "b1-22-t6",
+      "speaker": "C",
+      "text": "Yes, he's in hospital for two more days, so we'll visit the hospital on Tuesday to drop off microphones.",
+      "translationAr": "نعم، هو مقيم في المستشفى ليومين إضافيين، لذا سنزور مبنى المستشفى الثلاثاء لإيصال الميكروفونات."
+    },
+    {
+      "id": "b1-22-t7",
+      "speaker": "A",
+      "text": "Oh, nice distinction! And our guest speakers include two teens who are still at school in Cairo.",
+      "translationAr": "أوه، تمييز لطيف! ومن ضيوفنا مراهقان ما زالا على مقاعد الدراسة في القاهرة."
+    },
+    {
+      "id": "b1-22-t8",
+      "speaker": "B",
+      "text": "Right! We'll actually record inside the school next Friday after classes finish at two.",
+      "translationAr": "صحيح! سنسجل فعلياً داخل مبنى المدرسة الجمعة القادمة بعد انتهاء الحصص في الثانية."
+    },
+    {
+      "id": "b1-22-t9",
+      "speaker": "C",
+      "text": "Don't forget our alpine comparison segment—students always mix up the Alps with a single peak like Mont Blanc.",
+      "translationAr": "لا تنسيا فقرة المقارنة الألبية—فالطلاب يخلطون دائماً بين جبال الألب وقمة مفردة مثل مون بلان."
+    },
+    {
+      "id": "b1-22-t10",
+      "speaker": "A",
+      "text": "True! Our charity section should also explain how mobile libraries support the elderly in remote villages.",
+      "translationAr": "صحيح! يجب أن يشرح قسمنا الخيري أيضاً كيف تدعم المكتبات المتنقلة كبار السن في القرى النائية."
+    },
+    {
+      "id": "b1-22-t11",
+      "speaker": "B",
+      "text": "Definitely! Volunteers say the elderly often ask for history audiobooks, while the blind need braille maps.",
+      "translationAr": "بالتأكيد! يقول المتطوعون إن كبار السن يطلبون غالباً الكتب التاريخية الصوتية، بينما يحتاج المكفوفون لخرائط برايل."
+    },
+    {
+      "id": "b1-22-t12",
+      "speaker": "C",
+      "text": "And add one quick line about clean water across the Sahara and islands across the Pacific Ocean.",
+      "translationAr": "وأضيفا سطراً سريعاً عن المياه النظيفة عبر الصحراء الكبرى والجزر في المحيط الهادئ."
+    },
+    {
+      "id": "b1-22-t13",
+      "speaker": "A",
+      "text": "Wait—should we promise listeners that education alone solves poverty overnight?",
+      "translationAr": "انتظرا—هل ينبغي أن نعد المستمعين بأن التعليم وحده يحل الفقر بين ليلة وضحاها؟"
+    },
+    {
+      "id": "b1-22-t14",
+      "speaker": "B",
+      "text": "No, that's too simple. Access to healthcare and safe transport matters just as much for local families.",
+      "translationAr": "لا، ذلك تبسيط مفرط. الوصول إلى الرعاية الصحية والنقل الآمن مهم بنفس القدر للأسر المحلية."
+    },
+    {
+      "id": "b1-22-t15",
+      "speaker": "C",
+      "text": "Agreed! Sounding balanced shows listeners that geography connects climate, history, and real community care.",
+      "translationAr": "متفق! التوازن في الطرح يُظهر للمستمعين أن الجغرافيا تربط المناخ بالتاريخ ورعاية المجتمع الحقيقية."
+    },
+    {
+      "id": "b1-22-t16",
+      "speaker": "A",
+      "text": "Let's check travel: are we flying to Jordan directly from Cairo Airport next month?",
+      "translationAr": "لنتأكد من السفر: هل سنطير إلى الأردن مباشرة من مطار القاهرة الشهر القادم؟"
+    },
+    {
+      "id": "b1-22-t17",
+      "speaker": "B",
+      "text": "Yes, on Tuesday morning—and we'll visit the university there only to meet the archive director, not to attend class.",
+      "translationAr": "نعم، صباح الثلاثاء—وسنزور مبنى الجامعة هناك فقط لمقابلة مدير الأرشيف، لا لحضور محاضرة."
+    },
+    {
+      "id": "b1-22-t18",
+      "speaker": "C",
+      "text": "Super! Send me the final episode outline tonight and I'll double-check every map reference.",
+      "translationAr": "ممتاز! أرسلا لي المخطط النهائي للحلقة الليلة وسأراجع كل مرجع جغرافي على الخريطة."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Use 'the' accurately with geographical names, institutions by purpose vs. building, and group adjectives.",
+    "roleAr": "تُستخدم لضبط أداة the مع الأسماء الجغرافية والمؤسسات (الغرض مقابل المبنى) وصفات الفئات.",
+    "topicEn": "Articles Mastery (Geography, Institutions, Abstract Nouns & the + adjective)",
+    "topicAr": "إتقان أدوات التعريف والتنكير (الجغرافيا والمؤسسات وthe + الصفة)",
+    "patternFormula": "the + rivers / seas / oceans / deserts / ranges / compound countries | NO article (Ø) + single countries / cities / lakes / peaks / abstract nouns | Ø (purpose) vs. the (building) | the + adj (plural verb)",
+    "explanationAr": "قواعد إتقان أداة التعريف the في B1: (1) نضع the مع الأنهار والبحار والمحيطات والصحاري وسلاسل الجبال والدول المركّبة: the Nile, the Red Sea, the Pacific Ocean, the Sahara, the Alps, the United Kingdom, the United Arab Emirates. (2) نحذف الأداة (Ø) مع معظم الدول والمدن والبحيرات والقمم المفردة والمفاهيم المجردة: Egypt, Cairo, Jordan, Lake Nasser, Mount Sinai, education, poverty (خطأ: the Egypt). (3) المؤسسات: للغرض الأساسي بدون أداة (in hospital كمريض، at school كطالب)، أما للزيارة أو المبنى فنضع the (visit the hospital / inside the school / visit the university). (4) تعبير الفئة الجماعية: the elderly / the blind + فعل جمع.",
+    "explanationEn": "Master B1 article rules: (1) Use 'the' with rivers, seas, oceans, deserts, mountain ranges, and republic/kingdom/plural countries (the Nile, the Red Sea, the Alps, the United Kingdom). (2) Use NO article with most single countries, cities, single lakes/peaks, and abstract nouns (Egypt, Cairo, Lake Nasser, Mount Sinai, education). (3) Institutions: NO article for main purpose (in hospital as a patient, at school as a student); USE 'the' for the building/visit (visit the hospital, inside the school). (4) 'the + adjective' names a plural group (the elderly ask, the blind need).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "in Egypt, recording right along the Nile before heading east to the Red Sea",
+        "noteAr": "دولة مفردة بلا أداة (Egypt)، بينما النهر والبحر يأخذان the دائماً.",
+        "noteEn": "Single country takes NO article, while rivers and seas always take 'the'."
+      },
+      {
+        "segmentIndex": 2,
+        "highlight": "Mount Sinai ... Lake Nasser",
+        "noteAr": "القمم والبحيرات المفردة تُكتب بدون أداة the.",
+        "noteEn": "Individual mountain peaks and single lakes take NO 'the'."
+      },
+      {
+        "segmentIndex": 5,
+        "highlight": "in hospital ... visit the hospital",
+        "noteAr": "in hospital كمريض (الغرض الأساسي)، مقابل visit the hospital لزيارة المبنى.",
+        "noteEn": "'In hospital' = patient (purpose); 'visit the hospital' = going to the building."
+      },
+      {
+        "segmentIndex": 10,
+        "highlight": "the elderly often ask ... the blind need",
+        "noteAr": "the + صفة تشير لفئة كاملة من الناس وتأخذ فعل جمع دائماً (ask / need).",
+        "noteEn": "'The + adjective' describes a whole group and takes a plural verb."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "planning desk",
+      "ipa": "/ˈplænɪŋ desk/",
+      "meaningEn": "the studio table where hosts map out episodes",
+      "meaningAr": "مكتب التخطيط",
+      "wordType": "noun phrase",
+      "example": "They met at the planning desk to finalize stops."
+    },
+    {
+      "chunk": "dry peaks",
+      "ipa": "/draɪ piːks/",
+      "meaningEn": "tall rocky mountain tops in arid desert climates",
+      "meaningAr": "قمم جبلية جافة",
+      "wordType": "noun phrase",
+      "example": "Hikers compare Mount Sinai's dry peaks with Lake Nasser."
+    },
+    {
+      "chunk": "ankle sprain",
+      "ipa": "/ˈæŋkəl spreɪn/",
+      "meaningEn": "a painful twist injury around the foot joint",
+      "meaningAr": "التواء الكاحل",
+      "wordType": "noun phrase",
+      "example": "Her cousin is recovering from a bad ankle sprain."
+    },
+    {
+      "chunk": "nice distinction",
+      "ipa": "/naɪs dɪˈstɪŋkʃən/",
+      "meaningEn": "a clear, helpful difference pointed out between two ideas",
+      "meaningAr": "تمييز دقيق ولطيف",
+      "wordType": "noun phrase",
+      "example": "Mazen praised the professor's nice distinction."
+    },
+    {
+      "chunk": "alpine comparison",
+      "ipa": "/ˈælpaɪn kəmˈpærɪsən/",
+      "meaningEn": "comparing places or peaks in high mountain regions",
+      "meaningAr": "مقارنة جبلية ألبية",
+      "wordType": "noun phrase",
+      "example": "The alpine comparison clarifies the Alps vs. Mont Blanc."
+    },
+    {
+      "chunk": "mobile libraries",
+      "ipa": "/ˈmoʊbəl ˈlaɪbreriz/",
+      "meaningEn": "vans or buses carrying loan books to remote towns",
+      "meaningAr": "مكتبات متنقلة",
+      "wordType": "noun phrase",
+      "example": "Mobile libraries bring audiobooks to remote villages."
+    },
+    {
+      "chunk": "remote villages",
+      "ipa": "/rɪˈmoʊt ˈvɪlɪdʒɪz/",
+      "meaningEn": "small communities located far from major cities",
+      "meaningAr": "قرى نائية",
+      "wordType": "noun phrase",
+      "example": "Charity teams visit remote villages each month."
+    },
+    {
+      "chunk": "braille maps",
+      "ipa": "/breɪl mæps/",
+      "meaningEn": "raised-dot maps that blind readers explore by touch",
+      "meaningAr": "خرائط بطريقة برايل",
+      "wordType": "noun phrase",
+      "example": "Volunteers deliver braille maps alongside audiobooks."
+    },
+    {
+      "chunk": "archive director",
+      "ipa": "/ˈɑːrkaɪv dəˈrektər/",
+      "meaningEn": "the head staff member managing historical records",
+      "meaningAr": "مدير الأرشيف",
+      "wordType": "noun phrase",
+      "example": "They visited the university to meet the archive director."
+    },
+    {
+      "chunk": "episode outline",
+      "ipa": "/ˈepɪsoʊd ˈaʊtlaɪn/",
+      "meaningEn": "the structured plan showing each section of a podcast",
+      "meaningAr": "مخطط الحلقة",
+      "wordType": "noun phrase",
+      "example": "Prof. Graham will check every map in the episode outline."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b1-22-q1",
+      "questionEn": "Where does the team plan to start recording the geography podcast?",
+      "questionAr": "أين يخطط الفريق لبدء تسجيل حلقة البودكاست الجغرافية؟",
+      "options": [
+        "In Jordan",
+        "In the United Kingdom",
+        "In Egypt along the Nile",
+        "Near the Alps"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قالت ملك إنهم سيبدؤون في مصر ويسجلون على ضفاف النيل قبل التوجه للبحر الأحمر.",
+      "explanationEn": "Malak says they are starting in Egypt, recording right along the Nile."
+    },
+    {
+      "id": "b1-22-q2",
+      "questionEn": "Who reminds the others to add clean water across the Sahara and Pacific Ocean islands?",
+      "questionAr": "من يذكّر الآخرين بإضافة موضوع المياه النظيفة عبر الصحراء الكبرى وجزر المحيط الهادئ؟",
+      "options": [
+        "Mazen",
+        "Malak",
+        "Prof. Graham, the geography professor",
+        "The archive director"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "اقترح بروف غراهام إضافة سطر سريع عن المياه النظيفة عبر الصحراء الكبرى والمحيط الهادئ.",
+      "explanationEn": "Prof. Graham suggests adding clean water across the Sahara and Pacific Ocean islands."
+    },
+    {
+      "id": "b1-22-q3",
+      "questionEn": "What do the elderly often ask mobile libraries for, according to Malak?",
+      "questionAr": "ماذا يطلب كبار السن غالباً من المكتبات المتنقلة وفقاً لملك؟",
+      "options": [
+        "Braille maps",
+        "History audiobooks",
+        "Science magazines",
+        "Travel postcards"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت ملك إن كبار السن يطلبون الكتب التاريخية الصوتية، بينما يحتاج المكفوفون لخرائط برايل.",
+      "explanationEn": "Malak says the elderly often ask for history audiobooks (while the blind need braille maps)."
+    },
+    {
+      "id": "b1-22-q4",
+      "questionEn": "Why are they visiting the university in Jordan?",
+      "questionAr": "لماذا سيزورون الجامعة في الأردن؟",
+      "options": [
+        "To attend geography lectures",
+        "To meet the archive director",
+        "To study for exams",
+        "To drop off old boxes"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت ملك إنهم سيزورون مبنى الجامعة فقط لمقابلة مدير الأرشيف لا لحضور محاضرة.",
+      "explanationEn": "Malak says they will visit the university only to meet the archive director."
+    },
+    {
+      "id": "b1-22-q5",
+      "questionEn": "Which geographical phrase uses articles correctly?",
+      "questionAr": "أي عبارة جغرافية تستخدم أداة التعريف بشكل صحيح؟",
+      "options": [
+        "the Egypt and Nile",
+        "Egypt and the Nile",
+        "the Mount Sinai and the Lake Nasser",
+        "United Kingdom and Red Sea"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الدول المفردة بلا أداة (Egypt)، والأنهار تأخذ the دائماً (the Nile).",
+      "explanationEn": "Use no article for single countries (Egypt) and 'the' for rivers (the Nile).",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-22-q6",
+      "questionEn": "Which sentence shows someone is at the school building ONLY to record (not as a student)?",
+      "questionAr": "أي جملة تُظهر الوجود داخل مبنى المدرسة للتسجيل فقط (وليس كطالب)؟",
+      "options": [
+        "We'll record inside school.",
+        "We'll record inside the school.",
+        "We are at the school studying every day.",
+        "He went to the hospital because he broke his arm."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "نضيف the أمام school/hospital عند التحدث عن المبنى أو الزيارة، لا الغرض الأساسي.",
+      "explanationEn": "Use 'the school' when referring to the physical building or a visit.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-22-q7",
+      "questionEn": "Choose the correct sentence using 'the + adjective' for a group:",
+      "questionAr": "اختر الجملة الصحيحة لاستخدام the + صفة للإشارة لفئة من الناس:",
+      "options": [
+        "The elderly often asks for audiobooks.",
+        "Elderly often ask for audiobooks.",
+        "The elderly often ask for audiobooks.",
+        "The elderlies often ask for audiobooks."
+      ],
+      "correctIndex": 2,
+      "explanationAr": "نكتب the + الصفة بدون جمع s، ونستخدم فعل جمع دائماً (the elderly ask).",
+      "explanationEn": "Use 'the + adjective' (no -s) with a plural verb: the elderly ask.",
+      "testsGrammar": true
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "id": "a2-listening-11",
+  "level": "A2",
+  "orderInLevel": 11,
+  "titleAr": "قواعد السلامة في المختبر الجديد",
+  "titleEn": "Safety Rules in the New Lab",
+  "scenarioAr": "يشرح الفني رامي ومديرة المختبر الدكتورة نادية للمتدربة الجديدة سلمى قواعد السلامة اليومية. يركزان على الشرطية الصفرية للحقائق الثابتة وجمل الوقت المستقبلية مع when / as soon as / before / after / until.",
+  "scenarioEn": "Lab technician Rami and lab director Dr. Nadia walk new intern Salma through essential chemistry lab rules. They practice the Zero Conditional for always-true procedures and future time clauses without will after as soon as, before, after, and until.",
+  "shortScenarioAr": "يشرح رامي والدكتورة نادية قواعد السلامة بالمختبر لسلمى.",
+  "shortScenarioEn": "Rami and Dr. Nadia teach new intern Salma essential chemistry lab safety rules.",
+  "topicAr": "الشرطية الصفرية للحقائق وجمل الوقت المستقبلية",
+  "shortTopicEn": "Zero Conditional & Time Clauses",
+  "shortTopicAr": "الشرطية الصفرية وجمل الوقت",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Rami",
+      "roleEn": "Lab Technician",
+      "roleAr": "فني المختبر",
+      "voice": "orpheus",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Salma",
+      "roleEn": "Lab Intern",
+      "roleAr": "متدربة المختبر",
+      "voice": "helena",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Dr. Nadia",
+      "roleEn": "Lab Director",
+      "roleAr": "مديرة المختبر",
+      "voice": "athena",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a2-11-t1",
+      "speaker": "A",
+      "text": "Welcome to the chemistry lab, Salma! Before you touch any equipment, let's cover safety rules.",
+      "translationAr": "أهلاً بك في مختبر الكيمياء يا سلمى! قبل أن تلمسي أي معدات، لنراجع قواعد السلامة."
+    },
+    {
+      "id": "a2-11-t2",
+      "speaker": "B",
+      "text": "Thanks, Rami! What do I do right away if the fire alarm rings?",
+      "translationAr": "شكراً يا رامي! ماذا أفعل فوراً إذا انطلق إنذار الحريق؟"
+    },
+    {
+      "id": "a2-11-t3",
+      "speaker": "C",
+      "text": "If the alarm rings, leave your lab bench immediately and walk to the nearest exit.",
+      "translationAr": "إذا انطلق الإنذار، اتركي طاولة المختبر فوراً واتجهي إلى أقرب مخرج."
+    },
+    {
+      "id": "a2-11-t4",
+      "speaker": "B",
+      "text": "Got it. And what happens if a liquid chemical spills on the bench?",
+      "translationAr": "فهمت. وماذا يحدث إذا انسكبت مادة كيميائية سائلة على الطاولة؟"
+    },
+    {
+      "id": "a2-11-t5",
+      "speaker": "A",
+      "text": "If a chemical spills, grab the yellow spill kit and alert Dr. Nadia at once.",
+      "translationAr": "إذا انسكبت مادة كيميائية، خذي عدة الانسكاب الصفراء ونبّهي الدكتورة نادية فوراً."
+    },
+    {
+      "id": "a2-11-t6",
+      "speaker": "C",
+      "text": "Also remember: when you heat glass tubes, always wear thick protective goggles.",
+      "translationAr": "وتذكري أيضاً: عندما تسخّنين الأنابيب الزجاجية، ارتدي دائماً نظارات واقية سميكة."
+    },
+    {
+      "id": "a2-11-t7",
+      "speaker": "B",
+      "text": "Of course! When should I call you, Rami, after I run my test?",
+      "translationAr": "بالطبع! متى يجب أن أتصل بك يا رامي بعد أن أجري اختباري؟"
+    },
+    {
+      "id": "a2-11-t8",
+      "speaker": "A",
+      "text": "Call me as soon as you finish the experiment—don't wait until closing time.",
+      "translationAr": "اتصلي بي بمجرد أن تنتهي من التجربة — لا تنتظري حتى وقت الإغلاق."
+    },
+    {
+      "id": "a2-11-t9",
+      "speaker": "C",
+      "text": "Yes, and when you enter any storage room, switch on the ceiling exhaust fan first.",
+      "translationAr": "نعم، وعندما تدخلين أي غرفة تخزين، شغّلي مروحة الشفط في السقف أولاً."
+    },
+    {
+      "id": "a2-11-t10",
+      "speaker": "B",
+      "text": "Smart! What about the two gas valves behind the main window sink?",
+      "translationAr": "ذكي! وماذا عن صمامَي الغاز خلف حوض النافذة الرئيسي؟"
+    },
+    {
+      "id": "a2-11-t11",
+      "speaker": "A",
+      "text": "Check them before you leave. Wait here until the supervisor arrives if you're unsure.",
+      "translationAr": "افحصيهما قبل أن تغادري. انتظري هنا حتى يصل المشرف إذا لم تكوني متأكدة."
+    },
+    {
+      "id": "a2-11-t12",
+      "speaker": "C",
+      "text": "If you press this red button by the door, the whole building alarm starts automatically.",
+      "translationAr": "إذا ضغطتِ هذا الزر الأحمر قرب الباب، يبدأ إنذار المبنى كله تلقائياً."
+    },
+    {
+      "id": "a2-11-t13",
+      "speaker": "B",
+      "text": "Oh, I definitely won't touch it! What do I do right after I lock the cabinet?",
+      "translationAr": "أوه، بالتأكيد لن ألمسه! ماذا أفعل مباشرة بعد أن أغلق الخزانة؟"
+    },
+    {
+      "id": "a2-11-t14",
+      "speaker": "A",
+      "text": "After you lock the cabinet, write the exact time and sign the shared logbook.",
+      "translationAr": "بعد أن تغلقي الخزانة، اكتبي الوقت الدقيق ووقّعي في السجل المشترك."
+    },
+    {
+      "id": "a2-11-t15",
+      "speaker": "C",
+      "text": "When we follow these habits every single day, everyone stays safe and calm.",
+      "translationAr": "عندما نتبع هذه العادات كل يوم، يبقى الجميع آمنين وهادئين."
+    },
+    {
+      "id": "a2-11-t16",
+      "speaker": "B",
+      "text": "I'll pin this checklist above my desk before I open any sample jars today.",
+      "translationAr": "سأثبّت قائمة المراجعة هذه فوق مكتبي قبل أن أفتح أي عبوات عينات اليوم."
+    },
+    {
+      "id": "a2-11-t17",
+      "speaker": "A",
+      "text": "Perfect! Let me grab a fresh pair of blue gloves as soon as you're ready.",
+      "translationAr": "ممتاز! دعيني أحضر زوجاً جديداً من القفازات الزرقاء بمجرد أن تصبحي جاهزة."
+    },
+    {
+      "id": "a2-11-t18",
+      "speaker": "C",
+      "text": "Great first start, Salma—ask Rami anytime until you feel completely confident here.",
+      "translationAr": "بداية رائعة يا سلمى — اسألي رامي في أي وقت حتى تشعري بثقة كاملة هنا."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "State always-true rules and talk about future actions after time words like when and until.",
+    "roleAr": "تُستخدم للتعبير عن الحقائق والقواعد الثابتة والحديث عن المستقبل بعد أدوات الوقت.",
+    "topicEn": "Zero Conditional & Future Time Clauses (when / as soon as / before / after / until)",
+    "topicAr": "الشرطية الصفرية للحقائق وجمل الوقت المستقبلية",
+    "patternFormula": "Zero Conditional: If / When + Present Simple, Present Simple or Imperative | Future time clause: main clause + when / as soon as / before / after / until + Present Simple",
+    "explanationAr": "نستعمل الشرطية الصفرية (If/When + مضارع بسيط, مضارع بسيط أو أمر) للحقائق العامة والقواعد الثابتة: If the alarm rings, leave your bench. وفي جمل الوقت المستقبلية نستخدم المضارع البسيط بعد when / as soon as / before / after / until حتى لو كان المعنى مستقبلياً: Call me as soon as you finish (لا نقول will finish أبداً).",
+    "explanationEn": "Use Zero Conditional (If/When + Present Simple, Present Simple or Imperative) for rules and always-true facts. In future time clauses after when, as soon as, before, after, and until, always use Present Simple—never will—even when referring to the future.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 2,
+        "highlight": "If the alarm rings, leave your lab bench immediately",
+        "noteAr": "شرطية صفرية: مضارع بسيط بعد If ثم فعل أمر مباشر.",
+        "noteEn": "Zero conditional using Present Simple after If followed by an imperative."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "Call me as soon as you finish the experiment",
+        "noteAr": "بعد as soon as يأتي المضارع البسيط finish لا will finish.",
+        "noteEn": "Use Present Simple finish (never will finish) after as soon as."
+      },
+      {
+        "segmentIndex": 10,
+        "highlight": "Wait here until the supervisor arrives",
+        "noteAr": "بعد until نستخدم المضارع البسيط arrives حتى للمعنى المستقبلي.",
+        "noteEn": "Use Present Simple arrives after until for a future event."
+      },
+      {
+        "segmentIndex": 11,
+        "highlight": "If you press this red button by the door, the whole building alarm starts",
+        "noteAr": "نتيجة ثابتة تلقائية بالمضارع البسيط في الشرطية الصفرية.",
+        "noteEn": "An automatic always-true result in Present Simple."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "safety rules",
+      "ipa": "/ˈseɪfti ruːlz/",
+      "meaningEn": "official guidelines that protect people from harm",
+      "meaningAr": "قواعد السلامة",
+      "wordType": "noun phrase",
+      "example": "Let's cover safety rules before starting."
+    },
+    {
+      "chunk": "lab bench",
+      "ipa": "/læb bentʃ/",
+      "meaningEn": "the long table where lab experiments are done",
+      "meaningAr": "طاولة المختبر",
+      "wordType": "noun phrase",
+      "example": "Leave your lab bench clean and empty."
+    },
+    {
+      "chunk": "spill kit",
+      "ipa": "/spɪl kɪt/",
+      "meaningEn": "supplies kept ready to clean up spilled liquids",
+      "meaningAr": "عدة تنظيف الانسكاب",
+      "wordType": "noun phrase",
+      "example": "Grab the yellow spill kit if something leaks."
+    },
+    {
+      "chunk": "protective goggles",
+      "ipa": "/prəˈtektɪv ˈɡɑːɡəlz/",
+      "meaningEn": "sealed glasses protecting the eyes during lab work",
+      "meaningAr": "نظارات واقية",
+      "wordType": "noun phrase",
+      "example": "Always wear thick protective goggles."
+    },
+    {
+      "chunk": "exhaust fan",
+      "ipa": "/ɪɡˈzɔːst fæn/",
+      "meaningEn": "a wall or ceiling fan that pulls fumes outside",
+      "meaningAr": "مروحة شفط",
+      "wordType": "noun phrase",
+      "example": "Switch on the ceiling exhaust fan first."
+    },
+    {
+      "chunk": "gas valves",
+      "ipa": "/ɡæs vælvz/",
+      "meaningEn": "handles that turn gas flow on or off",
+      "meaningAr": "صمامات الغاز",
+      "wordType": "noun phrase",
+      "example": "Check the gas valves before you leave."
+    },
+    {
+      "chunk": "closing time",
+      "ipa": "/ˈkloʊzɪŋ taɪm/",
+      "meaningEn": "the hour when a workplace shuts for the day",
+      "meaningAr": "وقت الإغلاق",
+      "wordType": "noun phrase",
+      "example": "Don't wait until closing time to call."
+    },
+    {
+      "chunk": "shared logbook",
+      "ipa": "/ʃerd ˈlɔːɡbʊk/",
+      "meaningEn": "a record book where staff note tasks and times",
+      "meaningAr": "سجل الملاحظات المشترك",
+      "wordType": "noun phrase",
+      "example": "Sign the shared logbook after locking up."
+    },
+    {
+      "chunk": "sample jars",
+      "ipa": "/ˈsæmpəl dʒɑːrz/",
+      "meaningEn": "small glass containers holding test materials",
+      "meaningAr": "عبوات العينات",
+      "wordType": "noun phrase",
+      "example": "Pin the checklist before opening sample jars."
+    },
+    {
+      "chunk": "feel confident",
+      "ipa": "/fiːl ˈkɑːnfɪdənt/",
+      "meaningEn": "feel sure and comfortable doing a job",
+      "meaningAr": "يشعر بالثقة",
+      "wordType": "verb phrase",
+      "example": "Ask anytime until you feel confident here."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a2-11-q1",
+      "questionEn": "What must Salma do if the fire alarm rings?",
+      "questionAr": "ماذا يجب على سلمى فعله إذا انطلق إنذار الحريق؟",
+      "options": [
+        "Finish her notes first",
+        "Leave her lab bench immediately and walk to the nearest exit",
+        "Turn off the exhaust fan",
+        "Lock the sample jars"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت الدكتورة نادية أن تترك طاولتها فوراً وتتجه إلى أقرب مخرج.",
+      "explanationEn": "Dr. Nadia says to leave the lab bench immediately and walk to the nearest exit."
+    },
+    {
+      "id": "a2-11-q2",
+      "questionEn": "What should Salma turn on first when entering a storage room?",
+      "questionAr": "ماذا يجب أن تشغّل سلمى أولاً عند دخول غرفة التخزين؟",
+      "options": [
+        "The red button",
+        "The ceiling exhaust fan",
+        "The gas valve",
+        "The desk lamp"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "أمرتها الدكتورة نادية بتشغيل مروحة الشفط أولاً.",
+      "explanationEn": "Dr. Nadia instructs her to switch on the ceiling exhaust fan first."
+    },
+    {
+      "id": "a2-11-q3",
+      "questionEn": "When should Salma call Rami after her test?",
+      "questionAr": "متى يجب أن تتصل سلمى برامي بعد اختبارها؟",
+      "options": [
+        "At closing time",
+        "As soon as she finishes the experiment",
+        "The next morning",
+        "Before touching equipment"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال رامي: Call me as soon as you finish the experiment.",
+      "explanationEn": "Rami tells her to call as soon as she finishes the experiment."
+    },
+    {
+      "id": "a2-11-q4",
+      "questionEn": "What happens automatically if someone presses the red button by the door?",
+      "questionAr": "ماذا يحدث تلقائياً إذا ضغط أحد الزر الأحمر قرب الباب؟",
+      "options": [
+        "The lights dim",
+        "The whole building alarm starts",
+        "The gas valves close",
+        "The door unlocks"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت الدكتورة نادية إن إنذار المبنى كله يبدأ تلقائياً.",
+      "explanationEn": "The whole building alarm starts automatically."
+    },
+    {
+      "id": "a2-11-q5",
+      "questionEn": "Choose the accurate future time clause:",
+      "questionAr": "اختر جملة الوقت المستقبلية الصحيحة:",
+      "options": [
+        "Call me as soon as you will finish.",
+        "Call me as soon as you finish.",
+        "Call me as soon as you finished.",
+        "Call me as soon as you are finishing."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "بعد as soon as نستخدم المضارع البسيط finish دون will.",
+      "explanationEn": "Use Present Simple finish (not will finish) after as soon as.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-11-q6",
+      "questionEn": "Which sentence uses 'until' correctly?",
+      "questionAr": "أي جملة تستخدم until بشكل صحيح؟",
+      "options": [
+        "Wait here until the supervisor will arrive.",
+        "Wait here until the supervisor arrived.",
+        "Wait here until the supervisor arrives.",
+        "Wait here until the supervisor is arriving."
+      ],
+      "correctIndex": 2,
+      "explanationAr": "بعد until نستخدم المضارع البسيط arrives.",
+      "explanationEn": "After until, use Present Simple arrives for future meaning.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-11-q7",
+      "questionEn": "Which sentence is a correct Zero Conditional rule?",
+      "questionAr": "أي جملة تمثّل قاعدة شرطية صفرية صحيحة؟",
+      "options": [
+        "If you press this button, the alarm starts.",
+        "If you pressed this button, the alarm start.",
+        "If you will press this button, the alarm started.",
+        "If you pressing this button, the alarm starting."
+      ],
+      "correctIndex": 0,
+      "explanationAr": "الشرطية الصفرية تستعمل المضارع البسيط في الشرط وجواب الشرط.",
+      "explanationEn": "Zero Conditional uses Present Simple in both clauses.",
+      "testsGrammar": true
+    }
+  ]
+}

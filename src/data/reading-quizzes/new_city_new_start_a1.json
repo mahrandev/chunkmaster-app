@@ -1,0 +1,146 @@
+{
+  "bookId": "new_city_new_start_a1",
+  "mode": "book",
+  "questions": [
+    {
+      "id": "new_city_new_start_a1_q1",
+      "questionEn": "What does Tariq carry with him when he arrives at the Seattle airport?",
+      "questionAr": "ما الذي يحمله طارق معه عند وصوله إلى مطار سياتل؟",
+      "options": [
+        "Three red suitcases and a large box",
+        "Two big blue suitcases and one small backpack",
+        "One heavy black bag and a paper map",
+        "A travel guitar and two suitcases"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The text states that Tariq stands in the airport with 'two big blue suitcases and one small backpack.'",
+      "explanationAr": "تذكر القصة أن طارق يقف في المطار ومعه 'حقيبتان كبيرتان زرقاوان وحقيبة ظهر صغيرة واحدة'."
+    },
+    {
+      "id": "new_city_new_start_a1_q2",
+      "questionEn": "Who is the first person Tariq meets in his new apartment building?",
+      "questionAr": "من هو الشخص الأول الذي يقابله طارق في مبنى شقته الجديدة؟",
+      "options": [
+        "The building manager Sam",
+        "His coworker Mr. Davis",
+        "His neighbor Mr. Miller",
+        "The café owner Leo"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Mr. Miller steps out of Apartment 3A holding lemons and welcomes Tariq as his new neighbor.",
+      "explanationAr": "يخرج السيد ميلر من الشقة 3A حاملاً الليمون ويرحب بطارق باعتباره جاره الجديد."
+    },
+    {
+      "id": "new_city_new_start_a1_q3",
+      "questionEn": "Where does Tariq go to buy bread, milk, and apples?",
+      "questionAr": "إلى أين يذهب طارق لشراء الخبز والحليب والتفاح؟",
+      "options": [
+        "The corner market",
+        "The central library",
+        "The local pharmacy",
+        "The downtown bookshop"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "Tariq visits the corner market to buy bread, milk, apples, and tea.",
+      "explanationAr": "يزور طارق السوق الزاوي لشراء الخبز والحليب والتفاح والشاي."
+    },
+    {
+      "id": "new_city_new_start_a1_q4",
+      "questionEn": "Which bus line does Tariq take to visit the Central Library?",
+      "questionAr": "أي خط حافلات يستقله طارق لزيارة المكتبة المركزية؟",
+      "options": [
+        "Green Line Number 5",
+        "Green Line Number 12",
+        "Blue Line Number 3",
+        "Oak Street Express 1"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Tariq checks the bus stop sign and learns that the Green Line Number 12 goes to the library.",
+      "explanationAr": "يتحقق طارق من لافتة محطة الحافلات ويعلم أن الخط الأخضر رقم 12 يذهب إلى المكتبة."
+    },
+    {
+      "id": "new_city_new_start_a1_q5",
+      "questionEn": "What problem does Tariq experience in his kitchen on Wednesday evening?",
+      "questionAr": "ما هي المشكلة التي تواجهه طارق في مطبخه مساء الأربعاء؟",
+      "options": [
+        "The stove does not heat up",
+        "The refrigerator is too loud",
+        "The kitchen sink is leaking",
+        "The window is broken"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Tariq hears water dripping and discovers that his kitchen sink is leaking.",
+      "explanationAr": "يسمع طارق قطرات الماء ويكتشف أن حوض المطبخ يسرب المياه."
+    },
+    {
+      "id": "new_city_new_start_a1_q6",
+      "questionEn": "What can people join for free at the Central Library every Saturday?",
+      "questionAr": "ما الذي يمكن للناس الانضمام إليه مجاناً في المكتبة المركزية كل يوم سبت؟",
+      "options": [
+        "A cooking class",
+        "An English conversation circle",
+        "A guitar music group",
+        "A book reading club"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The librarian tells Tariq about the free English conversation circle held every Saturday at eleven.",
+      "explanationAr": "تُخبر أمينة المكتبة طارق عن حلقة محادثة اللغة الإنجليزية المجانية التي تُعقد كل سبت الساعة الحادية عشرة."
+    },
+    {
+      "id": "new_city_new_start_a1_q7",
+      "questionEn": "Who invites Tariq to walk in the park after the library circle?",
+      "questionAr": "من يدعو طارق للتنزه في الحديقة بعد حلقة المكتبة؟",
+      "options": [
+        "Mr. Miller and Sam",
+        "Leo and the pharmacist",
+        "Kenji and Mateo",
+        "Mr. Davis and his grandson"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Two new classmates from the circle, Kenji and Mateo, invite Tariq to walk in the park.",
+      "explanationAr": "يدعو زميلان جديدان من الحلقة، كينجي وماتيو، طارق للتنزه في الحديقة."
+    },
+    {
+      "id": "new_city_new_start_a1_q8",
+      "questionEn": "Why does Tariq visit the pharmacy on Oak Street?",
+      "questionAr": "لماذا يزور طارق الصيدلية الواقعة في شارع أوك؟",
+      "options": [
+        "To buy a new umbrella",
+        "To get medicine for a sore throat and cough",
+        "To pick up a prescription for Mr. Miller",
+        "To buy tea and honey for his guests"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Tariq wakes up with a sore throat and mild headache, so he visits the pharmacy for help.",
+      "explanationAr": "يستيقظ طارق مع التهاب في الحلق وصداع خفيف، لذا يزور الصيدلية طلباً للمساعدة."
+    },
+    {
+      "id": "new_city_new_start_a1_q9",
+      "questionEn": "What job does Tariq get at the neighborhood bookshop?",
+      "questionAr": "ما هي الوظيفة التي يحصل عليها طارق في مكتبة الحي؟",
+      "options": [
+        "Part-time assistant",
+        "Head librarian",
+        "Book delivery driver",
+        "Café manager"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "The bookshop needs a part-time assistant on afternoons and weekends, and they hire Tariq.",
+      "explanationAr": "تحتاج المكتبة إلى مساعد بدوام جزئي في فترة الظهيرة وعطلات نهاية الأسبوع، وهو يوظف طارق."
+    },
+    {
+      "id": "new_city_new_start_a1_q10",
+      "questionEn": "What does Tariq realize one month after moving to Seattle?",
+      "questionAr": "ما الذي يدركه طارق بعد مرور شهر على انتقاله إلى سياتل؟",
+      "options": [
+        "That the city is too big and difficult",
+        "That his new city is now truly his new home",
+        "That he wants to move back to his old home",
+        "That he needs to buy a car"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "At the end of the text, Tariq feels that the gray unknown sky is gone and his new city is now truly his new home.",
+      "explanationAr": "في نهاية النص، يشعر طارق أن السماء الرمادية المجهولة قد زالت وأن مدينته الجديدة أصبحت وطنه الجديد حقاً."
+    }
+  ]
+}

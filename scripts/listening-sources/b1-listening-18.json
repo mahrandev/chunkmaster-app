@@ -1,0 +1,376 @@
+{
+  "id": "b1-listening-18",
+  "level": "B1",
+  "orderInLevel": 18,
+  "titleAr": "الاتفاق على شروط مشروع تصميم حر",
+  "titleEn": "Finalizing Terms for a Freelance Design Project",
+  "scenarioAr": "تجتمع المصممة فريدة مع مدير الحساب كامل والمستشارة يارا لمراجعة بنود عقد تصميم جديد قبل التوقيع. يضعون شروط الدفع والتعديلات والنسخ الاحتياطي، ويعالجون قلق العميل بشأن تأخر الطباعة.",
+  "scenarioEn": "Designer Farida meets account manager Kamil and consultant Yara to finalize a freelance design contract before signing. They clarify deposit conditions, revision limits, and backup files in case a printer fails, ensuring both sides are protected before launch.",
+  "shortScenarioAr": "تحسم فريدة وكامل ويارا شروط عقد التصميم والتسليم قبل التوقيع.",
+  "shortScenarioEn": "Farida, Kamil, and Yara finalize terms and backup plans for a design contract.",
+  "topicAr": "توسيع الروابط الشرطية (unless / as long as / provided that / in case / even if)",
+  "shortTopicEn": "Advanced Conditional Connectors",
+  "shortTopicAr": "توسيع الروابط الشرطية",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Farida",
+      "roleEn": "Creative Designer",
+      "roleAr": "مصممة إبداعية",
+      "voice": "thalia",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Kamil",
+      "roleEn": "Account Manager",
+      "roleAr": "مدير حسابات",
+      "voice": "draco",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Yara",
+      "roleEn": "Business Consultant",
+      "roleAr": "مستشارة أعمال",
+      "voice": "helena",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b1-18-t1",
+      "speaker": "A",
+      "text": "Thanks for reviewing the draft contract with me. I won't start sketching unless the client approves the deposit.",
+      "translationAr": "شكراً لمراجعة مسودة العقد معي. لن أبدأ الرسم ما لم يوافق العميل على الدفعة المقدمة."
+    },
+    {
+      "id": "b1-18-t2",
+      "speaker": "B",
+      "text": "Completely fair, Farida. They're happy to pay fifty percent upfront as long as we lock the launch date.",
+      "translationAr": "عادل تماماً يا فريدة. هم سعداء بدفع خمسين بالمئة مقدماً طالما نثبّت موعد الإطلاق."
+    },
+    {
+      "id": "b1-18-t3",
+      "speaker": "C",
+      "text": "Good—let's phrase that cleanly: we guarantee delivery by June tenth, provided that feedback arrives within two days.",
+      "translationAr": "جيد—لنصغ ذلك بوضوح: نضمن التسليم في العاشر من يونيو بشرط أن تصل الملاحظات خلال يومين."
+    },
+    {
+      "id": "b1-18-t4",
+      "speaker": "A",
+      "text": "Yes, please! Last month a project stalled because the buyer kept adding extra slides without warning.",
+      "translationAr": "نعم من فضلكِ! الشهر الماضي تعثّر مشروع لأن العميل واصل إضافة شرائح إضافية بلا إشعار."
+    },
+    {
+      "id": "b1-18-t5",
+      "speaker": "B",
+      "text": "That's why I wrote a revision cap. Two rounds are included, and extra rounds cost extra even if they're tiny.",
+      "translationAr": "لذلك كتبتُ سقفاً للتعديلات. جولتان مشمولتان، والجولات الإضافية بتكلفة إضافية حتى لو كانت صغيرة."
+    },
+    {
+      "id": "b1-18-t6",
+      "speaker": "C",
+      "text": "Smart wording. Should we also export vector PDFs right away in case the print shop requests higher resolution?",
+      "translationAr": "صياغة ذكية. هل نصدّر أيضاً ملفات PDF متجهة فوراً تحسباً لأن تطلب المطبعة دقة أعلى؟"
+    },
+    {
+      "id": "b1-18-t7",
+      "speaker": "A",
+      "text": "Definitely! I'll upload both dark and light logo versions in case their web developer changes the banner color.",
+      "translationAr": "بالتأكيد! سأرفع نسختي الشعار الداكنة والفاتحة تحسباً لأن يغيّر مطور الموقع لون اللافتة."
+    },
+    {
+      "id": "b1-18-t8",
+      "speaker": "B",
+      "text": "Wait—if the print shop actually asks for bleed margins, how quickly can you adjust the brochures?",
+      "translationAr": "انتظرا—إذا طلبت المطبعة فعلاً هوامش قص، فبأي سرعة تستطيعين تعديل الكتيبات؟"
+    },
+    {
+      "id": "b1-18-t9",
+      "speaker": "A",
+      "text": "Within three hours, provided that they send the exact millimeter specifications by email.",
+      "translationAr": "خلال ثلاث ساعات، بشرط أن يرسلوا المقاسات الدقيقة بالمليمتر عبر البريد الإلكتروني."
+    },
+    {
+      "id": "b1-18-t10",
+      "speaker": "C",
+      "text": "What about ownership of the editable source files? I'd avoid transferring them unless the final balance clears.",
+      "translationAr": "ماذا عن ملكية الملفات المصدرية القابلة للتعديل؟ أفضل تجنّب تسليمها ما لم يُسدّد الرصيد النهائي."
+    },
+    {
+      "id": "b1-18-t11",
+      "speaker": "B",
+      "text": "Totally agreed. We'll note that the client can preview watermarked drafts as long as payment is pending.",
+      "translationAr": "متفقون تماماً. سنذكر أنه يمكن للعميل معاينة المسودات بعلامة مائية طالما الدفع قيد الانتظار."
+    },
+    {
+      "id": "b1-18-t12",
+      "speaker": "A",
+      "text": "Oh, good catch on one detail: keep my backup contact email on page four in case I lose internet while traveling.",
+      "translationAr": "أوه، ملاحظة ذكية على تفصيلة: أبقوا بريدي الاحتياطي في الصفحة الرابعة تحسباً لأن أفقد الإنترنت أثناء السفر."
+    },
+    {
+      "id": "b1-18-t13",
+      "speaker": "C",
+      "text": "I'll add Kamil's phone number there too. Even if you miss a call during flights, we'll keep replies moving.",
+      "translationAr": "سأضيف رقم كامل هناك أيضاً. حتى لو فاتتكِ مكالمة أثناء الرحلات، سنواصل الردود."
+    },
+    {
+      "id": "b1-18-t14",
+      "speaker": "B",
+      "text": "One last worry—what if the client asks to pause the campaign halfway through July?",
+      "translationAr": "قلق أخير—ماذا لو طلب العميل إيقاف الحملة مؤقتاً في منتصف يوليو؟"
+    },
+    {
+      "id": "b1-18-t15",
+      "speaker": "C",
+      "text": "We'll include a thirty-day notice clause. No kill fee applies unless they cancel less than two weeks out.",
+      "translationAr": "سنضيف بند إشعار قبل ثلاثين يوماً. لا تُطبق رسوم إلغاء ما لم يُلغوا قبل أقل من أسبوعين."
+    },
+    {
+      "id": "b1-18-t16",
+      "speaker": "A",
+      "text": "Wait—if they cancel after phase two finishes, do they still pay for completed work?",
+      "translationAr": "انتظرا—إذا ألغوا بعد انتهاء المرحلة الثانية، فهل يدفعون مقابل العمل المنجز؟"
+    },
+    {
+      "id": "b1-18-t17",
+      "speaker": "B",
+      "text": "Yes, every completed milestone is billed normally, even if the wider campaign never launches.",
+      "translationAr": "نعم، كل مرحلة مكتملة تُفوتر بشكل طبيعي حتى لو لم تُطلق الحملة الأوسع أبداً."
+    },
+    {
+      "id": "b1-18-t18",
+      "speaker": "C",
+      "text": "Perfect—I'll email the clean PDF tonight so everyone signs smoothly as long as no last edits pop up!",
+      "translationAr": "ممتاز—سأرسل ملف PDF النهائي الليلة كي يوقّع الجميع بسلاسة طالما لا تظهر تعديلات أخيرة!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Set strict conditions, exceptions, precautions, and unchangeable outcomes without repeating 'if'.",
+    "roleAr": "تُستخدم لوضع الشروط الصارمة والاستثناءات وإجراءات الاحتياط المسبقة دون تكرار if.",
+    "topicEn": "Conditionals Expansion (unless, as long as, provided that, in case, even if)",
+    "topicAr": "توسيع الروابط الشرطية (unless / as long as / provided that / in case / even if)",
+    "patternFormula": "unless (= if not) + positive verb | as long as / provided that (= only if) + present | in case + present (precaution) vs. if (condition) | even if + present",
+    "explanationAr": "خمس بدائل احترافية لـ if تُستخدم بنفس قاعدة المضارع للحديث عن المستقبل (لا نستخدم will بعد هذه الروابط!): (1) unless تعني 'ما لم / إذا لم' ويجب أن يكون الفعل بعدها مثبتاً (unless the client approves — خطأ: unless the client doesn't approve). (2) as long as وprovided that تعنيان 'بشرط أن / طالما'. (3) الفارق الجوهري بين in case (إجراء احتياطي مُسبق قبل حدوث المشكلة: export PDFs in case the print shop requests...) وif (ردّ فعل عند تحقق الشرط فعلاً: if the print shop asks...). (4) even if تُثبت أن النتيجة لن تتغير مهما حدث.",
+    "explanationEn": "Five precise alternatives to if—all take a present tense verb for future time (NO will right after them): (1) unless means 'if not' and uses a POSITIVE verb (unless the client approves). (2) as long as and provided that mean 'only if'. (3) in case is a precaution done BEFORE a problem happens; if reacts only WHEN it happens. (4) even if shows the result stays the same no matter what.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "unless the client approves",
+        "noteAr": "unless تحمل معنى النفي (if not) لذا نستخدم فعلاً مثبتاً بعدها (approves).",
+        "noteEn": "Unless already means 'if not', so it takes a positive verb (approves)."
+      },
+      {
+        "segmentIndex": 2,
+        "highlight": "provided that feedback arrives",
+        "noteAr": "provided that بمعنى 'بشرط أن' ويأتي بعدها مضارع بسيط للمستقبل (بدون will).",
+        "noteEn": "Provided that sets a strict condition using present simple (no will)."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "even if they're tiny",
+        "noteAr": "even if تؤكد أن النتيجة (التكلفة الإضافية) لن تتغير رغم صغر التعديل.",
+        "noteEn": "Even if stresses that the result stays unchanged despite small edits."
+      },
+      {
+        "segmentIndex": 5,
+        "highlight": "in case the print shop requests",
+        "noteAr": "in case تعبّر عن إجراء احتياطي مسبق (التصدير الآن تحسباً لطلب المطبعة لاحقاً).",
+        "noteEn": "In case shows a precaution taken now before the request actually happens."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "draft contract",
+      "ipa": "/dræft ˈkɑːntrækt/",
+      "meaningEn": "an early version of an agreement before signing",
+      "meaningAr": "مسودة العقد",
+      "wordType": "noun phrase",
+      "example": "They reviewed the draft contract together."
+    },
+    {
+      "chunk": "revision cap",
+      "ipa": "/rɪˈvɪʒən kæp/",
+      "meaningEn": "a fixed limit on how many change rounds are included",
+      "meaningAr": "سقف عدد التعديلات",
+      "wordType": "noun phrase",
+      "example": "A clear revision cap stops unpaid extra work."
+    },
+    {
+      "chunk": "vector PDFs",
+      "ipa": "/ˈvektər ˌpiː diː ˈefs/",
+      "meaningEn": "sharp design files that scale cleanly to any print size",
+      "meaningAr": "ملفات تصميم متجهة",
+      "wordType": "noun phrase",
+      "example": "She exported vector PDFs in case the printer asked."
+    },
+    {
+      "chunk": "bleed margins",
+      "ipa": "/bliːd ˈmɑːrdʒɪnz/",
+      "meaningEn": "extra border space around a print layout for clean trimming",
+      "meaningAr": "هوامش القص للطباعة",
+      "wordType": "noun phrase",
+      "example": "Print shops often need exact bleed margins."
+    },
+    {
+      "chunk": "editable source files",
+      "ipa": "/ˈedɪtəbəl sɔːrs faɪlz/",
+      "meaningEn": "original working design files that can still be changed",
+      "meaningAr": "الملفات المصدرية القابلة للتعديل",
+      "wordType": "noun phrase",
+      "example": "Editable source files stay locked until final payment."
+    },
+    {
+      "chunk": "final balance",
+      "ipa": "/ˈfaɪnəl ˈbæləns/",
+      "meaningEn": "the remaining amount of money owed at project completion",
+      "meaningAr": "الرصيد النهائي المستحق",
+      "wordType": "noun phrase",
+      "example": "Source files release once the final balance clears."
+    },
+    {
+      "chunk": "watermarked drafts",
+      "ipa": "/ˈwɔːtərmɑːrkt dræfts/",
+      "meaningEn": "preview images stamped with a light protective logo",
+      "meaningAr": "مسودات بعلامة مائية",
+      "wordType": "noun phrase",
+      "example": "Clients preview watermarked drafts while payment is pending."
+    },
+    {
+      "chunk": "notice clause",
+      "ipa": "/ˈnoʊtɪs klɔːz/",
+      "meaningEn": "a contract rule saying how early someone must warn before stopping",
+      "meaningAr": "بند الإشعار المسبق",
+      "wordType": "noun phrase",
+      "example": "They added a thirty-day notice clause."
+    },
+    {
+      "chunk": "kill fee",
+      "ipa": "/kɪl fiː/",
+      "meaningEn": "a cancellation charge paid if a client ends a project late",
+      "meaningAr": "رسوم إلغاء المشروع",
+      "wordType": "noun phrase",
+      "example": "No kill fee applies with more than two weeks' notice."
+    },
+    {
+      "chunk": "completed milestone",
+      "ipa": "/kəmˈpliːtɪd ˈmaɪlstoʊn/",
+      "meaningEn": "a finished, approved stage of a project",
+      "meaningAr": "مرحلة مشروع مكتملة",
+      "wordType": "noun phrase",
+      "example": "Every completed milestone gets billed normally."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b1-18-q1",
+      "questionEn": "How many revision rounds are included in the base price?",
+      "questionAr": "كم جولة تعديل مشمولة في السعر الأساسي؟",
+      "options": [
+        "One round",
+        "Two rounds",
+        "Four rounds",
+        "Unlimited rounds"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال كامل إن جولتين من التعديلات مشمولتان، وأي جولات إضافية بتكلفة إضافية.",
+      "explanationEn": "Kamil says two revision rounds are included and extra rounds cost extra."
+    },
+    {
+      "id": "b1-18-q2",
+      "questionEn": "Who warns against handing over editable source files before final payment clears?",
+      "questionAr": "من يحذّر من تسليم الملفات المصدرية القابلة للتعديل قبل سداد الرصيد النهائي؟",
+      "options": [
+        "Farida",
+        "Kamil",
+        "Yara, the business consultant",
+        "The print shop"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "اقترحت يارا تجنب نقل ملكية الملفات المصدرية ما لم يُسدّد الرصيد النهائي.",
+      "explanationEn": "Yara says she would avoid transferring editable source files unless the final balance clears."
+    },
+    {
+      "id": "b1-18-q3",
+      "questionEn": "Why will Farida upload both dark and light logo versions right away?",
+      "questionAr": "لماذا سترفع فريدة نسختي الشعار الداكنة والفاتحة فوراً؟",
+      "options": [
+        "Because the client lost the old file",
+        "In case their web developer changes the banner color",
+        "To charge double fees",
+        "Because printers only take dark files"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "ترفع النسختين تحسباً لأن يغيّر مطور الموقع لون اللافتة لاحقاً.",
+      "explanationEn": "She uploads both in case the web developer changes the banner color."
+    },
+    {
+      "id": "b1-18-q4",
+      "questionEn": "When does the kill fee apply under the thirty-day notice clause?",
+      "questionAr": "متى تُطبّق رسوم إلغاء المشروع وفق العقد؟",
+      "options": [
+        "Whenever the designer travels",
+        "If the client cancels less than two weeks out",
+        "Only before the deposit arrives",
+        "If brochures need bleed margins"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "ذكرت يارا أنه لا تُطبق رسوم إلغاء ما لم يُلغِ العميل قبل أقل من أسبوعين.",
+      "explanationEn": "Yara explains a kill fee applies only if the client cancels less than two weeks out."
+    },
+    {
+      "id": "b1-18-q5",
+      "questionEn": "Choose the correct sentence using 'unless':",
+      "questionAr": "اختر الجملة الصحيحة التي تستخدم unless:",
+      "options": [
+        "I won't start unless they don't approve the deposit.",
+        "I won't start unless they approve the deposit.",
+        "I won't start unless they will approve the deposit.",
+        "I won't start unless they approved not."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "unless تعني 'إذا لم' لذا تتطلب فعلاً مثبتاً في المضارع دون نفي مزدوج أو will.",
+      "explanationEn": "Unless already carries negative meaning, so use a positive present verb (approve).",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-18-q6",
+      "questionEn": "Pick the best connector for taking action NOW as a precaution: Export PDFs ___ the printer needs higher resolution.",
+      "questionAr": "اختر الرابط الأنسب لإجراء احتياطي مسبق: Export PDFs ___ the printer needs higher resolution.",
+      "options": [
+        "in case",
+        "unless",
+        "even if",
+        "until"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "نستخدم in case للإجراء الاحتياطي الذي نقوم به مسبقاً تحسباً لاحتمال قادم.",
+      "explanationEn": "Use in case for a precaution taken ahead of time before the event happens.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-18-q7",
+      "questionEn": "What does 'Extra rounds cost extra even if they are tiny' mean?",
+      "questionAr": "ماذا تعني جملة 'Extra rounds cost extra even if they are tiny'؟",
+      "options": [
+        "Tiny rounds are free",
+        "The fee applies no matter how small the extra changes are",
+        "No changes are allowed at all",
+        "Large changes cost less than tiny ones"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "even if توضح أن النتيجة (احتساب تكلفة إضافية) لا تتغير مهما كان الشرط ضئيلاً.",
+      "explanationEn": "Even if emphasizes that the extra fee applies regardless of how small the edits are.",
+      "testsGrammar": true
+    }
+  ]
+}

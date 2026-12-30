@@ -1,0 +1,376 @@
+{
+  "id": "b1-listening-13",
+  "level": "B1",
+  "orderInLevel": 13,
+  "titleAr": "الاستفسار في مكتب القبول الجامعي",
+  "titleEn": "Inquiring at a University Admissions Desk",
+  "scenarioAr": "تزور طالبة الدراسات العليا مريم مكتب القبول الجامعي مع مرشدها الأكاديمي د. أشرف للاستفسار بأسلوب مهذب من المنسقة كلير عن مواعيد التسجيل ووصول كشف الدرجات والمنح. يتبين أن أحد خطابات التوصية لم يصل بعد فيرتبون حلاً سريعاً.",
+  "scenarioEn": "Graduate applicant Mariam visits the university admissions desk with mentor Dr. Ashraf to politely ask coordinator Claire about deadlines, transcripts, and housing grants. When they realize one recommendation letter has not arrived yet, they arrange a quick resend before Friday's cutoff.",
+  "shortScenarioAr": "تستفسر مريم بأدب عن مواعيد القبول والمنح مع كلير ود. أشرف.",
+  "shortScenarioEn": "Mariam asks Mrs. Claire and Dr. Ashraf politely about admissions and grants.",
+  "topicAr": "الأسئلة غير المباشرة والمدمجة للحديث المهذب (Could you tell me / Do you know if)",
+  "shortTopicEn": "Indirect & Embedded Questions",
+  "shortTopicAr": "الأسئلة غير المباشرة والمدمجة",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Mariam",
+      "roleEn": "Graduate Student",
+      "roleAr": "طالبة دراسات عليا",
+      "voice": "iris",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Mrs. Claire",
+      "roleEn": "Admissions Coordinator",
+      "roleAr": "منسقة القبول",
+      "voice": "theia",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Dr. Ashraf",
+      "roleEn": "Academic Mentor",
+      "roleAr": "مرشد أكاديمي",
+      "voice": "draco",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b1-13-t1",
+      "speaker": "A",
+      "text": "Good morning! Could you tell me what time the admissions desk closes on Fridays?",
+      "translationAr": "صباح الخير! هل يمكنكِ إخباري متى يُغلق مكتب القبول يوم الجمعة؟"
+    },
+    {
+      "id": "b1-13-t2",
+      "speaker": "B",
+      "text": "Of course, we close at four o'clock. How can I help you two today?",
+      "translationAr": "بالطبع، نغلق الساعة الرابعة. كيف أستطيع مساعدتكما اليوم؟"
+    },
+    {
+      "id": "b1-13-t3",
+      "speaker": "C",
+      "text": "We'd like to check Mariam's application. Do you know if her official transcript has arrived yet?",
+      "translationAr": "نود التحقق من طلب مريم. هل تعرفين إن كان كشف درجاتها الرسمي قد وصل بعد؟"
+    },
+    {
+      "id": "b1-13-t4",
+      "speaker": "A",
+      "text": "Yes, I wonder whether the postal office delivered it yesterday or earlier this week.",
+      "translationAr": "نعم، أتساءل ما إذا كان مكتب البريد قد سلّمه أمس أم في وقت سابق من هذا الأسبوع."
+    },
+    {
+      "id": "b1-13-t5",
+      "speaker": "B",
+      "text": "Good news—your transcript arrived on Tuesday! However, I'm not sure why one letter is missing.",
+      "translationAr": "خبر جيد—وصل كشف درجاتكِ الثلاثاء! لكنني غير متأكدة لماذا يغيب أحد الخطابات."
+    },
+    {
+      "id": "b1-13-t6",
+      "speaker": "C",
+      "text": "Oh! Could you tell us which recommendation letter the committee hasn't received?",
+      "translationAr": "أوه! هل يمكنكِ إخبارنا أي خطاب توصية لم تستلمه اللجنة؟"
+    },
+    {
+      "id": "b1-13-t7",
+      "speaker": "A",
+      "text": "I'd like to know if it's Professor Salem's letter because he traveled last Sunday.",
+      "translationAr": "أود معرفة إن كان خطاب الأستاذ سالم لأنه سافر الأحد الماضي."
+    },
+    {
+      "id": "b1-13-t8",
+      "speaker": "B",
+      "text": "Yes, Dr. Ashraf's letter is uploaded, while the second slot is still blank.",
+      "translationAr": "نعم، خطاب د. أشرف مرفوع، بينما الخانة الثانية لا تزال فارغة."
+    },
+    {
+      "id": "b1-13-t9",
+      "speaker": "C",
+      "text": "Don't panic, Mariam. Mrs. Claire, do you happen to know whether he can email it directly?",
+      "translationAr": "لا تقلقي يا مريم. سيدة كلير، هل تعرفين بالصدفة ما إذا كان يمكنه إرساله بالبريد مباشرة؟"
+    },
+    {
+      "id": "b1-13-t10",
+      "speaker": "A",
+      "text": "And could you also tell me where the financial aid grant desk is located?",
+      "translationAr": "وهل يمكنكِ أيضاً إخباري أين يقع مكتب منح المساعدة المالية؟"
+    },
+    {
+      "id": "b1-13-t11",
+      "speaker": "B",
+      "text": "He can email it from his university address, and the grant desk is right across the courtyard.",
+      "translationAr": "يمكنه إرساله من بريده الجامعي، ومكتب المنح يقع مباشرة عبر الفناء."
+    },
+    {
+      "id": "b1-13-t12",
+      "speaker": "C",
+      "text": "I wonder if graduate scholarships cover campus housing during the first semester too.",
+      "translationAr": "أتساءل إن كانت منح الدراسات العليا تغطي السكن الجامعي خلال الفصل الأول أيضاً."
+    },
+    {
+      "id": "b1-13-t13",
+      "speaker": "A",
+      "text": "Oh yes, please! Could you explain how the housing deposit works for international students?",
+      "translationAr": "نعم من فضلكِ! هل يمكنكِ شرح كيفية عمل تأمين السكن للطلاب الدوليين؟"
+    },
+    {
+      "id": "b1-13-t14",
+      "speaker": "B",
+      "text": "Full grants cover tuition and shared dorms, though you can check what rooms are still open online.",
+      "translationAr": "المنح الكاملة تغطي الرسوم الدراسية والسكن المشترك، مع إمكانية الاطلاع على الغرف المتاحة عبر الإنترنت."
+    },
+    {
+      "id": "b1-13-t15",
+      "speaker": "C",
+      "text": "I'll call Professor Salem right now and ask what time he plans to upload the signed file.",
+      "translationAr": "سأتصل بالأستاذ سالم الآن وأسأله متى يخطط لرفع الملف الموقّع."
+    },
+    {
+      "id": "b1-13-t16",
+      "speaker": "A",
+      "text": "Thank you so much! Would you mind telling me when the committee announces final decisions?",
+      "translationAr": "شكراً جزيلاً لكما! هل تمانعين في إخباري متى تعلن اللجنة القرارات النهائية؟"
+    },
+    {
+      "id": "b1-13-t17",
+      "speaker": "B",
+      "text": "You'll get an email by May twentieth, and I'll note that the second letter is on the way.",
+      "translationAr": "ستصلكِ رسالة بحلول العشرين من مايو، وسأدوّن أن الخطاب الثاني في الطريق."
+    },
+    {
+      "id": "b1-13-t18",
+      "speaker": "C",
+      "text": "What a relief! Let's head across the courtyard to grab the housing brochure before lunch.",
+      "translationAr": "يا له من ارتياح! لنعبر الفناء لأخذ كتيب السكن قبل الغداء."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Make polite, professional questions using statement word order and if or whether.",
+    "roleAr": "تُستخدم لصياغة أسئلة مهذبة ومهنية بترتيب الجملة الخبرية مع if أو whether.",
+    "topicEn": "Indirect / Embedded Questions",
+    "topicAr": "الأسئلة غير المباشرة والمدمجة للحديث المهذب",
+    "patternFormula": "Polite Opener (Could you tell me / Do you know / Would you mind telling me / I wonder / I'd like to know) + (Wh-word / if / whether) + Subject + Verb",
+    "explanationAr": "نستخدم الأسئلة غير المباشرة لجعل الطلب أكثر لباقة واحتراماً، والقاعدة الذهبية هي: بعد عبارة التمهيد يرجع الجزء الثاني إلى ترتيب جملة خبرية (الفاعل ثم الفعل بدون do/does/did وبدون تقديم is/are): Could you tell me what time the admissions desk closes? (خطأ: does it close)، وwhere the financial aid grant desk is (خطأ: where is). عند غياب أداة استفهام نستخدم if أو whether: Do you know if her transcript has arrived? لاحظ علامة الترقيم: مع عبارات السؤال مثل Could you tell me وDo you know نضع علامة استفهام (؟)، أما مع الجمل الخبرية مثل I wonder وI'd like to know وI'm not sure فنضع نقطة (.).",
+    "explanationEn": "Use indirect questions to sound polite and professional. After the polite opener, use STATEMENT word order (Subject + Verb, NO do/does/did): Could you tell me what time the desk closes? (NOT does the desk close?). For yes/no questions, add if or whether: Do you know if her transcript has arrived? Punctuation matters: use a question mark after Could you tell me / Do you know, and a period (.) after I wonder / I'd like to know.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "Could you tell me what time the admissions desk closes",
+        "noteAr": "ترتيب خبري بعد العبارة التمهيدية بدون does.",
+        "noteEn": "Statement word order after Could you tell me—no does needed."
+      },
+      {
+        "segmentIndex": 2,
+        "highlight": "Do you know if her official transcript has arrived",
+        "noteAr": "سؤال نعم/لا مدمج ← نربطه بـ if مع بقاء الفاعل قبل الفعل.",
+        "noteEn": "Yes/no embedded question uses if plus statement order."
+      },
+      {
+        "segmentIndex": 3,
+        "highlight": "I wonder whether the postal office delivered it",
+        "noteAr": "مع I wonder نستخدم whether وننهي الجملة بنقطة لا علامة استفهام.",
+        "noteEn": "I wonder uses whether and ends with a period, not a question mark."
+      },
+      {
+        "segmentIndex": 9,
+        "highlight": "tell me where the financial aid grant desk is located?",
+        "noteAr": "الفاعل (the grant desk) يأتي قبل الفعل (is located) دائماً.",
+        "noteEn": "The subject (the grant desk) always comes before the verb (is located)."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "admissions desk",
+      "ipa": "/ədˈmɪʃənz desk/",
+      "meaningEn": "the university office that handles new student applications",
+      "meaningAr": "مكتب القبول الجامعي",
+      "wordType": "noun phrase",
+      "example": "She stopped by the admissions desk on Friday morning."
+    },
+    {
+      "chunk": "official transcript",
+      "ipa": "/əˈfɪʃəl ˈtrænskrɪpt/",
+      "meaningEn": "a stamped record of a student's grades and courses",
+      "meaningAr": "كشف درجات رسمي",
+      "wordType": "noun phrase",
+      "example": "Her official transcript arrived on Tuesday."
+    },
+    {
+      "chunk": "recommendation letter",
+      "ipa": "/ˌrekəmenˈdeɪʃən ˈletər/",
+      "meaningEn": "a written letter supporting someone's application",
+      "meaningAr": "خطاب توصية",
+      "wordType": "noun phrase",
+      "example": "One recommendation letter was still missing."
+    },
+    {
+      "chunk": "second slot",
+      "ipa": "/ˈsekənd slɑːt/",
+      "meaningEn": "the second open space on an online form",
+      "meaningAr": "الخانة الثانية",
+      "wordType": "noun phrase",
+      "example": "The second slot for letters is still blank."
+    },
+    {
+      "chunk": "do you happen to know",
+      "ipa": "/duː juː ˈhæpən tə noʊ/",
+      "meaningEn": "a very polite way to ask if someone knows something",
+      "meaningAr": "هل تعرف بالصدفة",
+      "wordType": "phrase",
+      "example": "Do you happen to know whether he can email it?"
+    },
+    {
+      "chunk": "financial aid",
+      "ipa": "/fəˈnænʃəl eɪd/",
+      "meaningEn": "money that helps students pay for university",
+      "meaningAr": "مساعدة مالية دراسية",
+      "wordType": "noun phrase",
+      "example": "The financial aid desk sits across the courtyard."
+    },
+    {
+      "chunk": "campus housing",
+      "ipa": "/ˈkæmpəs ˈhaʊzɪŋ/",
+      "meaningEn": "student rooms or apartments owned by the university",
+      "meaningAr": "السكن الجامعي",
+      "wordType": "noun phrase",
+      "example": "Full grants cover tuition and campus housing."
+    },
+    {
+      "chunk": "tuition",
+      "ipa": "/tuˈɪʃən/",
+      "meaningEn": "the fee paid to study at a school or university",
+      "meaningAr": "الرسوم الدراسية",
+      "wordType": "noun",
+      "example": "Her scholarship covers full tuition fees."
+    },
+    {
+      "chunk": "shared dorms",
+      "ipa": "/ʃerd dɔːrmz/",
+      "meaningEn": "university living rooms shared with other students",
+      "meaningAr": "سكن طلابي مشترك",
+      "wordType": "noun phrase",
+      "example": "First-year students often live in shared dorms."
+    },
+    {
+      "chunk": "final decisions",
+      "ipa": "/ˈfaɪnəl dɪˈsɪʒənz/",
+      "meaningEn": "the official yes or no results on applications",
+      "meaningAr": "القرارات النهائية",
+      "wordType": "noun phrase",
+      "example": "The committee announces final decisions on May twentieth."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b1-13-q1",
+      "questionEn": "When does the admissions desk close on Fridays?",
+      "questionAr": "متى يُغلق مكتب القبول يوم الجمعة؟",
+      "options": [
+        "At noon",
+        "At two o'clock",
+        "At four o'clock",
+        "At six o'clock"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قالت السيدة كلير إن المكتب يغلق الساعة الرابعة يوم الجمعة.",
+      "explanationEn": "Mrs. Claire says the admissions desk closes at four o'clock on Fridays."
+    },
+    {
+      "id": "b1-13-q2",
+      "questionEn": "Which document is still missing from Mariam's application?",
+      "questionAr": "أي مستند لا يزال مفقوداً من طلب مريم؟",
+      "options": [
+        "Her official transcript",
+        "Professor Salem's recommendation letter",
+        "Dr. Ashraf's letter",
+        "Her housing brochure"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "وصل كشف الدرجات وخطاب د. أشرف، بينما خانة خطاب الأستاذ سالم لا تزال فارغة.",
+      "explanationEn": "Her transcript and Dr. Ashraf's letter arrived, but Professor Salem's letter is missing."
+    },
+    {
+      "id": "b1-13-q3",
+      "questionEn": "Who volunteers to call Professor Salem right away?",
+      "questionAr": "من يتطوع للاتصال بالأستاذ سالم فوراً؟",
+      "options": [
+        "Mariam",
+        "Mrs. Claire",
+        "Dr. Ashraf, the academic mentor",
+        "The postal worker"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قال د. أشرف إنه سيتصل بالأستاذ سالم الآن ليسأله متى يرفع الملف الموقّع.",
+      "explanationEn": "Dr. Ashraf says he will call Professor Salem right now."
+    },
+    {
+      "id": "b1-13-q4",
+      "questionEn": "When will the committee email final decisions?",
+      "questionAr": "متى سترسل اللجنة القرارات النهائية بالبريد؟",
+      "options": [
+        "This Friday",
+        "Next Tuesday",
+        "By May twentieth",
+        "Next semester"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قالت السيدة كلير إن مريم ستتلقى بريداً بالقرار بحلول العشرين من مايو.",
+      "explanationEn": "Mrs. Claire says Mariam will receive an email by May twentieth."
+    },
+    {
+      "id": "b1-13-q5",
+      "questionEn": "Choose the correct indirect question:",
+      "questionAr": "اختر السؤال غير المباشر الصحيح:",
+      "options": [
+        "Could you tell me where is the grant desk?",
+        "Could you tell me where the grant desk is?",
+        "Could you tell me where does the grant desk is?",
+        "Could you tell me is where the grant desk?"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "بعد Could you tell me نستخدم ترتيب الجملة الخبرية: الفاعل قبل الفعل.",
+      "explanationEn": "Indirect questions keep statement order: where the grant desk is.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-13-q6",
+      "questionEn": "Complete the yes/no indirect question: Do you know ___ her transcript has arrived?",
+      "questionAr": "أكمل السؤال المدمج: Do you know ___ her transcript has arrived?",
+      "options": [
+        "what",
+        "if",
+        "did",
+        "does"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "عند غياب أداة استفهام نربط السؤال غير المباشر بـ if أو whether.",
+      "explanationEn": "Use if or whether for yes/no embedded questions.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-13-q7",
+      "questionEn": "Which sentence has correct word order AND punctuation?",
+      "questionAr": "أي جملة صحيحة في ترتيب الكلمات وعلامة الترقيم؟",
+      "options": [
+        "I wonder does the grant cover housing?",
+        "I wonder if the grant covers housing.",
+        "I wonder if covers the grant housing.",
+        "I wonder if does the grant cover housing."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "جملة I wonder خبرية وتنتهي بنقطة (.) ويليها if + الفاعل + الفعل.",
+      "explanationEn": "I wonder takes if + statement order and ends with a period (.).",
+      "testsGrammar": true
+    }
+  ]
+}

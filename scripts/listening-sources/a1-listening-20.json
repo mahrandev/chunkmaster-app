@@ -1,0 +1,251 @@
+{
+  "id": "a1-listening-20",
+  "level": "A1",
+  "orderInLevel": 20,
+  "titleAr": "تقييم أول حصة قيادة سيارة",
+  "titleEn": "First Driving Lesson Feedback",
+  "scenarioAr": "يقدّم مدرب قيادة سيارة ملاحظات هادئة لمتدربة بعد أول حصة باستخدام الصفات وظروف الكيفية.",
+  "scenarioEn": "A driving instructor gives calm feedback after a student's first lesson using adjectives and adverbs of manner.",
+  "shortScenarioAr": "يقدم مدرب قيادة ملاحظات هادئة لمتدربة بعد أول حصة.",
+  "shortScenarioEn": "A driving instructor gives a student calm feedback after her first lesson.",
+  "topicAr": "موقع الصفة في الجملة وظروف الكيفية الأساسية",
+  "shortTopicEn": "Adjectives & Adverbs of Manner",
+  "shortTopicAr": "الصفات وظروف الكيفية",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Adel",
+      "roleEn": "Driving Instructor",
+      "roleAr": "مدرب القيادة",
+      "voice": "orion",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Nour",
+      "roleEn": "Student Driver",
+      "roleAr": "المتدربة",
+      "voice": "athena",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a1-20-t1",
+      "speaker": "A",
+      "text": "Nice job today, Nour! For a first lesson, you look very calm behind the wheel.",
+      "translationAr": "أحسنتِ اليوم يا نور! بالنسبة لأول حصة، تبدين هادئة جداً خلف عجلة القيادة."
+    },
+    {
+      "id": "a1-20-t2",
+      "speaker": "B",
+      "text": "Thank you, Coach Adel! I tried to listen carefully, even though I felt nervous at first.",
+      "translationAr": "شكراً لك يا كابتن عادل! حاولت الاستماع بانتباه، رغم أنني شعرت بالتوتر في البداية."
+    },
+    {
+      "id": "a1-20-t3",
+      "speaker": "A",
+      "text": "That is normal. You started the car smoothly, and we practiced on two quiet streets.",
+      "translationAr": "هذا طبيعي. لقد شغّلتِ السيارة بسلاسة، وتدرّبنا في شارعين هادئين."
+    },
+    {
+      "id": "a1-20-t4",
+      "speaker": "B",
+      "text": "Did I turn too fast at the last corner?",
+      "translationAr": "هل انعطفت بسرعة زائدة عند المنعطف الأخير؟"
+    },
+    {
+      "id": "a1-20-t5",
+      "speaker": "A",
+      "text": "A little bit, yes. Next time, slow down early and turn the steering wheel slowly.",
+      "translationAr": "قليلاً نعم. في المرة القادمة، هدّئي السرعة مبكراً وأديري المقود ببطء."
+    },
+    {
+      "id": "a1-20-t6",
+      "speaker": "B",
+      "text": "Got it! How was my parking between those white lines?",
+      "translationAr": "فهمت! كيف كان ركني للسيارة بين تلك الخطوط البيضاء؟"
+    },
+    {
+      "id": "a1-20-t7",
+      "speaker": "A",
+      "text": "Honestly, you did very well! You are a careful driver, and you have good balance on the brakes.",
+      "translationAr": "بصراحة، أدّيتِ بشكل ممتاز! أنتِ سائقة حذرة، ولديكِ توازن جيد على المكابح."
+    },
+    {
+      "id": "a1-20-t8",
+      "speaker": "B",
+      "text": "That makes me happy! I want to speak clearly about road signs too, so I study hard at home.",
+      "translationAr": "هذا يسعدني! أريد أن أتحدث بوضوح عن إشارات المرور أيضاً، لذا أذاكر بجد في المنزل."
+    },
+    {
+      "id": "a1-20-t9",
+      "speaker": "A",
+      "text": "Great habit! Remember, a safe car needs a patient driver. Don't arrive late for Friday's class!",
+      "translationAr": "عادة رائعة! تذكّري أن السيارة الآمنة تحتاج إلى سائق صبور. لا تتأخري عن حصة يوم الجمعة!"
+    },
+    {
+      "id": "a1-20-t10",
+      "speaker": "B",
+      "text": "I promise I will be early! Thanks for explaining every rule so clearly today.",
+      "translationAr": "أعدك أني سأحضر مبكراً! شكراً على شرح كل قاعدة بهذا الوضوح اليوم."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Describe nouns accurately and explain how an action is performed.",
+    "roleAr": "تُستخدم لوصف الأسماء بدقة وبيان طريقة تنفيذ الفعل.",
+    "topicEn": "Adjectives Position & Basic Adverbs of Manner",
+    "topicAr": "موقع الصفة في الجملة وظروف الكيفية الأساسية",
+    "patternFormula": "adjective + noun / be + adjective | verb + adverb (-ly) | Irregular: good -> well, fast -> fast, hard -> hard, late -> late",
+    "explanationAr": "في الإنجليزية تأتي الصفة دائماً قبل الاسم ولا تُجمع أبداً حتى لو كان الاسم جمعاً (نقول two quiet streets وليس streets quiets)، كما تأتي بعد أفعال الكينونة والحالة مثل be و look و feel (you look calm). أما ظرف الكيفية فيصف طريقة حدوث الفعل ويتكوّن غالباً بإضافة -ly للصفة (slowly, carefully, clearly, smoothly). ومن الأخطاء الشائعة الخلط بين good (صفة تصف اسماً) و well (ظرف يصف الفعل: You did well)، أو إضافة -ly للظروف الشاذة مثل fast و hard و early و late.",
+    "explanationEn": "In English, adjectives always come before a noun and never add -s for plural (two quiet streets, never streets quiets), or after verbs like be, look, and feel. Adverbs of manner describe how an action happens and usually end in -ly (carefully, smoothly, slowly, clearly). Watch irregular forms: good is an adjective, well is the adverb, and fast, hard, early, and late never take -ly.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 2,
+        "highlight": "started the car smoothly ... two quiet streets",
+        "noteAr": "smoothly ظرف يصف طريقة التشغيل، والصفة quiet جاءت قبل الاسم الجمع streets بدون إضافة s.",
+        "noteEn": "Smoothly tells how the car started; quiet comes before plural streets without -s."
+      },
+      {
+        "segmentIndex": 6,
+        "highlight": "did very well ... careful driver ... good balance",
+        "noteAr": "well تصف الفعل did، بينما الصفتان careful و good تصفان الاسمين driver و balance.",
+        "noteEn": "Well describes the verb did; careful and good describe nouns."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "speak clearly ... study hard",
+        "noteAr": "ظرف منتظم بـ -ly (clearly) وظرف شاذ لا يأخذ -ly (hard).",
+        "noteEn": "Clearly uses -ly, while hard is an irregular adverb without -ly."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "behind the wheel",
+      "ipa": "/bɪˈhaɪnd ðə wiːl/",
+      "meaningEn": "driving a car in the driver's seat",
+      "meaningAr": "خلف عجلة القيادة / أثناء القيادة",
+      "wordType": "idiom",
+      "example": "She feels confident behind the wheel now."
+    },
+    {
+      "chunk": "slow down",
+      "ipa": "/sloʊ daʊn/",
+      "meaningEn": "to reduce speed and go more slowly",
+      "meaningAr": "يبطئ السرعة",
+      "wordType": "phrasal verb",
+      "example": "Always slow down before a sharp turn."
+    },
+    {
+      "chunk": "steering wheel",
+      "ipa": "/ˈstɪrɪŋ wiːl/",
+      "meaningEn": "the round wheel a driver turns to steer a car",
+      "meaningAr": "عجلة القيادة / المقود",
+      "wordType": "noun phrase",
+      "example": "Keep both hands on the steering wheel."
+    },
+    {
+      "chunk": "careful driver",
+      "ipa": "/ˈkɛrfəl ˈdraɪvər/",
+      "meaningEn": "someone who drives safely and pays close attention",
+      "meaningAr": "سائق حذر",
+      "wordType": "collocation",
+      "example": "A careful driver checks the mirrors often."
+    },
+    {
+      "chunk": "road signs",
+      "ipa": "/roʊd saɪnz/",
+      "meaningEn": "boards beside the street giving traffic rules or directions",
+      "meaningAr": "إشارات وعلامات المرور",
+      "wordType": "noun phrase",
+      "example": "New students study road signs before the test."
+    },
+    {
+      "chunk": "study hard",
+      "ipa": "/ˈstʌdi hɑːrd/",
+      "meaningEn": "to study with strong effort and focus",
+      "meaningAr": "يذاكر بجد",
+      "wordType": "collocation",
+      "example": "If you study hard, you will pass easily."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a1-20-q1",
+      "questionEn": "Where did Nour practice driving during her first lesson?",
+      "questionAr": "أين تدربت نور على القيادة خلال حصتها الأولى؟",
+      "options": [
+        "On a busy highway",
+        "On two quiet streets",
+        "Inside a mall parking lot",
+        "Near the airport"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال المدرب عادل: we practiced on two quiet streets.",
+      "explanationEn": "Coach Adel says they practiced on two quiet streets."
+    },
+    {
+      "id": "a1-20-q2",
+      "questionEn": "What advice does Coach Adel give Nour for turning at corners?",
+      "questionAr": "ما النصيحة التي قدمها الكابتن عادل لنور عند الانعطاف في المنعطفات؟",
+      "options": [
+        "Drive faster at every corner",
+        "Slow down early and turn slowly",
+        "Stop using the mirrors",
+        "Park between yellow lines"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "نصحها بأن تبطئ مبكراً وتدير عجلة القيادة ببطء (slow down early and turn the steering wheel slowly).",
+      "explanationEn": "Adel advises her to slow down early and turn the steering wheel slowly."
+    },
+    {
+      "id": "a1-20-q3",
+      "questionEn": "When is Nour's next driving lesson?",
+      "questionAr": "متى موعد حصة القيادة القادمة لنور؟",
+      "options": [
+        "Monday",
+        "Tuesday",
+        "Friday",
+        "Saturday"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قال الكابتن عادل: Don't arrive late for Friday's class!",
+      "explanationEn": "Coach Adel reminds her not to arrive late for Friday's class."
+    },
+    {
+      "id": "a1-20-q4",
+      "questionEn": "Choose the sentence that places adjectives and adverbs correctly:",
+      "questionAr": "اختر الجملة التي تضع الصفات والظروف بشكل صحيح:",
+      "options": [
+        "She is a driver careful and drives good.",
+        "They practiced on two quiets streets yesterday.",
+        "She is a careful driver, and she parks very well.",
+        "He turned the car fastly and careful."
+      ],
+      "correctIndex": 2,
+      "explanationAr": "تأتي الصفة careful قبل الاسم driver، ويصف الظرف الشاذ well الفعل parks (وليس good أو fastly).",
+      "explanationEn": "Careful comes before driver, and well modifies the verb parks.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a1-20-q5",
+      "questionEn": "Which sentence uses irregular and -ly adverbs without errors?",
+      "questionAr": "أي جملة تستخدم الظروف الشاذة والمنتظمة دون أخطاء؟",
+      "options": [
+        "Nour listens carefully and studies hard at home.",
+        "Nour listens careful and studies hardly at home.",
+        "The teacher explains clear, and we arrive lately.",
+        "Don't drive fastly on narrow streets."
+      ],
+      "correctIndex": 0,
+      "explanationAr": "نقول carefully بـ -ly لوصف الاستماع، ونستخدم الظرف hard بدون -ly مع المذاكرة.",
+      "explanationEn": "Carefully modifies listens, and hard is the right adverb after studies.",
+      "testsGrammar": true
+    }
+  ]
+}

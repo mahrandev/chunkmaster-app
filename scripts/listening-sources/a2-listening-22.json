@@ -1,0 +1,398 @@
+{
+  "id": "a2-listening-22",
+  "level": "A2",
+  "orderInLevel": 22,
+  "titleAr": "ترتيب القاعة بعد جلسة مذاكرة البرمجة",
+  "titleEn": "Tidying the Lab After a Coding Study Group",
+  "scenarioAr": "يرتّب المطور يوسف ومحللة البيانات فرح وفني المعمل نبيل وطالبة الدراسات العليا سونيا القاعة بعد جلسة مذاكرة البرمجة. يطفئون الشاشات ويجمعون الكابلات، ثم يكتشفون اختفاء شاحن حاسوب فرح قبل أن يعثروا عليه قرب مكتب الفني.",
+  "scenarioEn": "Software developer Youssef, data analyst Farah, lab technician Nabil, and graduate student Sonia tidy up after a coding study group. As they switch off screens and pack away cables, Farah realizes her laptop charger is missing and everyone searches before Nabil finds it near the supply rack.",
+  "shortScenarioAr": "يرتّب أربعة زملاء معمل البرمجة ويبحثون عن شاحن مفقود بعد المذاكرة.",
+  "shortScenarioEn": "Four study partners tidy the coding lab and search for a missing charger.",
+  "topicAr": "الأفعال المركبة الأساسية القابلة للفصل وغير القابلة للفصل (turn it off / look for it)",
+  "shortTopicEn": "Everyday Phrasal Verbs",
+  "shortTopicAr": "الأفعال المركبة الأساسية",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Youssef",
+      "roleEn": "Software Developer",
+      "roleAr": "مطور برمجيات",
+      "voice": "odysseus",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Farah",
+      "roleEn": "Data Analyst",
+      "roleAr": "محللة بيانات",
+      "voice": "juno",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Nabil",
+      "roleEn": "Lab Technician",
+      "roleAr": "فني معمل",
+      "voice": "aries",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "D",
+      "name": "Sonia",
+      "roleEn": "Graduate Student",
+      "roleAr": "طالبة دراسات عليا",
+      "voice": "ophelia",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a2-22-t1",
+      "speaker": "C",
+      "text": "Hey team, it's almost eight thirty. Please turn off the projector before you leave.",
+      "translationAr": "مرحباً يا فريق، اقتربت الثامنة والنصف. من فضلكم أطفئوا جهاز العرض قبل المغادرة."
+    },
+    {
+      "id": "a2-22-t2",
+      "speaker": "A",
+      "text": "Got it, Nabil! I'll turn it off right after I save this last test file.",
+      "translationAr": "مفهوم يا نبيل! سأطفئه مباشرة بعد أن أحفظ ملف الاختبار الأخير هذا."
+    },
+    {
+      "id": "a2-22-t3",
+      "speaker": "B",
+      "text": "Whoa, look at all these extra notes on the floor. I should pick them up quickly.",
+      "translationAr": "يا إلهي، انظروا إلى كل هذه الأوراق الإضافية على الأرض. يجب أن ألتقطها بسرعة."
+    },
+    {
+      "id": "a2-22-t4",
+      "speaker": "D",
+      "text": "I can help you put away the keyboards, then put the spare cables away too.",
+      "translationAr": "يمكنني مساعدتكِ في حفظ لوحات المفاتيح، ثم وضع الكابلات الاحتياطية في مكانها أيضاً."
+    },
+    {
+      "id": "a2-22-t5",
+      "speaker": "A",
+      "text": "Thanks, Sonia! Hey, please write down the wifi password before we erase the whiteboard.",
+      "translationAr": "شكراً يا سونيا! من فضلكِ دوّني كلمة مرور الشبكة قبل أن نمسح السبورة البيضاء."
+    },
+    {
+      "id": "a2-22-t6",
+      "speaker": "D",
+      "text": "Already done! I wrote it down in my notebook, and I took a photo too.",
+      "translationAr": "فعلت ذلك بالفعل! دوّنتها في دفتري، والتقطت صورة أيضاً."
+    },
+    {
+      "id": "a2-22-t7",
+      "speaker": "B",
+      "text": "Wait a second—where's my black laptop charger? I'm looking for it everywhere!",
+      "translationAr": "انتظروا ثانية، أين شاحن حاسوبي الأسود؟ أنا أبحث عنه في كل مكان!"
+    },
+    {
+      "id": "a2-22-t8",
+      "speaker": "C",
+      "text": "Don't give up yet. Did you check under the front row desks near the power strip?",
+      "translationAr": "لا تستسلمي بعد. هل تحققتِ أسفل مكاتب الصف الأمامي قرب موزع الكهرباء؟"
+    },
+    {
+      "id": "a2-22-t9",
+      "speaker": "A",
+      "text": "Let me look under there. Oh, these wet raincoats are blocking the outlet! Let's take them off the chairs.",
+      "translationAr": "دعيني أنظر هناك. أوه، معاطف المطر الرطبة تسد المقبس! لنرفعها عن الكراسي."
+    },
+    {
+      "id": "a2-22-t10",
+      "speaker": "B",
+      "text": "Still nothing here. I really need to find out who packed the blue power bag.",
+      "translationAr": "لا يوجد شيء هنا أيضاً. أحتاج حقاً أن أعرف من الذي حزم حقيبة الكهرباء الزرقاء."
+    },
+    {
+      "id": "a2-22-t11",
+      "speaker": "D",
+      "text": "I packed the blue bag, Farah, but I only put the extension cords in it.",
+      "translationAr": "أنا حزمت الحقيبة الزرقاء يا فرح، لكنني وضعت فيها وصلات التمديد فقط."
+    },
+    {
+      "id": "a2-22-t12",
+      "speaker": "C",
+      "text": "Hold on—I remember now! I always look after the spare tools beside the printer rack.",
+      "translationAr": "لحظة، تذكرت الآن! أنا دائماً أعتني بالأدوات الاحتياطية بجانب رف الطابعة."
+    },
+    {
+      "id": "a2-22-t13",
+      "speaker": "B",
+      "text": "Wait, is my charger over there next to the paper trays?",
+      "translationAr": "لحظة، هل شاحني هناك بجانب صواني الورق؟"
+    },
+    {
+      "id": "a2-22-t14",
+      "speaker": "C",
+      "text": "Yes! I plugged it in there during the break and forgot to hand it back. Pick it up!",
+      "translationAr": "نعم! أوصلته هناك خلال الاستراحة ونسيت إعادته لكِ. خذيه!"
+    },
+    {
+      "id": "a2-22-t15",
+      "speaker": "B",
+      "text": "Oh, what a lifesaver! Thank you, Nabil! I can finally zip my backpack closed.",
+      "translationAr": "أوه، لقد أنقذتني! شكراً يا نبيل! يمكنني أخيراً إغلاق سحّاب حقيبة ظهري."
+    },
+    {
+      "id": "a2-22-t16",
+      "speaker": "A",
+      "text": "Hey, Sonia, which bus do we get on after we lock the front entrance?",
+      "translationAr": "سونيا، أي حافلة نركبها بعد أن نغلق المدخل الأمامي؟"
+    },
+    {
+      "id": "a2-22-t17",
+      "speaker": "D",
+      "text": "We get on bus fourteen across the street, and I get off near the park.",
+      "translationAr": "نركب الحافلة رقم أربعة عشر عبر الشارع، وأنزل أنا قرب الحديقة."
+    },
+    {
+      "id": "a2-22-t18",
+      "speaker": "C",
+      "text": "Great! I'll switch the hallway lights off once you grab your jackets from the hook.",
+      "translationAr": "رائع! سأطفئ أضواء الممر بمجرد أن تأخذوا ستراتكم من العلاقة."
+    },
+    {
+      "id": "a2-22-t19",
+      "speaker": "A",
+      "text": "All clear here! Let's put on our coats before stepping into that chilly wind.",
+      "translationAr": "كل شيء مرتب هنا! لنرتدِ معاطفنا قبل الخروج إلى تلك الرياح الباردة."
+    },
+    {
+      "id": "a2-22-t20",
+      "speaker": "B",
+      "text": "And I wake up at seven tomorrow, so I'm glad we finished cleaning on time!",
+      "translationAr": "وأستيقظ في السابعة غداً، لذا أنا سعيدة بأننا أنهينا الترتيب في الموعد!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Use common separable and inseparable phrasal verbs with nouns and pronouns correctly.",
+    "roleAr": "تُستخدم لاستعمال الأفعال المركبة القابلة للفصل وغير القابلة للفصل مع الأسماء والضمائر بشكل صحيح.",
+    "topicEn": "Core Everyday Phrasal Verbs (Separable vs. Inseparable)",
+    "topicAr": "الأفعال المركبة الأساسية القابلة للفصل وغير القابلة للفصل",
+    "patternFormula": "Separable (turn off, pick up, put away, write down, take off, put on): verb + obj + particle OR verb + IT/THEM + particle | Inseparable (look for, look after, get on/off): verb + particle + obj/pronoun",
+    "explanationAr": "الأفعال المركبة نوعان: الأول قابل للفصل مثل turn off وpick up وput away وwrite down وtake off وput on. مع الاسم يجوز الترتيبان (turn off the projector أو turn the projector off)، لكن مع الضمير (it / them) يجب إلزامياً وضعه في الوسط: turn it off، وpick them up، وwrote it down (لا نقول أبداً turn off it أو pick up them). النوع الثاني غير قابل للفصل مثل look for وlook after وget on/off: لا نفصل الفعل عن حرف الجر أبداً حتى مع الضمير، فنقول look for it وlook after them وget on bus fourteen.",
+    "explanationEn": "Phrasal verbs come in two main groups. Separable verbs (turn off, pick up, put away, write down, take off, put on) allow two orders with a noun: turn off the projector OR turn the projector off. With a pronoun (it or them), the pronoun MUST go in the middle: turn it off, pick them up, wrote it down—NEVER turn off it. Inseparable verbs (look for, look after, get on/off) stay together even with a pronoun: look for it, look after the tools, get on bus fourteen.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "turn off the projector",
+        "noteAr": "مع الاسم يمكن وضع المفعول بعد الفعل المركب مباشرة.",
+        "noteEn": "With a noun, you can keep the separable verb together: turn off the projector."
+      },
+      {
+        "segmentIndex": 1,
+        "highlight": "turn it off",
+        "noteAr": "مع الضمير it يجب وضعه في الوسط دائماً (ليس turn off it).",
+        "noteEn": "With the pronoun it, the pronoun MUST sit in the middle: turn it off."
+      },
+      {
+        "segmentIndex": 6,
+        "highlight": "looking for it",
+        "noteAr": "look for غير قابل للفصل، فيبقى الضمير بعد حرف الجر.",
+        "noteEn": "Look for is inseparable, so the pronoun stays after for."
+      },
+      {
+        "segmentIndex": 11,
+        "highlight": "look after the spare tools",
+        "noteAr": "look after (يعتني بـ/يحرس) فعل مركب غير قابل للفصل أيضاً.",
+        "noteEn": "Look after is also inseparable, so the verb and after stay together."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "study group",
+      "ipa": "/ˈstʌdi ɡruːp/",
+      "meaningEn": "a small group meeting to learn together",
+      "meaningAr": "مجموعة مذاكرة",
+      "wordType": "noun phrase",
+      "example": "Their coding study group ended at eight thirty."
+    },
+    {
+      "chunk": "turn off",
+      "ipa": "/tɜːrn ɔːf/",
+      "meaningEn": "stop a machine or light from working",
+      "meaningAr": "يُطفئ جهازاً أو ضوءاً",
+      "wordType": "phrasal verb",
+      "example": "Please turn it off before you lock the lab."
+    },
+    {
+      "chunk": "pick up",
+      "ipa": "/pɪk ʌp/",
+      "meaningEn": "lift something from the floor or a surface",
+      "meaningAr": "يلتقط شيئاً",
+      "wordType": "phrasal verb",
+      "example": "Farah picked the extra notes up from the floor."
+    },
+    {
+      "chunk": "put away",
+      "ipa": "/pʊt əˈweɪ/",
+      "meaningEn": "return items to their proper storage place",
+      "meaningAr": "يعيد الشيء إلى مكانه",
+      "wordType": "phrasal verb",
+      "example": "Let's put the spare cables away neatly."
+    },
+    {
+      "chunk": "write down",
+      "ipa": "/raɪt daʊn/",
+      "meaningEn": "note information on paper so you remember it",
+      "meaningAr": "يدوّن كتابةً",
+      "wordType": "phrasal verb",
+      "example": "Write down the password before erasing the board."
+    },
+    {
+      "chunk": "power strip",
+      "ipa": "/ˈpaʊər strɪp/",
+      "meaningEn": "a bar with several plugs for electricity",
+      "meaningAr": "موزّع كهرباء",
+      "wordType": "noun phrase",
+      "example": "She checked near the power strip under the desk."
+    },
+    {
+      "chunk": "look for",
+      "ipa": "/lʊk fɔːr/",
+      "meaningEn": "try to find something that is missing",
+      "meaningAr": "يبحث عن",
+      "wordType": "phrasal verb",
+      "example": "I'm looking for my black laptop charger."
+    },
+    {
+      "chunk": "give up",
+      "ipa": "/ɡɪv ʌp/",
+      "meaningEn": "stop trying to do something",
+      "meaningAr": "يستسلم",
+      "wordType": "phrasal verb",
+      "example": "Don't give up yet—check beside the printer."
+    },
+    {
+      "chunk": "look after",
+      "ipa": "/lʊk ˈæftər/",
+      "meaningEn": "take care of or watch over something",
+      "meaningAr": "يعتني بـ / يحرس",
+      "wordType": "phrasal verb",
+      "example": "Nabil looks after the spare lab tools."
+    },
+    {
+      "chunk": "lifesaver",
+      "ipa": "/ˈlaɪfˌseɪvər/",
+      "meaningEn": "someone or something that helps you in a big problem",
+      "meaningAr": "منقذ الموقف",
+      "wordType": "noun",
+      "example": "Finding my charger was a real lifesaver!"
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a2-22-q1",
+      "questionEn": "What does Nabil ask the group to turn off before leaving?",
+      "questionAr": "ماذا يطلب نبيل من المجموعة أن تطفئه قبل المغادرة؟",
+      "options": [
+        "The printer rack",
+        "The projector",
+        "The wifi router",
+        "The hallway fan"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "طلب نبيل في البداية إطفاء جهاز العرض (projector) قبل المغادرة.",
+      "explanationEn": "Nabil asks them to turn off the projector before they leave."
+    },
+    {
+      "id": "a2-22-q2",
+      "questionEn": "What item does Farah realize is missing?",
+      "questionAr": "ما الشيء الذي تكتشف فرح أنه مفقود؟",
+      "options": [
+        "Her blue power bag",
+        "Her black laptop charger",
+        "Her study notebook",
+        "Her wet raincoat"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "سألت فرح عن شاحن حاسوبها الأسود وبحثت عنه في كل مكان.",
+      "explanationEn": "Farah realizes her black laptop charger is missing."
+    },
+    {
+      "id": "a2-22-q3",
+      "questionEn": "Who remembers where the missing charger is?",
+      "questionAr": "من الذي يتذكر مكان الشاحن المفقود؟",
+      "options": [
+        "Youssef",
+        "Farah",
+        "Nabil, the lab technician",
+        "Sonia"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "تذكر نبيل فني المعمل أنه أوصله بجانب رف الطابعة وصواني الورق.",
+      "explanationEn": "Nabil, the lab technician, remembers plugging it in beside the printer rack."
+    },
+    {
+      "id": "a2-22-q4",
+      "questionEn": "Which bus do Youssef and Sonia take after locking up?",
+      "questionAr": "أي حافلة يركبها يوسف وسونيا بعد إغلاق المعمل؟",
+      "options": [
+        "Bus eight",
+        "Bus twelve",
+        "Bus fourteen",
+        "Bus twenty"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قالت سونيا إنهما يركبان الحافلة رقم أربعة عشر عبر الشارع.",
+      "explanationEn": "Sonia says they get on bus fourteen across the street."
+    },
+    {
+      "id": "a2-22-q5",
+      "questionEn": "Which sentence uses a separable phrasal verb correctly?",
+      "questionAr": "أي جملة تستخدم فعلاً مركباً قابلاً للفصل بشكل صحيح؟",
+      "options": [
+        "Please turn off it now.",
+        "Please turn it off now.",
+        "Please it turn off now.",
+        "Please turn now off it."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "مع الفعل القابل للفصل turn off، يجب وضع الضمير it في الوسط: turn it off.",
+      "explanationEn": "With separable turn off, the pronoun it MUST go in the middle: turn it off.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-22-q6",
+      "questionEn": "Complete the sentence: I lost my charger and I'm ___ everywhere.",
+      "questionAr": "أكمل الجملة: I lost my charger and I'm ___ everywhere.",
+      "options": [
+        "looking it for",
+        "looking for it",
+        "it looking for",
+        "for looking it"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الفعل المركب look for غير قابل للفصل، فيبقى الضمير بعد حرف الجر: looking for it.",
+      "explanationEn": "Look for is inseparable, so the pronoun stays after for: looking for it.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-22-q7",
+      "questionEn": "Choose the correct sentence with the pronoun 'them':",
+      "questionAr": "اختر الجملة الصحيحة مع الضمير 'them':",
+      "options": [
+        "I picked up them from the floor.",
+        "I picked them up from the floor.",
+        "I pick up them from the floor.",
+        "I them picked up from the floor."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "pick up فعل قابل للفصل، لذا يجب وضع الضمير them في المنتصف: picked them up.",
+      "explanationEn": "Pick up is separable, so the pronoun them goes in the middle: picked them up.",
+      "testsGrammar": true
+    }
+  ]
+}

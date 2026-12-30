@@ -1,0 +1,376 @@
+{
+  "id": "b2-listening-04",
+  "level": "B2",
+  "orderInLevel": 4,
+  "titleAr": "إعادة تقييم فصل دراسي مزدحم",
+  "titleEn": "Rethinking an Overbooked Semester",
+  "scenarioAr": "تعترف الطالبة مها لزميلها عمر والمرشدة الأكاديمية د. سامية بإرهاقها من كثرة الأنشطة والمقررات هذا الفصل. يعبرون عن أمنياتهم وندمهم على قرارات التسجيل السابقة، ثم يضعون خطة انسحاب منظمة قبل إغلاق المهلة.",
+  "scenarioEn": "Graduate student Maha confides in study partner Omar and mentor Dr. Samia about burning out from an overbooked semester. They reflect on past registration regrets and present wishes, then arrange a realistic course drop before Friday's advisor deadline.",
+  "shortScenarioAr": "تراجع مها وعمر ود. سامية ضغط الفصل الدراسي وتعدّل جدولها.",
+  "shortScenarioEn": "Maha, Omar, and Dr. Samia rethink an overbooked semester and adjust courses.",
+  "topicAr": "التمني والندم (wish / if only + Past Simple / Past Perfect / would)",
+  "shortTopicEn": "Wishes & Regrets",
+  "shortTopicAr": "التمني والندم",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Maha",
+      "roleEn": "Graduate Student",
+      "roleAr": "طالبة دراسات عليا",
+      "voice": "luna",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Omar",
+      "roleEn": "Study Partner",
+      "roleAr": "زميل دراسة",
+      "voice": "arcas",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Dr. Samia",
+      "roleEn": "Academic Mentor",
+      "roleAr": "مرشدة أكاديمية",
+      "voice": "theia",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b2-04-t1",
+      "speaker": "A",
+      "text": "Honestly, I wish I hadn't registered for two extra evening seminars this term—I'm barely sleeping.",
+      "translationAr": "بصراحة، أتمنى لو لم أسجّل في ندوتين مسائيتين إضافيتين هذا الفصل—أنا بالكاد أنام."
+    },
+    {
+      "id": "b2-04-t2",
+      "speaker": "B",
+      "text": "Same here! I wish our week had at least one completely reading-free afternoon to reset.",
+      "translationAr": "نفس الشيء هنا! أتمنى لو كان أسبوعنا يضم ظهيرة واحدة على الأقل خالية من القراءة لنرتاح."
+    },
+    {
+      "id": "b2-04-t3",
+      "speaker": "C",
+      "text": "It's completely normal to feel stretched. If only you'd both checked the workload estimates before enrollment!",
+      "translationAr": "طبيعي تماماً أن تشعرا بالضغط. لو أنكما تحققتما من تقديرات عبء الدراسة قبل التسجيل!"
+    },
+    {
+      "id": "b2-04-t4",
+      "speaker": "A",
+      "text": "I know—and I wish the campus printing shop would stop closing right at five when labs end.",
+      "translationAr": "أعلم—وأتمنى لو تتوقف مطبعة الحرم عن الإغلاق في الخامسة تماماً حين تنتهي المعامل."
+    },
+    {
+      "id": "b2-04-t5",
+      "speaker": "B",
+      "text": "Oh, yes! I also wish I were better at saying no whenever clubs ask for volunteers.",
+      "translationAr": "أوه نعم! وأتمنى لو كنتُ أفضل في قول لا كلما طلبت النوادي متطوعين."
+    },
+    {
+      "id": "b2-04-t6",
+      "speaker": "C",
+      "text": "Let's turn regret into action. Maha, which seminar drains your focus most right now?",
+      "translationAr": "لنحوّل الندم إلى عمل. مها، أي ندوة تستنزف تركيزكِ أكثر الآن؟"
+    },
+    {
+      "id": "b2-04-t7",
+      "speaker": "A",
+      "text": "Probably Applied Ethics—I wish I'd waited until spring when my thesis draft is finished.",
+      "translationAr": "ربما الأخلاقيات التطبيقية—أتمنى لو انتظرت حتى الربيع عندما تنتهي مسودة رسالتي."
+    },
+    {
+      "id": "b2-04-t8",
+      "speaker": "B",
+      "text": "Wait—isn't the withdrawal deadline this Friday? If only we'd double-checked that calendar yesterday!",
+      "translationAr": "لحظة—أليس الموعد النهائي للانسحاب هذه الجمعة؟ ليتنا راجعنا ذلك التقويم أمس!"
+    },
+    {
+      "id": "b2-04-t9",
+      "speaker": "C",
+      "text": "Today is Wednesday, so you still have forty-eight hours! No penalties appear on your transcript.",
+      "translationAr": "اليوم الأربعاء، لذا ما زال أمامكما ثمانٍ وأربعون ساعة! لا تظهر أي غرامات في كشف الدرجات."
+    },
+    {
+      "id": "b2-04-t10",
+      "speaker": "A",
+      "text": "Oh, what a relief! I wish my roommate would turn down her late-night videos too, though.",
+      "translationAr": "يا له من ارتياح! أتمنى لو تخفض زميلتي بالغرفة صوت فيديوهاتها الليلية أيضاً."
+    },
+    {
+      "id": "b2-04-t11",
+      "speaker": "B",
+      "text": "Have you talked to her? Most people don't realize how loud speakers sound through thin walls.",
+      "translationAr": "هل تحدثتِ معها؟ معظم الناس لا يدركون مدى ارتفاع السماعات عبر الجدران الرقيقة."
+    },
+    {
+      "id": "b2-04-t12",
+      "speaker": "C",
+      "text": "Good advice. Also, I wish students would come to office hours early instead of waiting until midterms.",
+      "translationAr": "نصيحة جيدة. كما أتمنى لو يأتي الطلاب للساعات المكتبية مبكراً بدلاً من انتظار منتصف الفصل."
+    },
+    {
+      "id": "b2-04-t13",
+      "speaker": "A",
+      "text": "Fair point, Dr. Samia! If only I'd asked for guidance back in week two instead of stressing alone.",
+      "translationAr": "نقطة عادلة يا د. سامية! ليتني طلبتُ التوجيه منذ الأسبوع الثاني بدلاً من التوتر وحدي."
+    },
+    {
+      "id": "b2-04-t14",
+      "speaker": "B",
+      "text": "Same—I wish I knew how to pace big research papers without pulling late-night marathons.",
+      "translationAr": "وأنا أيضاً—أتمنى لو أعرف كيف أقسّم الأبحاث الكبيرة دون سهر ليالٍ طويلة."
+    },
+    {
+      "id": "b2-04-t15",
+      "speaker": "C",
+      "text": "Drop Applied Ethics cleanly tonight, and next week I'll share a simple weekly planning template.",
+      "translationAr": "انسحبي من الأخلاقيات التطبيقية بسلاسة الليلة، والأسبوع القادم سأشارككما قالب تخطيط أسبوعي بسيط."
+    },
+    {
+      "id": "b2-04-t16",
+      "speaker": "A",
+      "text": "Thank you so much! I already feel lighter—if only I hadn't pushed myself so hard in September.",
+      "translationAr": "شكراً جزيلاً لكِ! أشعر بخفة بالفعل—ليتني لم أضغط نفسي لهذه الدرجة في سبتمبر."
+    },
+    {
+      "id": "b2-04-t17",
+      "speaker": "B",
+      "text": "Hey, I'm dropping one volunteer committee tonight too, so we can actually protect Saturday mornings.",
+      "translationAr": "مهلاً، سأنسحب من لجنة تطوعية واحدة الليلة أيضاً حتى نحمي صباحات السبت فعلاً."
+    },
+    {
+      "id": "b2-04-t18",
+      "speaker": "C",
+      "text": "Smart choices! You'll wish you'd kept more energy if you tried doing everything at once.",
+      "translationAr": "خيارات ذكية! ستتمنيان لو احتفظتما بطاقة أكبر لو حاولتما فعل كل شيء معاً."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Express present wishes, past regrets, and annoyance at someone else's behavior with wish and if only.",
+    "roleAr": "تُستخدم للتعبير عن الأمنيات الحاضرة والندم على الماضي والتذمر من سلوك الآخرين.",
+    "topicEn": "Wishes & Regrets (wish / if only)",
+    "topicAr": "التمني والندم في الحاضر والماضي ومع الشكوى",
+    "patternFormula": "Present wish: wish / if only + Past Simple (or were) | Past regret: wish / if only + had + PP | Annoying habit / wish for change: wish + subject + would + base verb",
+    "explanationAr": "نستخدم wish وif only (الأقوى عاطفياً) لثلاثة أزمنة مختلفة: (1) أمنية لتغيير وضع حاضر: ماضٍ بسيط (wish our week had / wish I were better / wish I knew). (2) ندم على قرار ماضٍ: ماضٍ تام had + التصريف الثالث (wish I hadn't registered / if only I'd asked / wish I'd waited). (3) تذمّر أو رغبة أن يغيّر شخص آخر أو جهة سلوكاً مزعجاً: would + المصدر المجرد (wish my roommate would turn down / wish the shop would stop). تذكّر: لا نستخدم would مع نفس الفاعل للتمني الشخصي (خطأ: I wish I would sleep more؛ الصواب: I wish I slept more أو could sleep more).",
+    "explanationEn": "Use wish / if only for three different ideas: (1) Present wish -> Past Simple (or were): I wish our week had a free afternoon / I wish I were better. (2) Past regret -> Past Perfect (had + PP): I wish I hadn't registered / If only I'd asked. (3) Complaint about someone else's behavior -> would + base verb: I wish the shop would stop closing at five / I wish my roommate would turn it down. Never use I wish I would for yourself!",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "I wish I hadn't registered",
+        "noteAr": "ندم على قرار ماضٍ ← ماضٍ تام (hadn't + التصريف الثالث).",
+        "noteEn": "Past regret uses wish + Past Perfect (hadn't registered)."
+      },
+      {
+        "segmentIndex": 1,
+        "highlight": "I wish our week had",
+        "noteAr": "أمنية لتغيير وضع حاضر ← ماضٍ بسيط (had).",
+        "noteEn": "Present wish uses Past Simple (had) even though it talks about now."
+      },
+      {
+        "segmentIndex": 3,
+        "highlight": "I wish the campus printing shop would stop closing",
+        "noteAr": "تذمّر من سلوك جهة أخرى ← would + المصدر (stop).",
+        "noteEn": "Use would + base verb to complain about another person's or place's habit."
+      },
+      {
+        "segmentIndex": 12,
+        "highlight": "If only I'd asked",
+        "noteAr": "If only تعبّر عن ندم أقوى وأوضح عاطفةً من I wish.",
+        "noteEn": "If only adds stronger emotional emphasis to a past regret."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "overbooked semester",
+      "ipa": "/ˌoʊvərˈbʊkt sɪˈmestər/",
+      "meaningEn": "a school term packed with too many classes and tasks",
+      "meaningAr": "فصل دراسي مزدحم جداً",
+      "wordType": "noun phrase",
+      "example": "She decided to rethink her overbooked semester."
+    },
+    {
+      "chunk": "feel stretched",
+      "ipa": "/fiːl stretʃt/",
+      "meaningEn": "feel tired from having too much to handle",
+      "meaningAr": "يشعر بالضغط والإجهاد",
+      "wordType": "verb phrase",
+      "example": "It is normal to feel stretched during midterms."
+    },
+    {
+      "chunk": "workload estimates",
+      "ipa": "/ˈwɜːrkloʊd ˈestɪməts/",
+      "meaningEn": "expected weekly study hours for each course",
+      "meaningAr": "تقديرات عبء الدراسة",
+      "wordType": "noun phrase",
+      "example": "Check workload estimates before enrollment closes."
+    },
+    {
+      "chunk": "drains your focus",
+      "ipa": "/dreɪnz jʊr ˈfoʊkəs/",
+      "meaningEn": "slowly uses up your mental energy",
+      "meaningAr": "يستنزف تركيزك",
+      "wordType": "verb phrase",
+      "example": "Too many evening lectures drain your focus."
+    },
+    {
+      "chunk": "withdrawal deadline",
+      "ipa": "/wɪðˈdrɔːəl ˈdedlaɪn/",
+      "meaningEn": "the last day to drop a class without penalty",
+      "meaningAr": "الموعد النهائي للانسحاب",
+      "wordType": "noun phrase",
+      "example": "The withdrawal deadline falls on Friday."
+    },
+    {
+      "chunk": "thin walls",
+      "ipa": "/θɪn wɔːlz/",
+      "meaningEn": "walls that easily let sound pass between rooms",
+      "meaningAr": "جدران رقيقة تنقل الصوت",
+      "wordType": "noun phrase",
+      "example": "Late videos sound loud through thin walls."
+    },
+    {
+      "chunk": "office hours",
+      "ipa": "/ˈɔːfɪs ˈaʊərz/",
+      "meaningEn": "weekly times when teachers meet students for help",
+      "meaningAr": "الساعات المكتبية للأساتذة",
+      "wordType": "noun phrase",
+      "example": "Visit office hours early instead of waiting."
+    },
+    {
+      "chunk": "late-night marathons",
+      "ipa": "/ˌleɪt ˈnaɪt ˈmærəθɑːnz/",
+      "meaningEn": "long exhausted study sessions lasting past midnight",
+      "meaningAr": "جلسات مذاكرة ليلية طويلة مرهقة",
+      "wordType": "noun phrase",
+      "example": "Pacing essays avoids late-night marathons."
+    },
+    {
+      "chunk": "planning template",
+      "ipa": "/ˈplænɪŋ ˈtemplət/",
+      "meaningEn": "a ready-made weekly schedule layout to fill in",
+      "meaningAr": "قالب تخطيط أسبوعي",
+      "wordType": "noun phrase",
+      "example": "Dr. Samia shared a simple planning template."
+    },
+    {
+      "chunk": "feel lighter",
+      "ipa": "/fiːl ˈlaɪtər/",
+      "meaningEn": "feel relieved and less weighed down by stress",
+      "meaningAr": "يشعر بخفة وراحة أكبر",
+      "wordType": "verb phrase",
+      "example": "Maha already feels lighter with a calmer plan."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b2-04-q1",
+      "questionEn": "Why does Maha want to drop Applied Ethics?",
+      "questionAr": "لماذا تريد مها الانسحاب من ندوة الأخلاقيات التطبيقية؟",
+      "options": [
+        "She dislikes the professor",
+        "It drains her focus while finishing her thesis draft",
+        "The course costs extra tuition",
+        "It meets early Saturday morning"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت إنها تتمنى لو أجّلتها للربيع بعد إنهاء مسودة رسالتها لأنها تستنزف تركيزها.",
+      "explanationEn": "Maha says it drains her focus while she is still finishing her thesis draft."
+    },
+    {
+      "id": "b2-04-q2",
+      "questionEn": "How much time remains before the withdrawal deadline?",
+      "questionAr": "كم من الوقت يتبقى قبل الموعد النهائي للانسحاب؟",
+      "options": [
+        "One hour",
+        "Forty-eight hours (Wednesday to Friday)",
+        "Two weeks",
+        "The deadline already passed"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت د. سامية إن اليوم الأربعاء، لذا يتبقى 48 ساعة حتى الجمعة بلا غرامات.",
+      "explanationEn": "Dr. Samia says it is Wednesday, leaving forty-eight hours before Friday's deadline."
+    },
+    {
+      "id": "b2-04-q3",
+      "questionEn": "Who wishes they were better at saying no to club volunteer requests?",
+      "questionAr": "من يتمنى لو كان أفضل في قول لا لطلبات التطوع بالنوادي؟",
+      "options": [
+        "Maha",
+        "Omar, the study partner",
+        "Dr. Samia",
+        "Maha's roommate"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "عمر زميل الدراسة هو من قال إنه يتمنى لو كان أفضل في رفض طلبات التطوع.",
+      "explanationEn": "Omar says he wishes he were better at saying no to clubs asking for volunteers."
+    },
+    {
+      "id": "b2-04-q4",
+      "questionEn": "What does Omar decide to do tonight to protect Saturday mornings?",
+      "questionAr": "ماذا يقرر عمر أن يفعل الليلة لحماية صباحات السبت؟",
+      "options": [
+        "Skip all classes",
+        "Drop one volunteer committee",
+        "Move out of his dorm",
+        "Switch majors"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال عمر إنه سينسحب من لجنة تطوعية واحدة الليلة لحماية صباحات السبت.",
+      "explanationEn": "Omar decides to drop one volunteer committee tonight."
+    },
+    {
+      "id": "b2-04-q5",
+      "questionEn": "Choose the correct sentence for a PAST regret:",
+      "questionAr": "اختر الجملة الصحيحة للندم على قرار في الماضي:",
+      "options": [
+        "I wish I didn't register last month.",
+        "I wish I hadn't registered for two extra seminars.",
+        "I wish I wouldn't register last month.",
+        "If only I wouldn't asked earlier."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "للندم على الماضي نستخدم wish + had / hadn't + التصريف الثالث.",
+      "explanationEn": "Past regrets take wish + Past Perfect (hadn't registered).",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-04-q6",
+      "questionEn": "Complete the complaint about someone else's habit: I wish my roommate ___ her videos down.",
+      "questionAr": "أكمل التذمر من عادة شخص آخر: I wish my roommate ___ her videos down.",
+      "options": [
+        "would turn",
+        "turns",
+        "had turn",
+        "will turn"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "عندما نرغب أن يغير شخص آخر سلوكاً مزعجاً نستخدم would + المصدر.",
+      "explanationEn": "Use would + base verb (would turn) when wishing someone else changes a habit.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-04-q7",
+      "questionEn": "Which sentence expresses a PRESENT wish correctly?",
+      "questionAr": "أي جملة تعبّر عن أمنية لتغيير وضع حاضر بشكل صحيح؟",
+      "options": [
+        "I wish I know how to pace papers.",
+        "I wish I knew how to pace big papers.",
+        "I wish I would know how to pace papers.",
+        "I wish I had knowing how to pace papers."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "لأمنية في الحاضر نستخدم الماضي البسيط (knew)، ولا نستخدم would مع نفس الفاعل I.",
+      "explanationEn": "Present wishes take Past Simple (knew)—never I wish I would.",
+      "testsGrammar": true
+    }
+  ]
+}

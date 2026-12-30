@@ -1,0 +1,376 @@
+{
+  "id": "b2-listening-02",
+  "level": "B2",
+  "orderInLevel": 2,
+  "titleAr": "ترميم مكتبة تاريخية",
+  "titleEn": "Renovating a Historic Library",
+  "scenarioAr": "يلتقي المعماري طارق مع أمينة التراث دينا وأستاذ التاريخ د. شوقي لمناقشة خطة ترميم القاعة القديمة. يوازن الفريق بين الإبقاء على المعالم الأصلية وتكليف حرفيين متخصصين بالأعمال الدقيقة بعد ظهور تشقق مخفي في السقف.",
+  "scenarioEn": "Project architect Tarek, heritage curator Dina, and history professor Prof. Shawky inspect restoration plans for a century-old library. When an unexpected crack turns up above the reading dome, they coordinate specialists to reinforce the structure without losing its historic character.",
+  "shortScenarioAr": "يناقش طارق ودينا ود. شوقي ترميم مكتبة تاريخية وإصلاح تشقق بالسقف.",
+  "shortScenarioEn": "Tarek, Dina, and Prof. Shawky plan repairs for a historic library dome.",
+  "topicAr": "المبني للمجهول التقريري (is thought to) وصيغة السببية (have / get sth done)",
+  "shortTopicEn": "Passive Reporting & Causative",
+  "shortTopicAr": "المجهول التقريري والسببية",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Tarek",
+      "roleEn": "Project Architect",
+      "roleAr": "معماري المشروع",
+      "voice": "orion",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Dina",
+      "roleEn": "Heritage Curator",
+      "roleAr": "أمينة التراث",
+      "voice": "helena",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Prof. Shawky",
+      "roleEn": "History Professor",
+      "roleAr": "أستاذ تاريخ",
+      "voice": "draco",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b2-02-t1",
+      "speaker": "B",
+      "text": "Welcome under the dome! This reading room is thought to be the oldest timber hall in the city.",
+      "translationAr": "أهلاً بكما أسفل القبة! يُعتقد أن قاعة القراءة هذه أقدم قاعة خشبية في المدينة."
+    },
+    {
+      "id": "b2-02-t2",
+      "speaker": "C",
+      "text": "Yes, its cedar beams are believed to have been shipped from the northern ports back in 1892.",
+      "translationAr": "نعم، يُعتقد أن عوارض الأرز فيها قد شُحنت من الموانئ الشمالية عام 1892."
+    },
+    {
+      "id": "b2-02-t3",
+      "speaker": "A",
+      "text": "Incredible! That's why we're having the plaster scanned carefully before touching any surface.",
+      "translationAr": "مذهل! لهذا السبب نُجري مسحاً دقيقاً للجص عبر متخصصين قبل لمس أي سطح."
+    },
+    {
+      "id": "b2-02-t4",
+      "speaker": "B",
+      "text": "Wait—didn't the survey crew get the east arch photographed yesterday? Look at that dark hairline crack.",
+      "translationAr": "لحظة—ألم يُصوِّر فريق المسح القوس الشرقي أمس؟ انظرا إلى ذلك التشقق الرفيع الداكن."
+    },
+    {
+      "id": "b2-02-t5",
+      "speaker": "C",
+      "text": "Good eye, Dina! The east wing is reported to have shifted slightly after last winter's heavy floods.",
+      "translationAr": "ملاحظة دقيقة يا دينا! يُفيد بأن الجناح الشرقي تحرّك قليلاً بعد فيضانات الشتاء الماضي الغزيرة."
+    },
+    {
+      "id": "b2-02-t6",
+      "speaker": "A",
+      "text": "Then we should get a structural engineer to assess those steel ties before approving scaffolding.",
+      "translationAr": "إذن يجب أن نكلف مهندساً إنشائياً بتقييم تلك الروابط الفولاذية قبل اعتماد السقالات."
+    },
+    {
+      "id": "b2-02-t7",
+      "speaker": "B",
+      "text": "Agreed. Also, the manuscripts downstairs must stay dry—we're having climate controls installed next week.",
+      "translationAr": "متفقون. كما يجب أن تبقى المخطوطات بالطابق السفلي جافة—سنركّب أنظمة تحكم بالمناخ الأسبوع القادم."
+    },
+    {
+      "id": "b2-02-t8",
+      "speaker": "C",
+      "text": "Oh, it is widely claimed that humidity ruined three volumes back in the 1960s before central heating.",
+      "translationAr": "أوه، يُقال على نطاق واسع إن الرطوبة أتلفت ثلاثة مجلدات في الستينيات قبل التدفئة المركزية."
+    },
+    {
+      "id": "b2-02-t9",
+      "speaker": "A",
+      "text": "That's exactly why we're having custom glass cases sealed tightly rather than using standard shelving.",
+      "translationAr": "لهذا السبب تحديداً نصنع خزائن زجاجية مخصصة محكمة الإغلاق بدلاً من الرفوف العادية."
+    },
+    {
+      "id": "b2-02-t10",
+      "speaker": "B",
+      "text": "What about the reading tables? Are we having the scratched oak tops replaced completely?",
+      "translationAr": "وماذا عن طاولات القراءة؟ هل سنستبدل أسطح البلوط المخدوشة بالكامل؟"
+    },
+    {
+      "id": "b2-02-t11",
+      "speaker": "C",
+      "text": "Oh, please don't replace them! Those tables are said to have hosted three Nobel-winning authors.",
+      "translationAr": "أوه، من فضلكما لا تستبدلاها! يُقال إن تلك الطاولات استضافت ثلاثة مؤلفين حائزين على نوبل."
+    },
+    {
+      "id": "b2-02-t12",
+      "speaker": "A",
+      "text": "Never—we'll get local artisans to sand and refinish the original oak gently right on site.",
+      "translationAr": "أبداً—سنكلف حرفيين محليين بصنفرة البلوط الأصلي وتجديد طلائه بلطف في الموقع نفسه."
+    },
+    {
+      "id": "b2-02-t13",
+      "speaker": "B",
+      "text": "Lovely! And did the museum board get our lighting proposal approved during Tuesday's meeting?",
+      "translationAr": "جميل! وهل تم اعتماد مقترح الإضاءة من مجلس المتحف في اجتماع الثلاثاء؟"
+    },
+    {
+      "id": "b2-02-t14",
+      "speaker": "A",
+      "text": "Yes—we're having soft UV-free LED lamps fitted inside the original brass chandeliers.",
+      "translationAr": "نعم—سنركّب مصابيح LED ناعمة خالية من الأشعة فوق البنفسجية داخل الثريات النحاسية الأصلية."
+    },
+    {
+      "id": "b2-02-t15",
+      "speaker": "C",
+      "text": "The city council is expected to announce a matching grant once our dome repair quote arrives.",
+      "translationAr": "من المتوقع أن يعلن مجلس المدينة عن منحة مماثلة فور وصول عرض سعر إصلاح القبة."
+    },
+    {
+      "id": "b2-02-t16",
+      "speaker": "B",
+      "text": "Wait—if we get that grant confirmed, could we also have the old mosaic floor cleaned professionally?",
+      "translationAr": "لحظة—لو تأكدت تلك المنحة، هل يمكننا أيضاً تنظيف أرضية الفسيفساء القديمة بشكل احترافي؟"
+    },
+    {
+      "id": "b2-02-t17",
+      "speaker": "A",
+      "text": "Definitely! I'll have the contractor include floor cleaning as an optional line item today.",
+      "translationAr": "بالتأكيد! سأطلب من المقاول إدراج تنظيف الأرضية كبند اختياري اليوم."
+    },
+    {
+      "id": "b2-02-t18",
+      "speaker": "C",
+      "text": "Wonderful—this library deserves to have its finest details preserved for the next hundred years.",
+      "translationAr": "رائع—تستحق هذه المكتبة أن تُحفظ أدق تفاصيلها للمئة عام القادمة."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Report shared beliefs about the past or present and arrange for someone else to do a service.",
+    "roleAr": "تُستخدم لنقل الاعتقادات العامة حول الحاضر والماضي وتكليف شخص آخر بتنفيذ عمل.",
+    "topicEn": "Passive Reporting & Causative (have / get sth done)",
+    "topicAr": "المبني للمجهول التقريري وصيغة السببية",
+    "patternFormula": "Reporting: Subject + is/are thought/believed/said/reported/expected + to + verb / to have + PP | It is claimed that... | Causative: have/get + object + PP (service done for you) | have + person + base verb | get + person + to + verb",
+    "explanationAr": "قواعد متقدمة عالية الفائدة في B2: (1) المبني للمجهول التقريري لنقل الآراء أو الأخبار العامة: Subject + is thought/believed/said/reported/expected + to + المصدر (is thought to be)، وإذا كان الحدث في الماضي نستخدم to have + التصريف الثالث (are believed to have been shipped / is reported to have shifted). (2) صيغة السببية عندما نكلّف مختصاً بتنفيذ العمل نيابةً عنا: have / get + الشيء + التصريف الثالث (having the plaster scanned / get the floor cleaned). أما عند ذكر الشخص المنفّذ فنميّز: have + person + المصدر بدون to (have the contractor include)، بينما get + person + TO + المصدر (get an engineer to assess).",
+    "explanationEn": "Two key B2 structures: (1) Passive Reporting shares beliefs or reports: Subject + is believed/thought/said/reported + to + verb (present) OR + to have + past participle (past): are believed to have been shipped. (2) Causative have/get + object + PP means paying or arranging a specialist to do a task: having climate controls installed / get our proposal approved. With a person named: have + person + BASE verb (have the contractor include), vs. get + person + TO + verb (get an engineer to assess).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "is thought to be",
+        "noteAr": "مجهول تقريري يشير لوصف حالي (يُعتقد أنه...).",
+        "noteEn": "Passive reporting pointing to a present state."
+      },
+      {
+        "segmentIndex": 1,
+        "highlight": "are believed to have been shipped",
+        "noteAr": "إحالة إلى حدث ماضٍ باستخدام to have been + التصريف الثالث.",
+        "noteEn": "Passive reporting referring to a past passive event (to have been + PP)."
+      },
+      {
+        "segmentIndex": 5,
+        "highlight": "get a structural engineer to assess",
+        "noteAr": "مع الفعل get وذكر الشخص نستخدم to + المصدر (to assess).",
+        "noteEn": "Causative get + person ALWAYS requires to + base verb."
+      },
+      {
+        "segmentIndex": 16,
+        "highlight": "have the contractor include",
+        "noteAr": "مع الفعل have وذكر الشخص نستخدم المصدر المجرد بدون to.",
+        "noteEn": "Causative have + person uses the bare infinitive (no to)."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "cedar beams",
+      "ipa": "/ˈsiːdər biːmz/",
+      "meaningEn": "long heavy roof supports made from cedar wood",
+      "meaningAr": "عوارض خشب الأرز",
+      "wordType": "noun phrase",
+      "example": "The cedar beams date back to 1892."
+    },
+    {
+      "chunk": "hairline crack",
+      "ipa": "/ˈherlaɪn kræk/",
+      "meaningEn": "a very thin line-like break in plaster or stone",
+      "meaningAr": "تشقق رفيع كالشعرة",
+      "wordType": "noun phrase",
+      "example": "Dina spotted a dark hairline crack near the arch."
+    },
+    {
+      "chunk": "structural engineer",
+      "ipa": "/ˈstrʌktʃərəl ˌendʒɪˈnɪr/",
+      "meaningEn": "an engineer who checks building safety and strength",
+      "meaningAr": "مهندس إنشائي",
+      "wordType": "noun phrase",
+      "example": "A structural engineer assessed the steel ties."
+    },
+    {
+      "chunk": "climate controls",
+      "ipa": "/ˈklaɪmət kənˈtroʊlz/",
+      "meaningEn": "systems regulating indoor temperature and humidity",
+      "meaningAr": "أنظمة التحكم بالمناخ",
+      "wordType": "noun phrase",
+      "example": "Climate controls protect old manuscripts from moisture."
+    },
+    {
+      "chunk": "central heating",
+      "ipa": "/ˈsentrəl ˈhiːtɪŋ/",
+      "meaningEn": "a system warming an entire building from one source",
+      "meaningAr": "التدفئة المركزية",
+      "wordType": "noun phrase",
+      "example": "Before central heating, winter dampness harmed books."
+    },
+    {
+      "chunk": "local artisans",
+      "ipa": "/ˈloʊkəl ˈɑːrtɪzənz/",
+      "meaningEn": "skilled traditional craftspeople from the area",
+      "meaningAr": "حرفيون محليون",
+      "wordType": "noun phrase",
+      "example": "Local artisans will gently refinish the oak tables."
+    },
+    {
+      "chunk": "brass chandeliers",
+      "ipa": "/bræs ˌʃændəˈlɪrz/",
+      "meaningEn": "classic hanging light fixtures made of yellow metal",
+      "meaningAr": "ثريات نحاسية",
+      "wordType": "noun phrase",
+      "example": "UV-free bulbs sit inside the original brass chandeliers."
+    },
+    {
+      "chunk": "matching grant",
+      "ipa": "/ˈmætʃɪŋ ɡrænt/",
+      "meaningEn": "public funding equal to money already raised",
+      "meaningAr": "منحة تمويل مماثلة",
+      "wordType": "noun phrase",
+      "example": "The council may approve a matching grant soon."
+    },
+    {
+      "chunk": "mosaic floor",
+      "ipa": "/moʊˈzeɪɪk flɔːr/",
+      "meaningEn": "a decorative floor made from tiny colored tiles",
+      "meaningAr": "أرضية فسيفساء",
+      "wordType": "noun phrase",
+      "example": "Professionals can clean the old mosaic floor."
+    },
+    {
+      "chunk": "optional line item",
+      "ipa": "/ˈɑːpʃənəl laɪn ˈaɪtəm/",
+      "meaningEn": "an extra cost listed separately if approved",
+      "meaningAr": "بند تكلفة اختياري",
+      "wordType": "noun phrase",
+      "example": "They added floor cleaning as an optional line item."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b2-02-q1",
+      "questionEn": "When are the cedar beams believed to have been shipped?",
+      "questionAr": "متى يُعتقد أن عوارض الأرز قد شُحنت؟",
+      "options": [
+        "In 1960",
+        "In 1892",
+        "In 1998",
+        "Last winter"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال د. شوقي إنها يُعتقد أنها شُحنت من الموانئ الشمالية عام 1892.",
+      "explanationEn": "Prof. Shawky says they are believed to have been shipped in 1892."
+    },
+    {
+      "id": "b2-02-q2",
+      "questionEn": "Why does Prof. Shawky refuse to replace the scratched oak reading tables?",
+      "questionAr": "لماذا يرفض د. شوقي استبدال طاولات البلوط المخدوشة؟",
+      "options": [
+        "New tables are banned",
+        "They are said to have hosted three Nobel-winning authors",
+        "Oak is too expensive",
+        "The doors are too narrow"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال إنه يُقال إن تلك الطاولات استضافت ثلاثة مؤلفين حائزين على جائزة نوبل.",
+      "explanationEn": "Prof. Shawky explains those tables are said to have hosted three Nobel-winning authors."
+    },
+    {
+      "id": "b2-02-q3",
+      "questionEn": "Who asks whether the old mosaic floor can also be cleaned if the grant is confirmed?",
+      "questionAr": "من تسأل إن كان يمكن تنظيف أرضية الفسيفساء القديمة لو تأكدت المنحة؟",
+      "options": [
+        "Tarek",
+        "Dina, the heritage curator",
+        "Prof. Shawky",
+        "The structural engineer"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "أمينة التراث دينا هي من سألت عن تنظيف أرضية الفسيفساء القديمة بشكل احترافي.",
+      "explanationEn": "Dina asks if they could also have the old mosaic floor cleaned professionally."
+    },
+    {
+      "id": "b2-02-q4",
+      "questionEn": "How will they upgrade the original brass chandeliers?",
+      "questionAr": "كيف سيطورون الثريات النحاسية الأصلية؟",
+      "options": [
+        "Replace them with plastic lamps",
+        "Fit soft UV-free LED lamps inside them",
+        "Remove them completely",
+        "Paint them black"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال طارق إنهم سيركّبون مصابيح LED ناعمة خالية من الأشعة فوق البنفسجية بداخلها.",
+      "explanationEn": "Tarek says they are having soft UV-free LED lamps fitted inside them."
+    },
+    {
+      "id": "b2-02-q5",
+      "questionEn": "Choose the correct causative sentence naming the worker with 'have':",
+      "questionAr": "اختر جملة السببية الصحيحة مع الفعل have وذكر المنفّذ:",
+      "options": [
+        "I'll have the contractor to include floor cleaning.",
+        "I'll have the contractor include floor cleaning.",
+        "I'll have the contractor included floor cleaning.",
+        "I'll have to include the contractor floor cleaning."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "مع have + person نستخدم المصدر المجرد بدون to: have the contractor include.",
+      "explanationEn": "Have + person takes the bare infinitive (include), with NO to.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-02-q6",
+      "questionEn": "Complete the passive report referring to a past event: The beams are believed ___ in 1892.",
+      "questionAr": "أكمل المجهول التقريري للماضي: The beams are believed ___ in 1892.",
+      "options": [
+        "to ship",
+        "to have been shipped",
+        "having shipped",
+        "to be shipping"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "للإشارة إلى حدث ماضٍ مجهول نستخدم to have been + التصريف الثالث.",
+      "explanationEn": "Past passive reporting uses to have been + past participle.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-02-q7",
+      "questionEn": "Complete with causative 'get': We should get an engineer ___ the arch.",
+      "questionAr": "أكمل بـ get السببية: We should get an engineer ___ the arch.",
+      "options": [
+        "assess",
+        "to assess",
+        "assessing",
+        "assessed to"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الفعل get + person يتبعه دائماً to + المصدر (to assess).",
+      "explanationEn": "Get + person requires to + base verb: get an engineer to assess.",
+      "testsGrammar": true
+    }
+  ]
+}

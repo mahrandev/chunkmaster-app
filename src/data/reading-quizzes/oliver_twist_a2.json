@@ -1,0 +1,146 @@
+{
+  "bookId": "oliver_twist_a2",
+  "mode": "book",
+  "questions": [
+    {
+      "id": "oliver_twist_a2_q1",
+      "questionEn": "Why did Oliver ask for more food in the workhouse?",
+      "questionAr": "لماذا طلب أوليفر المزيد من الطعام في دار الأيتام؟",
+      "options": [
+        "He was playing a game.",
+        "He was very hungry.",
+        "He wanted to be famous.",
+        "The master told him to ask."
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The text states that the boys were hungry and nobody ever felt full.",
+      "explanationAr": "يوضح النص أن الأولاد كانوا جائعين ولم يشعر أحد بالشبع مطلقاً."
+    },
+    {
+      "id": "oliver_twist_a2_q2",
+      "questionEn": "What did the signpost point towards when Oliver ran away?",
+      "questionAr": "إلى أين كانت تشير اللافتة عندما هرب أوليفر؟",
+      "options": [
+        "The countryside",
+        "The workhouse",
+        "London",
+        "The shopkeeper's house"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "The signpost on the road clearly said 'London — 70 Miles'.",
+      "explanationAr": "كانت اللافتة الموجودة على الطريق تشير بوضوح إلى 'لندن - 70 ميلاً'."
+    },
+    {
+      "id": "oliver_twist_a2_q3",
+      "questionEn": "How did Oliver first meet the Artful Dodger?",
+      "questionAr": "كيف التقى أوليفر بـ 'ذا أرتفول دودجر' لأول مرة؟",
+      "options": [
+        "He met him at the workhouse.",
+        "He met him in a shop.",
+        "He met him near a street doorstep.",
+        "He met him at the police station."
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Oliver was resting on a doorstep in London when Dodger approached him.",
+      "explanationAr": "كان أوليفر يستريح على عتبة باب في لندن عندما اقترب منه دودجر."
+    },
+    {
+      "id": "oliver_twist_a2_q4",
+      "questionEn": "What was the 'game' Fagin taught the boys?",
+      "questionAr": "ما هي 'اللعبة' التي علمها فاجن للأولاد؟",
+      "options": [
+        "Picking pockets",
+        "Cooking sausages",
+        "Reading books",
+        "Painting portraits"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "The game involved stealing handkerchiefs from Fagin's pockets without him noticing.",
+      "explanationAr": "كانت اللعبة تتضمن سرقة المناديل من جيوب فاجن دون أن يلاحظ."
+    },
+    {
+      "id": "oliver_twist_a2_q5",
+      "questionEn": "Why did the police NOT arrest Oliver at the bookstall?",
+      "questionAr": "لماذا لم تقبض الشرطة على أوليفر عند كشك الكتب؟",
+      "options": [
+        "He ran away too fast.",
+        "Mr. Brownlow was not there.",
+        "The shop owner knew he was innocent.",
+        "The police were his friends."
+      ],
+      "correctIndex": 2,
+      "explanationEn": "The bookstall owner told the judge that Oliver was innocent.",
+      "explanationAr": "أخبر صاحب كشك الكتب القاضي أن أوليفر بريء."
+    },
+    {
+      "id": "oliver_twist_a2_q6",
+      "questionEn": "What did Oliver notice about the portrait in Mr. Brownlow's house?",
+      "questionAr": "ما الذي لاحظه أوليفر بخصوص اللوحة في منزل السيد براونلو؟",
+      "options": [
+        "It looked like a stranger.",
+        "It had familiar eyes.",
+        "It was a picture of Fagin.",
+        "It was a picture of London."
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Oliver felt he had seen the eyes in the painting in a dream.",
+      "explanationAr": "شعر أوليفر أنه رأى العيون الموجودة في اللوحة في حلم من قبل."
+    },
+    {
+      "id": "oliver_twist_a2_q7",
+      "questionEn": "How was Oliver taken back to Fagin?",
+      "questionAr": "كيف أُعيد أوليفر إلى فاجن؟",
+      "options": [
+        "He decided to go back himself.",
+        "Mr. Brownlow sent him back.",
+        "Bill Sikes grabbed him by force.",
+        "The police took him there."
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Bill Sikes grabbed Oliver and dragged him back to the attic.",
+      "explanationAr": "أمسك بيل سايكس بأوليفر وجره إلى العلية."
+    },
+    {
+      "id": "oliver_twist_a2_q8",
+      "questionEn": "What was the name engraved on the golden locket?",
+      "questionAr": "ما هو الاسم المحفور على القلادة الذهبية؟",
+      "options": [
+        "Nancy",
+        "Bedwin",
+        "Agnes",
+        "Monks"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "The locket bore the name 'Agnes', who was Oliver's mother.",
+      "explanationAr": "حملت القلادة اسم 'أغنيس'، وهي والدة أوليفر."
+    },
+    {
+      "id": "oliver_twist_a2_q9",
+      "questionEn": "Who was Monks really to Oliver?",
+      "questionAr": "من كان مونكس بالنسبة لأوليفر في الحقيقة؟",
+      "options": [
+        "His half-brother",
+        "His father",
+        "His uncle",
+        "His teacher"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "Monks was identified as Oliver's dishonest half-brother.",
+      "explanationAr": "تبين أن مونكس هو الأخ غير الشقيق المخادع لأوليفر."
+    },
+    {
+      "id": "oliver_twist_a2_q10",
+      "questionEn": "Where did Oliver live at the end of the story?",
+      "questionAr": "أين عاش أوليفر في نهاية القصة؟",
+      "options": [
+        "In a dark city cellar",
+        "In a country cottage with Mr. Brownlow",
+        "In Fagin's hidden attic",
+        "In the workhouse"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Mr. Brownlow adopted Oliver, and they moved to a peaceful country cottage.",
+      "explanationAr": "تبنى السيد براونلو أوليفر، وانتقلا للعيش في منزل ريفي هادئ."
+    }
+  ]
+}

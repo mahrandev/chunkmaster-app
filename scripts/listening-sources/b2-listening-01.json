@@ -1,0 +1,376 @@
+{
+  "id": "b2-listening-01",
+  "level": "B2",
+  "orderInLevel": 1,
+  "titleAr": "مراجعة أسباب تأخر إطلاق المشروع",
+  "titleEn": "Learning From a Delayed Launch",
+  "scenarioAr": "يحلل مدير المنتج رمزي ومهندسة الأنظمة سهى ومدير العمليات فوزي أسباب تأخر الإطلاق الرئيسي. يراجعون الأخطاء الماضية وكيف كانت ستغير النتيجة لو اتُخذت قرارات مختلفة، ثم يحسمون خطة الفحص التلقائي لمنع تكرار التأخير.",
+  "scenarioEn": "Product manager Ramzi, systems engineer Soha, and operations director Fawzi run a post-mortem on a delayed software launch. They unpack how skipped tests caused an avoidable setback and establish automated safeguards so future releases ship reliably.",
+  "shortScenarioAr": "يحلل رمزي وسهى وفوزي أسباب تأخر الإطلاق ويضعون ضوابط للمستقبل.",
+  "shortScenarioEn": "Ramzi, Soha, and Fawzi review a delayed launch and plan automated checks.",
+  "topicAr": "الشرطية الثالثة والشرطية المختلطة للنتائج الماضية والحاضرة",
+  "shortTopicEn": "Third & Mixed Conditionals",
+  "shortTopicAr": "الشرطية الثالثة والمختلطة",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Ramzi",
+      "roleEn": "Product Manager",
+      "roleAr": "مدير المنتج",
+      "voice": "apollo",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Soha",
+      "roleEn": "Systems Engineer",
+      "roleAr": "مهندسة الأنظمة",
+      "voice": "pandora",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Fawzi",
+      "roleEn": "Operations Director",
+      "roleAr": "مدير العمليات",
+      "voice": "zeus",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b2-01-t1",
+      "speaker": "A",
+      "text": "Thanks for joining this honest post-mortem. If we'd frozen feature changes earlier, we wouldn't have missed Monday's launch.",
+      "translationAr": "شكراً لانضمامكما إلى هذه المراجعة الصريحة. لو كنا جمّدنا تعديلات المزايا مبكراً، لما فاتنا إطلاق الإثنين."
+    },
+    {
+      "id": "b2-01-t2",
+      "speaker": "B",
+      "text": "Completely true. Had we kept automated load testing running overnight, the database crash would have surfaced days before.",
+      "translationAr": "صحيح تماماً. لو أبقينا اختبار الحمل التلقائي يعمل ليلاً، لظهر عطل قاعدة البيانات قبل أيام."
+    },
+    {
+      "id": "b2-01-t3",
+      "speaker": "C",
+      "text": "And frankly, if the sales team hadn't promised a fixed date in May, we wouldn't be facing penalties right now.",
+      "translationAr": "وبصراحة، لو لم يعد فريق المبيعات بموعد ثابت في مايو، لما كنا نواجه غرامات الآن."
+    },
+    {
+      "id": "b2-01-t4",
+      "speaker": "A",
+      "text": "Fair criticism, Fawzi. I should have pushed back when they bypassed our standard staging sign-off.",
+      "translationAr": "نقد عادل يا فوزي. كان ينبغي أن أعترض عندما تجاوزوا موافقة بيئة التجربة المعتادة."
+    },
+    {
+      "id": "b2-01-t5",
+      "speaker": "B",
+      "text": "If my team had flagged the memory spike last Wednesday, engineers might have patched it before Friday's freeze.",
+      "translationAr": "لو نبّه فريقي إلى قفزة الذاكرة الأربعاء الماضي، لربما أصلحها المهندسون قبل تجميد الجمعة."
+    },
+    {
+      "id": "b2-01-t6",
+      "speaker": "C",
+      "text": "Wait—why wasn't that alert sent to on-call engineers? I thought our monitoring rules worked automatically.",
+      "translationAr": "انتظروا—لماذا لم يُرسل ذلك التنبيه للمهندس المناوب؟ ظننت قواعد المراقبة تعمل تلقائياً."
+    },
+    {
+      "id": "b2-01-t7",
+      "speaker": "B",
+      "text": "Someone muted the channel during maintenance. If we hadn't turned off Slack alerts, we'd have reacted within minutes.",
+      "translationAr": "كتم أحدهم القناة أثناء الصيانة. لو لم نوقف تنبيهات Slack، لكنا تصرفنا خلال دقائق."
+    },
+    {
+      "id": "b2-01-t8",
+      "speaker": "A",
+      "text": "That's a huge insight. If we were more disciplined about maintenance checklists, we wouldn't have overlooked a muted alert.",
+      "translationAr": "هذه رؤية مهمة جداً. لو كنا أكثر انضباطاً بقوائم الصيانة، لما أغفلنا تنبيهاً مكتوماً."
+    },
+    {
+      "id": "b2-01-t9",
+      "speaker": "C",
+      "text": "Good distinction—that's a process gap, not a single person's fault. Still, customers waited nearly thirty hours.",
+      "translationAr": "تمييز جيد—تلك فجوة إجرائية لا خطأ فرد واحد. ومع ذلك انتظر العملاء قرابة ثلاثين ساعة."
+    },
+    {
+      "id": "b2-01-t10",
+      "speaker": "A",
+      "text": "Right, and if we hadn't communicated transparently on Tuesday morning, churn would be much higher today.",
+      "translationAr": "صحيح، ولو لم نتواصل بشفافية صباح الثلاثاء، لكان فقدان العملاء أعلى بكثير اليوم."
+    },
+    {
+      "id": "b2-01-t11",
+      "speaker": "B",
+      "text": "Definitely! Their support lead said if we hadn't offered service credits quickly, several accounts might have paused renewals.",
+      "translationAr": "بالتأكيد! قالت قائدة دعمهم إنه لو لم نقدّم أرصدة تعويضية سريعاً، لربما علّقت عدة حسابات التجديد."
+    },
+    {
+      "id": "b2-01-t12",
+      "speaker": "C",
+      "text": "Let's look forward now. What safeguard would have stopped this exact chain of mistakes automatically?",
+      "translationAr": "لننظر للأمام الآن. ما الضمان الذي كان سيوقف هذه السلسلة بالضبط تلقائياً؟"
+    },
+    {
+      "id": "b2-01-t13",
+      "speaker": "B",
+      "text": "A mandatory pre-release gate that blocks deployment whenever alerting channels stay paused past thirty minutes.",
+      "translationAr": "بوابة إلزامية قبل الإطلاق تمنع النشر كلما بقيت قنوات التنبيه متوقفة أكثر من ثلاثين دقيقة."
+    },
+    {
+      "id": "b2-01-t14",
+      "speaker": "A",
+      "text": "And I'll tie every marketing launch date to a green staging report rather than rough estimates.",
+      "translationAr": "وسأربط كل موعد إطلاق تسويقي بتقرير تجريبي أخضر بدلاً من تقديرات تقريبية."
+    },
+    {
+      "id": "b2-01-t15",
+      "speaker": "C",
+      "text": "Also, if we hadn't skipped our monthly chaos drill in April, everyone would feel calmer handling outages right now.",
+      "translationAr": "أيضاً، لو لم نتجاوز تمرين المحاكاة الشهري في أبريل، لشعر الجميع بهدوء أكبر في التعامل مع الأعطال الآن."
+    },
+    {
+      "id": "b2-01-t16",
+      "speaker": "B",
+      "text": "Great call—I'll schedule the next full drill for Tuesday and verify every paging rule beforehand.",
+      "translationAr": "قرار رائع—سأجدول التمرين الكامل القادم ليوم الثلاثاء وأتحقق من كل قاعدة إشعار مسبقاً."
+    },
+    {
+      "id": "b2-01-t17",
+      "speaker": "A",
+      "text": "Had we held this exact conversation six months ago, this launch would have looked totally different.",
+      "translationAr": "لو كنا أجرينا هذا الحديث نفسه قبل ستة أشهر، لبدت عملية الإطلاق هذه مختلفة تماماً."
+    },
+    {
+      "id": "b2-01-t18",
+      "speaker": "C",
+      "text": "True—but learning fast counts most. Let's put those gates live before next week's release cycle.",
+      "translationAr": "صحيح—لكن التعلم السريع هو الأهم. لنفعّل تلك الضوابط قبل دورة الإطلاق الأسبوع القادم."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Imagine different past outcomes and connect past causes with present or general results.",
+    "roleAr": "تُستخدم لتخيل نتائج ماضية مختلفة وربط أسباب ماضية بنتائج حاضرة أو عامة.",
+    "topicEn": "Third Conditional & Mixed Conditionals",
+    "topicAr": "الشرطية الثالثة والمختلطة للنتائج الماضية والحاضرة",
+    "patternFormula": "Third: If + had + PP (or Had + S + PP), would/might/could have + PP | Mixed (past->now): If + had + PP, would + base verb | Mixed (trait->past): If + Past Simple, would have + PP",
+    "explanationAr": "نستخدم الشرطية الثالثة لتخيل ماضٍ مختلف ونتيجته الماضية: If + had + التصريف الثالث، ثم would/might/could have + التصريف الثالث (If we'd frozen ..., we wouldn't have missed). وفي الأسلوب المهني يمكن تقديم Had بدون If: Had we kept ...، would have surfaced. أما الشرطية المختلطة فتربط بين زمنين: (1) سبب ماضٍ ← نتيجة مستمرة الآن: If they hadn't promised ..., we wouldn't be facing penalties right now. (2) صفة عامة دائمة ← نتيجة ماضية: If we were more disciplined ..., we wouldn't have overlooked it.",
+    "explanationEn": "Use Third Conditional for imaginary past causes and past results: If + had + past participle, would/could/might have + past participle. Formal style drops If and starts with Had: Had we kept ..., it would have surfaced. Mixed conditionals connect two times: past cause -> present result (If they hadn't promised, we wouldn't be facing penalties now) or general trait -> past result (If we were more disciplined, we wouldn't have overlooked it).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "If we'd frozen feature changes earlier, we wouldn't have missed",
+        "noteAr": "شرطية ثالثة كلاسيكية لسبب ونتيجة في الماضي.",
+        "noteEn": "Classic Third Conditional for a past cause and past result."
+      },
+      {
+        "segmentIndex": 1,
+        "highlight": "Had we kept automated load testing running overnight, the database crash would have surfaced",
+        "noteAr": "قلب رسمي بدون If ببدء الجملة بـ Had + الفاعل + التصريف الثالث.",
+        "noteEn": "Formal inverted Third Conditional starting with Had instead of If."
+      },
+      {
+        "segmentIndex": 2,
+        "highlight": "if the sales team hadn't promised ... we wouldn't be facing penalties right now",
+        "noteAr": "شرطية مختلطة: قرار ماضٍ أثر على وضعنا الحاضر الآن.",
+        "noteEn": "Mixed conditional linking a past promise to a present consequence."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "If we were more disciplined ... we wouldn't have overlooked",
+        "noteAr": "شرطية مختلطة: صفة حالية (were more disciplined) ← نتيجة ماضية.",
+        "noteEn": "Mixed conditional: a general ongoing trait leading to a past mistake."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "honest post-mortem",
+      "ipa": "/ˈɑːnɪst ˌpoʊst ˈmɔːrtəm/",
+      "meaningEn": "an open review of what went wrong after a project",
+      "meaningAr": "مراجعة صريحة لما بعد الحادث",
+      "wordType": "noun phrase",
+      "example": "Every delayed launch deserves an honest post-mortem."
+    },
+    {
+      "chunk": "frozen feature changes",
+      "ipa": "/ˈfroʊzən ˈfiːtʃər ˈtʃeɪndʒɪz/",
+      "meaningEn": "stopped adding new features before release day",
+      "meaningAr": "تجميد تعديلات المزايا",
+      "wordType": "verb phrase",
+      "example": "Freezing feature changes early prevents last-minute bugs."
+    },
+    {
+      "chunk": "automated load testing",
+      "ipa": "/ˈɔːtəmeɪtɪd loʊd ˈtestɪŋ/",
+      "meaningEn": "automatic tests measuring system strength under heavy traffic",
+      "meaningAr": "اختبار الحمل التلقائي",
+      "wordType": "noun phrase",
+      "example": "Automated load testing catches crashes before users do."
+    },
+    {
+      "chunk": "staging sign-off",
+      "ipa": "/ˈsteɪdʒɪŋ ˈsaɪn ɔːf/",
+      "meaningEn": "official approval after checking the test environment",
+      "meaningAr": "موافقة بيئة التجربة",
+      "wordType": "noun phrase",
+      "example": "Never skip staging sign-off for a tight deadline."
+    },
+    {
+      "chunk": "memory spike",
+      "ipa": "/ˈmeməri spaɪk/",
+      "meaningEn": "a sudden sharp jump in memory usage",
+      "meaningAr": "قفزة مفاجئة في استهلاك الذاكرة",
+      "wordType": "noun phrase",
+      "example": "Monitoring missed a severe memory spike on Wednesday."
+    },
+    {
+      "chunk": "on-call engineers",
+      "ipa": "/ˌɑːn ˈkɔːl ˌendʒɪˈnɪrz/",
+      "meaningEn": "engineers scheduled to respond to urgent alerts anytime",
+      "meaningAr": "المهندسون المناوبون",
+      "wordType": "noun phrase",
+      "example": "Muted channels stopped on-call engineers from waking up."
+    },
+    {
+      "chunk": "process gap",
+      "ipa": "/ˈprɑːses ɡæp/",
+      "meaningEn": "a missing rule or check inside a team workflow",
+      "meaningAr": "فجوة في الإجراءات",
+      "wordType": "noun phrase",
+      "example": "Fawzi framed the muted alert as a process gap."
+    },
+    {
+      "chunk": "service credits",
+      "ipa": "/ˈsɜːrvɪs ˈkredɪts/",
+      "meaningEn": "discounts given to customers after downtime",
+      "meaningAr": "أرصدة تعويضية للخدمة",
+      "wordType": "noun phrase",
+      "example": "Quick service credits prevented clients from canceling."
+    },
+    {
+      "chunk": "pre-release gate",
+      "ipa": "/ˌpriː rɪˈliːs ɡeɪt/",
+      "meaningEn": "an automatic rule blocking deployment until checks pass",
+      "meaningAr": "بوابة فحص قبل الإطلاق",
+      "wordType": "noun phrase",
+      "example": "A pre-release gate blocks unsafe deployments."
+    },
+    {
+      "chunk": "chaos drill",
+      "ipa": "/ˈkeɪɑːs drɪl/",
+      "meaningEn": "a practice run simulating sudden system failures",
+      "meaningAr": "تمرين محاكاة الأعطال",
+      "wordType": "noun phrase",
+      "example": "Monthly chaos drills keep response teams calm."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b2-01-q1",
+      "questionEn": "Why didn't on-call engineers receive the memory spike alert?",
+      "questionAr": "لماذا لم يستلم المهندسون المناوبون تنبيه قفزة الذاكرة؟",
+      "options": [
+        "Slack servers crashed globally",
+        "Someone muted the alerting channel during maintenance",
+        "No monitoring tool existed",
+        "The database deleted the logs"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "أوضحت سهى أن أحدهم كتم قناة التنبيهات أثناء الصيانة.",
+      "explanationEn": "Soha explains someone muted the Slack channel during maintenance."
+    },
+    {
+      "id": "b2-01-q2",
+      "questionEn": "What prevented several customer accounts from pausing renewals?",
+      "questionAr": "ما الذي منع عدة حسابات عملاء من تعليق التجديد؟",
+      "options": [
+        "Hiding the outage completely",
+        "Offering service credits quickly along with transparent communication",
+        "Releasing more features Friday",
+        "Canceling support tickets"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "ساهم التواصل الشفاف صباح الثلاثاء والأرصدة التعويضية السريعة في الحفاظ على العملاء.",
+      "explanationEn": "Transparent updates and quick service credits kept renewals on track."
+    },
+    {
+      "id": "b2-01-q3",
+      "questionEn": "Who proposes a mandatory pre-release gate blocking deployment if alerts stay paused?",
+      "questionAr": "من يقترح بوابة إلزامية قبل الإطلاق تمنع النشر إذا بقيت التنبيهات متوقفة؟",
+      "options": [
+        "Ramzi",
+        "Soha, the systems engineer",
+        "Fawzi",
+        "The sales lead"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "سهى مهندسة الأنظمة هي التي اقترحت بوابة فحص تمنع النشر بعد 30 دقيقة من إيقاف التنبيهات.",
+      "explanationEn": "Soha proposes the pre-release gate blocking paused alerting channels."
+    },
+    {
+      "id": "b2-01-q4",
+      "questionEn": "How will Ramzi schedule marketing launch dates going forward?",
+      "questionAr": "كيف سيحدد رمزي مواعيد الإطلاق التسويقي مستقبلاً؟",
+      "options": [
+        "Based on rough estimates",
+        "Always on Mondays",
+        "Tied to a green staging report",
+        "Two months before testing"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قال رمزي إنه سيربط كل موعد إطلاق بتقرير تجريبي أخضر.",
+      "explanationEn": "Ramzi says he will tie every launch date to a green staging report."
+    },
+    {
+      "id": "b2-01-q5",
+      "questionEn": "Choose the accurate Third Conditional sentence:",
+      "questionAr": "اختر جملة الشرطية الثالثة الصحيحة:",
+      "options": [
+        "If we had froze features, we wouldn't miss launch.",
+        "If we'd frozen features earlier, we wouldn't have missed Monday's launch.",
+        "If we would have frozen features, we hadn't missed launch.",
+        "If we froze features earlier, we wouldn't have been miss."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الشرطية الثالثة: If + had + التصريف الثالث (frozen)، ثم wouldn't have + التصريف الثالث (missed).",
+      "explanationEn": "Third Conditional uses If + had + PP, wouldn't have + PP.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-01-q6",
+      "questionEn": "Which sentence shows a Mixed Conditional (past cause -> PRESENT result)?",
+      "questionAr": "أي جملة تمثّل شرطية مختلطة (سبب ماضٍ ← نتيجة حاضرة)؟",
+      "options": [
+        "If they hadn't promised May, we wouldn't be facing penalties right now.",
+        "If they promised May, we face penalties tomorrow.",
+        "Had we kept testing, it would have surfaced earlier.",
+        "If we work faster, we finished yesterday."
+      ],
+      "correctIndex": 0,
+      "explanationAr": "السبب الماضي (hadn't promised) ارتبط بنتيجة مستمرة الآن (wouldn't be facing ... right now).",
+      "explanationEn": "Past condition (hadn't promised) connects to a present result (wouldn't be facing now).",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-01-q7",
+      "questionEn": "Which formal inversion equals 'If we had kept load testing running'?",
+      "questionAr": "أي قلب رسمي يساوي 'If we had kept load testing running'؟",
+      "options": [
+        "Did we keep load testing running",
+        "Had we kept load testing running",
+        "Were we kept load testing running",
+        "Have we kept load testing running"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "عند حذف If من الشرطية الثالثة نبدأ بـ Had + الفاعل + التصريف الثالث.",
+      "explanationEn": "Omit If and invert had before the subject: Had we kept...",
+      "testsGrammar": true
+    }
+  ]
+}

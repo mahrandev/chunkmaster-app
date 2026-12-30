@@ -1,0 +1,376 @@
+{
+  "id": "b1-listening-05",
+  "level": "B1",
+  "orderInLevel": 5,
+  "titleAr": "لغز مفاتيح غرفة الدراسة المفقودة",
+  "titleEn": "Solving the Missing Keys Mystery",
+  "scenarioAr": "يجد متطوع المكتبة باسل ومنظمة الفعاليات ليلى باب غرفة الدراسة مغلقاً والمفاتيح غير موجودة على خطاف الاستقبال. يستنتجان الأماكن المحتملة ويستبعدان المستحيل حتى يريا مصباح القراءة مضاءً فيظهر أمين المكتبة الأستاذ رامي بالداخل.",
+  "scenarioEn": "Library volunteer Basel and event organizer Layla discover the study room is locked and its blue key tag is missing from reception. They weigh clues using logical deduction, rule out coworkers who left early, spot a glowing desk lamp through the glass, and uncover head librarian Mr. Rami inside.",
+  "shortScenarioAr": "يحل باسل وليلى والأستاذ رامي لغز إغلاق غرفة الدراسة من الداخل.",
+  "shortScenarioEn": "Basel, Layla, and Mr. Rami solve why the study room was locked from inside.",
+  "topicAr": "أفعال الاستنتاج المنطقي (must be / might be / can't be)",
+  "shortTopicEn": "Modals of Deduction",
+  "shortTopicAr": "أفعال الاستنتاج المنطقي",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Basel",
+      "roleEn": "Library Volunteer",
+      "roleAr": "متطوع في المكتبة",
+      "voice": "arcas",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Layla",
+      "roleEn": "Event Organizer",
+      "roleAr": "منظمة فعاليات",
+      "voice": "pandora",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Mr. Rami",
+      "roleEn": "Head Librarian",
+      "roleAr": "رئيس أمناء المكتبة",
+      "voice": "jupiter",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b1-05-t1",
+      "speaker": "A",
+      "text": "Layla, the study room door is locked, and the blue key tag isn't on the reception hook.",
+      "translationAr": "ليلى، باب غرفة الدراسة مغلق، وعلاقة المفاتيح الزرقاء ليست على خطاف الاستقبال."
+    },
+    {
+      "id": "b1-05-t2",
+      "speaker": "B",
+      "text": "Wait—nobody checked the side drawer yet. The keys might be inside the organizer tray.",
+      "translationAr": "انتظر—لم يفحص أحد الدرج الجانبي بعد. قد تكون المفاتيح داخل صينية التنظيم."
+    },
+    {
+      "id": "b1-05-t3",
+      "speaker": "A",
+      "text": "No luck—I checked that tray twice already. Could Yasser still have them in his coat?",
+      "translationAr": "دون جدوى—فحصت تلك الصينية مرتين بالفعل. هل يُحتمل أنها ما زالت في معطف ياسر؟"
+    },
+    {
+      "id": "b1-05-t4",
+      "speaker": "B",
+      "text": "He can't have them! Yasser left early yesterday and handed his badge to security before his train.",
+      "translationAr": "مستحيل أن تكون معه! ياسر غادر مبكراً أمس وسلّم بطاقته للأمن قبل قطاره."
+    },
+    {
+      "id": "b1-05-t5",
+      "speaker": "A",
+      "text": "Wait a second—look through the glass window! The reading lamp on table two is switched on!",
+      "translationAr": "انتظري ثانية—انظري عبر النافذة الزجاجية! مصباح القراءة على الطاولة الثانية مضاء!"
+    },
+    {
+      "id": "b1-05-t6",
+      "speaker": "B",
+      "text": "Aha! That means someone must be inside right now, or stepped behind the back shelf!",
+      "translationAr": "آها! هذا يعني أن هناك شخصاً في الداخل بالتأكيد الآن، أو خطا خلف الرف الخلفي!"
+    },
+    {
+      "id": "b1-05-t7",
+      "speaker": "A",
+      "text": "Hold on—I hear faint footsteps near the storage door. Let me knock lightly on the glass.",
+      "translationAr": "لحظة—أسمع خطوات خافتة قرب باب المخزن. سأطرق بلطف على الزجاج."
+    },
+    {
+      "id": "b1-05-t8",
+      "speaker": "C",
+      "text": "Oh! Goodness—sorry to keep you both waiting! I had no idea the door had clicked shut.",
+      "translationAr": "أوه! يا إلهي—آسف لإبقائكما منتظرَين! لم أكن أعلم أن الباب قد انغلق تلقائياً."
+    },
+    {
+      "id": "b1-05-t9",
+      "speaker": "B",
+      "text": "Mystery solved! Mr. Rami, we knew someone must be inside once we spotted the glowing lamp.",
+      "translationAr": "انحلّ اللغز! أستاذ رامي، عرفنا أنه لا بد أن هناك أحداً بالداخل فور رؤيتنا المصباح المضيء."
+    },
+    {
+      "id": "b1-05-t10",
+      "speaker": "C",
+      "text": "I was cataloging rare history atlases on the lower shelf. You must be tired of carrying those boxes!",
+      "translationAr": "كنت أفهرس أطالس تاريخية نادرة على الرف السفلي. لا بد أنكما متعبان من حمل تلك الصناديق!"
+    },
+    {
+      "id": "b1-05-t11",
+      "speaker": "A",
+      "text": "A little! That blue key tag could easily get lost when staff carry heavy stacks of books.",
+      "translationAr": "قليلاً! قد تضيع علاقة المفاتيح الزرقاء بسهولة عندما يحمل الموظفون رزم كتب ثقيلة."
+    },
+    {
+      "id": "b1-05-t12",
+      "speaker": "C",
+      "text": "True—and this room can't be empty during morning setup, so I should leave a small note outside next time.",
+      "translationAr": "صحيح—ولا يمكن أن تكون هذه الغرفة فارغة خلال التجهيز الصباحي، لذا سأترك ملاحظة صغيرة بالخارج المرة القادمة."
+    },
+    {
+      "id": "b1-05-t13",
+      "speaker": "B",
+      "text": "Even better: we might hang a bright red 'Occupied' card on the glass handle when working inside.",
+      "translationAr": "الأفضل من ذلك: قد نعلّق بطاقة حمراء واضحة مكتوباً عليها «مشغولة» على مقبض الزجاج عند العمل بالداخل."
+    },
+    {
+      "id": "b1-05-t14",
+      "speaker": "A",
+      "text": "Smart idea! Wait—why is the backup silver key missing from the wall box too?",
+      "translationAr": "فكرة ذكية! لحظة—لماذا المفتاح الفضي الاحتياطي مفقود من صندوق الجدار أيضاً؟"
+    },
+    {
+      "id": "b1-05-t15",
+      "speaker": "C",
+      "text": "It can't be missing—the maintenance team borrowed it this morning to tighten the radiator valve.",
+      "translationAr": "يستحيل أن يكون مفقوداً—فريق الصيانة استعاره هذا الصباح لشدّ صمام المدفأة."
+    },
+    {
+      "id": "b1-05-t16",
+      "speaker": "B",
+      "text": "That explains everything! They must be almost finished by now since our room already feels warm.",
+      "translationAr": "هذا يفسّر كل شيء! لا بد أنهم أوشكوا على الانتهاء الآن لأن غرفتنا دافئة بالفعل."
+    },
+    {
+      "id": "b1-05-t17",
+      "speaker": "A",
+      "text": "Great—let's set these book boxes on table one so the reading club can start at ten sharp.",
+      "translationAr": "رائع—لنضع صناديق الكتب هذه على الطاولة الأولى كي يبدأ نادي القراءة العاشرة تماماً."
+    },
+    {
+      "id": "b1-05-t18",
+      "speaker": "C",
+      "text": "Thank you both, and let me hang the blue tag back on the reception hook right now!",
+      "translationAr": "شكراً لكما، ودعاني أُعد تعليق العلاقة الزرقاء على خطاف الاستقبال الآن!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Make logical guesses about a present situation based on clues, using must, might, could, and can't.",
+    "roleAr": "تُستخدم للاستنتاج المنطقي حول موقف حاضر بناءً على أدلة باستخدام must وmight وcould وcan't.",
+    "topicEn": "Modals of Deduction (must / might / could / can't)",
+    "topicAr": "أفعال الاستنتاج المنطقي حسب درجة اليقين",
+    "patternFormula": "must + base verb (99% sure YES) | might / could + base verb (possible 50%) | can't + base verb (99% sure NO — NEVER mustn't!)",
+    "explanationAr": "نستخدم أفعال الاستنتاج للحكم على موقف بناءً على دليل واضح: (1) must لليقين القوي بالإثبات: someone must be inside (المصباح مضاء) وYou must be tired (تحملان صناديق ثقيلة). (2) might أو could لاحتمال مفتوح: The keys might be inside the tray. (3) can't للاستنتاج المستحيل المنفي: He can't have them (ياسر غادر مبكراً أمس!). انتبه جداً: لا نستخدم mustn't أبداً للاستنتاج المنفي لأن mustn't معناها المنع فقط، بل نستخدم can't حصراً.",
+    "explanationEn": "Use deduction modals to guess based on clues: (1) must + base verb = almost sure YES (someone must be inside because the lamp is on). (2) might / could + base verb = maybe / possible (might be inside the tray). (3) can't + base verb = almost sure NO / impossible (He can't have them because he left yesterday!). NEVER use mustn't for deduction.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "The keys might be inside",
+        "noteAr": "احتمال مفتوح غير مؤكد ← might be.",
+        "noteEn": "Use might be when something is possible but not certain."
+      },
+      {
+        "segmentIndex": 3,
+        "highlight": "He can't have them",
+        "noteAr": "استنتاج مستحيل بناءً على دليل (ياسر غادر أمس) ← can't وليس mustn't.",
+        "noteEn": "Can't shows logical impossibility based on evidence (never mustn't)."
+      },
+      {
+        "segmentIndex": 5,
+        "highlight": "someone must be inside",
+        "noteAr": "يقين قوي جداً لأن مصباح القراءة مضاء داخل الغرفة.",
+        "noteEn": "Strong certainty based on the glowing lamp clue."
+      },
+      {
+        "segmentIndex": 15,
+        "highlight": "They must be almost finished",
+        "noteAr": "استنتاج قوي مبني على دليل (دفء الغرفة).",
+        "noteEn": "Strong positive deduction based on the warm room."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "reception hook",
+      "ipa": "/rɪˈsepʃən hʊk/",
+      "meaningEn": "the wall peg at the front desk where keys hang",
+      "meaningAr": "خطاف الاستقبال",
+      "wordType": "noun phrase",
+      "example": "Hang the blue tag back on the reception hook."
+    },
+    {
+      "chunk": "organizer tray",
+      "ipa": "/ˈɔːrɡənaɪzər treɪ/",
+      "meaningEn": "a small divided dish inside a desk drawer",
+      "meaningAr": "صينية التنظيم",
+      "wordType": "noun phrase",
+      "example": "Basel checked inside the organizer tray twice."
+    },
+    {
+      "chunk": "no luck",
+      "ipa": "/noʊ lʌk/",
+      "meaningEn": "unsuccessful after searching or trying",
+      "meaningAr": "دون جدوى",
+      "wordType": "phrase",
+      "example": "He looked inside the drawer, but had no luck."
+    },
+    {
+      "chunk": "switched on",
+      "ipa": "/swɪtʃt ɑːn/",
+      "meaningEn": "turned on and shining or working",
+      "meaningAr": "مضاء / قيد التشغيل",
+      "wordType": "phrasal verb",
+      "example": "The reading lamp inside was switched on."
+    },
+    {
+      "chunk": "faint footsteps",
+      "ipa": "/feɪnt ˈfʊtsteps/",
+      "meaningEn": "soft walking sounds you can barely hear",
+      "meaningAr": "خطوات خافتة",
+      "wordType": "noun phrase",
+      "example": "Basel heard faint footsteps behind the door."
+    },
+    {
+      "chunk": "clicked shut",
+      "ipa": "/klɪkt ʃʌt/",
+      "meaningEn": "locked automatically with a sharp click sound",
+      "meaningAr": "انغلق وتأكّدت تكته تلقائياً",
+      "wordType": "verb phrase",
+      "example": "The lock clicked shut while he worked inside."
+    },
+    {
+      "chunk": "mystery solved",
+      "ipa": "/ˈmɪstəri sɑːlvd/",
+      "meaningEn": "the confusing puzzle is finally explained",
+      "meaningAr": "انحلّ اللغز",
+      "wordType": "phrase",
+      "example": "Seeing Mr. Rami open the door meant mystery solved!"
+    },
+    {
+      "chunk": "history atlases",
+      "ipa": "/ˈhɪstəri ˈætləsɪz/",
+      "meaningEn": "large books of historical maps",
+      "meaningAr": "أطالس تاريخية",
+      "wordType": "noun phrase",
+      "example": "Mr. Rami was cataloging rare history atlases."
+    },
+    {
+      "chunk": "backup silver key",
+      "ipa": "/ˈbækʌp ˈsɪlvər kiː/",
+      "meaningEn": "the spare copy kept for emergencies",
+      "meaningAr": "المفتاح الفضي الاحتياطي",
+      "wordType": "noun phrase",
+      "example": "Maintenance borrowed the backup silver key."
+    },
+    {
+      "chunk": "radiator valve",
+      "ipa": "/ˈreɪdieɪtər vælv/",
+      "meaningEn": "the knob controlling heat flow in a room heater",
+      "meaningAr": "صمام المدفأة",
+      "wordType": "noun phrase",
+      "example": "They tightened the radiator valve this morning."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b1-05-q1",
+      "questionEn": "Why does Layla say Yasser CANNOT have the study-room keys?",
+      "questionAr": "لماذا تقول ليلى إنه يستحيل أن تكون المفاتيح مع ياسر؟",
+      "options": [
+        "Yasser dropped them on table two",
+        "He left early yesterday and gave his badge to security",
+        "He works at a different school",
+        "He lost his coat last week"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت ليلى إن ياسر غادر مبكراً أمس وسلّم بطاقته للأمن قبل قطاره.",
+      "explanationEn": "Layla says Yasser left early yesterday and handed his badge to security."
+    },
+    {
+      "id": "b1-05-q2",
+      "questionEn": "What visual clue shows that someone is inside the locked room?",
+      "questionAr": "ما الدليل المرئي الذي يثبت وجود شخص داخل الغرفة المقفلة؟",
+      "options": [
+        "A red card on the handle",
+        "The reading lamp on table two is switched on",
+        "Open history atlases outside",
+        "A ladder near the window"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "لاحظ باسل عبر الزجاج أن مصباح القراءة على الطاولة الثانية مضاء.",
+      "explanationEn": "Basel looks through the glass and sees the reading lamp switched on."
+    },
+    {
+      "id": "b1-05-q3",
+      "questionEn": "Who was cataloging rare history atlases inside the room?",
+      "questionAr": "من كان يفهرس الأطالس التاريخية النادرة داخل الغرفة؟",
+      "options": [
+        "Yasser",
+        "Basel",
+        "Mr. Rami, the head librarian",
+        "The maintenance team"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "رئيس أمناء المكتبة الأستاذ رامي هو من كان يفهرس الأطالس بالداخل.",
+      "explanationEn": "Mr. Rami explains he was cataloging rare history atlases on the lower shelf."
+    },
+    {
+      "id": "b1-05-q4",
+      "questionEn": "Where is the backup silver key right now?",
+      "questionAr": "أين يوجد المفتاح الفضي الاحتياطي الآن؟",
+      "options": [
+        "Inside the organizer tray",
+        "With Yasser on the train",
+        "Borrowed by the maintenance team to tighten a radiator valve",
+        "Hanging on the reception hook"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "أوضح الأستاذ رامي أن فريق الصيانة استعاره لشدّ صمام المدفأة.",
+      "explanationEn": "Mr. Rami says maintenance borrowed it to tighten the radiator valve."
+    },
+    {
+      "id": "b1-05-q5",
+      "questionEn": "Which sentence expresses logical impossibility correctly?",
+      "questionAr": "أي جملة تعبّر عن الاستحالة المنطقية بشكل صحيح؟",
+      "options": [
+        "He left yesterday, so he mustn't have the keys.",
+        "He left yesterday, so he can't have the keys.",
+        "He left yesterday, so he might must have them.",
+        "He left yesterday, so he must can't have them."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "نستخدم can't للاستنتاج المنفي المستحيل (ولا نستخدم mustn't للاستنتاج).",
+      "explanationEn": "Always use can't (never mustn't) to express logical impossibility.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-05-q6",
+      "questionEn": "Complete the deduction: The room is warm, so maintenance ___ almost done.",
+      "questionAr": "أكمل الاستنتاج: The room is warm, so maintenance ___ almost done.",
+      "options": [
+        "must be",
+        "can't be",
+        "mustn't be",
+        "might to be"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "وجود دليل واضح (دفء الغرفة) يجعلنا نستخدم must be لليقين الإيجابي.",
+      "explanationEn": "Strong evidence (a warm room) calls for must be.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-05-q7",
+      "questionEn": "Which modal shows an open possibility (about 50%)?",
+      "questionAr": "أي فعل ناقص يعبر عن احتمال مفتوح غير مؤكد؟",
+      "options": [
+        "The keys must be inside.",
+        "The keys can't be inside.",
+        "The keys might be inside.",
+        "The keys mustn't be inside."
+      ],
+      "correctIndex": 2,
+      "explanationAr": "نستخدم might (أو could) للتعبير عن احتمال غير مؤكد.",
+      "explanationEn": "Might (or could) expresses an open possibility.",
+      "testsGrammar": true
+    }
+  ]
+}

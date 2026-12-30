@@ -1,0 +1,146 @@
+{
+  "bookId": "wizard_of_oz_a2",
+  "mode": "book",
+  "questions": [
+    {
+      "id": "wizard_of_oz_a2_q1",
+      "questionEn": "How did Dorothy first arrive in the Land of Oz?",
+      "questionAr": "كيف وصلت دوروثي لأول مرة إلى أرض أوز؟",
+      "options": [
+        "By a flying carpet",
+        "By a cyclone carrying her house",
+        "On the back of a lion",
+        "Following a yellow brick road"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The text states that a cyclone carried Dorothy's house far over the great desert into the magical Land of Oz.",
+      "explanationAr": "تنص القصة على أن إعصاراً حمل منزل دوروثي بعيداً فوق الصحراء الكبرى إلى أرض أوز السحرية."
+    },
+    {
+      "id": "wizard_of_oz_a2_q2",
+      "questionEn": "What did the Scarecrow wish to receive from the Wizard of Oz?",
+      "questionAr": "ما الذي كان يطمح Scarecrow في الحصول عليه من ساحر أوز؟",
+      "options": [
+        "A warm heart",
+        "A brave lion",
+        "A clever brain",
+        "A pair of silver shoes"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Dorothy suggested that the Wizard of Oz could give the Scarecrow brains.",
+      "explanationAr": "اقترحت دوروثي أن ساحر أوز يمكنه أن يمنح Scarecrow عقلًا ذكياً."
+    },
+    {
+      "id": "wizard_of_oz_a2_q3",
+      "questionEn": "Why was the Tin Woodman frozen when Dorothy found him?",
+      "questionAr": "لماذا كان رجل القصدير متجداً عندما وجدته دوروثي؟",
+      "options": [
+        "The rain caused his joints to rust",
+        "He fell asleep in the poppy field",
+        "The Wicked Witch cast a spell on him",
+        "He was made of cold silver metal"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "The Tin Woodman explained that rain had caught him there nearly a year ago and rusted his joints.",
+      "explanationAr": "أوضح رجل القصدير أن المطر أمسك به هناك منذ ما يقرب من عام وجعل مفاصله تصدأ."
+    },
+    {
+      "id": "wizard_of_oz_a2_q4",
+      "questionEn": "How did the Lion really feel despite his loud roars?",
+      "questionAr": "كيف كان شعور الأسد الحقيقي على الرغم من زئيره العالي؟",
+      "options": [
+        "Angry and mean",
+        "Brave and fearless",
+        "Terribly afraid of almost everything",
+        "Eager to fight the Wicked Witch"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "The Lion sighed that he roared loudly to keep creatures away because he was terribly afraid of almost everything.",
+      "explanationAr": "تنهد الأسد قائلاً إنه يزأر بصوت عالٍ لإبعاد المخلوقات لأنه خائف بشكل فظيع من كل شيء تقريبا."
+    },
+    {
+      "id": "wizard_of_oz_a2_q5",
+      "questionEn": "How did the travelers cross the wide rocky ravine?",
+      "questionAr": "كيف عبر المسافرون الوادي الصخري العريض؟",
+      "options": [
+        "They flew across on winged monkeys",
+        "The Tin Woodman chopped down a tall tree to make a bridge",
+        "They used a hot air balloon",
+        "They swam across the rushing water"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The Scarecrow suggested that if the Tin Woodman chopped down a tall tree beside the cliff, it would bridge across.",
+      "explanationAr": "اقترح Scarecrow أنه إذا قطع رجل القصدير شجرة طويلة بجانب الجرف، فسوف تصبح جسراً يعبرونه."
+    },
+    {
+      "id": "wizard_of_oz_a2_q6",
+      "questionEn": "What happened to Dorothy and the Lion in the poppy field?",
+      "questionAr": "ماذا حدث لدورثي والأسد في حقل شقائق النعمان؟",
+      "options": [
+        "They found the Emerald City",
+        "They fell fast asleep from the sweet scent",
+        "They met Glinda the Good Witch",
+        "They lost their silver shoes"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The sweet drowsy scent of the poppies caused Dorothy and the massive Lion to fall fast asleep.",
+      "explanationAr": "رائحة شقائق النعمان الحلوة والنعاس جعلت دوروثي والأسد الضخم يغقان في نوم عميق."
+    },
+    {
+      "id": "wizard_of_oz_a2_q7",
+      "questionEn": "What did the guardian at the gates of the Emerald City give to the travelers?",
+      "questionAr": "ماذا أعطى حارس بوابة مدينة الزمرد للمسافرين؟",
+      "options": [
+        "A brass oil can",
+        "Emerald-tinted spectacles",
+        "A woven vine rope",
+        "A golden cap"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The guardian handed each traveler a neat pair of emerald-tinted spectacles so the city's brilliance wouldn't dazzle their eyes.",
+      "explanationAr": "أعطى الحارس كل مسافر نظارات ذات لون زمردي حتى لا تبهر تألق المدينة أعينهم."
+    },
+    {
+      "id": "wizard_of_oz_a2_q8",
+      "questionEn": "How was the Wicked Witch defeated?",
+      "questionAr": "كيف هزمت الساحرة الشريرة؟",
+      "options": [
+        "Dorothy splashed a bucket of clean rainwater on her",
+        "The Scarecrow used his clever brain",
+        "The winged monkeys took her away",
+        "She fell asleep in the poppy field"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "Without thinking of magic, Dorothy scooped up a bucket of clean rainwater and splashed it across the grumpy Witch.",
+      "explanationAr": "دون التفكير في السحر، التقطت دوروثي دلواً من مياه الأمطار النظيفة ورشته عبر الساحرة الغاضبة."
+    },
+    {
+      "id": "wizard_of_oz_a2_q9",
+      "questionEn": "Who was the Great and Powerful Wizard of Oz really?",
+      "questionAr": "من كان ساحر أوز العظيم والقوي حقاً؟",
+      "options": [
+        "A wicked old witch",
+        "A giant flaming monster",
+        "A kindly little bald gentleman with painted cardboard props",
+        "Glinda the Good Witch of the South"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "When the green curtain slid aside, there was no giant monster, only a kindly little bald gentleman beside painted cardboard props.",
+      "explanationAr": "عندما انزلق الستار الأخضر جانباً، لم يكن هناك وحش عملاق، بل رجل أصلع طيب بجانب دعائم من الورق المقوى المرسوم."
+    },
+    {
+      "id": "wizard_of_oz_a2_q10",
+      "questionEn": "How did Dorothy finally return home to Kansas?",
+      "questionAr": "كيف عادت دوروثي في النهاية إلى منزلها في كانساس؟",
+      "options": [
+        "By flying in Oscar's silk balloon",
+        "By clicking the heels of her silver shoes together three times",
+        "By following the yellow brick road backwards",
+        "By riding on the back of the Cowardly Lion"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Glinda explained that clicking the heels of her silver shoes together three times would carry her anywhere she wished.",
+      "explanationAr": "أوضحت جليندا أن النقر بكعبي حذائها الفضي معاً ثلاث مرات سيأخذها إلى أي مكان تريده."
+    }
+  ]
+}

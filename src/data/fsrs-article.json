@@ -1,0 +1,45 @@
+[
+  {
+    "index": 0,
+    "title": "How to Remember What You Learn: The Smart Way",
+    "titleAr": "How to Remember What You Learn: The Smart Way",
+    "paragraphs": [
+      {
+        "index": 0,
+        "text": "Every language learner has faced the frustration of memorizing vocabulary only to forget it a few days later. This phenomenon is not a personal failure; it is the natural consequence of human memory design, first systematically mapped by the German psychologist Hermann Ebbinghaus in 1885. Ebbinghaus discovered that without active reinforcement, memory retention decays exponentially over time—a concept known as the Forgetting Curve."
+      },
+      {
+        "index": 1,
+        "text": "To bypass the forgetting curve, researchers developed Spaced Repetition Systems (SRS). These systems schedule reviews of vocabulary cards at increasing intervals, targeting reviews just as a card is about to be forgotten. For decades, the undisputed gold standard for scheduling was the SuperMemo-2 (SM-2) algorithm, created by Polish researcher Piotr Wozniak in the late 1980s. SM-2 determined review intervals based on a constant multiplier called the Ease Factor, which adjusted dynamically depending on user feedback."
+      },
+      {
+        "index": 2,
+        "text": "While SM-2 revolutionized digital flashcards and powered popular applications like Anki for over thirty years, it has significant theoretical limitations. The algorithm relies on rigid, pre-defined formulas that do not adapt to individual memory variations. Furthermore, SM-2 suffers from the Ease Factor trap; if a user rates a card as difficult, the Ease Factor drops permanently, causing the card to appear too frequently even after the user has successfully mastered it, leading to review fatigue."
+      },
+      {
+        "index": 3,
+        "text": "To solve these inefficiencies, open-source developer Jarrett Ye introduced the Free Spaced Repetition Scheduler (FSRS) in 2022. Unlike SM-2, FSRS is based on the modern three-component memory model proposed by cognitive science, which represents memory using three values: Difficulty, Stability, and Retrievability (known as the DSR model). Difficulty represents how hard a piece of information is to grasp; Stability measures how quickly the memory decays; and Retrievability represents the probability of recalling the information at a given moment."
+      },
+      {
+        "index": 4,
+        "text": "At the mathematical heart of FSRS is the exponential memory decay formula: Retrievability equals two raised to the power of negative t divided by S, where t is the elapsed time in days since the last review, and S is the memory Stability. In symbols, this is written as R = 2^(-t/S). When Retrievability drops to a target rate (typically 90%), the system schedules the next review, as this represents the optimal moment to reinforce the neural pathway with minimum effort."
+      },
+      {
+        "index": 5,
+        "text": "Each time a user reviews a card and provides feedback (Again, Hard, Good, or Easy), FSRS updates the Difficulty and Stability values using a set of optimized parameters. If the review is successful, Stability increases, meaning the memory decays slower, and the next interval will be longer. If the review fails (Again), Stability drops, and the card is scheduled for immediate re-learning."
+      },
+      {
+        "index": 6,
+        "text": "The superiority of FSRS over SM-2 is not just theoretical; it is backed by large-scale empirical data. In comparison benchmarks analyzing millions of review logs, researchers evaluated schedulers using Logarithmic Loss (LogLoss) and Root Mean Square Error (RMSE). The results showed that FSRS reduces LogLoss by thirty to forty percent compared to SM-2. This indicates that FSRS predicts a user's probability of recall with far greater scientific accuracy."
+      },
+      {
+        "index": 7,
+        "text": "For language learners, the practical benefit of FSRS is immense. Because the scheduler is customized to individual memory performance, it eliminates unnecessary reviews of easy cards while ensuring difficult cards are reviewed at the precise moment of vulnerability. Empirical studies show that transitioning from SM-2 to FSRS can reduce the daily review workload by up to thirty percent while maintaining the same target retention rate."
+      },
+      {
+        "index": 8,
+        "text": "As cognitive science and machine learning converge, FSRS represents a major milestone in educational technology. By replacing simple heuristic calculations with a mathematically sound model of memory decay, ChunkMaster utilizes FSRS to maximize vocabulary retention, allowing learners to build a massive English vocabulary library with the highest possible efficiency."
+      }
+    ]
+  }
+]

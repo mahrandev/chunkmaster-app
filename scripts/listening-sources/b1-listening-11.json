@@ -1,0 +1,398 @@
+{
+  "id": "b1-listening-11",
+  "level": "B1",
+  "orderInLevel": 11,
+  "titleAr": "جولة تفقدية في مركز شباب قيد التطوير",
+  "titleEn": "Touring a Renovated Community Center",
+  "scenarioAr": "تقود المعمارية ياسمين جولة تفقدية مع مدير العمليات داود ومهندس الموقع مصطفى ومنسقة المجتمع جنى داخل مركز الشباب. يستعرضون ما تم إنجازه، وما يجري إصلاحه حالياً، وما سيُفتتح الشهر القادم، قبل أن يكتشفوا تأخر فحص طفايات الحريق.",
+  "scenarioEn": "Project architect Yasmin leads operations director Mr. Dawoud, site engineer Mostafa, and coordinator Jana through a renovated community center. They review finished upgrades, ongoing work, and next month's launch, then catch an overlooked fire-alarm inspection that must be completed before opening.",
+  "shortScenarioAr": "يتفقد أربعة أعضاء أعمال تجديد مركز شباب قبل موعد افتتاحه الرسمي.",
+  "shortScenarioEn": "Four team members inspect renovations inside a community center before reopening.",
+  "topicAr": "توسيع المبني للمجهول (المستمر، التام، المستقبل، والأفعال الناقصة)",
+  "shortTopicEn": "Passive Voice Across Tenses",
+  "shortTopicAr": "توسيع المبني للمجهول",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Eng. Yasmin",
+      "roleEn": "Project Architect",
+      "roleAr": "معمارية المشروع",
+      "voice": "athena",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Mr. Dawoud",
+      "roleEn": "Operations Director",
+      "roleAr": "مدير العمليات",
+      "voice": "zeus",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Mostafa",
+      "roleEn": "Site Engineer",
+      "roleAr": "مهندس الموقع",
+      "voice": "hyperion",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "D",
+      "name": "Jana",
+      "roleEn": "Community Coordinator",
+      "roleAr": "منسقة المجتمع",
+      "voice": "luna",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b1-11-t1",
+      "speaker": "A",
+      "text": "Welcome inside! Please remember that safety helmets must be worn across the east wing.",
+      "translationAr": "أهلاً بكم بالداخل! تذكروا من فضلكم أنه يجب ارتداء خوذات السلامة في الجناح الشرقي."
+    },
+    {
+      "id": "b1-11-t2",
+      "speaker": "B",
+      "text": "The lobby looks bright already! When were these acoustic ceiling panels installed?",
+      "translationAr": "يبدو الردهة مشرقة بالفعل! متى رُكّبت ألواح السقف العازلة للصوت هذه؟"
+    },
+    {
+      "id": "b1-11-t3",
+      "speaker": "C",
+      "text": "They have already been installed, and the old wiring had been removed before Tuesday.",
+      "translationAr": "لقد تم تركيبها بالفعل، وكانت الأسلاك القديمة قد أزيلت قبل يوم الثلاثاء."
+    },
+    {
+      "id": "b1-11-t4",
+      "speaker": "D",
+      "text": "Great! Why is the youth reading hall still covered in plastic sheets right now?",
+      "translationAr": "رائع! لماذا لا تزال قاعة قراءة الشباب مغطاة بالألواح البلاستيكية الآن؟"
+    },
+    {
+      "id": "b1-11-t5",
+      "speaker": "A",
+      "text": "Because the north wall is being painted today, and the wooden floor is being sealed tomorrow.",
+      "translationAr": "لأن الجدار الشمالي يُدهن اليوم، والأرضية الخشبية ستُطلى بالورنيش غداً."
+    },
+    {
+      "id": "b1-11-t6",
+      "speaker": "B",
+      "text": "Fair enough. Notice the main staircase—our steps were being repaired when I visited last Friday.",
+      "translationAr": "مقبول تماماً. لاحظوا الدرج الرئيسي، فقد كانت درجاته قيد الإصلاح عندما زرت المكان الجمعة الماضية."
+    },
+    {
+      "id": "b1-11-t7",
+      "speaker": "C",
+      "text": "Right! All twenty steps have now been reinforced by a specialized local carpentry team.",
+      "translationAr": "صحيح! لقد دُعّمت الدرجات العشرون كلها الآن على يد فريق نجارة محلي متخصص."
+    },
+    {
+      "id": "b1-11-t8",
+      "speaker": "D",
+      "text": "Wonderful! Will the computer lab be opened in time for our summer coding camp?",
+      "translationAr": "رائع! هل سيُفتتح معمل الحاسوب في الوقت المناسب لمعسكر البرمجة الصيفي؟"
+    },
+    {
+      "id": "b1-11-t9",
+      "speaker": "A",
+      "text": "Yes, twenty laptops will be delivered next Monday, and the network ports will be tested immediately.",
+      "translationAr": "نعم، سيُسلَّم عشرون حاسوباً الاثنين القادم، وستُختبر منافذ الشبكة فوراً."
+    },
+    {
+      "id": "b1-11-t10",
+      "speaker": "B",
+      "text": "Wait—what about the fire alarms on the second floor? Have they been inspected yet?",
+      "translationAr": "لحظة، ماذا عن أجهزة إنذار الحريق في الطابق الثاني؟ هل فُحصت بعد؟"
+    },
+    {
+      "id": "b1-11-t11",
+      "speaker": "C",
+      "text": "Oh no—let me check my binder. The extinguishers were tagged, but the hallway alarms haven't been checked yet!",
+      "translationAr": "يا إلهي—دعني أراجع ملفي. الطفايات وُضع عليها الوسم، لكن إنذارات الممر لم تُفحص بعد!"
+    },
+    {
+      "id": "b1-11-t12",
+      "speaker": "A",
+      "text": "Good catch, Mr. Dawoud. Every alarm sensor should be tested before the city permit can be signed.",
+      "translationAr": "ملاحظة ممتازة يا أستاذ داود. يجب اختبار كل مستشعر إنذار قبل أن يُوقّع تصريح المدينة."
+    },
+    {
+      "id": "b1-11-t13",
+      "speaker": "D",
+      "text": "Can the inspection be scheduled for tomorrow morning so our opening invitations aren't delayed?",
+      "translationAr": "هل يمكن جدولة الفحص صباح الغد حتى لا تتأخر دعوات الافتتاح؟"
+    },
+    {
+      "id": "b1-11-t14",
+      "speaker": "C",
+      "text": "Absolutely! The safety contractor is already on site, and a full report will be submitted by noon.",
+      "translationAr": "بكل تأكيد! مقاول السلامة موجود بالفعل في الموقع، وسيُقدَّم تقرير كامل بحلول الظهر."
+    },
+    {
+      "id": "b1-11-t15",
+      "speaker": "B",
+      "text": "Thank you for acting fast. Have the accessibility ramps been approved by the inspector?",
+      "translationAr": "شكراً لك على التصرف السريع. هل اعتمد المفتش منحدرات ذوي الهمم؟"
+    },
+    {
+      "id": "b1-11-t16",
+      "speaker": "A",
+      "text": "Yes, both side ramps were approved yesterday, and clear handrails are being mounted right now.",
+      "translationAr": "نعم، اعتُمد المنحدران الجانبيان أمس، وتُركَّب الدرابزينات الواضحة الآن."
+    },
+    {
+      "id": "b1-11-t17",
+      "speaker": "D",
+      "text": "And where should the printed schedule banners be hung for opening weekend?",
+      "translationAr": "وأين يجب تعليق لافتات الجدول المطبوعة لعطلة الافتتاح؟"
+    },
+    {
+      "id": "b1-11-t18",
+      "speaker": "B",
+      "text": "They can be placed beside the front garden gate where passing families spot them easily.",
+      "translationAr": "يمكن وضعها بجانب بوابة الحديقة الأمامية حيث تراها العائلات المارة بسهولة."
+    },
+    {
+      "id": "b1-11-t19",
+      "speaker": "A",
+      "text": "Everything is falling into place! Next month, the whole neighborhood will be welcomed back here.",
+      "translationAr": "كل شيء يسير نحو الكمال! الشهر القادم سيُرحَّب بالحي كله من جديد هنا."
+    },
+    {
+      "id": "b1-11-t20",
+      "speaker": "D",
+      "text": "I'll draft the announcement tonight—all updated dates have already been confirmed with our volunteers!",
+      "translationAr": "سأكتب مسودة الإعلان الليلة—لقد تأكدت جميع المواعيد المحدثة مع متطوعينا بالفعل!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Form continuous, perfect, future, and modal passive sentences with the correct form of be.",
+    "roleAr": "تُستخدم لتكوين المبني للمجهول في الأزمنة المستمرة والتامة والمستقبل ومع الأفعال الناقصة.",
+    "topicEn": "Passive Voice Expansion (Continuous, Perfect, Future & Modals)",
+    "topicAr": "توسيع المبني للمجهول (المستمر، التام، المستقبل، والأفعال الناقصة)",
+    "patternFormula": "Continuous: is/are/was/were being + PP | Perfect: have/has/had been + PP | Future: will be + PP | Modal: must/should/can + be + PP",
+    "explanationAr": "يتكون المبني للمجهول دائماً من (فعل be في الزمن المناسب + التصريف الثالث PP): (1) المستمر يحتاج إلزامياً إلى being: The north wall is being painted / our steps were being repaired (لا تحذف being!). (2) التام يحتاج إلزامياً إلى been: have already been installed / had been removed / haven't been checked (لا تحذف been!). (3) المستقبل: will be delivered / will be welcomed. (4) الأفعال الناقصة: safety helmets must be worn / every sensor should be tested / can be placed. ونستخدم by + الفاعل فقط عندما يكون المنفذ مهماً لإضافة معلومة (by a specialized carpentry team)، ونُغفِله عندما يكون بديهياً أو غير معروف.",
+    "explanationEn": "Every passive form uses a form of be + past participle: (1) Continuous passive ALWAYS needs being: is being painted, were being repaired. (2) Perfect passive ALWAYS needs been: have already been installed, had been removed, haven't been checked. (3) Future passive: will be delivered. (4) Modal passive: must be worn, should be tested, can be placed. Only add by + person when naming the doer gives useful information.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "safety helmets must be worn",
+        "noteAr": "مجهول مع فعل ناقص: must + be + التصريف الثالث worn.",
+        "noteEn": "Modal passive: must + be + past participle (worn)."
+      },
+      {
+        "segmentIndex": 2,
+        "highlight": "have already been installed ... had been removed",
+        "noteAr": "مجهول تام: نستخدم been قبل التصريف الثالث في الحاضر التام والماضي التام.",
+        "noteEn": "Perfect passive requires been before the past participle."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "is being painted",
+        "noteAr": "مجهول مستمر: لا بد من وجود being للحدث الجاري الآن.",
+        "noteEn": "Continuous passive requires being for work happening right now."
+      },
+      {
+        "segmentIndex": 8,
+        "highlight": "will be delivered",
+        "noteAr": "مجهول في المستقبل: will + be + التصريف الثالث.",
+        "noteEn": "Future passive uses will + be + past participle."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "safety helmets",
+      "ipa": "/ˈseɪfti ˈhelmɪts/",
+      "meaningEn": "hard hats worn to protect your head at a work site",
+      "meaningAr": "خوذات السلامة",
+      "wordType": "noun phrase",
+      "example": "Safety helmets must be worn inside the east wing."
+    },
+    {
+      "chunk": "acoustic panels",
+      "ipa": "/əˈkuːstɪk ˈpænəlz/",
+      "meaningEn": "wall or ceiling boards that reduce echo and noise",
+      "meaningAr": "ألواح عازلة للصوت",
+      "wordType": "noun phrase",
+      "example": "Acoustic ceiling panels make the lobby quieter."
+    },
+    {
+      "chunk": "plastic sheets",
+      "ipa": "/ˈplæstɪk ʃiːts/",
+      "meaningEn": "thin plastic covers protecting floors or furniture from paint",
+      "meaningAr": "ألواح بلاستيكية واقية",
+      "wordType": "noun phrase",
+      "example": "Painters covered the desks with plastic sheets."
+    },
+    {
+      "chunk": "main staircase",
+      "ipa": "/meɪn ˈsterkeɪs/",
+      "meaningEn": "the primary set of stairs connecting floors",
+      "meaningAr": "الدرج الرئيسي",
+      "wordType": "noun phrase",
+      "example": "The main staircase has been reinforced."
+    },
+    {
+      "chunk": "network ports",
+      "ipa": "/ˈnetwɜːrk pɔːrts/",
+      "meaningEn": "wall sockets that connect computers to the internet",
+      "meaningAr": "منافذ الشبكة",
+      "wordType": "noun phrase",
+      "example": "All network ports will be tested on Monday."
+    },
+    {
+      "chunk": "fire alarms",
+      "ipa": "/ˈfaɪər əˈlɑːrmz/",
+      "meaningEn": "loud warning devices that detect smoke or fire",
+      "meaningAr": "أجهزة إنذار الحريق",
+      "wordType": "noun phrase",
+      "example": "The hallway fire alarms haven't been checked yet."
+    },
+    {
+      "chunk": "city permit",
+      "ipa": "/ˈsɪti ˈpɜːrmɪt/",
+      "meaningEn": "official government approval allowing a building to open",
+      "meaningAr": "تصريح المدينة الرسمي",
+      "wordType": "noun phrase",
+      "example": "Alarms must pass before the city permit is signed."
+    },
+    {
+      "chunk": "safety contractor",
+      "ipa": "/ˈseɪfti ˈkɑːntræktər/",
+      "meaningEn": "an outside specialist hired to inspect safety systems",
+      "meaningAr": "مقاول السلامة",
+      "wordType": "noun phrase",
+      "example": "The safety contractor is already on site."
+    },
+    {
+      "chunk": "accessibility ramps",
+      "ipa": "/əkˌsesəˈbɪləti ræmps/",
+      "meaningEn": "sloped walkways for wheelchairs and strollers",
+      "meaningAr": "منحدرات ذوي الهمم",
+      "wordType": "noun phrase",
+      "example": "Both accessibility ramps were approved yesterday."
+    },
+    {
+      "chunk": "falling into place",
+      "ipa": "/ˈfɔːlɪŋ ˈɪntuː pleɪs/",
+      "meaningEn": "coming together smoothly as planned",
+      "meaningAr": "يسير نحو الاكتمال بسلاسة",
+      "wordType": "idiom",
+      "example": "Everything is finally falling into place before opening."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b1-11-q1",
+      "questionEn": "Why is the youth reading hall covered in plastic sheets?",
+      "questionAr": "لماذا تغطي الألواح البلاستيكية قاعة قراءة الشباب؟",
+      "options": [
+        "Because the roof is leaking",
+        "The north wall is being painted today",
+        "The laptops are stored inside",
+        "A festival is happening there"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت ياسمين إن الجدار الشمالي يُدهن اليوم والأرضية ستُطلى غداً.",
+      "explanationEn": "Yasmin explains the north wall is being painted today and the floor sealed tomorrow."
+    },
+    {
+      "id": "b1-11-q2",
+      "questionEn": "What unfinished safety check does Mr. Dawoud notice?",
+      "questionAr": "ما فحص السلامة غير المكتمل الذي ينتبه له الأستاذ داود؟",
+      "options": [
+        "Safety helmets are missing",
+        "The hallway fire alarms haven't been checked yet",
+        "The staircase has no steps",
+        "The ramps were rejected"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "اكتشفوا أن أجهزة إنذار الحريق في ممر الطابق الثاني لم تُفحص بعد.",
+      "explanationEn": "They find that while extinguishers were tagged, the hallway fire alarms haven't been checked yet."
+    },
+    {
+      "id": "b1-11-q3",
+      "questionEn": "Who asks whether the computer lab will open in time for the summer coding camp?",
+      "questionAr": "من يسأل إن كان معمل الحاسوب سيُفتح في موعد معسكر البرمجة الصيفي؟",
+      "options": [
+        "Eng. Yasmin",
+        "Mr. Dawoud",
+        "Mostafa",
+        "Jana, the community coordinator"
+      ],
+      "correctIndex": 3,
+      "explanationAr": "جنى منسقة المجتمع هي التي سألت عن افتتاح معمل الحاسوب للمعسكر الصيفي.",
+      "explanationEn": "Jana asks if the computer lab will be opened in time for the summer coding camp."
+    },
+    {
+      "id": "b1-11-q4",
+      "questionEn": "Where will the schedule banners be placed for opening weekend?",
+      "questionAr": "أين ستوضع لافتات الجدول لعطلة الافتتاح؟",
+      "options": [
+        "On the roof",
+        "Inside the east hallway",
+        "Beside the front garden gate",
+        "Behind the computer desks"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قال الأستاذ داود إنه يمكن وضعها بجانب بوابة الحديقة الأمامية لتراها العائلات.",
+      "explanationEn": "Mr. Dawoud says they can be placed beside the front garden gate."
+    },
+    {
+      "id": "b1-11-q5",
+      "questionEn": "Choose the correct continuous passive: The north wall ___ right now.",
+      "questionAr": "اختر المجهول المستمر الصحيح: The north wall ___ right now.",
+      "options": [
+        "is painting",
+        "is painted",
+        "is being painted",
+        "has been painting"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "للمبني للمجهول المستمر الجاري الآن نحتاج is + being + التصريف الثالث.",
+      "explanationEn": "Continuous passive requires is + being + past participle: is being painted.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-11-q6",
+      "questionEn": "Complete the perfect passive: The hallway alarms ___ yet.",
+      "questionAr": "أكمل المجهول التام: The hallway alarms ___ yet.",
+      "options": [
+        "haven't checked",
+        "haven't been checked",
+        "weren't being checked",
+        "don't check"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "في المضارع التام المبني للمجهول مع yet لا بد من وجود been: haven't been checked.",
+      "explanationEn": "Present perfect passive requires been: haven't been checked.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-11-q7",
+      "questionEn": "Choose the correct modal passive: Safety helmets ___ inside the east wing.",
+      "questionAr": "اختر المجهول مع الفعل الناقص: Safety helmets ___ inside the east wing.",
+      "options": [
+        "must wear",
+        "must be worn",
+        "must been worn",
+        "must wearing"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "بعد الأفعال الناقصة مثل must نضع be + التصريف الثالث: must be worn.",
+      "explanationEn": "Modal passive uses modal + be + past participle: must be worn.",
+      "testsGrammar": true
+    }
+  ]
+}

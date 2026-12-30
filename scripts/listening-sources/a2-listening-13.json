@@ -1,0 +1,406 @@
+{
+  "id": "a2-listening-13",
+  "level": "A2",
+  "orderInLevel": 13,
+  "titleAr": "البحث عن ركن هادئ في مساحة العمل المشتركة",
+  "titleEn": "Checking a Quiet Co-Working Space",
+  "scenarioAr": "بعد انتهاء فعالية في مساحة عمل مشتركة، يبحث ياسين ورنا عن مكان هادئ لمكالمة عميل في الرابعة. المقهى مغلق ومكتب الاستقبال فارغ، ثم يشير سامي الباريستا إلى هدى مديرة المساحة، التي تخبرهما أن الطابق الثاني هادئ تماماً، وقبل المكالمة يحضر لهما سامي شاياً ساخناً.",
+  "scenarioEn": "After an event ends at a co-working space, Yassin and Rana look for a quiet place for a client call at four. The café is closed and the front desk is empty, then barista Sami points them to community manager Huda, who tells them the second floor is completely quiet, and before the call Sami brings them hot tea.",
+  "shortScenarioAr": "يبحث ياسين ورنا في مساحة عمل مشتركة عن ركن هادئ لمكالمة عميل.",
+  "shortScenarioEn": "At a co-working space, Yassin and Rana search for a quiet spot for a client call.",
+  "topicAr": "الضمائر غير المحددة (some- / any- / no- / every-) ومطابقة الفعل المفرد",
+  "shortTopicEn": "Indefinite Pronouns",
+  "shortTopicAr": "الضمائر غير المحددة",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Yassin",
+      "roleEn": "Project Manager",
+      "roleAr": "مدير المشاريع",
+      "voice": "orion",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Rana",
+      "roleEn": "Junior Designer",
+      "roleAr": "مصممة مبتدئة",
+      "voice": "luna",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Huda",
+      "roleEn": "Community Manager",
+      "roleAr": "مديرة مساحة العمل المشتركة",
+      "voice": "athena",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "D",
+      "name": "Sami",
+      "roleEn": "Barista",
+      "roleAr": "باريستا المقهى",
+      "voice": "arcas",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a2-13-t1",
+      "speaker": "A",
+      "text": "Rana, the event is finally over. Everyone is leaving now.",
+      "translationAr": "رنا، انتهت الفعالية أخيراً. الجميع يغادرون الآن."
+    },
+    {
+      "id": "a2-13-t2",
+      "speaker": "B",
+      "text": "Good. I need somewhere quiet for our client call at four.",
+      "translationAr": "جيد. أحتاج مكاناً هادئاً لمكالمة العميل في الرابعة."
+    },
+    {
+      "id": "a2-13-t3",
+      "speaker": "A",
+      "text": "Is there anything free on this floor?",
+      "translationAr": "هل يوجد أي شيء متاح في هذا الطابق؟"
+    },
+    {
+      "id": "a2-13-t4",
+      "speaker": "B",
+      "text": "I don't see anyone near the windows. Wait, someone is still cleaning over there.",
+      "translationAr": "لا أرى أحداً قرب النوافذ. لحظة، هناك شخص ما لا يزال ينظف هناك."
+    },
+    {
+      "id": "a2-13-t5",
+      "speaker": "A",
+      "text": "Let's check the front desk. Maybe somebody knows about the quiet rooms.",
+      "translationAr": "لنفحص مكتب الاستقبال. ربما يعرف شخص ما شيئاً عن الغرف الهادئة."
+    },
+    {
+      "id": "a2-13-t6",
+      "speaker": "B",
+      "text": "No one is there. Look, the desk is empty.",
+      "translationAr": "لا يوجد أحد هناك. انظر، المكتب فارغ."
+    },
+    {
+      "id": "a2-13-t7",
+      "speaker": "A",
+      "text": "Hmm. Is there a socket anywhere? My laptop is almost dead.",
+      "translationAr": "همم. هل يوجد مقبس كهرباء في أي مكان؟ بطارية حاسوبي شبه فارغة."
+    },
+    {
+      "id": "a2-13-t8",
+      "speaker": "B",
+      "text": "There's nothing near this table. Let's check the café.",
+      "translationAr": "لا يوجد شيء قرب هذه الطاولة. لنفحص المقهى."
+    },
+    {
+      "id": "a2-13-t9",
+      "speaker": "D",
+      "text": "Hi! Sorry, the café is closed until four. Everything is still packed away.",
+      "translationAr": "مرحباً! عذراً، المقهى مغلق حتى الرابعة. كل شيء لا يزال مرصوصاً في الصناديق."
+    },
+    {
+      "id": "a2-13-t10",
+      "speaker": "A",
+      "text": "Oh no. We only need somewhere quiet and a socket for two laptops.",
+      "translationAr": "أوه لا. نحتاج فقط مكاناً هادئاً ومقبساً لحاسوبين محمولين."
+    },
+    {
+      "id": "a2-13-t11",
+      "speaker": "D",
+      "text": "Nothing in the café is open yet, but Huda at the front desk can help. There she is!",
+      "translationAr": "لا شيء في المقهى مفتوح بعد، لكن هدى في مكتب الاستقبال يمكنها المساعدة. ها هي ذي!"
+    },
+    {
+      "id": "a2-13-t12",
+      "speaker": "C",
+      "text": "Hello! Sorry, is anyone in the small meeting room?",
+      "translationAr": "مرحباً! عذراً، هل يوجد أحد في غرفة الاجتماعات الصغيرة؟"
+    },
+    {
+      "id": "a2-13-t13",
+      "speaker": "A",
+      "text": "We didn't see anybody. And the front desk was empty.",
+      "translationAr": "لم نرَ أي شخص. ومكتب الاستقبال كان فارغاً."
+    },
+    {
+      "id": "a2-13-t14",
+      "speaker": "C",
+      "text": "That's because everyone is in the garden. The second floor is quiet, and nothing is happening there.",
+      "translationAr": "هذا لأن الجميع في الحديقة. الطابق الثاني هادئ، ولا شيء يحدث هناك."
+    },
+    {
+      "id": "a2-13-t15",
+      "speaker": "B",
+      "text": "Perfect. Is there anything we should know about the Wi-Fi or the printer?",
+      "translationAr": "ممتاز. هل هناك أي شيء يجب أن نعرفه عن الواي فاي أو الطابعة؟"
+    },
+    {
+      "id": "a2-13-t16",
+      "speaker": "C",
+      "text": "Everything is ready. Someone will bring you the code and the password in five minutes.",
+      "translationAr": "كل شيء جاهز. سيجلب لكم أحدهم الرمز وكلمة المرور خلال خمس دقائق."
+    },
+    {
+      "id": "a2-13-t17",
+      "speaker": "A",
+      "text": "Thank you! And is there anywhere upstairs to get something warm?",
+      "translationAr": "شكراً لك! وهل يوجد في الأعلى أي مكان للحصول على شيء ساخن؟"
+    },
+    {
+      "id": "a2-13-t18",
+      "speaker": "C",
+      "text": "Sami is opening the café now. He can bring you something warm.",
+      "translationAr": "سامي يفتح المقهى الآن. يمكنه أن يجلب لكما شيئاً ساخناً."
+    },
+    {
+      "id": "a2-13-t19",
+      "speaker": "D",
+      "text": "Would you like something warm? I have two hot teas here.",
+      "translationAr": "هل ترغبان في شيء ساخن؟ لديّ كوبا شاي ساخن هنا."
+    },
+    {
+      "id": "a2-13-t20",
+      "speaker": "B",
+      "text": "Yes, please! Thank you, Sami. Everyone is so helpful here today.",
+      "translationAr": "نعم من فضلك! شكراً يا سامي. الجميع متعاونون جداً هنا اليوم."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Talk about unspecified people, things, or places and agree correctly with singular verbs.",
+    "roleAr": "تُستخدم للحديث عن أشخاص أو أشياء أو أماكن غير محددة مع مطابقة الفعل المفرد.",
+    "topicEn": "Indefinite Pronouns (some- / any- / no- / every-) & Singular Verb Agreement",
+    "topicAr": "الضمائر غير المحددة (some- / any- / no- / every-) ومطابقة الفعل المفرد",
+    "patternFormula": "someone/somebody, something, somewhere (affirmative, offers, requests) | anyone/anybody, anything, anywhere (negatives & questions) | no one/nobody, nothing, nowhere (+ affirmative verb) | everyone/everybody, everything, everywhere + Singular Verb | pronoun + adjective (something warm, somewhere quiet)",
+    "explanationAr": "نستخدم ضمائر some- (someone, somebody, something, somewhere) في الجمل المثبتة والعروض والطلبات المهذبة: Everyone is leaving، و Would you like something warm? ونستخدم any- (anyone, anybody, anything, anywhere) في النفي والسؤال: We didn't see anybody، و Is there anything free? أما no- (no one, nobody, nothing, nowhere) فتعني النفي القاطع مع فعل مثبت: No one is there، و Nothing is happening there — ولا نجمعها مع فعل منفي حتى لا يحدث نفي مزدوج. وevery- (everyone, everybody, everything, everywhere) تعني الشمول. القاعدة الذهبية: كل هذه الضمائر مفردة دائماً في الفعل: Everyone is، Nobody knows، Nothing is working. كما تأتي الصفة مباشرة بعد الضمير: somewhere quiet، something warm.",
+    "explanationEn": "Use some- words like someone, something, and somewhere in positive sentences, offers, and polite requests. For example, Would you like something warm? Use any- words like anyone, anything, and anywhere in negative sentences and questions. For example, I don't see anyone, and Is there anything free? Use no- words like no one, nothing, and nowhere with a positive verb to make a strong negative: No one is there, and Nothing is happening there. Do not use two negatives in one sentence. Every- words like everyone, everything, and everywhere mean all people or all things. All of these words take a singular verb: Everyone is, not Everyone are. Put an adjective right after the pronoun: somewhere quiet, something warm.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "Everyone is leaving now",
+        "noteAr": "everyone تعامل معاملة المفرد، لذا نستخدم is وليس are.",
+        "noteEn": "Everyone takes a singular verb: Everyone is leaving, not Everyone are leaving."
+      },
+      {
+        "segmentIndex": 1,
+        "highlight": "somewhere quiet",
+        "noteAr": "الصفة quiet تأتي مباشرة بعد الضمير غير المحدد somewhere.",
+        "noteEn": "The adjective quiet comes right after the indefinite pronoun somewhere."
+      },
+      {
+        "segmentIndex": 13,
+        "highlight": "nothing is happening there",
+        "noteAr": "nothing مع فعل مثبت ومفرد: nothing is، ولا نقول nothing isn't.",
+        "noteEn": "Nothing goes with a positive singular verb: nothing is, not nothing are or nothing isn't."
+      },
+      {
+        "segmentIndex": 18,
+        "highlight": "Would you like something warm",
+        "noteAr": "نستخدم something في العرض المهذب، لا anything.",
+        "noteEn": "We use something in a polite offer, not anything."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "the event is over",
+      "ipa": "/ði ɪˈvent ɪz ˈoʊvər/",
+      "meaningEn": "the event has finished",
+      "meaningAr": "انتهت الفعالية",
+      "wordType": "phrase",
+      "example": "The event is over, so everyone is going home."
+    },
+    {
+      "chunk": "somewhere quiet",
+      "ipa": "/ˈsʌmwer ˈkwaɪət/",
+      "meaningEn": "a quiet place to sit or work",
+      "meaningAr": "مكان هادئ",
+      "wordType": "phrase",
+      "example": "We need somewhere quiet for the client call."
+    },
+    {
+      "chunk": "socket",
+      "ipa": "/ˈsɑːkɪt/",
+      "meaningEn": "a place in the wall where you plug in a cable",
+      "meaningAr": "مقبس كهرباء",
+      "wordType": "noun",
+      "example": "Is there a socket near this table?"
+    },
+    {
+      "chunk": "front desk",
+      "ipa": "/ˌfrʌnt ˈdesk/",
+      "meaningEn": "the reception table near the entrance",
+      "meaningAr": "مكتب الاستقبال",
+      "wordType": "noun phrase",
+      "example": "The front desk was empty when we arrived."
+    },
+    {
+      "chunk": "packed away",
+      "ipa": "/pækt əˈweɪ/",
+      "meaningEn": "put into boxes or stored neatly",
+      "meaningAr": "مُرتَّب ومُخزَّن في الصناديق",
+      "wordType": "phrasal verb",
+      "example": "Everything is still packed away after the event."
+    },
+    {
+      "chunk": "client call",
+      "ipa": "/ˈklaɪənt kɔːl/",
+      "meaningEn": "a phone or video meeting with a customer",
+      "meaningAr": "مكالمة مع عميل",
+      "wordType": "noun phrase",
+      "example": "Our client call starts at four."
+    },
+    {
+      "chunk": "Wi-Fi code",
+      "ipa": "/ˈwaɪ faɪ koʊd/",
+      "meaningEn": "the password you type to join the internet",
+      "meaningAr": "رمز شبكة الواي فاي",
+      "wordType": "noun phrase",
+      "example": "Someone will bring you the Wi-Fi code."
+    },
+    {
+      "chunk": "laptop is dead",
+      "ipa": "/ˈlæptɑːp ɪz ded/",
+      "meaningEn": "the laptop battery has no power left",
+      "meaningAr": "بطارية الحاسوب المحمول فارغة",
+      "wordType": "phrase",
+      "example": "My laptop is almost dead, so I need a socket."
+    },
+    {
+      "chunk": "second floor",
+      "ipa": "/ˌsekənd ˈflɔːr/",
+      "meaningEn": "the floor above the ground floor",
+      "meaningAr": "الطابق الثاني",
+      "wordType": "noun phrase",
+      "example": "The second floor is quiet in the afternoon."
+    },
+    {
+      "chunk": "in five minutes",
+      "ipa": "/ɪn faɪv ˈmɪnɪts/",
+      "meaningEn": "after five minutes",
+      "meaningAr": "خلال خمس دقائق",
+      "wordType": "phrase",
+      "example": "Someone will bring the code in five minutes."
+    },
+    {
+      "chunk": "helpful",
+      "ipa": "/ˈhelpfəl/",
+      "meaningEn": "willing to help other people",
+      "meaningAr": "متعاون وخدوم",
+      "wordType": "adjective",
+      "example": "Everyone at the front desk is so helpful today."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a2-13-q1",
+      "questionEn": "What do Rana and Yassin need?",
+      "questionAr": "ماذا يحتاج رنا وياسين؟",
+      "options": [
+        "A large room for an event",
+        "Somewhere quiet for a client call",
+        "A table for lunch with a client",
+        "A new laptop battery"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت رنا: I need somewhere quiet for our client call at four.",
+      "explanationEn": "Rana says she needs somewhere quiet for their client call at four."
+    },
+    {
+      "id": "a2-13-q2",
+      "questionEn": "Why can't they use the café?",
+      "questionAr": "لماذا لا يستطيعان استخدام المقهى؟",
+      "options": [
+        "It is closed until four",
+        "It is too noisy inside",
+        "Sami is still cleaning it",
+        "There are no sockets in it"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "قال سامي: the café is closed until four.",
+      "explanationEn": "Sami says the café is closed until four."
+    },
+    {
+      "id": "a2-13-q3",
+      "questionEn": "Who tells them that the second floor is quiet?",
+      "questionAr": "من يخبرهما أن الطابق الثاني هادئ؟",
+      "options": [
+        "Sami, the barista",
+        "Huda, the community manager",
+        "The cleaner",
+        "A client on the phone"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت هدى: The second floor is quiet, and nothing is happening there.",
+      "explanationEn": "Huda says the second floor is quiet and nothing is happening there."
+    },
+    {
+      "id": "a2-13-q4",
+      "questionEn": "What happens at the end of the scene?",
+      "questionAr": "ماذا يحدث في نهاية المشهد؟",
+      "options": [
+        "Sami brings them two hot teas",
+        "Huda closes the second floor",
+        "Rana cancels the client call",
+        "Yassin goes back to the event"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "يعرض سامي عليهما شيئاً ساخناً ويقول: I have two hot teas here.",
+      "explanationEn": "Sami offers them something warm and says he has two hot teas."
+    },
+    {
+      "id": "a2-13-q5",
+      "questionEn": "Which sentence is correct?",
+      "questionAr": "أي جملة صحيحة؟",
+      "options": [
+        "Everyone are in the garden.",
+        "Everyone is in the garden.",
+        "Everyone were in the garden.",
+        "Everyone be in the garden."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "everyone ضمير مفرد دائماً، لذا نستخدم is وليس are أو were.",
+      "explanationEn": "Everyone is always singular, so we use is, not are or were.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-13-q6",
+      "questionEn": "Which sentence is correct?",
+      "questionAr": "أي جملة صحيحة؟",
+      "options": [
+        "We didn't see nobody at the front desk.",
+        "We didn't see anybody at the front desk.",
+        "We didn't saw anybody at the front desk.",
+        "We don't see nobody at the front desk."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "مع الفعل المنفي didn't نستخدم anybody لا nobody، حتى لا يحدث نفي مزدوج.",
+      "explanationEn": "With the negative verb didn't, we use anybody, not nobody, to avoid a double negative.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-13-q7",
+      "questionEn": "Complete the sentence: I don't see ___ near the windows.",
+      "questionAr": "أكمل الجملة: I don't see ___ near the windows.",
+      "options": [
+        "anyone",
+        "someone",
+        "nothing",
+        "everyone"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "في الجملة المنفية نستخدم anyone وليس someone أو nothing.",
+      "explanationEn": "In a negative sentence we use anyone, not someone or nothing.",
+      "testsGrammar": true
+    }
+  ]
+}

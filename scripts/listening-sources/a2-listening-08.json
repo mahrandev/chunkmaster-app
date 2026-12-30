@@ -1,0 +1,376 @@
+{
+  "id": "a2-listening-08",
+  "level": "A2",
+  "orderInLevel": 8,
+  "titleAr": "تزكية الأشخاص والأماكن في الحي",
+  "titleEn": "Recommending People & Places",
+  "scenarioAr": "يسأل الطالبان بلال ونور أمين مكتبة الجامعة البروفيسور هاني عن أفضل قاعة للمذاكرة ومدرب نطق وكتاب قصص متدرج. يتبادلون التوصيات باستعمال جمل الوصل التعريفية who و which و where.",
+  "scenarioEn": "Graduate student Bilal and university student Noor ask campus librarian Prof. Hani for a quiet study room, a pronunciation coach, and a graded storybook. They exchange clear recommendations using defining relative clauses with who, which, and where.",
+  "shortScenarioAr": "يتبادل بلال ونور والبروفيسور هاني توصيات حول المكتبة والمدرب والكتب.",
+  "shortScenarioEn": "Bilal, Noor, and Prof. Hani trade recommendations for study spots and books.",
+  "topicAr": "ضمائر الوصل (who / which / where)",
+  "shortTopicEn": "Defining Relative Clauses",
+  "shortTopicAr": "جمل الوصل التعريفية",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Bilal",
+      "roleEn": "Graduate Student",
+      "roleAr": "طالب دراسات عليا",
+      "voice": "orion",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Noor",
+      "roleEn": "University Student",
+      "roleAr": "طالبة جامعية",
+      "voice": "ophelia",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Prof. Hani",
+      "roleEn": "Campus Librarian",
+      "roleAr": "أمين مكتبة الجامعة",
+      "voice": "odysseus",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a2-08-t1",
+      "speaker": "A",
+      "text": "Hey Noor, I need a quiet study spot where I can focus without loud hallway noise.",
+      "translationAr": "أهلاً نور، أحتاج إلى مكان هادئ للمذاكرة حيث أستطيع التركيز دون ضوضاء الممر."
+    },
+    {
+      "id": "a2-08-t2",
+      "speaker": "B",
+      "text": "You should try the public reading hall where our study club meets every Tuesday evening.",
+      "translationAr": "أنصحك بتجربة قاعة القراءة العامة حيث يلتقي نادينا الدراسي كل مساء ثلاثاء."
+    },
+    {
+      "id": "a2-08-t3",
+      "speaker": "C",
+      "text": "Welcome, you two! I actually oversee the reading hall which stands behind the botanical garden.",
+      "translationAr": "أهلاً بكما! أنا في الواقع أشرف على قاعة القراءة التي تقع خلف الحديقة النباتية."
+    },
+    {
+      "id": "a2-08-t4",
+      "speaker": "A",
+      "text": "Oh, nice to meet you, Professor Hani! Does it have desks which include bright reading lamps?",
+      "translationAr": "أوه، تشرفنا بلقائك يا بروفيسور هاني! هل تحتوي على مكاتب تضم مصابيح قراءة ساطعة؟"
+    },
+    {
+      "id": "a2-08-t5",
+      "speaker": "C",
+      "text": "Yes, twelve individual desks which stay silent and face the sunlit courtyard garden.",
+      "translationAr": "نعم، اثنا عشر مكتباً فردياً تبقى هادئة وتطل على الفناء المشمس للحديقة."
+    },
+    {
+      "id": "a2-08-t6",
+      "speaker": "B",
+      "text": "And Professor, is the upstairs shelf where you keep graded storybooks open today?",
+      "translationAr": "وبروفيسور، هل الرف العلوي حيث تحتفظ بكتب القصص المتدرجة مفتوح اليوم؟"
+    },
+    {
+      "id": "a2-08-t7",
+      "speaker": "C",
+      "text": "Always! Let me grab the short adventure book which uses realistic dialogues and everyday words.",
+      "translationAr": "دائماً! دعوني أحضر كتاب المغامرات القصير الذي يستخدم حوارات واقعية وكلمات يومية."
+    },
+    {
+      "id": "a2-08-t8",
+      "speaker": "A",
+      "text": "Thank you! That's the exact type of book which helps me review English smoothly.",
+      "translationAr": "شكراً لك! هذا هو بالضبط نوع الكتب الذي يساعدني على مراجعة الإنجليزية بسلاسة."
+    },
+    {
+      "id": "a2-08-t9",
+      "speaker": "B",
+      "text": "Also, Bilal, remember Mr. Rami is the teacher who leads our Friday speaking workshop.",
+      "translationAr": "أيضاً يا بلال، تذكر أن الأستاذ رامي هو المعلم الذي يقود ورشة المحادثة يوم الجمعة."
+    },
+    {
+      "id": "a2-08-t10",
+      "speaker": "A",
+      "text": "Oh! Is he the friendly coach who explains difficult pronunciation patterns patiently?",
+      "translationAr": "أوه! هل هو المدرب الودود الذي يشرح أنماط النطق الصعبة بصبر؟"
+    },
+    {
+      "id": "a2-08-t11",
+      "speaker": "C",
+      "text": "Yes, he is! In fact, his students who practice aloud ten minutes daily improve fastest.",
+      "translationAr": "نعم، هو كذلك! في الواقع، طلابه الذين يتدربون بصوت عالٍ عشر دقائق يومياً يتحسنون أسرع."
+    },
+    {
+      "id": "a2-08-t12",
+      "speaker": "B",
+      "text": "Wait—can I also ask about the student volunteer who organizes your Monday book swaps?",
+      "translationAr": "انتظر — هل يمكنني أيضاً أن أسأل عن الطالبة المتطوعة التي تنظم تبادل الكتب يوم الإثنين؟"
+    },
+    {
+      "id": "a2-08-t13",
+      "speaker": "C",
+      "text": "That's Nadia, the volunteer who runs the entrance table right beside the wooden lockers.",
+      "translationAr": "تلك نادية، المتطوعة التي تدير طاولة المدخل بجانب الخزائن الخشبية مباشرة."
+    },
+    {
+      "id": "a2-08-t14",
+      "speaker": "A",
+      "text": "I'll bring two old novels which I finished last semester and swap them on Monday.",
+      "translationAr": "سأحضر روايتين قديمتين أنهيتهما الفصل الماضي وأتبادلهما يوم الإثنين."
+    },
+    {
+      "id": "a2-08-t15",
+      "speaker": "B",
+      "text": "Smart! Should we meet at five at the library café where we bought iced tea before?",
+      "translationAr": "ذكي! هل نلتقي في الخامسة في مقهى المكتبة حيث اشترينا الشاي المثلج من قبل؟"
+    },
+    {
+      "id": "a2-08-t16",
+      "speaker": "A",
+      "text": "Sure! Right beside the corner rack where they keep current English science magazines.",
+      "translationAr": "بالتأكيد! بجانب الرف الجانبي مباشرة حيث يضعون مجلات العلوم الإنجليزية الحديثة."
+    },
+    {
+      "id": "a2-08-t17",
+      "speaker": "C",
+      "text": "Enjoy the reading hall, both of you—just sign the visitor notebook which sits near the door.",
+      "translationAr": "استمتعا بقاعة القراءة كلاكما — فقط وقّعا دفتر الزوار الذي يقع قرب الباب."
+    },
+    {
+      "id": "a2-08-t18",
+      "speaker": "B",
+      "text": "We will! Thanks for pointing us to every person and place we needed today.",
+      "translationAr": "سنفعل! شكراً لإرشادنا إلى كل شخص ومكان احتجنا إليه اليوم."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Specify exactly which person, thing, or place you mean using who, which, or where.",
+    "roleAr": "تُستخدم لتحديد الشخص أو الشيء أو المكان المقصود بدقة باستخدام who وwhich وwhere.",
+    "topicEn": "Defining Relative Clauses (who / which / where)",
+    "topicAr": "جمل الوصل التعريفية (who للعاقل، which لغير العاقل، where للمكان)",
+    "patternFormula": "person + who + verb | thing / place as object + which / that | place (action happens inside) + where + subject + verb",
+    "explanationAr": "نستخدم جمل الوصل التعريفية لتحديد الشخص أو الشيء أو المكان بدقة: who للأشخاص (the teacher who leads)، و which للأشياء والأماكن ككيان موصوف (the reading hall which stands behind...)، و where للمكان عندما يحدث الفعل داخله (a spot where I can focus). لاحظ الفرق: لو جاء بعد الاسم فعل مباشرةً نستخدم which وليس where.",
+    "explanationEn": "Use defining relative clauses to specify exactly which person, thing, or place you mean. Use who for people (the teacher who leads), which for things or places described as objects (the hall which stands behind the garden), and where for places when an action happens inside (a spot where I can focus).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "a quiet study spot where I can focus",
+        "noteAr": "where لأن الفعل (I can focus) يحدث داخل هذا المكان.",
+        "noteEn": "Use where because the action (I can focus) happens inside the spot."
+      },
+      {
+        "segmentIndex": 2,
+        "highlight": "the reading hall which stands behind the botanical garden",
+        "noteAr": "which هنا لأننا نصف المبنى نفسه كفاعل (stands) وليس فعلاً يحدث داخله.",
+        "noteEn": "Use which because the hall itself is the subject of stands."
+      },
+      {
+        "segmentIndex": 8,
+        "highlight": "the teacher who leads our Friday speaking workshop",
+        "noteAr": "who لوصف شخص عاقل (the teacher).",
+        "noteEn": "Use who to identify a person (the teacher)."
+      },
+      {
+        "segmentIndex": 13,
+        "highlight": "two old novels which I finished last semester",
+        "noteAr": "which لغير العاقل (novels).",
+        "noteEn": "Use which for non-human things like novels."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "study spot",
+      "ipa": "/ˈstʌdi spɑːt/",
+      "meaningEn": "a favorite place where someone goes to study",
+      "meaningAr": "مكان مفضل للمذاكرة",
+      "wordType": "noun phrase",
+      "example": "I need a quiet study spot near campus."
+    },
+    {
+      "chunk": "reading hall",
+      "ipa": "/ˈriːdɪŋ hɔːl/",
+      "meaningEn": "a large quiet room inside a library",
+      "meaningAr": "قاعة القراءة",
+      "wordType": "noun phrase",
+      "example": "Our study club meets in the reading hall."
+    },
+    {
+      "chunk": "sunlit courtyard",
+      "ipa": "/ˈsʌnlɪt ˈkɔːrtjɑːrd/",
+      "meaningEn": "an open outdoor square inside a building filled with sunlight",
+      "meaningAr": "فناء داخلي مشمس",
+      "wordType": "noun phrase",
+      "example": "The desks face the sunlit courtyard garden."
+    },
+    {
+      "chunk": "graded storybooks",
+      "ipa": "/ˈɡreɪdɪd ˈstɔːribʊks/",
+      "meaningEn": "storybooks written at specific learner difficulty levels",
+      "meaningAr": "كتب قصص متدرجة المستوى",
+      "wordType": "noun phrase",
+      "example": "Graded storybooks stay on the upstairs shelf."
+    },
+    {
+      "chunk": "realistic dialogues",
+      "ipa": "/ˌriːəˈlɪstɪk ˈdaɪəlɔːɡz/",
+      "meaningEn": "natural conversations similar to real life",
+      "meaningAr": "حوارات واقعية",
+      "wordType": "noun phrase",
+      "example": "Good graded books include realistic dialogues."
+    },
+    {
+      "chunk": "everyday words",
+      "ipa": "/ˈevrideɪ wɜːrdz/",
+      "meaningEn": "common vocabulary used in normal speech",
+      "meaningAr": "كلمات الحياة اليومية",
+      "wordType": "noun phrase",
+      "example": "Practice everyday words aloud for ten minutes."
+    },
+    {
+      "chunk": "practice aloud",
+      "ipa": "/ˈpræktɪs əˈlaʊd/",
+      "meaningEn": "speak words out loud while studying",
+      "meaningAr": "يتدرب بصوت عالٍ",
+      "wordType": "verb phrase",
+      "example": "Students who practice aloud improve fastest."
+    },
+    {
+      "chunk": "book swaps",
+      "ipa": "/bʊk swɑːps/",
+      "meaningEn": "events where people trade books they finished",
+      "meaningAr": "فعاليات تبادل الكتب",
+      "wordType": "noun phrase",
+      "example": "Nadia organizes Monday book swaps."
+    },
+    {
+      "chunk": "wooden lockers",
+      "ipa": "/ˈwʊdən ˈlɑːkərz/",
+      "meaningEn": "small wood storage cabinets for bags and books",
+      "meaningAr": "خزائن خشبية للأمتعة",
+      "wordType": "noun phrase",
+      "example": "Her table sits beside the wooden lockers."
+    },
+    {
+      "chunk": "visitor notebook",
+      "ipa": "/ˈvɪzɪtər ˈnoʊtbʊk/",
+      "meaningEn": "a sign-in book for guests entering a room",
+      "meaningAr": "دفتر تسجيل الزوار",
+      "wordType": "noun phrase",
+      "example": "Please sign the visitor notebook near the door."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a2-08-q1",
+      "questionEn": "Where does Noor suggest Bilal go to study quietly?",
+      "questionAr": "أين اقترحت نور أن يذهب بلال للمذاكرة الهادئة؟",
+      "options": [
+        "A busy downtown mall",
+        "The public reading hall behind the botanical garden",
+        "A noisy street café",
+        "Mr. Rami's office"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "رشحت قاعة القراءة العامة الواقعة خلف الحديقة النباتية.",
+      "explanationEn": "She recommends the public reading hall behind the botanical garden."
+    },
+    {
+      "id": "a2-08-q2",
+      "questionEn": "Who runs the Monday book swaps?",
+      "questionAr": "من تدير فعالية تبادل الكتب يوم الإثنين؟",
+      "options": [
+        "Noor",
+        "Nadia, the student volunteer",
+        "Mr. Rami",
+        "Prof. Hani"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال البروفيسور هاني إن نادية المتطوعة هي التي تنظم تبادل الكتب.",
+      "explanationEn": "Prof. Hani says Nadia runs the entrance table for Monday book swaps."
+    },
+    {
+      "id": "a2-08-q3",
+      "questionEn": "Which students improve fastest according to Prof. Hani?",
+      "questionAr": "أي طلاب يتحسنون أسرع بحسب البروفيسور هاني؟",
+      "options": [
+        "Those who buy ten magazines",
+        "Those who practice aloud ten minutes daily",
+        "Those who study only on Mondays",
+        "Those who read silently at night"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال إن الطلاب الذين يتدربون بصوت عالٍ عشر دقائق يومياً يتحسنون أسرع.",
+      "explanationEn": "He says students who practice aloud ten minutes daily improve fastest."
+    },
+    {
+      "id": "a2-08-q4",
+      "questionEn": "What must Bilal and Noor do inside the reading hall entrance?",
+      "questionAr": "ماذا يجب على بلال ونور فعله عند مدخل قاعة القراءة؟",
+      "options": [
+        "Pay a coffee fee",
+        "Sign the visitor notebook near the door",
+        "Bring two chairs",
+        "Call Mr. Rami"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "طلب منهما توقيع دفتر الزوار الموجود قرب الباب.",
+      "explanationEn": "Prof. Hani asks them to sign the visitor notebook sitting near the door."
+    },
+    {
+      "id": "a2-08-q5",
+      "questionEn": "Choose the sentence that uses who, which, or where correctly:",
+      "questionAr": "اختر الجملة التي تستخدم who أو which أو where بشكل صحيح:",
+      "options": [
+        "He is the teacher which explains pronunciation.",
+        "This is the quiet café where I review flashcards.",
+        "She lent me a book who helped my reading.",
+        "That is the building where stands behind the park."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "where تشير لمكان يحدث بداخله الفعل، بينما المبنى كفاعل يأخذ which والأشخاص who.",
+      "explanationEn": "Where refers to a place where an action happens; things take which and people take who.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-08-q6",
+      "questionEn": "Which pronoun fits: 'The reading hall ___ stands behind the garden'?",
+      "questionAr": "أي ضمير وصل يناسب: 'The reading hall ___ stands behind the garden'؟",
+      "options": [
+        "who",
+        "where",
+        "which",
+        "when"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "هنا يصف الضمير القاعة نفسها كفاعل للفعل stands، لذا نستخدم which.",
+      "explanationEn": "Use which because the hall is the subject performing the verb stands.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-08-q7",
+      "questionEn": "Complete: 'Mr. Rami is the coach ___ leads our speaking workshop.'",
+      "questionAr": "أكمل: 'Mr. Rami is the coach ___ leads our speaking workshop.'",
+      "options": [
+        "where",
+        "who",
+        "which",
+        "what"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "coach شخص عاقل لذا نستخدم ضمير الوصل who.",
+      "explanationEn": "A coach is a person, so use the relative pronoun who.",
+      "testsGrammar": true
+    }
+  ]
+}

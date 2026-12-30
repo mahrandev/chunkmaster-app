@@ -1,0 +1,376 @@
+{
+  "id": "b2-listening-07",
+  "level": "B2",
+  "orderInLevel": 7,
+  "titleAr": "الملاحظات الدبلوماسية في الاجتماعات",
+  "titleEn": "Diplomatic Feedback in Meetings",
+  "scenarioAr": "يدير قائد الهندسة رامي والمستشارة نادين والمحللة ليلى اجتماع مراجعة حسّاس حول تأخر تصميم واجهة رئيسية. بدلاً من اللوم المباشر، يستخدم الثلاثة لغة مهذبة متوازنة لامتصاص التوتر والتوصل لجدول تسليم واقعي.",
+  "scenarioEn": "Engineering lead Rami, client consultant Nadine, and product analyst Laila navigate a delicate feedback meeting over a lagging redesign. Using diplomatic hedging instead of blunt blame, they diagnose bottlenecked handoffs and agree on realistic weekly checkpoints.",
+  "shortScenarioAr": "يناقش رامي ونادين وليلى ملاحظات التصميم الحساسة بأسلوب مهذب ومتوازن.",
+  "shortScenarioEn": "Rami, Nadine, and Laila discuss tough redesign feedback diplomatically.",
+  "topicAr": "التلطيف واللغة الدبلوماسية (Hedging & Diplomatic Language)",
+  "shortTopicEn": "Hedging & Diplomatic Language",
+  "shortTopicAr": "التلطيف واللغة الدبلوماسية",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Rami",
+      "roleEn": "Engineering Lead",
+      "roleAr": "قائد الهندسة",
+      "voice": "jupiter",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Nadine",
+      "roleEn": "Client Consultant",
+      "roleAr": "مستشارة العملاء",
+      "voice": "pandora",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Laila",
+      "roleEn": "Product Analyst",
+      "roleAr": "محللة المنتج",
+      "voice": "iris",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b2-07-t1",
+      "speaker": "B",
+      "text": "Thanks for making time today. The dashboard rollout seems to be running slightly behind the client's expectations.",
+      "translationAr": "شكراً لتخصيص وقت اليوم. يبدو أن إطلاق لوحة التحكم يسير متأخراً قليلاً عن توقعات العميل."
+    },
+    {
+      "id": "b2-07-t2",
+      "speaker": "A",
+      "text": "I appreciate you raising that gently. To be honest, the initial timeline may have been somewhat optimistic.",
+      "translationAr": "أقدّر طرحكِ ذلك بلطف. وبصراحة، ربما كان الجدول الزمني المبدئي متفائلاً إلى حد ما."
+    },
+    {
+      "id": "b2-07-t3",
+      "speaker": "C",
+      "text": "If I may add, our data appears to suggest that mid-week design changes slowed engineering handoffs considerably.",
+      "translationAr": "وإن أُذن لي بالإضافة، يبدو أن بياناتنا تشير إلى أن تعديلات التصميم وسط الأسبوع أبطأت تسليم الهندسة بشكل ملحوظ."
+    },
+    {
+      "id": "b2-07-t4",
+      "speaker": "B",
+      "text": "That's a fair observation—with respect, the client's brand team wasn't entirely clear on which screens were frozen.",
+      "translationAr": "هذه ملاحظة عادلة—ومع كامل الاحترام، لم يكن فريق العلامة التجارية للعميل واضحاً تماماً بشأن الشاشات المجمَّدة."
+    },
+    {
+      "id": "b2-07-t5",
+      "speaker": "A",
+      "text": "Right, I wouldn't necessarily say the redesign failed; rather, the feedback loop tends to stretch across too many emails.",
+      "translationAr": "صحيح، لن أقول بالضرورة إن إعادة التصميم فشلت؛ بل تميل حلقة الملاحظات إلى التمدد عبر عدد كبير من الرسائل."
+    },
+    {
+      "id": "b2-07-t6",
+      "speaker": "C",
+      "text": "From a metrics angle, teams generally tend to resolve blockers twice as fast during one focused review call.",
+      "translationAr": "من زاوية المؤشرات، تميل الفرق عادة لحل العوائق أسرع بمرتين خلال مكالمة مراجعة مركّزة واحدة."
+    },
+    {
+      "id": "b2-07-t7",
+      "speaker": "B",
+      "text": "Would it be feasible to introduce a single Tuesday freeze so engineers aren't chasing moving targets?",
+      "translationAr": "هل سيكون من الممكن اعتماد تجميد واحد يوم الثلاثاء حتى لا يطارد المهندسون أهدافاً متحركة؟"
+    },
+    {
+      "id": "b2-07-t8",
+      "speaker": "A",
+      "text": "That could definitely ease pressure, though I'm slightly concerned the client might view a freeze as rigid.",
+      "translationAr": "قد يخفف ذلك الضغط بالتأكيد، رغم أنني قلق قليلاً أن يراه العميل صارماً أكثر من اللازم."
+    },
+    {
+      "id": "b2-07-t9",
+      "speaker": "C",
+      "text": "Perhaps we could frame it as protecting quality—late edits are somewhat likely to trigger avoidable bugs.",
+      "translationAr": "ربما نستطيع تأطيره باعتباره حمايةً للجودة—فالتعديلات المتأخرة يُحتمل إلى حد ما أن تسبب أعطالاً يمكن تفاديها."
+    },
+    {
+      "id": "b2-07-t10",
+      "speaker": "B",
+      "text": "Brilliant framing! Clients are usually far more receptive when we tie boundaries to reliable launch dates.",
+      "translationAr": "صياغة رائعة! يكون العملاء عادة أكثر تقبّلاً بكثير عندما نربط الحدود بمواعيد إطلاق موثوقة."
+    },
+    {
+      "id": "b2-07-t11",
+      "speaker": "A",
+      "text": "Wait—could we also clarify who signs off on typography tweaks? Two approvals seem to be missing.",
+      "translationAr": "لحظة—هل يمكننا توضيح من يعتمد تعديلات الخطوط أيضاً؟ يبدو أن موافقتين مفقودتان."
+    },
+    {
+      "id": "b2-07-t12",
+      "speaker": "C",
+      "text": "It looks as though the brand lead was traveling last week, which may explain why those threads stalled.",
+      "translationAr": "يبدو وكأن قائدة العلامة كانت مسافرة الأسبوع الماضي، مما قد يفسّر سبب توقف تلك المحادثات."
+    },
+    {
+      "id": "b2-07-t13",
+      "speaker": "B",
+      "text": "I'll gently check with her deputy today so we don't leave design decisions hanging over the weekend.",
+      "translationAr": "سأتحقق بلطف مع نائبها اليوم حتى لا نترك قرارات التصميم معلّقة خلال عطلة نهاية الأسبوع."
+    },
+    {
+      "id": "b2-07-t14",
+      "speaker": "A",
+      "text": "Much appreciated! In that case, we might be able to deliver a polished beta by next Thursday.",
+      "translationAr": "مقدّر جداً! في تلك الحالة، ربما نتمكن من تسليم نسخة تجريبية مصقولة بحلول الخميس القادم."
+    },
+    {
+      "id": "b2-07-t15",
+      "speaker": "C",
+      "text": "I hesitate to promise the mobile export yet, though desktop charts appear well on track.",
+      "translationAr": "أتردد في الوعد بتصدير الجوال بعد، مع أن مخططات سطح المكتب تبدو على المسار الصحيح."
+    },
+    {
+      "id": "b2-07-t16",
+      "speaker": "B",
+      "text": "Fair enough—it's probably wiser to share desktop first and follow up with mobile a few days later.",
+      "translationAr": "مقبول تماماً—من الأحكم على الأرجح مشاركة سطح المكتب أولاً وإلحاقه بالجوال بعد عدة أيام."
+    },
+    {
+      "id": "b2-07-t17",
+      "speaker": "A",
+      "text": "Glad we're aligned. Tackling tough feedback calmly tends to keep everyone pulling in the same direction.",
+      "translationAr": "سعيد بأننا متفقون. معالجة الملاحظات الصعبة بهدوء تميل لإبقاء الجميع يسحبون في نفس الاتجاه."
+    },
+    {
+      "id": "b2-07-t18",
+      "speaker": "B",
+      "text": "Couldn't agree more—I'll circulate a brief diplomatic recap right after this call.",
+      "translationAr": "لا يمكنني الاتفاق أكثر—سأوزع ملخصاً دبلوماسياً موجزاً بعد هذه المكالمة مباشرة."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Soften criticism and proposals in professional settings to sound polite and collaborative.",
+    "roleAr": "تُستخدم لتلطيف النقد والمقترحات في بيئات العمل لتبدو مهذبة وتعاونية.",
+    "topicEn": "Hedging & Diplomatic Language",
+    "topicAr": "التلطيف واللغة الدبلوماسية لتخفيف حدة النقد والمقترحات",
+    "patternFormula": "Softening verbs: seem / appear / tend to | Modals: may / might / could | Qualifiers: slightly / somewhat / not entirely / not necessarily | Polite frames: Perhaps we could... / Would it be feasible to...?",
+    "explanationAr": "في بيئات العمل الاحترافية نتجنب الأحكام الحادة المباشرة (مثل Your timeline failed / Your team is slow)، ونستخدم أدوات التلطيف (Hedging) لبناء الثقة: (1) أفعال التخفيف: seems to be running، appears to suggest، tend to resolve، looks as though. (2) الأفعال الناقصة الاحتمالية: may have been، might view، could ease. (3) الظروف الملطّفة: slightly behind، somewhat optimistic، not entirely clear، not necessarily. (4) إطارات الاقتراح المهذب: If I may add، Would it be feasible to...، Perhaps we could frame it as...",
+    "explanationEn": "Professional speakers soften blunt criticism with hedging: (1) Verbs: seem to, appear to, tend to, look as though. (2) Modals: may, might, could (may have been, might view). (3) Soft adverbs: slightly, somewhat, not entirely, not necessarily (wasn't entirely clear). (4) Polite proposal frames: Would it be feasible to...?, Perhaps we could..., If I may add...",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "seems to be running slightly behind",
+        "noteAr": "بدلاً من 'أنت متأخر' نستخدم seems to + slightly لتخفيف الحدة.",
+        "noteEn": "Softens a blunt complaint using seems to + slightly."
+      },
+      {
+        "segmentIndex": 1,
+        "highlight": "may have been somewhat optimistic",
+        "noteAr": "دمج may have been مع somewhat لصياغة نقد مهني متوازن.",
+        "noteEn": "Combines may have been + somewhat to soften past criticism."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "I wouldn't necessarily say ... tends to stretch",
+        "noteAr": "أسلوب راقٍ يرفض التعميم القاسي ويعزو المشكلة لنمط عمل.",
+        "noteEn": "Avoids harsh blame and frames the problem as a process tendency."
+      },
+      {
+        "segmentIndex": 6,
+        "highlight": "Would it be feasible to introduce",
+        "noteAr": "صيغة اقتراح رسمية ومهذبة لا تفرض الرأي على الطرف الآخر.",
+        "noteEn": "Diplomatic proposal frame inviting agreement rather than commanding."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "running slightly behind",
+      "ipa": "/ˈrʌnɪŋ ˈslaɪtli bɪˈhaɪnd/",
+      "meaningEn": "progressing a little slower than expected",
+      "meaningAr": "متأخر قليلاً عن الموعد",
+      "wordType": "verb phrase",
+      "example": "The rollout is running slightly behind schedule."
+    },
+    {
+      "chunk": "somewhat optimistic",
+      "ipa": "/ˈsʌmwʌt ˌɑːptɪˈmɪstɪk/",
+      "meaningEn": "a polite way of saying a plan was too hopeful",
+      "meaningAr": "متفائل أكثر من اللازم (بأدب)",
+      "wordType": "adjective phrase",
+      "example": "The two-week deadline sounded somewhat optimistic."
+    },
+    {
+      "chunk": "engineering handoffs",
+      "ipa": "/ˌendʒɪˈnɪrɪŋ ˈhændɔːfs/",
+      "meaningEn": "passing designs or specs from design to developers",
+      "meaningAr": "تسليم العمل للهندسة",
+      "wordType": "noun phrase",
+      "example": "Late edits slow down engineering handoffs."
+    },
+    {
+      "chunk": "feedback loop",
+      "ipa": "/ˈfiːdbæk luːp/",
+      "meaningEn": "the repeated cycle of sharing comments and revising",
+      "meaningAr": "حلقة الملاحظات والمراجعة",
+      "wordType": "noun phrase",
+      "example": "Shorter feedback loops speed up approvals."
+    },
+    {
+      "chunk": "chasing moving targets",
+      "ipa": "/ˈtʃeɪsɪŋ ˈmuːvɪŋ ˈtɑːrɡɪts/",
+      "meaningEn": "trying to hit goals that keep changing constantly",
+      "meaningAr": "ملاحقة أهداف دائمة التغير",
+      "wordType": "idiom",
+      "example": "Tuesday freezes stop teams chasing moving targets."
+    },
+    {
+      "chunk": "avoidable bugs",
+      "ipa": "/əˈvɔɪdəbəl bʌɡz/",
+      "meaningEn": "software mistakes that could have been prevented",
+      "meaningAr": "أعطال يمكن تفاديها",
+      "wordType": "noun phrase",
+      "example": "Late edits often introduce avoidable bugs."
+    },
+    {
+      "chunk": "more receptive",
+      "ipa": "/mɔːr rɪˈseptɪv/",
+      "meaningEn": "more open to hearing and accepting a suggestion",
+      "meaningAr": "أكثر تقبّلاً وانفتاحاً",
+      "wordType": "adjective phrase",
+      "example": "Clients are more receptive when framed calmly."
+    },
+    {
+      "chunk": "threads stalled",
+      "ipa": "/θredz stɔːld/",
+      "meaningEn": "email or chat discussions stopped making progress",
+      "meaningAr": "توقفت المحادثات",
+      "wordType": "verb phrase",
+      "example": "Two approval threads stalled while she traveled."
+    },
+    {
+      "chunk": "polished beta",
+      "ipa": "/ˈpɑːlɪʃt ˈbeɪtə/",
+      "meaningEn": "a neat, nearly finished test version of a product",
+      "meaningAr": "نسخة تجريبية مصقولة",
+      "wordType": "noun phrase",
+      "example": "They can ship a polished beta by Thursday."
+    },
+    {
+      "chunk": "pulling in the same direction",
+      "ipa": "/ˈpʊlɪŋ ɪn ðə seɪm dəˈrekʃən/",
+      "meaningEn": "working together harmoniously toward one shared goal",
+      "meaningAr": "يعملون معاً في اتجاه واحد",
+      "wordType": "idiom",
+      "example": "Calm feedback keeps everyone pulling in the same direction."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b2-07-q1",
+      "questionEn": "What does Laila say slowed down engineering handoffs?",
+      "questionAr": "ماذا تقول ليلى إنه أبطأ تسليم المهام لفريق الهندسة؟",
+      "options": [
+        "Lack of laptops",
+        "Mid-week design changes",
+        "A server blackout",
+        "Missing beta users"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت ليلى إن البيانات تشير إلى أن تعديلات التصميم وسط الأسبوع أبطأت التسليم.",
+      "explanationEn": "Laila says the data suggests mid-week design changes slowed engineering handoffs."
+    },
+    {
+      "id": "b2-07-q2",
+      "questionEn": "Why does Laila suggest framing the Tuesday freeze as 'protecting quality'?",
+      "questionAr": "لماذا تقترح ليلى تأطير تجميد الثلاثاء كحماية للجودة؟",
+      "options": [
+        "Clients are more receptive than if it feels rigid",
+        "It hides bugs from managers",
+        "It cancels mobile charts forever",
+        "It shortens Friday calls"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "أرادوا ألا يبدو التجميد صارماً، فأطّروه كحماية للجودة لأن التعديلات المتأخرة تجلب أعطالاً.",
+      "explanationEn": "Framing it around quality and reliability makes clients more receptive."
+    },
+    {
+      "id": "b2-07-q3",
+      "questionEn": "Who volunteers to check with the brand lead's deputy about the stalled approvals?",
+      "questionAr": "من تتطوع للتحقق بلطف مع نائب قائدة العلامة حول الموافقات المتوقفة؟",
+      "options": [
+        "Rami",
+        "Nadine, the client consultant",
+        "Laila",
+        "An engineer"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "مستشارة العملاء نادين هي من قالت إنها ستتحقق مع نائبها اليوم.",
+      "explanationEn": "Nadine says she will gently check with her deputy today."
+    },
+    {
+      "id": "b2-07-q4",
+      "questionEn": "What delivery order do they agree on at the end?",
+      "questionAr": "ما ترتيب التسليم الذي يتفقون عليه في النهاية؟",
+      "options": [
+        "Mobile first, desktop next month",
+        "Desktop first, then mobile a few days later",
+        "Cancel desktop completely",
+        "Delay everything two months"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "اتفقت نادين ورامي وليلى على تسليم سطح المكتب أولاً ثم الجوال بعد أيام.",
+      "explanationEn": "Nadine suggests sharing desktop first and following up with mobile a few days later."
+    },
+    {
+      "id": "b2-07-q5",
+      "questionEn": "Which version softens 'Your timeline was unrealistic' diplomatically?",
+      "questionAr": "أي صياغة تلطّف عبارة 'Your timeline was unrealistic' بأسلوب دبلوماسي؟",
+      "options": [
+        "Your timeline completely failed.",
+        "The initial timeline may have been somewhat optimistic.",
+        "You must admit your timeline was wrong.",
+        "Never make timelines like that again."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "دمج may have been مع somewhat optimistic يُعد نموذجاً مثالياً للتلطيف المهني.",
+      "explanationEn": "May have been somewhat optimistic softens criticism gracefully.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-07-q6",
+      "questionEn": "Choose the most diplomatic way to propose a policy change:",
+      "questionAr": "اختر الأسلوب الأكثر دبلوماسية لاقتراح تغيير سياسة:",
+      "options": [
+        "Stop sending edits after Tuesday!",
+        "Would it be feasible to introduce a Tuesday freeze?",
+        "You have to obey a Tuesday freeze.",
+        "Nobody is allowed to talk on Wednesday."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الصيغة Would it be feasible to...? تقترح الحل بلباقة دون أمر مباشر.",
+      "explanationEn": "Would it be feasible to...? invites discussion diplomatically.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-07-q7",
+      "questionEn": "Complete the hedged observation: Our data ___ that late edits slow handoffs.",
+      "questionAr": "أكمل الملاحظة الملطّفة: Our data ___ that late edits slow handoffs.",
+      "options": [
+        "appears to suggest",
+        "must scream",
+        "proves bluntly",
+        "demands always"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "نستخدم appears to suggest لتقديم نتيجة تحليلية بتواضع ودبلوماسية.",
+      "explanationEn": "Appears to suggest softens claims naturally in meetings.",
+      "testsGrammar": true
+    }
+  ]
+}

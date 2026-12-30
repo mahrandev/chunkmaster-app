@@ -1,0 +1,1230 @@
+{
+  "bookId": "time_machine",
+  "mode": "chapter",
+  "chapters": {
+    "0": [
+      {
+        "id": "time_machine_ch0_q1",
+        "questionEn": "What is the Time Traveller discussing with his guests at the beginning of the chapter?",
+        "questionAr": "ما الذي يناقشه مسافر عبر الزمن مع ضيوفه في بداية الفصل؟",
+        "options": [
+          "A new theory about space and time as four dimensions",
+          "A political debate regarding the local government",
+          "An upcoming expedition to the Battle of Hastings",
+          "A magic trick he saw performed in Burslem"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The Time Traveller is expounding a recondite matter about geometry and the fourth dimension.",
+        "explanationAr": "كان المسافر عبر الزمن يشرح مسألة غامضة تتعلق بالهندسة والبعد الرابع."
+      },
+      {
+        "id": "time_machine_ch0_q2",
+        "questionEn": "According to the Time Traveller, what are length, breadth, thickness, and duration combined to form?",
+        "questionAr": "وفقاً للمسافر عبر الزمن، ماذا تتكون الطول والعرض والسمك والمدة لتشكل؟",
+        "options": [
+          "A mathematical abstraction with no real existence",
+          "The four dimensions of any real body",
+          "Three planes of space and an illusion of time",
+          "An instantaneous cube that lasts forever"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "He argues that any real body must have extension in four directions: Length, Breadth, Thickness, and Duration.",
+        "explanationAr": "وهو يجادل بأن أي جسم حقيقي يجب أن يكون له امتداد في أربعة اتجاهات: الطول، والعرض، والسمك، والمدة."
+      },
+      {
+        "id": "time_machine_ch0_q3",
+        "questionEn": "How does the Time Traveller compare moving through Time to moving through Space?",
+        "questionAr": "كيف يقارن المسافر عبر الزمن الحركة عبر الزمن بالحركة عبر الفضاء؟",
+        "options": [
+          "We can move freely in all directions of Time just like Space.",
+          "Our consciousness moves intermittently in one direction along Time.",
+          "Time has no connection to the three dimensions of Space.",
+          "Only animals and savages can move backward in Time."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "He states there is no difference from space except that our consciousness moves intermittently in one direction along it.",
+        "explanationAr": "وهو يذكر أنه لا يوجد فرق عن الفضاء إلا أن وعينا يتحرك بشكل متقطع في اتجاه واحد على طوله."
+      },
+      {
+        "id": "time_machine_ch0_q4",
+        "questionEn": "What analogy does the Time Traveller use to explain the possibility of controlling movement in Time?",
+        "questionAr": "ما هي التشبيهات التي يستخدمها المسافر عبر الزمن لشرح إمكانية التحكم في الحركة في الوقت؟",
+        "options": [
+          "A fish swimming against a strong ocean current",
+          "A savage or animal staying six feet above the ground",
+          "A civilised man going up against gravitation in a balloon",
+          "A historian verifying the accepted account of a battle"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "He compares going up against gravitation in a balloon to the hope of controlling our drift along the Time-Dimension.",
+        "explanationAr": "وهو يقارن الصعود ضد الجاذبية في منطاد بالأمل في التحكم في جرفنا على طول بُعد الزمن."
+      },
+      {
+        "id": "time_machine_ch0_q5",
+        "questionEn": "What does the Time Traveller leave the room to fetch at the end of the chapter?",
+        "questionAr": "ما الذي يغادر المسافر عبر الزمن الغرفة لإحضاره في نهاية الفصل؟",
+        "options": [
+          "His cigars and a box of matches",
+          "His experimental machine to travel through time",
+          "A book written by German scholars about Greek",
+          "A record of investments left to accumulate interest"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "He goes to his laboratory and returns shortly, having mentioned he has experimental verification of his theories.",
+        "explanationAr": "يذهب إلى مختبره ويعود بعد قليل، بعد أن ذكر أن لديه تحققاً تجريبياً لنظرياته."
+      }
+    ],
+    "1": [
+      {
+        "id": "time_machine_ch1_q1",
+        "questionEn": "What did the model of the Time Machine look like?",
+        "questionAr": "كيف بدا نموذج آلة الزمن؟",
+        "options": [
+          "A large wooden box with wheels",
+          "A glittering metallic framework made of ivory and crystal",
+          "A dark stone sculpture with iron levers",
+          "A glass clock filled with running water"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The text describes the model as a glittering metallic framework scarcely larger than a small clock, made with ivory and a transparent crystalline substance.",
+        "explanationAr": "يصف النص النموذج بأنه إطار معدني لامع بالكاد أكبر من ساعة صغيرة، ومصنوع من العاج ومادة بلورية شفافة."
+      },
+      {
+        "id": "time_machine_ch1_q2",
+        "questionEn": "Who actually pushed the lever to send the model machine away?",
+        "questionAr": "من الذي ضغط بالفعل على الرافعة لإرسال الآلة النموذجية بعيداً؟",
+        "options": [
+          "The Time Traveller himself",
+          "The Medical Man",
+          "The Psychologist",
+          "Filby"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The Time Traveller asked the Psychologist to put out his forefinger and push the lever so there would be no suspicion of trickery.",
+        "explanationAr": "طلب مسافر الزمن من أخصائي علم النفس إخراج إصبعه السبابة والضغط على الرافعة لئلا يكون هناك أي شك في حدوث خداع."
+      },
+      {
+        "id": "time_machine_ch1_q3",
+        "questionEn": "What happened immediately after the lever was pushed?",
+        "questionAr": "ماذا حدث مباشرة بعد الضغط على الرافعة؟",
+        "options": [
+          "The table broke into pieces",
+          "The room filled with thick black smoke",
+          "The model vanished after becoming a ghost-like eddy of brass and ivory",
+          "The model grew larger and filled the room"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The model swung round, became indistinct like a ghost for a second, and then vanished completely.",
+        "explanationAr": "تأرجح النموذج وأصبح غير واضح مثل الشبح لفانية من الزمن، ثم اختفى تماماً."
+      },
+      {
+        "id": "time_machine_ch1_q4",
+        "questionEn": "How did the Psychologist explain why the machine wasn't visible in the past?",
+        "questionAr": "كيف فسر أخصائي علم النفس سبب عدم رؤية الآلة في الماضي؟",
+        "options": [
+          "It was hidden in a secret compartment under the table",
+          "It was moving through time too fast for the human eye to properly perceive it",
+          "It had been destroyed by the fire in the fireplace",
+          "It only existed in their imagination"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The Psychologist explained that the machine traveled through time so fast that the visual impression it created was too diluted to be seen, similar to a spinning wheel spoke.",
+        "explanationAr": "فسر أخصائي علم النفس أن الآلة سافرت عبر الزمن بسرعة كبيرة لدرجة أن الانطباع البصري الذي صنعته كان ضعيفاً جداً بحيث لا يمكن رؤيته، على غرار أحدث عجلة دوارة."
+      },
+      {
+        "id": "time_machine_ch1_q5",
+        "questionEn": "Where did the Time Traveller lead his guests after they discussed the model?",
+        "questionAr": "إلى أين قاد مسافر الزمن ضيوفه بعد مناقشة النموذج؟",
+        "options": [
+          "Out into the dark garden",
+          "Down to the dining room for dinner",
+          "To his laboratory to see the larger version of the machine",
+          "To the library to read books about physics"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The Time Traveller led them down the corridor to his laboratory to show them the larger, nearly completed Time Machine.",
+        "explanationAr": "قاد مسافر الزمن ضيوفه عبر الممر إلى مختبره ليريهم النسخة الأكبر والأقرب للانتهاء من آلة الزمن."
+      }
+    ],
+    "2": [
+      {
+        "id": "time_machine_ch2_q1",
+        "questionEn": "Why did the guests feel skeptical about the Time Traveller's machine?",
+        "questionAr": "لماذا شعر الضيوف بالتشكيك تجاه آلة مسافر الزمن؟",
+        "options": [
+          "They thought he was trying to steal their money",
+          "They distrusted his cleverness and thought it was just a trick",
+          "The machine looked broken and old",
+          "He had never shown them the machine before"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The guests found the Time Traveller too clever and imaginative, leading them to believe his invention was merely a deceptive trick.",
+        "explanationAr": "وجد الضيوف مسافر الزمن ذكياً جداً وميالاً للخيال، مما جعلهم يعتقدون أن اختراعه مجرد خدعة."
+      },
+      {
+        "id": "time_machine_ch2_q2",
+        "questionEn": "What was the physical condition of the Time Traveller when he returned?",
+        "questionAr": "ما هي الحالة الجسدية التي كان عليها مسافر الزمن عندما عاد؟",
+        "options": [
+          "He looked refreshed and energetic",
+          "He was wearing a brand new suit",
+          "He was dirty, dusty, and looked extremely exhausted",
+          "He was completely unchanged"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "He arrived in an amazing plight with dusty, dirty clothes and signs of extreme fatigue.",
+        "explanationAr": "وصل في حالة يرثى لها بملابس مغبرة ومتسخة وعلامات إرهاق شديد."
+      },
+      {
+        "id": "time_machine_ch2_q3",
+        "questionEn": "What rule did the Time Traveller set before starting his story?",
+        "questionAr": "ما هي القاعدة التي وضعها مسافر الزمن قبل أن يبدأ قصته؟",
+        "options": [
+          "They were not allowed to ask questions or interrupt him",
+          "They had to eat dinner while he talked",
+          "They were not allowed to tell anyone else about the story",
+          "They had to take notes on everything he said"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "He demanded that the guests listen to his story without any interruptions.",
+        "explanationAr": "طلب من الضيوف الاستماع إلى قصته دون أي مقاطعة."
+      },
+      {
+        "id": "time_machine_ch2_q4",
+        "questionEn": "How much time did the Time Traveller say he had lived while away?",
+        "questionAr": "كم من الوقت قال مسافر الزمن إنه عاشه أثناء غيابه؟",
+        "options": [
+          "Exactly one day",
+          "Over a month",
+          "Eight days",
+          "Several years"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The Time Traveller stated that he had lived eight days since he was in his laboratory at four o'clock.",
+        "explanationAr": "صرح مسافر الزمن بأنه عاش ثمانية أيام منذ أن كان في مختبره في الساعة الرابعة."
+      },
+      {
+        "id": "time_machine_ch2_q5",
+        "questionEn": "What did the guests do while the Time Traveller told his story?",
+        "questionAr": "ماذا فعل الضيوف بينما كان مسافر الزمن يروي قصته؟",
+        "options": [
+          "They started to leave the room one by one",
+          "They focused only on the Time Traveller's face",
+          "They argued with each other about the truth",
+          "They ate their dinner loudly"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The guests were so captivated that they stopped looking at each other and only stared at the Time Traveller's face.",
+        "explanationAr": "كان الضيوف مفتونين لدرجة أنهم توقفوا عن النظر إلى بعضهم البعض وأخذوا يحدقون فقط في وجه مسافر الزمن."
+      }
+    ],
+    "3": [
+      {
+        "id": "time_machine_ch3_q1",
+        "questionEn": "Why was the completion of the Time Machine delayed until Thursday morning?",
+        "questionAr": "لماذا تأخر اكتمال آلة الزمن حتى صباح الخميس؟",
+        "options": [
+          "One of the nickel bars was an inch too short.",
+          "The ivory bars broke during transport.",
+          "He ran out of oil for the quartz rod.",
+          "Mrs. Watchett misplaced the starting lever."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The Timele Traveler discovered that one of the nickel bars was exactly one inch too short and had to get it remade.",
+        "explanationAr": "اكتشف مسافر عبر الزمن أن أحد قضبان النيكل كان أقصر بقوص واحد تماماً وكان عليه إعادة تصنيعه."
+      },
+      {
+        "id": "time_machine_ch3_q2",
+        "questionEn": "What did the Time Traveller compare his feeling of wonder to just before his first journey?",
+        "questionAr": "بماذا قارن المسافر عبر الزمن شعوره بالدهشة قبيل رحلته الأولى مباشرة؟",
+        "options": [
+          "A child opening a birthday present",
+          "A suicide holding a pistol to his skull",
+          "A sailor facing a massive ocean storm",
+          "A student waiting for exam results"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "He compared his intense wonder and anticipation to a suicide holding a pistol to his skull.",
+        "explanationAr": "لقد قارن دهشته الشديدة وتوقعاته بانتحار يمسك مسدساً برأسه."
+      },
+      {
+        "id": "time_machine_ch3_q3",
+        "questionEn": "How did Mrs. Watchett appear to the Time Traveller when he first engaged the lever slightly?",
+        "questionAr": "كيف بدت السيدة واتشيت للمسافر عبر الزمن عندما شغّل الرافعة قليلاً لأول مرة؟",
+        "options": [
+          "She moved backwards in slow motion.",
+          "She vanished into thin air instantly.",
+          "She seemed to shoot across the room like a rocket.",
+          "She stood completely frozen like a statue."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "As time sped up slightly, Mrs. Watchett seemed to shoot across the room like a rocket.",
+        "explanationAr": "مع تسارع الوقت قليلاً، بدت السيدة واتشيت وكأنها تنطلق عبر الغرفة مثل الصاروخ."
+      },
+      {
+        "id": "time_machine_ch3_q4",
+        "questionEn": "What did the alternating succession of night and day eventually merge into as speed increased?",
+        "questionAr": "إلى ماذا اندمج تعاقب الليل والنهار في النهاية مع زيادة السرعة؟",
+        "options": [
+          "A blinding flash of white light",
+          "Total and complete pitch darkness",
+          "A continuous golden sunset",
+          "One continuous greyness"
+        ],
+        "correctIndex": 3,
+        "explanationEn": "As velocity increased, the palpitation of night and day merged into one continuous greyness.",
+        "explanationAr": "مع زيادة السرعة، دُمج نبض الليل والنهار في رمادية مستمرة واحدة."
+      },
+      {
+        "id": "time_machine_ch3_q5",
+        "questionEn": "What did the first future human he encountered near the White Sphinx look like?",
+        "questionAr": "كيف بدا أول إنسان مستقبلي التقى به بالقرب من أبو الهول الأبيض؟",
+        "options": [
+          "A slight, frail, and beautiful creature about four feet high",
+          "A massive, muscular monster with glowing red eyes",
+          "A robotic figure made entirely of metal and glass",
+          "A giant savage covered in thick fur and wielding a club"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The first future human was a slight, frail, and beautiful creature about four feet high clad in a purple tunic.",
+        "explanationAr": "كان أول إنسان في المستقبل مخلوقاً نحيلاً وهشاً وجميلاً يبلغ طوله حوالي أربعة أقدام ويرتدي ستره أرجوانية."
+      }
+    ],
+    "4": [
+      {
+        "id": "time_machine_ch4_q1",
+        "questionEn": "How did the little people first react to the Time Traveller when he arrived?",
+        "questionAr": "كيف كانت ردة فعل الأشخاص الصغار الأولي تجاه مسافر عبر الزمن عندما وصل؟",
+        "options": [
+          "They attacked him with weapons out of fear.",
+          "They ran away and hid inside the building.",
+          "They approached him without fear and touched him to see if he was real.",
+          "They ignored him completely and continued eating."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The creatures approached him without any fear and touched him with soft tentacles to make sure he was real.",
+        "explanationAr": "اقترب المخلوقات منه بدون أي خوف ولمسوه بمجسات ناعمة للتأكد من أنه حقيقي."
+      },
+      {
+        "id": "time_machine_ch4_q2",
+        "questionEn": "What important precaution did the Time Traveller take regarding his machine?",
+        "questionAr": "ما الاحتياط المهم الذي اتخذه مسافر عبر الزمن بشأن آلته؟",
+        "options": [
+          "He hid it under a pile of heavy dust and curtains.",
+          "He unscrewed the little levers and put them in his pocket to prevent it from moving.",
+          "He locked the doors of the hall where it was parked.",
+          "He asked the little people to guard it for him."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "He realized the danger of them touching the machine and unscrewed the levers, putting them in his pocket.",
+        "explanationAr": "أدرك خطر لمسهم للآلة فقام بفك الرافعتين ووضعهما في جيبه."
+      },
+      {
+        "id": "time_machine_ch4_q3",
+        "questionEn": "Why was the Time Traveller disappointed after communicating with one of the creatures?",
+        "questionAr": "لماذا خاب أمل مسافر عبر الزمن بعد التواصل مع أحد المخلوقات؟",
+        "options": [
+          "He discovered they could not speak any language at all.",
+          "He realized their intellectual level was like that of a five-year-old child.",
+          "He found out they were dangerous and hostile.",
+          "He learned they only ate meat and rejected his vegetarian food."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "He was disappointed because one of them asked if he came from the sun in a thunderstorm, showing the intelligence of a young child.",
+        "explanationAr": "خاب أمله لأن أحد المخلوقات سأله عما إذا كان قد جاء من الشمس في عاصفة رعدية، مما يظهر ذكاء طفل صغير."
+      },
+      {
+        "id": "time_machine_ch4_q4",
+        "questionEn": "What was the main diet of the people in this future era?",
+        "questionAr": "ما هو النظام الغذائي الرئيسي للناس في هذا العصر المستقبلي؟",
+        "options": [
+          "Cooked meat and fish",
+          "Bread and dairy products",
+          "Strictly fruit and vegetables",
+          "Processed canned foods"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The people of the remote future were strict vegetarians and ate only fruit.",
+        "explanationAr": "كان سكان المستقبل البعيد نباتيين صارمين ولم يأكلوا سوى الفواكه."
+      },
+      {
+        "id": "time_machine_ch4_q5",
+        "questionEn": "How did the Traveller describe the personality and habits of the little people later?",
+        "questionAr": "كيف وصف المسافر شخصية وعادات الأشخاص الصغار لاحقاً؟",
+        "options": [
+          "They were extremely hardworking and disciplined.",
+          "They were aggressive and constantly fought each other.",
+          "They were very studious and eager to learn complex science.",
+          "They were indolent and easily fatigued by lessons."
+        ],
+        "correctIndex": 3,
+        "explanationEn": "He found them to be very indolent, easily fatigued, and quick to tire of his language lessons.",
+        "explanationAr": "وجد أنهم كسولون للغاية، ويتعبون بسهولة، ويزهدون بسرعة في دروس اللغة التي يقدمها."
+      }
+    ],
+    "5": [
+      {
+        "id": "time_machine_ch5_q1",
+        "questionEn": "How did the future people behave when they first met the Time Traveller?",
+        "questionAr": "كيف تصرف سكان المستقبل عندما التقوا بالمسافر عبر الزمن لأول مرة؟",
+        "options": [
+          "They were suspicious and followed him everywhere",
+          "They were curious like children but soon lost interest",
+          "They were hostile and tried to attack him",
+          "They ignored him completely from the start"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The Time Traveller compares their fickle attention span and behavior to that of young children.",
+        "explanationAr": "شبه المسافر عبر الزمن قصر انتباههم وتصرفاتهم بتصرفات الأطفال الصغار."
+      },
+      {
+        "id": "time_machine_ch5_q2",
+        "questionEn": "What did the Time Traveller notice about the appearance of the people in the future?",
+        "questionAr": "ماذا لاحظ المسافر عبر الزمن بخصوص مظهر الناس في المستقبل؟",
+        "options": [
+          "They had very different clothing based on their gender",
+          "They looked distinctively different from one another",
+          "They all looked identical in costume and physical form",
+          "The adults were significantly taller than the children"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "He observed that the sexes appeared identical in dress and physical shape, with no obvious differences.",
+        "explanationAr": "لاحظ أن الجنسين يبدوان متطابقين في الملبس والشكل الجسدي، ولا توجد فروق واضحة بينهما."
+      },
+      {
+        "id": "time_machine_ch5_q3",
+        "questionEn": "What is the Time Traveller's theory regarding why the people have become so physically weak?",
+        "questionAr": "ما هي نظرية المسافر عبر الزمن حول سبب ضعف الناس جسدياً؟",
+        "options": [
+          "They were weakened by a mysterious disease",
+          "They stopped eating nutritious food",
+          "They lived in perfect security with no challenges or struggle",
+          "They were forced to work in underground factories"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "He believes that the absence of danger and need for toil caused their energy and strength to decline.",
+        "explanationAr": "يعتقد أن غياب الخطر والحاجة إلى العمل الشاق أدى إلى تراجع طاقتهم وقوتهم."
+      },
+      {
+        "id": "time_machine_ch5_q4",
+        "questionEn": "What did the Time Traveller conclude after seeing the absence of small houses?",
+        "questionAr": "ماذا استنتج المسافر عبر الزمن بعد ملاحظة غياب المنازل الصغيرة؟",
+        "explanationEn": "He associated the palace-like communal buildings with a form of communism.",
+        "explanationAr": "ربط المباني الضخمة التي تشبه القصور بنوع من الشيوعية.",
+        "options": [
+          "The people were poor and lived in caves",
+          "He believed it suggested a system of communism",
+          "The population had completely died out",
+          "The people preferred to live in the forest"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "time_machine_ch5_q5",
+        "questionEn": "According to the Time Traveller, what remains of the artistic spirit in the future?",
+        "questionAr": "وفقاً للمسافر عبر الزمن، ماذا تبقى من الروح الفنية في المستقبل؟",
+        "options": [
+          "Painting complex portraits of their ancestors",
+          "Building monumental structures of great detail",
+          "Writing epic poetry about history",
+          "Adorning themselves with flowers, singing, and dancing"
+        ],
+        "correctIndex": 3,
+        "explanationEn": "He notes that art has faded to simple activities like decorating with flowers, singing, and dancing.",
+        "explanationAr": "يشير إلى أن الفن تلاشى ليصبح مجرد أنشطة بسيطة مثل التزين بالزهور والغناء والرقص."
+      }
+    ],
+    "6": [
+      {
+        "id": "time_machine_ch6_q1",
+        "questionEn": "What shocking discovery did the Time Traveller make when he returned to the lawn?",
+        "questionAr": "ما هي الاكتشاف الصادم الذي قام به مسافر عبر الزمن عندما عاد إلى العشب؟",
+        "options": [
+          "The White Sphinx had been destroyed.",
+          "The Time Machine was gone.",
+          "The little people were waiting to attack him.",
+          "His clothes had been stolen."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "When the Time Traveller looked at the lawn, he realized with horror that his Time Machine had disappeared.",
+        "explanationAr": "عندما نظر المسافر عبر الزمن إلى العشب، أدرك بصدمة أن آلة الزمن الخاصة به قد اختفت."
+      },
+      {
+        "id": "time_machine_ch6_q2",
+        "questionEn": "Why was the Time Traveller certain that the machine had only moved in space, not in time?",
+        "questionAr": "لماذا كان المسافر عبر الزمن متأكداً من أن الآلة تحركت في المكان فقط وليس في الزمان؟",
+        "options": [
+          "Because he had removed the levers that prevented time travel.",
+          "Because he found fresh tire tracks on the ground.",
+          "Because the little people told him so.",
+          "Because he saw it happen."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The removal of the attachment levers prevented anyone from tampering with the machine to move it through time.",
+        "explanationAr": "أدى إزالة ذراعي التوصيل إلى منع أي شخص من العبث بالآلة لتحريكها عبر الزمن."
+      },
+      {
+        "id": "time_machine_ch6_q3",
+        "questionEn": "What did the Time Traveller use to hammer at the bronze panels beneath the sphinx?",
+        "questionAr": "ماذا استخدم المسافر عبر الزمن ليدق على الألواح البرونزية تحت أبو الهول؟",
+        "options": [
+          "An iron bar from his machine",
+          "A heavy wooden branch",
+          "A big pebble from the river",
+          "His own metal tools"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "He grabbed a large pebble from the river and used it to hammer loudly at the bronze panels.",
+        "explanationAr": "أخذ حصى كبيراً من النهر واستخدمه للدق بقوة على الألواح البرونزية."
+      },
+      {
+        "id": "time_machine_ch6_q4",
+        "questionEn": "How did the Time Traveller describe the language of the little people?",
+        "questionAr": "كيف وصف المسافر عبر الزمن لغة الأشخاص الصغار؟",
+        "options": [
+          "Complex and full of abstract philosophical terms",
+          "Extremely simple, with mostly concrete nouns and verbs",
+          "Completely impossible to hear or understand",
+          "Very similar to ancient Greek"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "He found their language excessively simple, almost exclusively composed of concrete substantives and verbs with few abstract terms.",
+        "explanationAr": "وجد لغتهم بسيطة للغاية، وتتكونเกเกเกเกเก بشكل شبه حصري من الأسماء والأفعال المادية مع القليل من المصطلحات المجردة."
+      },
+      {
+        "id": "time_machine_ch6_q5",
+        "questionEn": "What conclusion did the Time Traveller finally reach about how to handle his situation?",
+        "questionAr": "ما هي النتيجة التي توصل إليها المسافر عبر الزمن في النهاية بشأن كيفية التعامل مع وضعه؟",
+        "options": [
+          "To leave the sphinx alone for now, learn the language, and face the new world",
+          "To immediately build a second time machine",
+          "To try and capture one of the little people by force",
+          "To give up and live near the river forever"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "He decided to leave the sphinx alone, learn the ways of the world, and trust that clues would eventually appear.",
+        "explanationAr": "قرر ترك أبو الهول وشأنه، وتعلم طرق العالم، والثقة في أن الأدلة ستظهر في النهاية."
+      }
+    ],
+    "7": [
+      {
+        "id": "time_machine_ch7_q1",
+        "questionEn": "What did the Time Traveller find when he threw a scrap of paper into the throat of one of the circular wells?",
+        "questionAr": "ماذا وجد المسافر عبر الزمن عندما ألقى قصاصة ورقة في فوهة إحدى الآبار الدائرية؟",
+        "options": [
+          "It floated slowly down to the water.",
+          "It burned up instantly from the heat.",
+          "It was at once sucked swiftly out of sight.",
+          "It stayed stuck at the edge of the bronze rim."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The paper was immediately sucked down due to a strong current of air going into the subterranean ventilation system.",
+        "explanationAr": "تم امتصاص الورقة للأفل فوراً بسبب تيار هواء قوي يتدفق إلى نظام التهوية تحت الأرض."
+      },
+      {
+        "id": "time_machine_ch7_q2",
+        "questionEn": "What was the Time Traveller's initial, incorrect guess about the purpose of the circular wells and towers?",
+        "questionAr": "ما هو تخمين المسافر عبر الزمن الأولي غير الصحيح حول الغرض من الآبار والأبراج الدائرية؟",
+        "options": [
+          "They were part of the local sanitary apparatus or drains.",
+          "They were secret entrances for hunting dangerous animals.",
+          "They were storage silos for keeping food and crops.",
+          "They were ancient religious temples for worship."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "He initially thought the ventilation system was related to the sanitary apparatus of the people, which turned out to be wrong.",
+        "explanationAr": "اعتقد في البداية أن نظام التهوية مرتبط بالأجهزة الصحية للسكان، وتبين أن ذلك خطأ."
+      },
+      {
+        "id": "time_machine_ch7_q3",
+        "questionEn": "According to the Time Traveller's theory, how did humanity eventually divide into two different species?",
+        "questionAr": "وفقاً لنظرية المسافر عبر الزمن، كيف انقسمت البشرية في النهاية إلى نوعين مختلفين؟",
+        "options": [
+          "Through a natural biological mutation caused by climate change.",
+          "By separating the 'Haves' living above ground and the 'Have-nots' working underground.",
+          "As a result of a massive global war fought with futuristic weapons.",
+          "Through a deliberate scientific experiment conducted by the government."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "His theory was that the capitalists lived in comfort above ground while the workers adapted to life underground.",
+        "explanationAr": "كانت نظريته أن الرأسماليين عاشوا في رفاهية فوق الأرض بينما تكيف العمال للعيش تحت الأرض."
+      },
+      {
+        "id": "time_machine_ch7_q4",
+        "questionEn": "What name did the Time Traveller learn for the creatures living underground?",
+        "questionAr": "ما هو الاسم الذي عرفه المسافر عبر الزمن للمخلوقات التي تعيش تحت الأرض؟",
+        "options": [
+          "The Eloi",
+          "The Morlocks",
+          "The Overworlders",
+          "The Golden Age"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The underground workers who modified their human type were called the Morlocks.",
+        "explanationAr": "العاملون تحت الأرض الذين عدلوا نوعهم البشري أُطلق عليهم اسم المورلوك."
+      },
+      {
+        "id": "time_machine_ch7_q5",
+        "questionEn": "How did Weena react when the Time Traveller questioned her about the Underworld and the Morlocks?",
+        "questionAr": "كيف تفاعلت وينا عندما سألها المسافر عبر الزمن عن العالم السفلي والمورلوك؟",
+        "options": [
+          "She answered all his questions with great detail and excitement.",
+          "She became angry and ran away into the dark forest.",
+          "She shivered, refused to answer, and eventually burst into tears.",
+          "She laughed and showed him where the Time Machine was hidden."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Weena found the topic unendurable, shivered, and burst into tears when he pressed her.",
+        "explanationAr": "وجدت وينا الموضوع لا يُطاق، فارتجفت وانخرطت في البسيق عندما ألح عليها."
+      }
+    ],
+    "8": [
+      {
+        "id": "time_machine_ch8_q1",
+        "questionEn": "Why did the Time Traveller feel a 'shrinking' sensation toward the Morlocks?",
+        "questionAr": "لماذا شعر مسافر الزمن بـ \"الانكماش\" أو النفور تجاه المورلوك؟",
+        "options": [
+          "Because he was afraid of the dark tunnels",
+          "Because they reminded him of preserved, cold, and pale museum specimens",
+          "Because he found their intelligence to be superior to his own",
+          "Because they spoke a language he could not understand at all"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The Time Traveller describes the Morlocks as having the appearance of pale, cold, preserved worms or museum specimens, which caused his instinctive disgust.",
+        "explanationAr": "يصف مسافر الزمن المورلوك بأنهم يشبهون الديدان الشاحبة الباردة أو العينات المحفوظة في المتاحف، مما أثار اشمئزازه الغريزي."
+      },
+      {
+        "id": "time_machine_ch8_q2",
+        "questionEn": "What did the Time Traveller hope to find at the Palace of Green Porcelain?",
+        "questionAr": "ما الذي كان يأمل مسافر الزمن العثور عليه في قصر الخزف الأخضر؟",
+        "options": [
+          "A place to hide from the Eloi",
+          "The stolen parts of his Time Machine",
+          "An explanation for the mysteries of the underground world",
+          "A source of food and water for his journey"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The Time Traveller believed that exploring the palace would help him understand the mysteries of the underground world and the Morlocks.",
+        "explanationAr": "اعتقد مسافر الزمن أن استكشاف القصر سيساعده في فهم ألغاز العالم السفلي والمورلوك."
+      },
+      {
+        "id": "time_machine_ch8_q3",
+        "questionEn": "How did Weena react when the Time Traveller prepared to climb down the well?",
+        "questionAr": "كيف كانت رد فعل وينا عندما استعد مسافر الزمن للنزول إلى البئر؟",
+        "options": [
+          "She helped him find the climbing hooks",
+          "She danced with joy at the prospect of an adventure",
+          "She tried to stop him with a piteous cry and tugged at his clothes",
+          "She ignored him and returned to the great hall to sleep"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Weena was clearly distressed and tried to prevent him from entering the well because she feared for his safety.",
+        "explanationAr": "كانت وينا منزعجة للغاية وحاولت منعه من دخول البئر لأنها كانت تخشى على سلامته."
+      },
+      {
+        "id": "time_machine_ch8_q4",
+        "questionEn": "What tool did the Time Traveller use to protect himself against the Morlocks?",
+        "questionAr": "ما هي الأداة التي استخدمها مسافر الزمن لحماية نفسه من المورلوك؟",
+        "options": [
+          "A sharp metal knife",
+          "A flashlight",
+          "A heavy wooden stick",
+          "Matches"
+        ],
+        "correctIndex": 3,
+        "explanationEn": "The Time Traveller used the light from his matches to frighten and dazzle the light-sensitive Morlocks.",
+        "explanationAr": "استخدم مسافر الزمن ضوء الثقاب لإخافة وإبهار المورلوك الذين لديهم حساسية شديدة تجاه الضوء."
+      },
+      {
+        "id": "time_machine_ch8_q5",
+        "questionEn": "How did the Time Traveller feel as he finally climbed out of the well?",
+        "questionAr": "كيف شعر مسافر الزمن عندما خرج أخيراً من البئر؟",
+        "explanationEn": "He experienced extreme nausea and faintness from the struggle and the unhealthy air of the underground.",
+        "explanationAr": "عانى من غثيان شديد وإغماء بسبب الصراع والهواء غير الصحي في العالم السفلي.",
+        "options": [
+          "He felt energized and ready for another fight",
+          "He was calm and proud of his discovery",
+          "He felt overwhelmed by a deadly nausea and was on the verge of fainting",
+          "He was angry that the Morlocks had stolen his matches"
+        ],
+        "correctIndex": 2
+      }
+    ],
+    "9": [
+      {
+        "id": "time_machine_ch9_q1",
+        "questionEn": "What did the Time Traveller dread the most as he learned about the 'Dark Nights'?",
+        "questionAr": "ما الذي كان يخشاه المسافر عبر الزمن أكثر عندما علم بـ 'الليالي المظلمة'؟",
+        "options": [
+          "The complete absence of fruit in the forest",
+          "The darkness of the new moon",
+          "The sudden freezing weather",
+          "The destruction of the White Sphinx"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The Time Traveller realized that the darkness of the new moon brought a terrifying new danger from the Morlocks.",
+        "explanationAr": "أدرك المسافر عبر الزمن أن ظلام القمر الجديد يجلب خطراً جديداً ومخيفاً من المورلوكس."
+      },
+      {
+        "id": "time_machine_ch9_q2",
+        "questionEn": "How did the Time Traveller now view the relationship between the Eloi and the Morlocks?",
+        "questionAr": "كيف أصبح المسافر عبر الزمن ينظر إلى العلاقة بين الإلوي والمورلوكس الآن؟",
+        "options": [
+          "The Eloi were still the absolute masters of the Morlocks.",
+          "They lived in total peace and equality.",
+          "The old order was reversed, and the Morlocks preyed upon the Eloi.",
+          "The Morlocks served the Eloi as willing mechanical helpers."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "He understood that the Morlocks had evolved to use the surface and now treated the Eloi as cattle to be preyed upon.",
+        "explanationAr": "فهم أن المورلوكس قد تطوروا لاستخدام السطح وأصبحوا يعاملون الإلوي كماشية يفترسونها."
+      },
+      {
+        "id": "time_machine_ch9_q3",
+        "questionEn": "What horrifying realization did the Time Traveller come to regarding the meat he saw in the Underworld?",
+        "questionAr": "ما هو الإدراك المرعب الذي توصل إليه المسافر عبر الزمن بخصوص اللحم الذي رأاه في العالم السفلي؟",
+        "options": [
+          "It was preserved dinosaur meat from ancient times.",
+          "It was synthetic food created by machines.",
+          "It was the flesh of rats and other underground vermin.",
+          "It was human flesh, indicating the Morlocks practiced cannibalism on the Eloi."
+        ],
+        "correctIndex": 3,
+        "explanationEn": "He realized with horror that the Morlocks were using the Eloi as a source of food.",
+        "explanationAr": "أدرك برعب أن المورلوكس كانوا يستخدمون الإلوي كمصدر للطعام."
+      },
+      {
+        "id": "time_machine_ch9_q4",
+        "questionEn": "What did the Time Traveller immediately decide he needed to make for his own survival?",
+        "questionAr": "ما الذي قرر المسافر عبر الزمن فوراً أنه بحاجة لصنعه من أجل بقائه على قيد الحياة؟",
+        "options": [
+          "Arms and a safe place or refuge to sleep",
+          "A boat to cross the river",
+          "A new set of clothes for Weena",
+          "A map of the entire subterranean tunnels"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "He resolved to make himself weapons and a secure refuge so he could sleep safely.",
+        "explanationAr": "عزم على صنع الأسلحة لنفسه ومجال آمن أو ملجأ لكي ينام بأمان."
+      },
+      {
+        "id": "time_machine_ch9_q5",
+        "questionEn": "What specific weapon did the Time Traveller plan to use against the Morlocks?",
+        "questionAr": "ما هو السلاح المحدد الذي خطط المسافر عبر الزمن لاستخدامه ضد المورلوكس؟",
+        "options": [
+          "A bow and poisoned arrows",
+          "A blazing torch",
+          "An iron sword",
+          "Explosive powder"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "He knew that the weapon of a torch with fire would be the most efficient defense against the Morlocks.",
+        "explanationAr": "كان يعلم أن سلاح الشعلة بالنار سيكون الدفاع الأكثر كفاءة ضد المورلوكس."
+      }
+    ],
+    "10": [
+      {
+        "id": "time_machine_ch10_q1",
+        "questionEn": "What did the Time Traveller find when he examined the Palace of Green Porcelain?",
+        "questionAr": "ماذا وجد المسافر عبر الزمن عندما فحص قصر الخزف الأخضر؟",
+        "options": [
+          "A functioning laboratory",
+          "A ruined museum with ancient fossils",
+          "A living community of Eloi",
+          "The hidden Time Machine"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "He discovered that the building was a ruined museum containing ancient fossils and skeletons.",
+        "explanationAr": "اكتشف أن المبنى كان متحفاً مهجوراً يحتوي على حفريات وهياكل عظمية قديمة."
+      },
+      {
+        "id": "time_machine_ch10_q2",
+        "questionEn": "How did Weena react when the Time Traveller expected her to help him read the inscription?",
+        "questionAr": "كيف تفاعلت وينا عندما توقع المسافر عبر الزمن أن تساعده في قراءة النقش؟",
+        "options": [
+          "She easily read the unknown characters",
+          "She revealed that she could only speak a little",
+          "He learned that the idea of writing had never entered her head",
+          "She refused to look at the walls"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "He quickly realized that Weena had no concept of writing at all.",
+        "explanationAr": "أدرك بسرعة أن وينا ليس لديها أي مفهوم للكتابة على الإطلاق."
+      },
+      {
+        "id": "time_machine_ch10_q3",
+        "questionEn": "What weapon or tool did the Time Traveller decide to take from the gallery of rusting arms?",
+        "questionAr": "ما هو السلاح أو الأداة التي قرر المسافر عبر الزمن أخذها من معرض الأسلحة الصدئة؟",
+        "options": [
+          "A working rifle with fresh ammunition",
+          "A bar of iron to use against the bronze gates",
+          "A heavy golden sword",
+          "A box of functional dynamite"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "He chose an iron bar because it promised to be best for forcing open the bronze gates.",
+        "explanationAr": "اختار شريطاً من الحديد لأنه وعد بأن يكون الأفضل لفتح البوابات البرونزية قسراً."
+      },
+      {
+        "id": "time_machine_ch10_q4",
+        "questionEn": "What happened when the Time Traveller found and tested the two dynamite cartridges?",
+        "questionAr": "ماذا حدث عندما وجد المسافر عبر الزمن خرطوشتي الديناميت واختبرهما؟",
+        "options": [
+          "They caused a massive explosion that destroyed the palace",
+          "They failed to explode because they were dummies",
+          "He successfully used them to blow open the bronze doors",
+          "They got wet from the rain and were ruined"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "He waited fifteen minutes in disappointment, realizing the dynamite cartridges were only dummies.",
+        "explanationAr": "انتظر خمس عشرة دقيقة بخيبة أمل، محققاً أن خراطيش الديناميت كانت مجرد دمى."
+      },
+      {
+        "id": "time_machine_ch10_q5",
+        "questionEn": "What new item did the Time Traveller have that made him feel confident about defending against the Morlocks at night?",
+        "questionAr": "ما هو العنصر الجديد الذي امتلكه المسافر عبر الزمن والذي جعله يشعر بالثقة بشأن الدفاع ضد المورلوكس ليلاً؟",
+        "options": [
+          "A box of matches",
+          "A modern flashlight",
+          "A heavy shield",
+          "A set of keys"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "He possessed matches, which he considered the best defense against the Morlocks alongside a fire.",
+        "explanationAr": "كان بحوزته كبريت، والذي اعتبره أفضل دفاع ضد المورلوكس إلى جانب إشعال النار."
+      }
+    ],
+    "11": [
+      {
+        "id": "time_machine_ch11_q1",
+        "questionEn": "Why did the Time Traveller decide to light a fire before entering the woods?",
+        "questionAr": "لماذا قرر مسافر عبر الزمن إشعال نار قبل دخول الغابة؟",
+        "options": [
+          "To cook food for Weena",
+          "To scare the Morlocks and cover their retreat",
+          "Because he was cold in the night",
+          "To signal for help from others"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "He hoped that the unexpected fire would amaze the following Morlocks and provide a distraction while he and Weena escaped.",
+        "explanationAr": "أمل أن تذهل النار غير المتوقعة كائنات المورلوك الملاحقة وتوفر إلهاءً بينما يهرب هو وويني."
+      },
+      {
+        "id": "time_machine_ch11_q2",
+        "questionEn": "How did Weena react when she first saw the fire?",
+        "questionAr": "كيف كانت رد فعل ويني عندما رأت النار لأول مرة؟",
+        "options": [
+          "She was afraid and ran away",
+          "She ignored it completely",
+          "She wanted to play with it",
+          "She tried to extinguish it with her hands"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Weena had never seen fire before in this era and was so fascinated that she wanted to run into it.",
+        "explanationAr": "لم ترَ ويني النار من قبل في هذا العصر، وكانت مفتونة لدرجة أنها أرادت الركض نحوها."
+      },
+      {
+        "id": "time_machine_ch11_q3",
+        "questionEn": "What happened to Weena during the chaos in the forest?",
+        "questionAr": "ماذا حدث لويني أثناء الفوضى في الغابة؟",
+        "options": [
+          "She hid in the trees and survived",
+          "She was kidnapped by the Morlocks",
+          "She became lost in the smoke",
+          "She disappeared, and the narrator believed she died"
+        ],
+        "correctIndex": 3,
+        "explanationEn": "After the fire, the narrator could not find Weena and eventually accepted that she had perished in the forest.",
+        "explanationAr": "بعد الحريق، لم يتمكن الراوي من العثور على ويني وتقبل في النهاية أنها هلكت في الغابة."
+      },
+      {
+        "id": "time_machine_ch11_q4",
+        "questionEn": "What did the Time Traveller discover in his pocket the next morning?",
+        "questionAr": "ماذا اكتشف المسافر عبر الزمن في جيبه في صباح اليوم التالي؟",
+        "options": [
+          "Some loose matches",
+          "A piece of Weena's jewelry",
+          "A sharp stone tool",
+          "The missing key to the machine"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "As he walked over the ashes, he found a few loose matches in his pocket, which he thought were all lost.",
+        "explanationAr": "بينما كان يسير فوق الرماد، وجد بعض أعواد الثقاب السائبة في جيبه، والتي كان يعتقد أنها فُقدت بالكامل."
+      },
+      {
+        "id": "time_machine_ch11_q5",
+        "questionEn": "How does the narrator describe the art of fire-making in this future era?",
+        "questionAr": "كيف يصف الراوي فن صنع النار في هذا العصر المستقبلي؟",
+        "options": [
+          "It was a common survival skill",
+          "It had been completely forgotten",
+          "It was reserved only for the Morlocks",
+          "It was considered a dangerous crime"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The narrator explains that in this era of decadence, humans had forgotten the ability to create fire.",
+        "explanationAr": "يوضح الراوي أنه في عصر الانحطاط هذا، نسي البشر القدرة على صنع النار."
+      }
+    ],
+    "12": [
+      {
+        "id": "time_machine_ch12_q1",
+        "questionEn": "What comparison does the Time Traveler make regarding the peaceful life of the Overworld people?",
+        "questionAr": "ما هو التشبيه الذي يضربه المسافر عبر الزمن فيما يتعلق بالحياة الهادئة لسكان العالم العلوي؟",
+        "options": [
+          "Like cattle in a field with no enemies or needs",
+          "Like wild wolves roaming freely in the forest",
+          "Like wise rulers governing a great empire",
+          "Like busy workers building magnificent palaces"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The Traveler compares the Overworld people to cattle in the field, knowing of no enemies and providing against no needs.",
+        "explanationAr": "يقارن المسافر سكان العالم العلوي بالماشية في الحقل، حيث لا يعرفون أعداء ولا يستعدون لأي حاجات."
+      },
+      {
+        "id": "time_machine_ch12_q2",
+        "questionEn": "According to the Traveler's theory, what awakens or calls upon human intelligence?",
+        "questionAr": "وفقاً لنظرية المسافر، ما الذي يوقظ أو يستدعي الذكاء البشري؟",
+        "options": [
+          "Absolute safety and permanent comfort",
+          "Change, danger, and trouble",
+          "The study of ancient books and science",
+          "A balanced and wealthy society"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The text states that intellectual versatility is the compensation for change, danger, and trouble.",
+        "explanationAr": "تنص النص على أن المرونة الفكرية هي التعويض عن التغيير والخطر والمتاعب."
+      },
+      {
+        "id": "time_machine_ch12_q3",
+        "questionEn": "What unexpected sight did the Time Traveler find when he approached the White Sphinx?",
+        "questionAr": "ما هو المنظر غير المتوقع الذي وجده المسافر عبر الزمن عندما اقترب من أبو الهول الأبيض؟",
+        "options": [
+          "The bronze doors were completely destroyed by fire",
+          "Weena was waiting for him inside the pedestal",
+          "The bronze valves (doors) were open",
+          "A large group of Morlocks was guarding the entrance"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "As he approached the pedestal of the sphinx, he found that the bronze valves were open.",
+        "explanationAr": "بينما كان يقترب من قاعدة أبو الهول، وجد أن الصمامات (الأبواب) البرونزية كانت مفتوحة."
+      },
+      {
+        "id": "time_machine_ch12_q4",
+        "questionEn": "What had the Morlocks done to the Time Machine while it was in their possession?",
+        "questionAr": "ماذا فعل المورلوكس بآلة الزمن أثناء وجودها بحوزتهم؟",
+        "options": [
+          "They had carefully oiled and cleaned it",
+          "They had completely smashed it into pieces",
+          "They had used it to travel into the distant future",
+          "They had hidden it deep underground near the machinery"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The Traveler was surprised to find that the machine had been carefully oiled and cleaned.",
+        "explanationAr": "فوجئ المسافر بأن الآلة قد تم تشحيمها وتنزيفها بعناية."
+      },
+      {
+        "id": "time_machine_ch12_q5",
+        "questionEn": "What critical problem did the Time Traveler face when the Morlocks trapped him in the dark?",
+        "questionAr": "ما هي المشكلة الحرجة التي واجهها المسافر عبر الزمن عندما حبسه المورلوكس في الظلام؟",
+        "options": [
+          "He forgot how to operate the machine levers",
+          "His matches only lit on the box, leaving him in the dark",
+          "The bronze doors were locked too tightly from the outside",
+          "He had lost his crowbar in the forest earlier"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "He could not light a match because they were of the kind that light only on the box.",
+        "explanationAr": "لم يستطيع إشعال عود ثقاب لأنها كانت من النوع الذي يشتعل على العلبة فقط."
+      }
+    ],
+    "13": [
+      {
+        "id": "time_machine_ch13_q1",
+        "questionEn": "How did the Time Traveller accidentally travel far into the future?",
+        "questionAr": "كيف سافر مسافر عبر الزمن بالخطأ بعيداً إلى المستقبل؟",
+        "options": [
+          "He reversed the levers instead of pushing them forward.",
+          "He pulled the levers forward to go with them instead of reversing them.",
+          "He broke the dials while trying to adjust the speed.",
+          "He fell asleep and the machine accelerated on its own."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "He pulled the levers over to go forward with them instead of reversing them, causing the thousands hand to sweep rapidly into futurity.",
+        "explanationAr": "لقد دفع الرافعتين للأمام ليتحرك معهما بدلاً من عكسهما، مما جعل عقرب الآلاف يتحرك بسرعة فائقة نحو المستقبل."
+      },
+      {
+        "id": "time_machine_ch13_q2",
+        "questionEn": "Why did the earth eventually come to rest with one face to the sun?",
+        "questionAr": "لماذا استقرت الأرض في النهاية بحيث تواجه الشمس بوجه واحد؟",
+        "options": [
+          "Because the work of the tidal drag was done.",
+          "Because a massive asteroid hit and stopped its rotation.",
+          "Because the sun's gravity pulled the earth out of orbit.",
+          "Because humans built engines to stop the planet from spinning."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The earth stopped rotating and faced the sun permanently because the work of the tidal drag was completed.",
+        "explanationAr": "توقفت الأرض عن الدوران وأصبحت تواجه الشمس بشكل دائم لأن تأثير الاحتكاك المدّي قد اكتمل."
+      },
+      {
+        "id": "time_machine_ch13_q3",
+        "questionEn": "What color was the sky overhead when the Time Traveller finally stopped?",
+        "questionAr": "ما كان لون السماء فوق رأسه عندما توقف مسافر الزمن أخيراً؟",
+        "options": [
+          "Bright blue like a normal summer day",
+          "Inky black with twinkling stars",
+          "Deep Indian red and starless",
+          "A glowing scarlet yellow"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The text states that overhead the sky was a deep Indian red and starless.",
+        "explanationAr": "ينص النص على أن السماء فوق الرأس كانت حمراء هندية داكنة وخالية من النجوم."
+      },
+      {
+        "id": "time_machine_ch13_q4",
+        "questionEn": "What phenomenon caused the sudden darkness and cold wind during his stop?",
+        "questionAr": "ما الظاهرة التي سببت الظلام المفاجئ والرياح الباردة أثناء توقفه؟",
+        "options": [
+          "A massive volcanic eruption blocking the sun",
+          "A heavy snowstorm in the middle of summer",
+          "An eclipse caused by the moon or an inner planet",
+          "The sun burning out completely"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "He realized that an eclipse was beginning as either the moon or Mercury passed across the sun's disk.",
+        "explanationAr": "أدرك أن كسوفاً قد بدأ عندما مرّ القمر أو كوكب عطارد عبر قرص الشمس."
+      },
+      {
+        "id": "time_machine_ch13_q5",
+        "questionEn": "What living creature did he finally spot moving on the shallow sandbank (shoal)?",
+        "questionAr": "ما المخلوق الحي الذي رأى أخيرًا يتحرك على ضفة الرمال الضحلة؟",
+        "options": [
+          "A giant bird with sharp claws",
+          "A round creature the size of a football with trailing tentacles",
+          "A small furry Morlock",
+          "A fish swimming in the red water"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "He saw a round, football-sized thing with tentacles trailing down, hopping fitfully about the red water.",
+        "explanationAr": "رأى كائنًا مستديرًا بحجم كرة القدم وله لوامس تتدلى، وهو يقفز بشكل متقطع في الماء الأحمر."
+      }
+    ],
+    "14": [
+      {
+        "id": "time_machine_ch14_q1",
+        "questionEn": "What did the Time Traveller notice about Mrs. Watchett’s movements as he arrived back?",
+        "questionAr": "ما الذي لاحظه مسافر عبر الزمن حول حركات السيدة واتشيت عند عودته؟",
+        "options": [
+          "She was running very fast towards the door",
+          "She seemed to be moving in reverse",
+          "She was standing perfectly still in the corner",
+          "She did not notice his arrival at all"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The Time Traveller observed Mrs. Watchett moving in reverse as he passed through the time of his departure.",
+        "explanationAr": "لاحظ المسافر عبر الزمن أن السيدة واتشيت تتحرك بطريقة معكوسة أثناء مروره عبر وقت مغادرته."
+      },
+      {
+        "id": "time_machine_ch14_q2",
+        "questionEn": "How did the Time Traveller know that his journey was real and not just a dream?",
+        "questionAr": "كيف عرف المسافر عبر الزمن أن رحلته كانت حقيقية وليست مجرد حلم؟",
+        "options": [
+          "The laboratory walls had changed their color",
+          "The machine had moved from the south-east corner to the north-west",
+          "Mrs. Watchett told him she had seen the machine",
+          "His tools had been moved to a different room"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The machine moved to a different part of the laboratory, proving the journey actually occurred.",
+        "explanationAr": "تغير مكان الآلة في المختبر، مما أثبت أن الرحلة قد حدثت بالفعل."
+      },
+      {
+        "id": "time_machine_ch14_q3",
+        "questionEn": "How did the Time Traveller feel immediately after stopping his machine?",
+        "questionAr": "كيف كان شعور المسافر عبر الزمن فور إيقاف آلة الزمن؟",
+        "options": [
+          "He felt energized and ready for dinner",
+          "He felt completely calm and refreshed",
+          "He trembled violently and felt weak",
+          "He was very angry with the Morlocks"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The physical toll of the travel caused him to shake and feel unsteady upon landing.",
+        "explanationAr": "أدى العبء الجسدي للسفر إلى جعله يرتجف ويشعر بعدم التوازن عند الهبوط."
+      },
+      {
+        "id": "time_machine_ch14_q4",
+        "questionEn": "What piece of evidence confirmed to the Time Traveller what day it was?",
+        "questionAr": "ما هو الدليل الذي أكد للمسافر عبر الزمن ما هو اليوم؟",
+        "options": [
+          "A newspaper he found on the table",
+          "The clock on the wall of the laboratory",
+          "A calendar hanging by the door",
+          "The sound of traffic outside"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "He saw the Pall Mall Gazette on the table, which showed the date was indeed that day.",
+        "explanationAr": "رأى صحيفة 'بال مول غازيت' على الطاولة، والتي أظهرت أن التاريخ كان هو ذلك اليوم بالفعل."
+      },
+      {
+        "id": "time_machine_ch14_q5",
+        "questionEn": "Why was the Time Traveller limping when he walked to meet the guests?",
+        "questionAr": "لماذا كان المسافر عبر الزمن يعرج عندما مشى لمقابلة الضيوف؟",
+        "options": [
+          "He had hurt his leg during the time travel process",
+          "He had fallen off the machine in the laboratory",
+          "His heel was still painful from his adventures",
+          "He had walked a long distance to get home"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "His heel was still painful from injuries sustained during his time in the future.",
+        "explanationAr": "كان كعبه لا يزال يؤلمه بسبب الإصابات التي تعرض لها خلال وجوده في المستقبل."
+      }
+    ],
+    "15": [
+      {
+        "id": "time_machine_ch15_q1",
+        "questionEn": "How did the guests initially react to the Time Traveller's incredible story?",
+        "questionAr": "كيف كان رد فعل الضيوف في البداية على قصة المسافر عبر الزمن المذهلة؟",
+        "options": [
+          "They completely believed him and asked for details.",
+          "They did not believe him, viewing it as a fictional story or a lie.",
+          "They panicked and ran out of the house immediately.",
+          "They threatened to call the police to arrest him."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The guests, including the Editor and the Journalist, did not believe the tale, with the Editor remarking that he should write stories.",
+        "explanationAr": "لم يصدق الضيوف القصة، حيث علق المحرر بأنه يجب عليه كتابة القصص."
+      },
+      {
+        "id": "time_machine_ch15_q2",
+        "questionEn": "What physical evidence did the Time Traveller have that finally made him doubt his own sanity?",
+        "questionAr": "ما هو الدليل المادي الذي امتلكه المسافر عبر الزمن والذي جعله يشك في قواه العقلية؟",
+        "explanationEn": "He looked at the withered white flowers from Weena and wondered if the whole adventure was just a dream.",
+        "explanationAr": "نظر إلى الزهور البيضاء الذابلة من وينا وتساءل عما إذا كانت المغامرة بأكملها مجرد حلم.",
+        "options": [
+          "A broken watch and a torn coat",
+          "Some strange coins from the future",
+          "Some withered white flowers and scars on his knuckles",
+          "A photograph of a strange creature"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "time_machine_ch15_q3",
+        "questionEn": "Where did the Time Traveller keep the Time Machine when he showed it to his guests?",
+        "questionAr": "أين احتفظ المسافر عبر الزمن بآلة الزمن عندما أراها لضيوفه؟",
+        "options": [
+          "In the dark laboratory down the corridor",
+          "In the middle of the smoking-room",
+          "Hidden safely in the garden shed",
+          "Locked away in the upstairs bedroom"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "He carried the lamp into the laboratory, where the squat, damaged machine stood in the corridor.",
+        "explanationAr": "حمل المصباح إلى المختبر، حيث كانت الآلة المضروبة تقف في الممر."
+      },
+      {
+        "id": "time_machine_ch15_q4",
+        "questionEn": "What happened the next day when the narrator went to the laboratory to speak to the Time Traveller?",
+        "questionAr": "ماذا حدث في اليوم التالي عندما ذهب الراوي إلى المختبر للتحدث إلى المسافر عبر الزمن؟",
+        "options": [
+          "The Time Traveller was sleeping soundly beside the machine.",
+          "The Time Traveller vanished into time along with his machine.",
+          "The machine was completely destroyed by a fire.",
+          "The Time Traveller was packing his bags for a trip to London."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The narrator heard a crash, saw a ghostly figure, and realized the Time Machine and its creator had disappeared.",
+        "explanationAr": "سمع الراوي تحطماً، ورأى شخصية شبحية، وأدرك أن آلة الزمن ومبتكرها قد اختفيا."
+      },
+      {
+        "id": "time_machine_ch15_q5",
+        "questionEn": "For how long has the Time Traveller been gone since that day?",
+        "questionAr": "منذ متى غادر المسافر عبر الزمن ولم يعد منذ ذلك اليوم؟",
+        "options": [
+          "Three months",
+          "Three weeks",
+          "Three years",
+          "Thirty years"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The narrator concludes the story by stating that the Time Traveller vanished three years ago and has never returned.",
+        "explanationAr": "يختتم الراوي القصة بالقول إن المسافر عبر الزمن اختفى قبل ثلاث سنوات ولم يعد أبداً."
+      }
+    ],
+    "16": [
+      {
+        "id": "time_machine_ch16_q1",
+        "questionEn": "What does the narrator wonder about the Time Traveller's possible destinations in the past?",
+        "questionAr": "ما الذي يتساءل عنه الراوي بشأن وجهات المسافر عبر الزمن المحتملة في الماضي؟",
+        "options": [
+          "He might have visited prehistoric eras like the Cretaceous or Jurassic.",
+          "He might have built another machine in ancient Rome.",
+          "He might have travelled to the 22nd century.",
+          "He might have stayed in his own laboratory."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The narrator speculates that the Time Traveller could have fallen among savages or prehistoric creatures in the Cretaceous, Jurassic, or Triassic ages.",
+        "explanationAr": "يتكهن الراوي بأن المسافر عبر الزمن قد يكون وقع بين المتوحשים أو المخلوقات ما قبل التاريخ في العصور الطباشيري أو الجوراسي أو الترياسي."
+      },
+      {
+        "id": "time_machine_ch16_q2",
+        "questionEn": "How does the narrator view the current modern era compared to the potential future?",
+        "questionAr": "كيف ينظر الراوي إلى العصر الحديث الحالي مقارنة بالمستقبل المحتمل؟",
+        "options": [
+          "As mankind's absolute peak and culminating time.",
+          "As a time of weak experiment, fragmentary theory, and mutual discord.",
+          "As a period of flawless scientific achievement and total harmony.",
+          "As an unimportant blip in human history."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The narrator explicitly rejects the present as humanity's best, describing these latter days with terms like weak experiment and mutual discord.",
+        "explanationAr": "يرفض الراوي صراحة الحاضر باعتباره ذروة الإنسانية، واصفاً هذه الأيام الأخيرة بمصطلحات مثل التجارب الضعيفة والخلافات المتبادلة."
+      },
+      {
+        "id": "time_machine_ch16_q3",
+        "questionEn": "What was the Time Traveller's own view regarding the Advancement of Mankind?",
+        "questionAr": "ما هي وجهة نظر المسافر عبر الزمن نفسه فيما يتعلق بتقدم البشرية؟",
+        "options": [
+          "He believed civilization would continue to progress infinitely without issue.",
+          "He thought civilization was a foolish heaping that would eventually destroy its makers.",
+          "He was entirely indifferent to the fate of human society.",
+          "He believed technology would solve all human problems permanently."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The Time Traveller thought cheerlessly of human advancement, viewing civilization as a growing pile that would inevitably destroy its makers.",
+        "explanationAr": "كان المسافر عبر الزمن يرى تقدم البشرية باكتئاب، واعتبر الحضارة كومة متنامية ستدمر صانعيها حتماً في النهاية."
+      },
+      {
+        "id": "time_machine_ch16_q4",
+        "questionEn": "How does the narrator describe the future from his own perspective?",
+        "questionAr": "كيف يصف الراوي المستقبل من منظور خاص به؟",
+        "options": [
+          "As a clearly mapped out road of scientific discovery.",
+          "As a bright and promising utopia.",
+          "As a black and blank vast ignorance lit only by the memory of the story.",
+          "As a predictable continuation of the Victorian era."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The narrator states that to him the future remains a black, blank, and vast ignorance lit only by the memory of the Time Traveller's tale.",
+        "explanationAr": "يصرح الراوي بأن المستقبل بالنسبة له يظل جهلاً أسود واسعاً ومظلماً لا يضيئه سوى ذكرى حكاية المسافر عبر الزمن."
+      },
+      {
+        "id": "time_machine_ch16_q5",
+        "questionEn": "What physical objects does the narrator keep by him for comfort?",
+        "questionAr": "ما هي الأشياء المادية التي يحتفظ بها الراوي بجانبه بحثاً عن الراحة؟",
+        "options": [
+          "A piece of the broken Time Machine.",
+          "Two strange white flowers that are now shrivelled and brown.",
+          "A written diary left behind by the Time Traveller.",
+          "A photograph of the Morlocks and Eloi."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The narrator keeps two strange white flowers, now shrivelled and brown, as proof that gratitude and tenderness survived in man.",
+        "explanationAr": "يحتفظ الراوي بزهرتين غريبتين بيضاويين، أصبحتا الآن ذابلتين وبنيتين، كدليل على أن الامتنان واللين بقيا حيين في قلب الإنسان."
+      }
+    ]
+  }
+}

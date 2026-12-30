@@ -1,0 +1,376 @@
+{
+  "id": "b2-listening-22",
+  "level": "B2",
+  "orderInLevel": 22,
+  "titleAr": "مناظرة مهنية حول طرق تأهيل الموظفين الجدد",
+  "titleEn": "Debating Two Approaches to Remote Onboarding",
+  "scenarioAr": "تتناقش مديرة الموارد البشرية ريم ومسؤول التوظيف عن بُعد باسل ومصممة المناهج جوليا حول أفضل أسلوب لتأهيل الموظفين الجدد عن بُعد. يوازنون بين التدريب المتزامن والذاتي، ويصححون الأفكار الخاطئة بدقة خطابية قبل اعتماد نظام هجين ذكي.",
+  "scenarioEn": "HR director Reem, remote recruiter Basel, and curriculum designer Julia debate live-cohort vs. self-paced onboarding for new hires. Using crisp discourse markers—'whereas', 'nevertheless', 'given that', 'on the other hand' vs. 'on the contrary'—they arrive at a balanced hybrid program.",
+  "shortScenarioAr": "يناقش ريم وباسل وجوليا أفضل أسلوب لتأهيل الموظفين الجدد عن بُعد.",
+  "shortScenarioEn": "Reem, Basel, and Julia weigh live vs. self-paced remote onboarding models.",
+  "topicAr": "أدوات الربط والتماسك النصي (whereas / nevertheless / given that / on the contrary)",
+  "shortTopicEn": "Advanced Discourse Markers",
+  "shortTopicAr": "أدوات الربط والتماسك النصي المتقدمة",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Reem",
+      "roleEn": "HR Director",
+      "roleAr": "مديرة موارد بشرية",
+      "voice": "theia",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Basel",
+      "roleEn": "Remote Recruiter",
+      "roleAr": "مسؤول توظيف عن بُعد",
+      "voice": "hermes",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Julia",
+      "roleEn": "Curriculum Designer",
+      "roleAr": "مصممة مناهج تدريبية",
+      "voice": "iris",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b2-22-t1",
+      "speaker": "A",
+      "text": "Let's decide our autumn onboarding model. Live cohorts build warmth fast, whereas self-paced videos protect deep focus.",
+      "translationAr": "لنحسم نموذج التأهيل لخريف هذا العام. الدفعات المباشرة تبني الألفة بسرعة، بينما تحمي الفيديوهات الذاتية التركيز العميق."
+    },
+    {
+      "id": "b2-22-t2",
+      "speaker": "B",
+      "text": "True—and given that our hires span six time zones, forcing daily nine a.m. calls burns out Pacific staff.",
+      "translationAr": "صحيح—وبالنظر إلى أن موظفينا يتوزعون عبر ست مناطق زمنية، فإن فرض مكالمات يومية بالتاسعة يرهق موظفي المحيط الهادئ."
+    },
+    {
+      "id": "b2-22-t3",
+      "speaker": "C",
+      "text": "Nevertheless, skipping live introductions leaves rookies hesitant to message senior teammates for weeks.",
+      "translationAr": "ومع ذلك، فإن تخطي التعارف المباشر يجعل الموظفين الجدد مترددين في مراسلة زملائهم الأقدم لأسابيع."
+    },
+    {
+      "id": "b2-22-t4",
+      "speaker": "A",
+      "text": "Wait, Basel—didn't the sales team say self-paced checklists cut productivity in half?",
+      "translationAr": "لحظة يا باسل—ألم يقل فريق المبيعات إن القوائم الذاتية خفّضت الإنتاجية إلى النصف؟"
+    },
+    {
+      "id": "b2-22-t5",
+      "speaker": "B",
+      "text": "On the contrary! Their ramp-up time shrank by twenty percent once reps could replay product demos calmly.",
+      "translationAr": "على العكس تماماً! تقلّصت مدة تأهيلهم بنسبة عشرين بالمئة بمجرد أن تمكن المندوبون من إعادة تشغيل العروض بهدوء."
+    },
+    {
+      "id": "b2-22-t6",
+      "speaker": "C",
+      "text": "Fair point! On the other hand, engineering hires still crave live Q&A clinics to unpack messy architecture diagrams.",
+      "translationAr": "نقطة عادلة! من ناحية أخرى، ما زال مهندسونا الجدد يتوقون لجلسات أسئلة وأجوبة مباشرة لفهم المخططات المعمارية المعقدة."
+    },
+    {
+      "id": "b2-22-t7",
+      "speaker": "A",
+      "text": "Furthermore, our latest survey showed mentors spend less time repeating passwords when guides stay searchable online.",
+      "translationAr": "علاوةً على ذلك، أظهر استطلاعنا الأخير أن المرشدين يقضون وقتاً أقل في تكرار كلمات المرور حين تبقى الأدلة قابلة للبحث."
+    },
+    {
+      "id": "b2-22-t8",
+      "speaker": "B",
+      "text": "Moreover, written handbooks eliminate accent misunderstandings for non-native hires joining complex legal teams.",
+      "translationAr": "وفوق ذلك، تزيل الكتيبات المكتوبة سوء فهم اللهجات للموظفين غير الناطقين بالأصل عند انضمامهم للفرق القانونية."
+    },
+    {
+      "id": "b2-22-t9",
+      "speaker": "C",
+      "text": "Right! Seeing that both models carry real strengths, shouldn't we pilot a hybrid two-week track?",
+      "translationAr": "صحيح! وبما أن كلا النموذجين يحمل نقاط قوة حقيقية، ألا يجدر بنا تجربة مسار هجين لأسبوعين؟"
+    },
+    {
+      "id": "b2-22-t10",
+      "speaker": "A",
+      "text": "Tell us how it looks, Julia—as far as schedule balance is concerned, I want zero midnight calls.",
+      "translationAr": "أخبرينا كيف سيبدو يا جوليا—ففيما يتعلق بتوازن الجدول الزمني، أريد انعدام مكالمات منتصف الليل."
+    },
+    {
+      "id": "b2-22-t11",
+      "speaker": "C",
+      "text": "Easy! Core policy lessons stay async on video; nonetheless, every cohort gets two short buddy coffee chats.",
+      "translationAr": "سهل! تبقى دروس السياسات الأساسية مسجّلة؛ ومع ذلك تحصل كل دفعة على جلستَي تعارف قصيرتين مع زميل داعم."
+    },
+    {
+      "id": "b2-22-t12",
+      "speaker": "B",
+      "text": "Ooh, smart! Wait—does that mean we cancel the live Friday town hall completely?",
+      "translationAr": "ذكي جداً! لحظة—هل يعني ذلك إلغاء اللقاء المباشر يوم الجمعة تماماً؟"
+    },
+    {
+      "id": "b2-22-t13",
+      "speaker": "A",
+      "text": "On the contrary, we'll rotate it between morning and afternoon windows so every region catches half live.",
+      "translationAr": "على العكس، سندوّره بين فترتين صباحية ومسائية كي تلحق كل منطقة بنصف اللقاءات مباشرة."
+    },
+    {
+      "id": "b2-22-t14",
+      "speaker": "C",
+      "text": "All the same, let's record every live Q&A and attach timestamped summaries inside the Notion hub.",
+      "translationAr": "ورغم كل ذلك، لنسجل كل جلسة أسئلة مباشرة ونرفق ملخصات موقّتة داخل مركز التوثيق."
+    },
+    {
+      "id": "b2-22-t15",
+      "speaker": "B",
+      "text": "Love that! Live culture builds belonging, whereas searchable documentation scales cleanly to fifty hires at once.",
+      "translationAr": "أحب ذلك! الثقافة الحية تبني الانتماء، بينما يتوسع التوثيق القابل للبحث بسلاسة لخمسين موظفاً معاً."
+    },
+    {
+      "id": "b2-22-t16",
+      "speaker": "A",
+      "text": "Given that October brings twelve new engineers, let's test this hybrid schedule on them first.",
+      "translationAr": "وبالنظر إلى أن أكتوبر يجلب اثني عشر مهندساً جديداً، لنختبر هذا الجدول الهجين معهم أولاً."
+    },
+    {
+      "id": "b2-22-t17",
+      "speaker": "C",
+      "text": "Count me in! I'll draft the buddy-chat guide and timestamp template before Thursday afternoon.",
+      "translationAr": "احسباني معكما! سأعد مسودة دليل جلسات التعارف وقالب الطوابع الزمنية قبل عصر الخميس."
+    },
+    {
+      "id": "b2-22-t18",
+      "speaker": "B",
+      "text": "And I'll map the six time-zone windows—finally an onboarding plan nobody has to lose sleep over!",
+      "translationAr": "وسأرسم فترات المناطق الزمنية الست—أخيراً خطة تأهيل لا يفقد أحد نومه بسببها!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Structure debates smoothly by contrasting facts, conceding obstacles, citing reasons, and correcting false claims.",
+    "roleAr": "تُستخدم لتنظيم النقاش المهني بدقة عبر المقارنة والاستدراك وبيان الأساس وتصحيح الافتراضات الخاطئة.",
+    "topicEn": "Advanced Discourse Markers & Cohesion",
+    "topicAr": "أدوات الربط والتماسك النصي (whereas / nevertheless / given that / on the contrary)",
+    "patternFormula": "Contrast: whereas | Concession: nevertheless / nonetheless / all the same | Basis: given that / seeing that | Addition: furthermore / moreover | On the other hand (balance) vs. On the contrary (opposite!)",
+    "explanationAr": "أكثر أدوات الربط تميزاً في B2 والكتابة الأكاديمية: (1) **الفارق الحاسم الذي يخلط فيه الكثيرون:** `on the other hand` للموازنة بين جانبين متعايشين (مزايا وعيوب: يعمل عن بُعد جيد؛ من ناحية أخرى يحتاجون جلسات حية)، بينما **`on the contrary`** لنفي الادعاء السابق وإثبات **عكسه تماماً**! (ألم يقلل الإنتاجية؟ — على العكس تماماً، تقلّصت مدة التأهيل!). (2) `whereas` لمقارنة حقيقتين متباينتين داخل جملة واحدة. (3) `nevertheless / nonetheless / all the same` للاستدراك (= ومع ذلك). (4) `given that / seeing that` لذكر المعطى الأساسي قبل النتيجة. (5) `furthermore / moreover` للإضافة المرتبطة.",
+    "explanationEn": "Master high-level B2 cohesion markers: (1) CRITICAL CONTRAST: 'on the other hand' balances TWO valid sides (pros vs. cons); 'on the contrary' REJECTS the previous claim and states the exact OPPOSITE! (2) 'whereas' compares two differing facts inside one sentence. (3) 'nevertheless / nonetheless / all the same' mean 'despite that'. (4) 'given that / seeing that' introduce a known fact as your reason. (5) 'furthermore / moreover' add supporting points.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "whereas self-paced videos protect",
+        "noteAr": "whereas تقارن بين ميزتين متباينتين في جملة واحدة متوازنة.",
+        "noteEn": "'Whereas' directly contrasts two different facts inside one sentence."
+      },
+      {
+        "segmentIndex": 2,
+        "highlight": "Nevertheless, skipping live introductions",
+        "noteAr": "Nevertheless أداة استدراك رسمية بمعنى 'ومع ذلك / رغم ما سبق'.",
+        "noteEn": "'Nevertheless' introduces a contrasting caveat (= despite that)."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "On the contrary!",
+        "noteAr": "نفي الادعاء السابق وإثبات عكسه تماماً (وليس للموازنة بين جانبين).",
+        "noteEn": "'On the contrary' flatly rejects the previous claim and proves the opposite."
+      },
+      {
+        "segmentIndex": 5,
+        "highlight": "On the other hand,",
+        "noteAr": "موازنة متعايشة بين فائدة التدريب الذاتي وحاجة المهندسين للجلسات المباشرة.",
+        "noteEn": "'On the other hand' balances a second valid side alongside the first."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "live cohorts",
+      "ipa": "/laɪv ˈkoʊhɔːrts/",
+      "meaningEn": "groups of new hires starting and learning together in real time",
+      "meaningAr": "دفعات تدريبية مباشرة",
+      "wordType": "noun phrase",
+      "example": "Live cohorts build warmth among new teammates quickly."
+    },
+    {
+      "chunk": "self-paced videos",
+      "ipa": "/ˌself ˈpeɪst ˈvɪdioʊz/",
+      "meaningEn": "recorded lessons learners watch whenever suits their speed",
+      "meaningAr": "فيديوهات تعليم ذاتي",
+      "wordType": "noun phrase",
+      "example": "Self-paced videos protect quiet focus time."
+    },
+    {
+      "chunk": "ramp-up time",
+      "ipa": "/ˈræmp ʌp taɪm/",
+      "meaningEn": "how long a new employee takes to become fully productive",
+      "meaningAr": "فترة التأهيل لبلوغ الإنتاجية",
+      "wordType": "noun phrase",
+      "example": "Replayable demos shrank sales ramp-up time by 20%."
+    },
+    {
+      "chunk": "Q&A clinics",
+      "ipa": "/ˌkjuː ən ˈeɪ ˈklɪnɪks/",
+      "meaningEn": "small live sessions focused purely on answering tricky questions",
+      "meaningAr": "جلسات أسئلة وأجوبة تفاعلية",
+      "wordType": "noun phrase",
+      "example": "Engineers love live Q&A clinics on architecture."
+    },
+    {
+      "chunk": "written handbooks",
+      "ipa": "/ˈrɪtən ˈhændbʊks/",
+      "meaningEn": "clear text guides explaining team rules and workflows",
+      "meaningAr": "كتيبات إرشادية مكتوبة",
+      "wordType": "noun phrase",
+      "example": "Written handbooks reduce accent misunderstandings."
+    },
+    {
+      "chunk": "async",
+      "ipa": "/ˈeɪsɪŋk/",
+      "meaningEn": "done on separate schedules without needing live calls",
+      "meaningAr": "غير متزامن (بلا اتصال مباشر)",
+      "wordType": "adjective",
+      "example": "Core policy lessons work smoothly async on video."
+    },
+    {
+      "chunk": "buddy coffee chats",
+      "ipa": "/ˈbʌdi ˈkɔːfi tʃæts/",
+      "meaningEn": "relaxed casual calls pairing a new hire with a peer",
+      "meaningAr": "جلسات تعارف ودّية مع زميل",
+      "wordType": "noun phrase",
+      "example": "Two buddy coffee chats help rookies feel welcome."
+    },
+    {
+      "chunk": "town hall",
+      "ipa": "/taʊn hɔːl/",
+      "meaningEn": "a whole-company live update and question meeting",
+      "meaningAr": "اجتماع عام للشركة",
+      "wordType": "noun phrase",
+      "example": "They rotate the town hall across morning and afternoon."
+    },
+    {
+      "chunk": "timestamped summaries",
+      "ipa": "/ˈtaɪmstæmpt ˈsʌməriz/",
+      "meaningEn": "short meeting notes marked with exact video times",
+      "meaningAr": "ملخصات مرتبطة بالطوابع الزمنية",
+      "wordType": "noun phrase",
+      "example": "Timestamped summaries help busy teams jump to key points."
+    },
+    {
+      "chunk": "lose sleep over",
+      "ipa": "/luːz sliːp ˈoʊvər/",
+      "meaningEn": "worry excessively about something",
+      "meaningAr": "يقلق بشأن أمر بشدة",
+      "wordType": "idiom",
+      "example": "Nobody will lose sleep over unfair call times anymore."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b2-22-q1",
+      "questionEn": "What actually happened to the sales team's ramp-up time with self-paced checklists?",
+      "questionAr": "ماذا حدث فعلاً لفترة تأهيل فريق المبيعات مع القوائم الذاتية؟",
+      "options": [
+        "It doubled",
+        "It stayed unchanged",
+        "It shrank by twenty percent",
+        "It caused staff resignations"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "صحّح باسل ظن ريم قائلاً إن فترة تأهيلهم تقلّصت بنسبة عشرين بالمئة.",
+      "explanationEn": "Basel says their ramp-up time actually shrank by twenty percent."
+    },
+    {
+      "id": "b2-22-q2",
+      "questionEn": "Who proposes the hybrid two-week track combining async lessons and buddy coffee chats?",
+      "questionAr": "من تقترح المسار الهجين لأسبوعين يجمع الدروس المسجلة وجلسات التعارف؟",
+      "options": [
+        "Reem",
+        "Basel",
+        "Julia, the curriculum designer",
+        "The legal team"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "جوليا مصممة المناهج هي التي اقترحت المسار الهجين مع جلستَي تعارف ودّيتين.",
+      "explanationEn": "Julia proposes the hybrid two-week track and buddy coffee chats."
+    },
+    {
+      "id": "b2-22-q3",
+      "questionEn": "How will Reem handle the live Friday town hall across six time zones?",
+      "questionAr": "كيف ستدير ريم الاجتماع العام المباشر يوم الجمعة عبر ست مناطق زمنية؟",
+      "options": [
+        "Cancel it completely",
+        "Rotate it between morning and afternoon windows",
+        "Hold it at midnight UTC",
+        "Split it into six separate meetings"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت ريم إنهم سيدوّرونه بين فترتين صباحية ومسائية لتلحق كل منطقة بنصف اللقاءات مباشرة.",
+      "explanationEn": "Reem says they will rotate it between morning and afternoon windows."
+    },
+    {
+      "id": "b2-22-q4",
+      "questionEn": "Which group will test the new hybrid onboarding schedule first?",
+      "questionAr": "أي مجموعة ستختبر جدول التأهيل الهجين الجديد أولاً؟",
+      "options": [
+        "Twelve new engineers arriving in October",
+        "Fifty sales managers",
+        "The legal team",
+        "External contractors"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "ذكرت ريم أن اثني عشر مهندساً جديداً في أكتوبر سيجربون الجدول أولاً.",
+      "explanationEn": "Reem decides to test it on the twelve new engineers joining in October."
+    },
+    {
+      "id": "b2-22-q5",
+      "questionEn": "Which marker correctly rejects a false claim and states the exact opposite?",
+      "questionAr": "أي أداة ربط تنفي الادعاء السابق وتثبت عكسه تماماً؟",
+      "options": [
+        "On the other hand",
+        "On the contrary",
+        "Furthermore",
+        "Given that"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "on the contrary تُستخدم لنفي فكرة سابقة وإثبات عكسها تماماً، عكس on the other hand.",
+      "explanationEn": "'On the contrary' rejects a claim and asserts the exact opposite.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-22-q6",
+      "questionEn": "Complete the contrast: Live cohorts build warmth, ___ videos protect deep focus.",
+      "questionAr": "أكمل المقارنة: Live cohorts build warmth, ___ videos protect deep focus.",
+      "options": [
+        "moreover",
+        "whereas",
+        "therefore",
+        "given that"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "نستخدم whereas لمقارنة حقيقتين متباينتين داخل جملة واحدة.",
+      "explanationEn": "'Whereas' directly contrasts two different facts inside one sentence.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-22-q7",
+      "questionEn": "Which connector means 'considering the known fact that'?",
+      "questionAr": "أي أداة ربط تعني 'بالنظر إلى حقيقة أن'؟",
+      "options": [
+        "All the same",
+        "Nevertheless",
+        "Given that",
+        "On the contrary"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "given that تقدّم معطىً واضحاً يبنى عليه السبب أو القرار.",
+      "explanationEn": "'Given that' introduces a known fact as the basis for a conclusion.",
+      "testsGrammar": true
+    }
+  ]
+}

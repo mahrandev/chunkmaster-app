@@ -1,0 +1,251 @@
+{
+  "id": "a1-listening-11",
+  "level": "A1",
+  "orderInLevel": 11,
+  "titleAr": "البحث عن الأغراض المنسية في المكتب",
+  "titleEn": "Lost and Found at the Office",
+  "scenarioAr": "يجمع موظفان الأغراض المنسية بعد اجتماع العمل ويحددان أصحابها لإعادتها إليهم.",
+  "scenarioEn": "Two coworkers sort forgotten items after a meeting and figure out who owns each item so they can return them.",
+  "shortScenarioAr": "يرتب زميلان الأغراض المنسية بعد اجتماع ويحددان أصحابها.",
+  "shortScenarioEn": "Two coworkers sort forgotten items after a meeting and find who owns each one.",
+  "topicAr": "ضمائر المفعول وصفات الملكية و s الملكية",
+  "shortTopicEn": "Object & Possessive Pronouns",
+  "shortTopicAr": "ضمائر المفعول والملكية",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Kareem",
+      "roleEn": "Office Coordinator",
+      "roleAr": "منسق المكتب",
+      "voice": "apollo",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Salma",
+      "roleEn": "Team Member",
+      "roleAr": "عضوة الفريق",
+      "voice": "iris",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a1-11-t1",
+      "speaker": "A",
+      "text": "Hey Salma, look at the meeting table. Everyone left their things here again!",
+      "translationAr": "أهلاً سلمى، انظري إلى طاولة الاجتماع. لقد ترك الجميع أغراضهم هنا مرة أخرى!"
+    },
+    {
+      "id": "a1-11-t2",
+      "speaker": "B",
+      "text": "Oh no! Help me put everything in this box, and we can return it to them later.",
+      "translationAr": "أوه لا! ساعدني في وضع كل شيء في هذا الصندوق، ويمكننا إعادتها إليهم لاحقاً."
+    },
+    {
+      "id": "a1-11-t3",
+      "speaker": "A",
+      "text": "Sure. First, whose blue jacket is this? Is it your jacket?",
+      "translationAr": "بالتأكيد. أولاً، لمن هذا الجاكيت الأزرق؟ هل هو جاكيتكِ؟"
+    },
+    {
+      "id": "a1-11-t4",
+      "speaker": "B",
+      "text": "No, my jacket is black. That blue one is Omar's jacket. Leave it on his chair, and I will call him.",
+      "translationAr": "لا، جاكيتي أسود. ذلك الأزرق هو جاكيت عمر. اتركه على كرسيه، وسأتصل به."
+    },
+    {
+      "id": "a1-11-t5",
+      "speaker": "A",
+      "text": "Okay. And look at this silver laptop. It has a sticker with a red star on its cover.",
+      "translationAr": "حسناً. وانظري إلى هذا اللابتوب الفضي. عليه ملصق بنجمة حمراء على غطائه."
+    },
+    {
+      "id": "a1-11-t6",
+      "speaker": "B",
+      "text": "Wait, that is my sister's laptop! Please give it to her, or put it beside her bag.",
+      "translationAr": "انتظر، هذا لابتوب أختي! من فضلك أعطه لها، أو ضعه بجانب حقيبتها."
+    },
+    {
+      "id": "a1-11-t7",
+      "speaker": "A",
+      "text": "Of course. I will hand it to her right away. What about our office keys on the shelf?",
+      "translationAr": "بالطبع. سأسلمه لها فوراً. ماذا عن مفاتيح مكتبنا الموجودة على الرف؟"
+    },
+    {
+      "id": "a1-11-t8",
+      "speaker": "B",
+      "text": "Let's keep our keys on the front desk. Also, check the managers' table near the window.",
+      "translationAr": "لنُبقِ مفاتيحنا على مكتب الاستقبال. وتفقد أيضاً طاولة المديرين قرب النافذة."
+    },
+    {
+      "id": "a1-11-t9",
+      "speaker": "A",
+      "text": "There are some colorful crayons here! Oh, those are the children's drawings from yesterday's tour.",
+      "translationAr": "توجد بعض أقلام التلوين الملونة هنا! أوه، هذه رسومات الأطفال من جولة الأمس."
+    },
+    {
+      "id": "a1-11-t10",
+      "speaker": "B",
+      "text": "Good catch! Put them in this folder, and come with us to the reception desk.",
+      "translationAr": "ملاحظة ممتازة! ضعها في هذا الملف، وتعال معنا إلى مكتب الاستقبال."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Say who owns what and replace repeated nouns with object pronouns.",
+    "roleAr": "تُستخدم للتعبير عن الملكية واختصار تكرار الأسماء بضمائر المفعول.",
+    "topicEn": "Object Pronouns, Possessive Adjectives & Possessive 's / s'",
+    "topicAr": "ضمائر المفعول وصفات الملكية و s الملكية",
+    "patternFormula": "me / you / him / her / it / us / them | my / your / his / her / its / our / their | Noun's + noun / Plural-s' + noun",
+    "explanationAr": "نستخدم ضمائر المفعول (me, him, her, it, us, them) بعد الفعل أو بعد حرف الجر مثل (Help me, give it to her, come with us)، ولا نستخدم ضمير الفاعل أبداً بعد حرف الجر. أما صفات الملكية (my, your, his, her, its, our, their) فتأتي دائماً قبل الاسم، وننتبه للفرق بين its للملكية و it's بمعنى it is. وللتعبير عن ملكية الأشخاص نضيف 's للمفرد (Omar's jacket) وللجمع الشاذ (the children's drawings)، ونضيف الفاصلة العليا فقط للجمع المنتهي بـ s (the managers' table).",
+    "explanationEn": "Use object pronouns (me, him, her, it, us, them) after verbs and words like to or with. Put possessive adjectives (my, your, his, her, its, our, their) before a noun. Add 's to show ownership for one person or irregular plurals (Omar's jacket, children's drawings), and only an apostrophe after plural nouns ending in s (the managers' table).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "Help me ... return it to them",
+        "noteAr": "ضمائر المفعول (me, it, them) جاءت بعد الفعل وبعد حرف الجر to.",
+        "noteEn": "Object pronouns me, it, and them follow a verb or to."
+      },
+      {
+        "segmentIndex": 3,
+        "highlight": "Omar's jacket ... his chair",
+        "noteAr": "استخدام 's للملكية مع الاسم المفرد وصفة الملكية his قبل الاسم.",
+        "noteEn": "Omar's uses 's for ownership, and his comes before chair."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "our keys ... the managers' table",
+        "noteAr": "صفة الملكية our قبل الجمع، والفاصلة بعد الجمع المنتهي بـ s.",
+        "noteEn": "Our comes before keys, and managers' adds only an apostrophe."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "lost and found",
+      "ipa": "/lɔːst ænd faʊnd/",
+      "meaningEn": "a place or collection for items someone left behind",
+      "meaningAr": "قسم المفقودات والأغراض المنسية",
+      "wordType": "noun phrase",
+      "example": "I checked the lost and found box for my umbrella."
+    },
+    {
+      "chunk": "right away",
+      "ipa": "/raɪt əˈweɪ/",
+      "meaningEn": "immediately, without waiting",
+      "meaningAr": "فوراً / في الحال",
+      "wordType": "adverbial phrase",
+      "example": "Please send the email right away."
+    },
+    {
+      "chunk": "meeting table",
+      "ipa": "/ˈmiːtɪŋ ˈteɪbəl/",
+      "meaningEn": "the large table where a team holds meetings",
+      "meaningAr": "طاولة الاجتماعات",
+      "wordType": "noun phrase",
+      "example": "Everyone left their notebooks on the meeting table."
+    },
+    {
+      "chunk": "good catch",
+      "ipa": "/ɡʊd kætʃ/",
+      "meaningEn": "a helpful observation that prevents something from being missed",
+      "meaningAr": "ملاحظة موفقة / انتباه ذكي",
+      "wordType": "expression",
+      "example": "You noticed the missing key—good catch!"
+    },
+    {
+      "chunk": "reception desk",
+      "ipa": "/rɪˈsɛpʃən dɛsk/",
+      "meaningEn": "the front counter where visitors check in",
+      "meaningAr": "مكتب الاستقبال",
+      "wordType": "noun phrase",
+      "example": "Leave the visitor pass at the reception desk."
+    },
+    {
+      "chunk": "near the window",
+      "ipa": "/nɪr ðə ˈwɪndoʊ/",
+      "meaningEn": "close to the glass opening in the wall",
+      "meaningAr": "بالقرب من النافذة",
+      "wordType": "prepositional phrase",
+      "example": "My favorite desk is near the window."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a1-11-q1",
+      "questionEn": "Who owns the blue jacket on the meeting table?",
+      "questionAr": "من يملك الجاكيت الأزرق على طاولة الاجتماعات؟",
+      "options": [
+        "Salma",
+        "Omar",
+        "Kareem",
+        "Salma's sister"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت سلمى بوضوح: That blue one is Omar's jacket.",
+      "explanationEn": "Salma says the blue jacket belongs to Omar."
+    },
+    {
+      "id": "a1-11-q2",
+      "questionEn": "How can they recognize Salma's sister's laptop?",
+      "questionAr": "كيف يعرفان لابتوب أخت سلمى؟",
+      "options": [
+        "It is inside a black jacket",
+        "It has a sticker with a red star on its cover",
+        "It is lying next to the children's crayons",
+        "It is locked inside the managers' drawer"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "ذكر كريم أن اللابتوب الفضي عليه ملصق بنجمة حمراء على غطائه.",
+      "explanationEn": "Kareem says the silver laptop has a red star sticker on its cover."
+    },
+    {
+      "id": "a1-11-q3",
+      "questionEn": "Where do they decide to keep the office keys?",
+      "questionAr": "أين قررا إبقاء مفاتيح المكتب؟",
+      "options": [
+        "In a yellow folder",
+        "On Omar's chair",
+        "On the front desk",
+        "Near the window"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "اقترحت سلمى إبقاء المفاتيح على مكتب الاستقبال الأمامي (on the front desk).",
+      "explanationEn": "Salma says they should keep their keys on the front desk."
+    },
+    {
+      "id": "a1-11-q4",
+      "questionEn": "Choose the grammatically correct sentence with object pronouns and possessive 's:",
+      "questionAr": "اختر الجملة الصحيحة نحوياً باستخدام ضمائر المفعول و s الملكية:",
+      "options": [
+        "Please give Omar's bag to her, and come with us.",
+        "Please give bag Omar to she, and come with we.",
+        "Please give Omars bag to she, and come with I.",
+        "Please give Omar's bag to he, and come with we."
+      ],
+      "correctIndex": 0,
+      "explanationAr": "نضيف 's للمالك أولاً (Omar's bag) ونستخدم ضمائر المفعول (her, us) بعد حروف الجر.",
+      "explanationEn": "Omar's bag shows ownership and her and us are the right object pronouns.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a1-11-q5",
+      "questionEn": "Which sentence uses its, our, and plural possessive correctly?",
+      "questionAr": "أي جملة تستخدم صفة الملكية وجمع الملكية بشكل صحيح؟",
+      "options": [
+        "The managers' room is bright, and it's door is open.",
+        "The manager's room are bright, and its' door is open.",
+        "The managers' room is bright, and its door is open.",
+        "The managers room is bright, and our are inside."
+      ],
+      "correctIndex": 2,
+      "explanationAr": "للجمع المنتهي بـ s نضع الفاصلة بعد s (managers')، وصفة الملكية لغير العاقل هي its بدون فاصلة.",
+      "explanationEn": "Managers' shows plural ownership and its (no apostrophe) means belonging to it.",
+      "testsGrammar": true
+    }
+  ]
+}

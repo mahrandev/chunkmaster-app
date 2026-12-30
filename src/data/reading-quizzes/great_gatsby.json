@@ -1,0 +1,654 @@
+{
+  "bookId": "great_gatsby",
+  "mode": "chapter",
+  "chapters": {
+    "0": [
+      {
+        "id": "great_gatsby_ch0_q1",
+        "questionEn": "What crucial advice did the narrator's father give him regarding other people?",
+        "questionAr": "ما هي النصيحة الحاسمة التي قدمها والد الراوي له بخصوص الآخرين؟",
+        "options": [
+          "Always lend money to those in need",
+          "Never criticize anyone because not everyone has had the same advantages",
+          "Trust no one until they have proven their loyalty",
+          "Judge people strictly by their social standing"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The narrator's father advised him not to criticize others, remembering that not everyone has enjoyed the same advantages.",
+        "explanationAr": "نصح والد الراوي ألا ينتقد الآخرين، متذكراً أن الجميع لم يحتفظوا بنفس المزايا."
+      },
+      {
+        "id": "great_gatsby_ch0_q2",
+        "questionEn": "What exception does the narrator make to his usual desire for moral order and lack of judgment?",
+        "questionAr": "ما هو الاستثناء الذي يضعه الراوي لرغبته المعتادة في النظام الأخلاقي وعدم إصدار الأحكام؟",
+        "options": [
+          "Tom Buchanan",
+          "Gatsby",
+          "Jordan Baker",
+          "His father"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The narrator feels an unaffected scorn for most people, yet Gatsby is exempt because of his extraordinary gift for hope.",
+        "explanationAr": "يشعر الراوي بالازدراء تجاه معظم الناس، لكن غاتسبي مستثنى بسبب موهبته الاستثنائية للأمل."
+      },
+      {
+        "id": "great_gatsby_ch0_q3",
+        "questionEn": "What false rumor about the narrator prompted him to come East?",
+        "questionAr": "ما هي الشائعة الكاذبة عن الراوي التي دفعته للقدوم إلى الشرق؟",
+        "options": [
+          "That he was wanted by the police",
+          "That he had inherited a massive fortune",
+          "That he was engaged to a girl out West",
+          "That he had dropped out of college"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Daisy and Tom mention hearing that the narrator was engaged to a girl out West, which was a rumor he wanted to escape.",
+        "explanationAr": "ذكرت دايزي وتوم أنهما سمعا أن الراوي خطب فتاة في الغرب، وهي شائعة أراد الهروب منها."
+      },
+      {
+        "id": "great_gatsby_ch0_q4",
+        "questionEn": "What surprising detail does the narrator learn about Tom Buchanan during dinner?",
+        "questionAr": "ما هي التفاصيل المفاجئة التي يتعلمها الراوي عن توم بوكانان أثناء العشاء؟",
+        "options": [
+          "Tom has been depressed by reading a book",
+          "Tom is planning to move to the West",
+          "Tom has lost all his family money",
+          "Tom wants to divorce Daisy immediately"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The narrator notes that Tom having a woman in New York was less surprising than the fact that he had been depressed by a book.",
+        "explanationAr": "يلاحظ الراوي أن وجود امرأة لتوم في نيويورك كان أقل إثارة للدهشة من حقيقة أنه شعر بالاكتئاب بسبب كتاب."
+      },
+      {
+        "id": "great_gatsby_ch0_q5",
+        "questionEn": "What does Gatsby do just before he vanishes into the dark night at the end of the chapter?",
+        "questionAr": "ماذا يفعل غاتسبي قبل أن يختفي في الليل المظلم في نهاية الفصل؟",
+        "options": [
+          "He shouts across the water to a passing ship",
+          "He drives away in a yellow car",
+          "He stretches out his arms toward the dark water and trembles",
+          "He confronts the narrator on the lawn"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Gatsby stretches his arms out toward the dark water in a curious way and appears to be trembling before disappearing.",
+        "explanationAr": "يمد غاتسبي ذراعيه نحو الماء المظلم بطريقة غريبة ويبدو أنه يرتجف قبل أن يختفي."
+      }
+    ],
+    "1": [
+      {
+        "id": "great_gatsby_ch1_q1",
+        "questionEn": "What is the 'valley of ashes' described at the beginning of the chapter?",
+        "questionAr": "ما هو 'وادي الرماد' الذي وصف في بداية الفصل؟",
+        "options": [
+          "A prosperous farming community near West Egg",
+          "A desolate industrial area where waste materials and ashes accumulate",
+          "A grand public park maintained by the city of New York",
+          "The private garden surrounding Gatsby's mansion"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The valley of ashes is a desolate, industrial dumping ground where ashes grow like wheat and grey men move through the powdery air.",
+        "explanationAr": "وادي الرماد هو منطقة تفريغ صناعية مهجورة حيث يتراكم الرماد المتحرك ويسير الرجال الرماديون في الهواء المغبر."
+      },
+      {
+        "id": "great_gatsby_ch1_q2",
+        "questionEn": "What feature dominates the landscape above the valley of ashes?",
+        "questionAr": "ما هي المعلمة التي تسيطر على المناظر الطبيعية فوق وادي الرماد؟",
+        "options": [
+          "A massive billboard with the eyes of Doctor T. J. Eckleburg",
+          "A towering statue of an American president",
+          "A glowing neon sign advertising an all-night restaurant",
+          "A large clock tower visible from the railway tracks"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The gigantic, blue eyes of Doctor T. J. Eckleburg on a fading advertisement sign brood over the solemn dumping ground.",
+        "explanationAr": "عينا الدكتور تي. جاي. إكلبرغ الزرقاوان الضخمتان على لوحة إعلانية باهتة تشرفان على أرض النفايات الكئيبة."
+      },
+      {
+        "id": "great_gatsby_ch1_q3",
+        "questionEn": "Whom does Tom Buchanan insist Nick meet when they get off the train?",
+        "questionAr": "من يصر توم بوكانان على أن يقابله نيك عندما ينزلان من القطار؟",
+        "options": [
+          "His business partner from New York",
+          "His cousin Daisy",
+          "His mistress, Myrtle Wilson",
+          "The oculist who painted the billboard"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Tom forces Nick to get off the train at the garage in the valley of ashes to introduce him to his mistress, Myrtle Wilson.",
+        "explanationAr": "يجبر توم نيك على نزول القطار عند المرآب في وادي الرماد لتعريفه بعشيقته، ميرتل ويلسون."
+      },
+      {
+        "id": "great_gatsby_ch1_q4",
+        "questionEn": "How does George Wilson react initially when Tom enters his garage?",
+        "questionAr": "كيف يتفاعل جورج ويلسون مبدئياً عندما يدخل توم مرآبه؟",
+        "options": [
+          "He becomes angry and orders them to leave",
+          "A damp gleam of hope springs into his light blue eyes",
+          "He ignores them and continues working on the Ford",
+          "He immediately asks Tom to lend him money"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "When George Wilson sees Tom, a damp gleam of hope springs into his light blue eyes, mistaking Tom for a potential customer.",
+        "explanationAr": "عندما يرى جورج ويلسون توم، يلمع بصيص رطب من الأمل في عينيه الزرقاوين الفاتحتين ظناً منه أنه زبون محتمل."
+      },
+      {
+        "id": "great_gatsby_ch1_q5",
+        "questionEn": "What violent action does Tom Buchanan commit toward the end of the gathering in New York?",
+        "questionAr": "ما هو الفعل العنيف الذي يرتكبه توم بوكانان نحو نهاية التجمع في نيويورك؟",
+        "options": [
+          "He strikes Mr. McKee during an argument over art",
+          "He throws the small dog out of the apartment window",
+          "He breaks Myrtle's nose with his open hand for mentioning Daisy",
+          "He shatters the elevator door in a fit of rage"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Angered by Myrtle repeatedly shouting Daisy's name, Tom makes a short deft movement and breaks her nose with his open hand.",
+        "explanationAr": "غاضباً من ترديد ميرتل لاسم دايزي مراراً وتكراراً، يقوم توم بحركة سريعة ويكسر أنفها بيده المفتوحة."
+      }
+    ],
+    "2": [
+      {
+        "id": "great_gatsby_ch2_q1",
+        "questionEn": "What do Gatsby's servants do every Monday after his weekend parties?",
+        "questionAr": "ما الذي يفعله خدم غاتسبي كل يوم اثنين بعد حفلات عطلة نهاية الأسبوع؟",
+        "options": [
+          "They prepare new invitations for the next weekend.",
+          "They repair the damage and clean up the house.",
+          "They process hundreds of oranges into fresh juice.",
+          "They plant new flowers in the blue gardens."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The chapter describes the servants working all day on Mondays to repair the ravages caused by the party guests.",
+        "explanationAr": "يصف الفصل الخدم وهم يعملون طوال اليوم يوم الإثنين لإصلاح الأضرار التي سببها ضيوف الحفل."
+      },
+      {
+        "id": "great_gatsby_ch2_q2",
+        "questionEn": "How does Nick describe the social atmosphere at Gatsby's parties?",
+        "questionAr": "كيف يصف نيك الأجواء الاجتماعية في حفلات غاتسبي؟",
+        "options": [
+          "Quiet and intellectual with serious discussions.",
+          "Strictly formal and organized by social status.",
+          "Chaotic and transient, with guests frequently changing groups.",
+          "Small and intimate, with only close friends attending."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Nick portrays the guests as constantly shifting, forming, and dissolving in a sea-change of voices and primary colors.",
+        "explanationAr": "يصور نيك الضيوف وهم يتنقلون باستمرار، حيث تتشكل المجموعات وتتفكك وسط خليط من الأصوات والألوان."
+      },
+      {
+        "id": "great_gatsby_ch2_q3",
+        "questionEn": "What specific incident does Nick recall regarding Jordan Baker's integrity?",
+        "questionAr": "ما هي الواقعة المحددة التي يتذكرها نيك بخصوص نزاهة جوردان بيكر؟",
+        "explanationEn": "Nick remembers a scandal where Jordan was accused of moving her ball during a golf tournament.",
+        "explanationAr": "يتذكر نيك فضيحة اتُهمت فيها جوردان بتحريك كرتها أثناء بطولة للجولف.",
+        "options": [
+          "She lied about an affair with a married man.",
+          "She stole a expensive piece of jewelry at a party.",
+          "She cheated during a golf tournament by moving her ball.",
+          "She crashed her car while driving under the influence."
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "great_gatsby_ch2_q4",
+        "questionEn": "What is Jordan Baker's perspective on safe driving?",
+        "questionAr": "ما هي وجهة نظر جوردان بيكر حول القيادة الآمنة؟",
+        "options": [
+          "She believes that others should get out of her way.",
+          "She thinks everyone should drive much slower.",
+          "She refuses to drive because she is too careless.",
+          "She believes accidents are always the fault of both drivers."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Jordan argues that other people should be the ones to avoid her, claiming that it takes two to make an accident.",
+        "explanationAr": "تجادل جوردان بأن على الآخرين هم من يتجنبونها، مدعية أن وقوع حادث يتطلب وجود شخصين."
+      },
+      {
+        "id": "great_gatsby_ch2_q5",
+        "questionEn": "What cardinal virtue does Nick claim to possess at the end of the chapter?",
+        "questionAr": "ما هي الفضيلة الأساسية التي يدعي نيك أنه يمتلكها في نهاية الفصل؟",
+        "options": [
+          "Extreme generosity",
+          "Absolute honesty",
+          "Patience with others",
+          "Unwavering loyalty"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Nick concludes the chapter by stating that he is one of the few honest people he has ever known.",
+        "explanationAr": "يختتم نيك الفصل بالتصريح بأنه واحد من قلة من الناس الصادقين الذين عرفهم على الإطلاق."
+      }
+    ],
+    "3": [
+      {
+        "id": "great_gatsby_ch3_q1",
+        "questionEn": "What rumor do the young ladies at Gatsby's party spread about his background?",
+        "questionAr": "ما هي الشاعة التي تنشرها الشابات في حفلة غاتسبي حول خلفيته؟",
+        "options": [
+          "He is a poor farmer from the Midwest",
+          "He is a bootlegger and related to German figures",
+          "He is an undercover police detective",
+          "He is a foreign prince in disguise"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The young ladies whisper that Gatsby is a bootlegger who killed someone after being found out as a nephew of Von Hindenburg.",
+        "explanationAr": "تهمس الشابات بأن غاتسبي مهرب كحول قتل شخصاً بعد اكتشاف أنه ابن أخ فون هيندنبورغ."
+      },
+      {
+        "id": "great_gatsby_ch3_q2",
+        "questionEn": "How did Nick preserve the names of the people who attended Gatsby's parties?",
+        "questionAr": "كيف احتفظ نيك بأسمائهم للأشخاص الذين حضروا حفلات غاتسبي؟",
+        "options": [
+          "In a formal guest book bound in leather",
+          "By writing them on the empty spaces of an old train timetable",
+          "On a napkin he kept in his wallet",
+          "In his personal diary"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Nick wrote down the names of the guests on the empty spaces of a railway timetable dated July 5th, 1922.",
+        "explanationAr": "كتب نيك أسماء الضيوف على المساحات الفارغة لجدول مواعيد قطارات قديم مؤرخ في 5 يوليو 1922."
+      },
+      {
+        "id": "great_gatsby_ch3_q3",
+        "questionEn": "According to Jordan Baker, why did Gatsby buy his mansion in West Egg?",
+        "questionAr": "وفقاً لـ جوردان بيكر، لماذا اشترى غاتسبي قصره في ويست إغ؟",
+        "options": [
+          "To be close to the financial district in New York",
+          "Because it was the cheapest property available",
+          "So that Daisy would be just across the bay",
+          "To impress his business associates"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Jordan reveals that Gatsby deliberately bought his house so that Daisy would be just across the bay from him.",
+        "explanationAr": "تكشف جوردان أن غاتسبي اشترى منزله عمداً لكي تكون دايزي على الجانب الآخر من الخليج مباشرة."
+      },
+      {
+        "id": "great_gatsby_ch3_q4",
+        "questionEn": "What specific favor does Gatsby ask of Nick through Jordan?",
+        "questionAr": "ما هي الخدمة المحددة التي يطلبها غاتسبي من نيك من خلال جوردان؟",
+        "options": [
+          "To lend him money for a new business venture",
+          "To invite Daisy to tea so that Gatsby can come over",
+          "To help him buy a boat",
+          "To deliver a love letter to Daisy"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Gatsby wants Nick to invite Daisy to his house for tea so that Gatsby can casually drop by and see her.",
+        "explanationAr": "يريد غاتسبي من نيك أن يدعو دايزي إلى منزله لتناول الشاي حتى يتمكن غاتسبي من الحضور ورؤيتها."
+      },
+      {
+        "id": "great_gatsby_ch3_q5",
+        "questionEn": "Which phrase beats in Nick's ears as he holds Jordan near the end of the chapter?",
+        "questionAr": "ما هي العبارة التي تدور في ذهن نيك وهو يحتضن جوردان في نهاية الفصل؟",
+        "options": [
+          "Time waits for no man",
+          "There are only the pursued, the pursuing, the busy, and the tired",
+          "Money can't buy happiness",
+          "The past cannot be repeated"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "As Nick embraces Jordan, the phrase 'There are only the pursued, the pursuing, the busy, and the tired' beats in his ears.",
+        "explanationAr": "بينما يحتضن نيك جوردان، تدور في ذهنه عبارة 'لا يوجد سوى الملاحَقين، والملاحِقين، والمنشغلين، والمتعبين'."
+      }
+    ],
+    "4": [
+      {
+        "id": "great_gatsby_ch4_q1",
+        "questionEn": "Why was Nick initially afraid when he returned home to West Egg at two o'clock in the morning?",
+        "questionAr": "لماذا خاف نيك في البداية عندما عاد إلى منزله في ويست إغ في تمام الساعة الثانية صباحًا؟",
+        "options": [
+          "He thought his own house was on fire because it was blazing with light.",
+          "He saw a large group of uninvited guests breaking into his property.",
+          "He found Gatsby waiting for him with a gun on his lawn.",
+          "He heard gunshots coming from the direction of Gatsby's mansion."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Nick thought his house was on fire because the whole corner of the peninsula was brightly lit, though it turned out to be Gatsby's house.",
+        "explanationAr": "اعتقد نيك أن منزله يحترق لأن زاوية شبه الجزيرة بأكملها كانت مضاءة بشدة، رغم أن ذلك تبين أنه منزل غاتسبي."
+      },
+      {
+        "id": "great_gatsby_ch4_q2",
+        "questionEn": "What business proposition does Gatsby offer Nick before arranging the tea with Daisy?",
+        "questionAr": "ما هو العرض التجاري الذي قدمه غاتسبي لنيك قبل ترتيب موعد الشاي مع دايزي؟",
+        "options": [
+          "An invitation to invest in illegal alcohol smuggling.",
+          "A confidential side-line business opportunity to help Nick make some money.",
+          "A partnership in buying a large estate in West Egg.",
+          "A job managing his massive parties and entertaining guests."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Knowing Nick does not make much money selling bonds, Gatsby awkwardly offers him a confidential side business to help him earn extra cash.",
+        "explanationAr": "لما كان غاتسبي يعلم أن نيك لا يكسب الكثير من المال من بيع السندات، فقد عرض عليه بشكل محرج عملاً جانبياً سرّياً لمساعدته في كسب أموال إضافية."
+      },
+      {
+        "id": "great_gatsby_ch4_q3",
+        "questionEn": "How does Nick respond to Gatsby's business offer?",
+        "questionAr": "كيف استجاب نيك لعرض غاتسبي التجاري؟",
+        "options": [
+          "He accepts eagerly because he desperately needs money.",
+          "He agrees to think about it after talking to Jordan Baker.",
+          "He politely declines, stating he has his hands full and couldn't take on more work.",
+          "He gets offended and tells Gatsby never to mention business again."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Because the offer was obviously meant as a favor in exchange for setting up the tea with Daisy, Nick politely cut him off and declined.",
+        "explanationAr": "لأن العرض كان يقصد به واضحاً تقديم معروف مقابل ترتيب موعد الشاي مع دايزي، قام نيك بقطع حديثه بلطف ورفض العرض."
+      },
+      {
+        "id": "great_gatsby_ch4_q4",
+        "questionEn": "Who does Gatsby have play the piano for Daisy and himself during the tea gathering?",
+        "questionAr": "من طلب منه غاتسبي عزف البيانو لدايزي ونفسه خلال تجمع الشاي؟",
+        "options": [
+          "Ewing Klipspringer",
+          "Meyer Wolfshiem",
+          "Jordan Baker",
+          "Tom Buchanan"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Gatsby has the embarrassed young man staying at his house, Ewing Klipspringer, play 'The Love Nest' on the piano.",
+        "explanationAr": "جعل غاتسبي الشاب الحرج المقيم في منزله، يوينغ كليبشبرينغر، يعزف مقطوعة 'عُش الحب' على البيانو."
+      },
+      {
+        "id": "great_gatsby_ch4_q5",
+        "questionEn": "According to Nick's reflection at the end of the chapter, why does an expression of bewilderment return to Gatsby's face?",
+        "questionAr": "وفقًا لتأملات نيك في نهاية الفصل، لماذا يعود تعبير الحيرة إلى وجه غاتسبي؟",
+        "options": [
+          "He realizes that Daisy is actually still in love with Tom.",
+          "He discovers that his fortune has suddenly run out.",
+          "He feels that the reality of Daisy fell slightly short of his colossal, over-dreamed illusion.",
+          "He is worried that Nick will expose his illegal business dealings."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Nick notes that Daisy occasionally fell short of Gatsby's dreams not through her fault, but because his illusion possessed a colossal vitality that couldn't be fully matched.",
+        "explanationAr": "يلاحظ نيك أن دايزي كانت تقصر أحيانًا عن أحلامه لا بسبب خطأ منها، بل لأن خياله تمتع بحيوية هائلة لا يمكن مطابقتها بالكامل."
+      }
+    ],
+    "5": [
+      {
+        "id": "great_gatsby_ch5_q1",
+        "questionEn": "What was the real name of Jay Gatsby before he changed it?",
+        "questionAr": "ما هو الاسم الحقيقي لـ جاي غاتسبي قبل أن يغيره؟",
+        "options": [
+          "James Gatz",
+          "Dan Cody",
+          "Tom Buchanan",
+          "Jay North"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The text explicitly states that James Gatz was his legal name, which he changed at the age of seventeen.",
+        "explanationAr": "يوضح النص صراحة أن جيمس غاتز كان اسمه القانوني الذي غيره في سن السابعة عشرة."
+      },
+      {
+        "id": "great_gatsby_ch5_q2",
+        "questionEn": "How does Gatsby react to Nick’s suggestion that he 'can’t repeat the past'?",
+        "questionAr": "كيف تفاعل غاتسبي مع اقتراح نيك بأنه 'لا يمكن تكرار الماضي'؟",
+        "options": [
+          "He agrees and decides to move on.",
+          "He becomes angry and insists that the past can be repeated.",
+          "He asks Daisy for her opinion.",
+          "He ignores the comment entirely."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Gatsby reacts with disbelief and insists determinedly that he can fix everything to be exactly as it was before.",
+        "explanationAr": "تفاعل غاتسبي بعدم تصديق وأصر بعزم على أنه يستطيع إصلاح كل شيء ليعود كما كان في السابق."
+      },
+      {
+        "id": "great_gatsby_ch5_q3",
+        "questionEn": "What did Gatsby want Daisy to tell her husband, Tom?",
+        "questionAr": "ماذا أراد غاتسبي من ديزي أن تخبر زوجها توم؟",
+        "options": [
+          "That she is moving to New York.",
+          "That she wants a divorce.",
+          "That she never loved him.",
+          "That she is in love with someone else."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Gatsby demanded that Daisy should go to Tom and declare that she never loved him to obliterate their marriage.",
+        "explanationAr": "طالب غاتسبي بأن تذهب ديزي إلى توم وتعلن أنها لم تحبه قط لتمحو زواجهما."
+      },
+      {
+        "id": "great_gatsby_ch5_q4",
+        "questionEn": "According to the text, why did Gatsby attend St. Olaf’s College for only two weeks?",
+        "questionAr": "وفقاً للنص، لماذا حضر غاتسبي كلية سانت أولاف لمدة أسبوعين فقط؟",
+        "options": [
+          "Because he failed his exams.",
+          "Because he did not like the professors.",
+          "Because he was expelled for bad behavior.",
+          "Because an instinct toward his future glory led him there, but he did not stay."
+        ],
+        "correctIndex": 3,
+        "explanationEn": "The text mentions he went to the college following an instinct toward his future glory but only stayed for two weeks.",
+        "explanationAr": "يذكر النص أنه ذهب إلى الكلية اتباعاً لغريزة نحو مجده المستقبلي لكنه لم يبق سوى أسبوعين."
+      },
+      {
+        "id": "great_gatsby_ch5_q5",
+        "questionEn": "What does the narrator mean when he describes Gatsby’s conception of himself as 'Platonic'?",
+        "questionAr": "ماذا يقصد الراوي عندما يصف تصور غاتسبي لنفسه بأنه 'أفلاطوني'؟",
+        "options": [
+          "That he created an idealized version of himself regardless of his humble origins.",
+          "That he was a student of philosophy.",
+          "That he was deeply religious and followed ancient traditions.",
+          "That he was born into a wealthy and noble family."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The narrator implies Gatsby invented a self-conception that existed as an ideal in his mind, separate from his shiftless, real-world parents.",
+        "explanationAr": "يلمح الراوي إلى أن غاتسبي اخترع تصوراً للذات كان موجوداً كمثال في عقله، منفصلاً عن والديه الواقعيين غير الناجحين."
+      }
+    ],
+    "6": [
+      {
+        "id": "great_gatsby_ch6_q1",
+        "questionEn": "Why did Gatsby suddenly stop holding his large Saturday night parties?",
+        "questionAr": "لماذا توقف غاتسبي فجأة عن إقامة حفلاته الكبيرة يوم السبت؟",
+        "options": [
+          "He ran out of money and could no longer afford them.",
+          "Daisy disapproved of them, so he fired his servants and stopped hosting.",
+          "The police ordered him to shut down his illegal activities.",
+          "He moved to a new house in New York City."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Gatsby dismissed his servants and ended his parties because Daisy came over often and disliked the gossip surrounding them.",
+        "explanationAr": "صرف غاتسبي خدمه وأنهى حفلاته لأن دايزي كانت تأتي كثيراً ولم تكن تحب القيل والقال المحيط بها."
+      },
+      {
+        "id": "great_gatsby_ch6_q2",
+        "questionEn": "What was the weather like on the day Nick traveled to the Buchanan house for lunch?",
+        "questionAr": "كيف كان الطقس في اليوم الذي سافر فيه نيك إلى منزل آل بوكانان لتناول الغداء؟",
+        "options": [
+          "Freezing cold and rainy",
+          "Pleasantly breezy with autumn leaves",
+          "Extremely hot and suffocating",
+          "A heavy thunderstorm with lightning"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The chapter emphasizes that the day was broiling, extremely hot, and almost the warmest of the summer.",
+        "explanationAr": "يؤكد الفصل أن اليوم كان شديد الحرارة وقائظاً، ويُعد تقريباً الأحر في الصيف."
+      },
+      {
+        "id": "great_gatsby_ch6_q3",
+        "questionEn": "Who was actually driving the car that struck and killed Myrtle Wilson?",
+        "questionAr": "من كان يقود السيارة حقاً التي صدمت ميرتل ويلسون وأودت بحياتها؟",
+        "options": [
+          "Jay Gatsby",
+          "Tom Buchanan",
+          "Daisy Buchanan",
+          "Jordan Baker"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Gatsby reveals to Nick that Daisy was driving the car when the accident occurred.",
+        "explanationAr": "يكشف غاتسبي لنيك أن دايزي هي التي كانت تقود السيارة عند وقوع الحادث."
+      },
+      {
+        "id": "great_gatsby_ch6_q4",
+        "questionEn": "What were Tom and Daisy doing when Nick peeked into the window at the end of the chapter?",
+        "questionAr": "ماذا كان يفعل توم ودايزي عندما نظر نيك من النافذة في نهاية الفصل؟",
+        "options": [
+          "Arguing loudly and violently throwing objects",
+          "Sitting together at the kitchen table sharing an air of natural intimacy and conspiracy",
+          "Packing their bags to run away from New York",
+          "Sleeping peacefully in separate bedrooms"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Tom and Daisy were sitting opposite each other at the kitchen table, appearing natural and intimate as if conspiring together.",
+        "explanationAr": "كان توم ودايزي جالسين مقابل بعضهما البعض على مائدة المطبخ، ويبدوان في حالة انسجام وتقارب كأنهما يتآمران معاً."
+      },
+      {
+        "id": "great_gatsby_ch6_q5",
+        "questionEn": "What was Gatsby doing outside the Buchanan house while Tom and Daisy sat inside?",
+        "questionAr": "ماذا كان يفعل غاتسبي خارج منزل آل بوكانان بينما كان توم ودايزي جالسين في الداخل؟",
+        "options": [
+          "Hiding in the bushes to spy on Tom",
+          "Waiting in the driveway to protect Daisy in case Tom was brutal toward her",
+          "Fixing his broken-down yellow car",
+          "Meeting with Meyer Wolfshiem to plan their next move"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Gatsby stayed behind to watch over the house and make sure Tom did not bother or hurt Daisy.",
+        "explanationAr": "بقي غاتسبي ليراقب المنزل ويتأكد من أن توم لن يزعج دايزي أو يؤذيها."
+      }
+    ],
+    "7": [
+      {
+        "id": "great_gatsby_ch7_q1",
+        "questionEn": "What did Nick advise Gatsby to do after the night of the accident?",
+        "questionAr": "ماذا نصح نيك غاتسبي أن يفعل بعد ليلة الحادث؟",
+        "options": [
+          "To surrender to the police immediately",
+          "To leave town and go to Atlantic City or Montreal",
+          "To confront Tom Buchanan directly",
+          "To pack up and move back to the Midwest"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Nick urged Gatsby to go away to places like Atlantic City or Montreal because it was certain they would trace his car.",
+        "explanationAr": "حث نيك غاتسبي على المغادرة إلى أماكن مثل أتلانتيك سيتي أو مونتريال لأنه كان من المؤكد أنهم سيتتبعون سيارته."
+      },
+      {
+        "id": "great_gatsby_ch7_q2",
+        "questionEn": "Why did Gatsby tell Nick the story of his youth with Dan Cody?",
+        "questionAr": "لماذا أخبر غاتسبي نيك قصة شبابه مع دان كودي؟",
+        "options": [
+          "Because he wanted to impress Nick with his former wealth",
+          "Because Jay Gatsby had broken up against Tom’s malice and his secret life was over",
+          "Because Dan Cody had recently passed away and left him an inheritance",
+          "Because he needed advice on how to win Daisy back"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Gatsby told the story because 'Jay Gatsby' had broken up against Tom's hard malice and his long secret extravaganza was played out.",
+        "explanationAr": "روى غاتسبي القصة لأن شخصية 'جاي غاتسبي' تحطمت أمام خبث توم القاسي وانتهت مسرحيته السرية الطويلة."
+      },
+      {
+        "id": "great_gatsby_ch7_q3",
+        "questionEn": "What drew Gatsby to Daisy when he first met her during his youth?",
+        "questionAr": "ما الذي جذب غاتسبي إلى دايزي عندما التقى بها لأول مرة في شبابه؟",
+        "options": [
+          "Her humble background and shared struggles",
+          "Her vast knowledge of military strategy",
+          "Her beautiful home, wealthy lifestyle, and the fact that many men had loved her",
+          "Her desire to run away with him to the Midwest"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Gatsby was captivated by her beautiful home, the rich atmosphere surrounding her, and the fact that many men had already loved her.",
+        "explanationAr": "فتن غاتسبي بمنزلها الجميل، والأجواء الفخمة المحيطة بها، وحقيقة أن العديد من الرجال قد احبونها مسبقاً."
+      },
+      {
+        "id": "great_gatsby_ch7_q4",
+        "questionEn": "What activity did Gatsby decide to do at his house on the afternoon of his death?",
+        "questionAr": "ما النشاط الذي قرر غاتسبي القيام به في منزله بعد ظهر يوم وفاته؟",
+        "options": [
+          "To host a large Sunday afternoon party",
+          "To swim in his pool using a pneumatic mattress",
+          "To repair the right fender of his yellow car",
+          "To pack his belongings for a trip to Montreal"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Gatsby put on his bathing suit and headed to the pool with a pneumatic mattress.",
+        "explanationAr": "ارتدى غاتسبي ملابس السباحة وتوجه إلى المسبح ومعه مرتبة هوائية."
+      },
+      {
+        "id": "great_gatsby_ch7_q5",
+        "questionEn": "Whose body was found in the grass a little way off from the pool after Gatsby's death?",
+        "questionAr": "جثة من وُجدت في العشب على مسافة قريبة من المسبح بعد وفاة غاتسبي؟",
+        "options": [
+          "Tom Buchanan",
+          "George Wilson",
+          "Myrtle Wilson",
+          "Michaelis"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The gardener found George Wilson's body in the grass a little way off from the pool.",
+        "explanationAr": "وجد البستاني جثة جورج ويلسون في العشب على مسافة قصيرة من المسبح."
+      }
+    ],
+    "8": [
+      {
+        "id": "great_gatsby_ch8_q1",
+        "questionEn": "How did Catherine behave during the inquest regarding her sister Myrtle and Gatsby?",
+        "questionAr": "كيف تصرفت كاترين أثناء التحقيق بخصوص أختها ميرتل وجاتسبي؟",
+        "options": [
+          "She revealed the truth about Myrtle and Gatsby's affair.",
+          "She swore that her sister had never seen Gatsby and was happy with Wilson.",
+          "She blamed Tom Buchanan for the tragic accident.",
+          "She refused to speak to the coroner or attend the inquest."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Catherine surprised everyone by protecting her sister's memory and swearing that Myrtle had never seen Gatsby.",
+        "explanationAr": "فاجأت كاترين الجميع بحمايتها لذكرى أختها وأقسمت أن ميرتل لم ترَ جاتسبي قط."
+      },
+      {
+        "id": "great_gatsby_ch8_q2",
+        "questionEn": "Why did Nick feel entirely responsible for arranging Gatsby's funeral?",
+        "questionAr": "لماذا شعر نيك بأنه المسؤول الوحيد عن ترتيب جنازة جاتسبي؟",
+        "options": [
+          "Because Gatsby left him a large sum of money for the purpose.",
+          "Because Daisy and Tom begged him to handle everything.",
+          "Because no one else showed any intense personal interest in Gatsby after his death.",
+          "Because the police ordered him to take charge of the property."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Nick realized he was responsible because no one else cared enough to step forward.",
+        "explanationAr": "أدرك نيك أنه المسؤول لعدم اهتمام أي شخص آخر بالتقدم وتقديم المساعدة."
+      },
+      {
+        "id": "great_gatsby_ch8_q3",
+        "questionEn": "What happened when Nick tried to contact Daisy after Gatsby's death?",
+        "questionAr": "ماذا حدث عندما حاول نيك الاتصال بدايسي بعد وفاة جاتسبي؟",
+        "options": [
+          "She answered and promised to attend the funeral.",
+          "She and Tom had already packed up and left without leaving an address.",
+          "She refused to speak to him and hung up the phone.",
+          "She was already at Gatsby's house comforting the servants."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Daisy and Tom had left early that afternoon, taking their baggage and leaving no forwarding address.",
+        "explanationAr": "كانت دايزي وتوم قد غادرا مبكراً بعد ظهر ذلك اليوم، وأخذا أمتعتهما دون ترك أي عنوان."
+      },
+      {
+        "id": "great_gatsby_ch8_q4",
+        "questionEn": "What did Nick do to Gatsby's house on his very last night before leaving the East?",
+        "questionAr": "ماذا فعل نيك بمنزل جاتسبي في ليلته الأخيرة قبل مغادرة الشرق؟",
+        "options": [
+          "He hosted one final memorial party for their friends.",
+          "He rented it out to a wealthy new businessman.",
+          "He erased an obscene word scrawled on the white steps by a boy.",
+          "He set fire to the house to destroy the painful memories."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Before leaving, Nick found an obscene word scrawled on the white steps and erased it.",
+        "explanationAr": "قبل مغادرته، وجد نيك كلمة بذيئة مكتوبة على الدرجات البيضاء فقام بمحوها."
+      },
+      {
+        "id": "great_gatsby_ch8_q5",
+        "questionEn": "What central thematic idea does Nick associate with the green light at the end of the novel?",
+        "questionAr": "ما هي الفكرة الموضوعية المركزية التي يربطها نيك بالضوء الأخضر في نهاية الرواية؟",
+        "options": [
+          "The corrupting influence of modern wealth and industrialization.",
+          "The unreachable future and human dreams that continually recede into the past.",
+          "The ultimate triumph of hard work and American capitalism.",
+          "The inevitable forgiveness that awaits those who truly repent."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Nick reflects on the orgiastic future and the dream that eludes us, pushing us back ceaselessly into the past.",
+        "explanationAr": "يتأمل نيك في المستقبل الشبقي والحلم الذي يفلت منا، دافعاً بنا بلا توقف إلى الماضي."
+      }
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "bookId": "cinderella",
+  "mode": "book",
+  "questions": [
+    {
+      "id": "cinderella_q1",
+      "questionEn": "Why do they call her Cinderella?",
+      "questionAr": "لماذا ينادونها بسندريلا؟",
+      "options": [
+        "Because she loves the birds",
+        "Because her clothes have ashes on them",
+        "Because she sleeps in the kitchen",
+        "Because she likes the color gray"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The text states they call her Cinderella because her clothes are always gray with ashes from the fire.",
+      "explanationAr": "ينص النص على أنهم يسمونها سندريلا لأن ملابسها دائما رمادية اللون بسبب رماد المدفأة."
+    },
+    {
+      "id": "cinderella_q2",
+      "questionEn": "What does Cinderella do every morning?",
+      "questionAr": "ماذا تفعل سندريلا كل صباح؟",
+      "options": [
+        "She sleeps until late",
+        "She buys pretty dresses",
+        "She cleans and makes breakfast",
+        "She goes to the palace"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Every morning, she makes breakfast, washes the dishes, and cleans the floors.",
+      "explanationAr": "كل صباح، تقوم سندريلا بإعداد الإفطار وغسل الأطباق وتنظيف الأرضيات."
+    },
+    {
+      "id": "cinderella_q3",
+      "questionEn": "Why did the stepsisters laugh at Cinderella?",
+      "questionAr": "لماذا ضحكت أخواتها عليها؟",
+      "options": [
+        "Because she asked to go to the party",
+        "Because she wore a gray dress",
+        "Because she cried in the garden",
+        "Because she could not brush their hair"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "When Cinderella asked to go to the party, they laughed and said no.",
+      "explanationAr": "عندما طلبت سندريلا الذهاب إلى الحفلة، ضحكوا عليها وقالوا لا."
+    },
+    {
+      "id": "cinderella_q4",
+      "questionEn": "Who comes to help Cinderella in the garden?",
+      "questionAr": "من يأتي لمساعدة سندريلا في الحديقة؟",
+      "options": [
+        "The prince",
+        "Her stepsisters",
+        "A kind fairy godmother",
+        "The little birds"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "The text mentions a kind fairy godmother appears in the garden to help her.",
+      "explanationAr": "يذكر النص أن جنية طيبة تظهر في الحديقة لمساعدتها."
+    },
+    {
+      "id": "cinderella_q5",
+      "questionEn": "What does the fairy turn into a golden carriage?",
+      "questionAr": "ما الذي تحوله الجنية إلى عربة ذهبية؟",
+      "options": [
+        "A white mouse",
+        "A big orange pumpkin",
+        "An old dress",
+        "A glass shoe"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The fairy uses her magic to turn a big orange pumpkin into a golden carriage.",
+      "explanationAr": "تستخدم الجنية سحرها لتحويل يقطينة برتقالية كبيرة إلى عربة ذهبية."
+    },
+    {
+      "id": "cinderella_q6",
+      "questionEn": "What is the one rule the fairy gives to Cinderella?",
+      "questionAr": "ما هي القاعدة الوحيدة التي أعطتها الجنية لسندريلا؟",
+      "options": [
+        "To leave before midnight",
+        "To dance only with the prince",
+        "To hide her glass shoes",
+        "To return before the sun rises"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "The fairy tells her she must leave before the magic ends at midnight.",
+      "explanationAr": "تخبرها الجنية أنها يجب أن تغادر قبل أن ينتهي السحر في منتصف الليل."
+    },
+    {
+      "id": "cinderella_q7",
+      "questionEn": "What happens to Cinderella's shoe when she runs away?",
+      "questionAr": "ماذا يحدث لحذاء سندريلا عندما تهرب؟",
+      "options": [
+        "She breaks it",
+        "She hides it in the garden",
+        "She leaves it on the stairs",
+        "The prince gives it to her"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "In her hurry, one glass shoe falls off her foot on the stone steps.",
+      "explanationAr": "في استعجالها، سقط أحد الحذاءين الزجاجيين من قدمها على درجات السلم الحجرية."
+    },
+    {
+      "id": "cinderella_q8",
+      "questionEn": "Who does the prince visit with the shoe?",
+      "questionAr": "من يزور الأمير بالحذاء؟",
+      "options": [
+        "The fairy godmother",
+        "Every house in town",
+        "Only the king",
+        "The garden where Cinderella cries"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The prince visits every house in town to find who fits the shoe.",
+      "explanationAr": "يزور الأمير كل منزل في المدينة ليجد من يناسبها الحذاء."
+    },
+    {
+      "id": "cinderella_q9",
+      "questionEn": "Why could the stepsisters not wear the shoe?",
+      "questionAr": "لماذا لم تستطع الأخوات ارتداء الحذاء؟",
+      "options": [
+        "It was too big",
+        "They did not like the color",
+        "It was too small for them",
+        "They lost it at the party"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "The text says the shoe was too small for the stepsisters.",
+      "explanationAr": "يقول النص أن الحذاء كان صغيرا جدا على الأخوات."
+    },
+    {
+      "id": "cinderella_q10",
+      "questionEn": "What happens at the end of the story?",
+      "questionAr": "ماذا يحدث في نهاية القصة؟",
+      "options": [
+        "Cinderella goes back to cleaning",
+        "Cinderella lives a joyful life with the prince",
+        "The stepsisters move to the palace",
+        "The fairy takes the glass shoes back"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Cinderella tries on the shoe, it fits, and she goes to live a joyful life with the prince.",
+      "explanationAr": "تقوم سندريلا بتجربة الحذاء، وهو يناسبها، وتذهب لتعيش حياة سعيدة مع الأمير."
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "id": "a1-listening-01",
+  "level": "A1",
+  "orderInLevel": 1,
+  "titleAr": "لقاء الجار الجديد في المبنى",
+  "titleEn": "Meeting a New Neighbor",
+  "scenarioAr": "يتبادل جاران التحية ويتعرفان على الاسم والعمل والبلد أمام مدخل المبنى.",
+  "scenarioEn": "Two neighbors greet each other in the building lobby and share their names, jobs, and hometowns.",
+  "shortScenarioAr": "يتعارف جاران في بهو المبنى ويتحدثان عن الاسم والعمل والمدينة.",
+  "shortScenarioEn": "Two neighbors meet in the building lobby and talk about their names, jobs, and hometowns.",
+  "topicAr": "التعارف والمعلومات الشخصية",
+  "shortTopicEn": "Verb to be & Subject Pronouns",
+  "shortTopicAr": "فعل الكينونة وضمائر الفاعل",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Adam",
+      "roleEn": "New Neighbor",
+      "roleAr": "الجار الجديد",
+      "voice": "apollo",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Nora",
+      "roleEn": "Resident",
+      "roleAr": "المقيمة في المبنى",
+      "voice": "thalia",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a1-01-t1",
+      "speaker": "A",
+      "text": "Good morning! Excuse me, are you a resident in this building?",
+      "translationAr": "صباح الخير! عفواً، هل أنتِ مقيمة في هذا المبنى؟"
+    },
+    {
+      "id": "a1-01-t2",
+      "speaker": "B",
+      "text": "Yes, I am! My name is Nora, and I live in apartment four.",
+      "translationAr": "نعم! اسمي نورة، وأسكن في الشقة رقم أربعة."
+    },
+    {
+      "id": "a1-01-t3",
+      "speaker": "A",
+      "text": "Nice to meet you, Nora. I am Adam. I am new here this week.",
+      "translationAr": "تشرفت بلقائكِ يا نورة. أنا آدم. أنا جديد هنا هذا الأسبوع."
+    },
+    {
+      "id": "a1-01-t4",
+      "speaker": "B",
+      "text": "Welcome to the building, Adam! Which apartment are you in?",
+      "translationAr": "أهلاً بك في المبنى يا آدم! في أي شقة تسكن؟"
+    },
+    {
+      "id": "a1-01-t5",
+      "speaker": "A",
+      "text": "I am right next door, in apartment five. It is small, but it is very quiet.",
+      "translationAr": "أنا في الشقة المجاورة مباشرة، شقة رقم خمسة. إنها صغيرة لكنها هادئة جداً."
+    },
+    {
+      "id": "a1-01-t6",
+      "speaker": "B",
+      "text": "That is great. Are you a student or do you work nearby?",
+      "translationAr": "هذا رائع. هل أنت طالب أم تعمل في الجوار؟"
+    },
+    {
+      "id": "a1-01-t7",
+      "speaker": "A",
+      "text": "I am an engineer at a design office downtown. What about you?",
+      "translationAr": "أنا مهندس في مكتب تصميم بوسط المدينة. ماذا عنكِ؟"
+    },
+    {
+      "id": "a1-01-t8",
+      "speaker": "B",
+      "text": "I am a teacher at the elementary school across the street. My sister is a nurse.",
+      "translationAr": "أنا معلمة في المدرسة الابتدائية عبر الشارع. أختي ممرضة."
+    },
+    {
+      "id": "a1-01-t9",
+      "speaker": "A",
+      "text": "Oh, is your sister here in town too?",
+      "translationAr": "أوه، هل أختكِ هنا في المدينة أيضاً؟"
+    },
+    {
+      "id": "a1-01-t10",
+      "speaker": "B",
+      "text": "No, she is not here right now. She is in Alexandria with our parents.",
+      "translationAr": "لا، هي ليست هنا الآن. إنها في الإسكندرية مع والدينا."
+    },
+    {
+      "id": "a1-01-t11",
+      "speaker": "A",
+      "text": "Got it. Thank you so much for the warm welcome!",
+      "translationAr": "فهمت. شكراً جزيلاً لكِ على الترحيب الحار!"
+    },
+    {
+      "id": "a1-01-t12",
+      "speaker": "B",
+      "text": "You are very welcome! Let me know if you need any help.",
+      "translationAr": "على الرحب والسعة! أخبرني إذا احتجت لأي مساعدة."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Introduce yourself and describe people, jobs, places, and feelings with am / is / are.",
+    "roleAr": "تُستخدم لتعريف المتحدث بنفسه ووصف الأشخاص والوظائف والأماكن والمشاعر باستخدام أفعال الكينونة.",
+    "topicEn": "Verb to be (am / is / are) & Subject Pronouns",
+    "topicAr": "فعل الكينونة (am / is / are) وضمائر الفاعل",
+    "patternFormula": "I am | He / She / It is | We / You / They are",
+    "explanationAr": "في الإنجليزية البسيطة نستخدم فعل الكينونة للحديث عن الاسم والوظيفة والمكان والوصف: am مع الضمير I، و is مع المفرد (he/she/it)، و are مع you والجمع (we/they). وعند السؤال نبدّله قبل الفاعل مثل Are you...?",
+    "explanationEn": "Use verb to be to share names, jobs, locations, and descriptions: am with I, is with he/she/it, and are with you/we/they. Move am, is, or are before the subject to make a question: Are you...?",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 2,
+        "highlight": "I am Adam. I am new here",
+        "noteAr": "استخدام am بعد الضمير I للتعريف بالاسم والحالة.",
+        "noteEn": "Use am after I to state your name and status."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "It is small, but it is very quiet",
+        "noteAr": "استخدام is لوصف مفرد غير عاقل (الشقة).",
+        "noteEn": "Use is to describe one thing (the apartment)."
+      },
+      {
+        "segmentIndex": 5,
+        "highlight": "Are you a student",
+        "noteAr": "تقديم are قبل الفاعل you لتكوين سؤال.",
+        "noteEn": "Put are before you to form a yes/no question."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "Nice to meet you",
+      "ipa": "/naɪs tuː miːt juː/",
+      "meaningEn": "polite expression used when meeting someone for the first time",
+      "meaningAr": "تشرفت بلقائك",
+      "wordType": "expression",
+      "example": "Hello Nora, nice to meet you!"
+    },
+    {
+      "chunk": "right next door",
+      "ipa": "/raɪt nɛkst dɔːr/",
+      "meaningEn": "in the immediately adjacent apartment or house",
+      "meaningAr": "في الشقة المجاورة مباشرة",
+      "wordType": "adverbial phrase",
+      "example": "My friend lives right next door to me."
+    },
+    {
+      "chunk": "What about you",
+      "ipa": "/wʌt əˈbaʊt juː/",
+      "meaningEn": "used to return the same question to the other person",
+      "meaningAr": "وماذا عنك؟",
+      "wordType": "question phrase",
+      "example": "I am an engineer. What about you?"
+    },
+    {
+      "chunk": "across the street",
+      "ipa": "/əˈkrɔːs ðə striːt/",
+      "meaningEn": "on the opposite side of the road",
+      "meaningAr": "عبر الشارع / في الجهة المقابلة",
+      "wordType": "prepositional phrase",
+      "example": "The school is right across the street."
+    },
+    {
+      "chunk": "right now",
+      "ipa": "/raɪt naʊ/",
+      "meaningEn": "at this exact moment",
+      "meaningAr": "في هذه اللحظة / الآن",
+      "wordType": "time expression",
+      "example": "She is at work right now."
+    },
+    {
+      "chunk": "warm welcome",
+      "ipa": "/wɔːrm ˈwɛlkəm/",
+      "meaningEn": "a friendly and kind greeting",
+      "meaningAr": "ترحيب حار",
+      "wordType": "collocation",
+      "example": "Thank you for the warm welcome."
+    },
+    {
+      "chunk": "Let me know",
+      "ipa": "/lɛt miː noʊ/",
+      "meaningEn": "tell me or inform me",
+      "meaningAr": "أخبرني / عرّفني",
+      "wordType": "phrase",
+      "example": "Let me know if you need any help."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a1-01-q1",
+      "questionEn": "Which apartment does Adam live in?",
+      "questionAr": "في أي شقة يسكن آدم؟",
+      "options": [
+        "Apartment five",
+        "Apartment four",
+        "Apartment two",
+        "Apartment nine"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "قال آدم بوضوح: I am right next door, in apartment five.",
+      "explanationEn": "Adam clearly says he lives right next door in apartment five."
+    },
+    {
+      "id": "a1-01-q2",
+      "questionEn": "What is Nora's job?",
+      "questionAr": "ما هي وظيفة نورة؟",
+      "options": [
+        "She is an elementary school teacher.",
+        "She is an engineer downtown.",
+        "She is a nurse in Alexandria.",
+        "She is a university student."
+      ],
+      "correctIndex": 0,
+      "explanationAr": "نورة معلمة في المدرسة الابتدائية عبر الشارع، بينما أختها هي الممرضة.",
+      "explanationEn": "Nora is an elementary school teacher; her sister is a nurse."
+    },
+    {
+      "id": "a1-01-q3",
+      "questionEn": "Where is Nora's sister at the moment?",
+      "questionAr": "أين تتواجد أخت نورة حالياً؟",
+      "options": [
+        "In Alexandria with their parents",
+        "In apartment four",
+        "At a design office downtown",
+        "Across the street at school"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "ذكرت نورة أن أختها في الإسكندرية مع والديهما.",
+      "explanationEn": "Nora says her sister is in Alexandria with their parents."
+    },
+    {
+      "id": "a1-01-q4",
+      "questionEn": "Choose the grammatically correct sentence using Verb to be:",
+      "questionAr": "اختر الجملة الصحيحة نحوياً باستخدام فعل الكينونة:",
+      "options": [
+        "We are residents and Adam is an engineer.",
+        "We is residents and Adam are an engineer.",
+        "I is new here and you is welcome.",
+        "She am a nurse in Alexandria."
+      ],
+      "correctIndex": 0,
+      "explanationAr": "نستخدم are مع الضمير We، و is مع الاسم المفرد Adam.",
+      "explanationEn": "Use are with We and is with singular subjects like Adam.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a1-01-q5",
+      "questionEn": "How does Adam form a question about Nora's sister?",
+      "questionAr": "كيف كوّن آدم سؤالاً عن أخت نورة؟",
+      "options": [
+        "Is your sister here in town too?",
+        "Are your sister here in town too?",
+        "Am your sister here in town too?",
+        "Your sister are here in town?"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "لأن الفاعل your sister مفرد غائب، نبدأ السؤال بـ Is.",
+      "explanationEn": "Your sister is singular, so start the question with Is.",
+      "testsGrammar": true
+    }
+  ]
+}

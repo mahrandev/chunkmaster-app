@@ -1,0 +1,18 @@
+name = "chunkmaster-discord-bot"
+main = "src/index.ts"
+# Must be >= 2026-12-22 (or enable `fetch_redirect_error`) so fetch(..., { redirect: "error" })
+# works in the HMAC relay and Discord webhook PATCH; earlier dates fail silently inside waitUntil.
+compatibility_date = "2026-12-28"
+
+# Safe local/inactive defaults ONLY. Never commit secrets here.
+# Production secrets (DISCORD_PUBLIC_KEY, DISCORD_BOT_TOKEN, DISCORD_INTERNAL_SECRET)
+# must be added via `wrangler secret put` only after explicit approval.
+[vars]
+DISCORD_COMMANDS = "false"
+DISCORD_DRAIN = "true"
+DISCORD_ACCOUNT_COMMANDS = "false"
+DISCORD_ATTENDANCE = "false"
+WORKER_PDF_MODE = "edge"
+WORKER_RELAY_DISABLED = "false"
+WORKER_DAILY_HEAVY_LIMIT = "2000"
+SITE_ORIGIN = "http://localhost:3000"

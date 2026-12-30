@@ -1,0 +1,1447 @@
+{
+  "bookId": "dorian_gray",
+  "mode": "chapter",
+  "chapters": {
+    "0": [
+      {
+        "id": "dorian_gray_ch0_q1",
+        "questionEn": "Why does Basil Hallward refuse to exhibit his portrait of Dorian Gray?",
+        "questionAr": "لماذا يرفض باسل هالورد عرض لوحة دوريان غراي؟",
+        "options": [
+          "He believes the painting is not finished yet",
+          "He thinks he has put too much of himself into the work",
+          "He is worried the critics at the Academy will hate it",
+          "He wants to keep the painting as a private gift for his aunt"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Basil tells Lord Henry that he cannot exhibit the portrait because he has invested too much of his own personality into it.",
+        "explanationAr": "يخبر باسل اللورد هنري بأنه لا يستطيع عرض اللوحة لأنه وضع الكثير من شخصيته فيها."
+      },
+      {
+        "id": "dorian_gray_ch0_q2",
+        "questionEn": "What is Lord Henry's attitude toward the Grosvenor gallery compared to the Academy?",
+        "questionAr": "ما هو موقف اللورد هنري تجاه معرض غروسفينور مقارنة بالأكاديمية؟",
+        "options": [
+          "He thinks both are equally boring and pretentious",
+          "He prefers the Academy because it is more prestigious",
+          "He believes the Academy is too vulgar and the Grosvenor is superior",
+          "He hates both because he dislikes being in crowded places"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Lord Henry dismisses the Academy as vulgar and crowded, claiming the Grosvenor is the only suitable place to exhibit.",
+        "explanationAr": "ينتقد اللورد هنري الأكاديمية واصفاً إياها بالمبتذلة والمزدحمة، ويدعي أن غروسفينور هو المكان الوحيد المناسب للعرض."
+      },
+      {
+        "id": "dorian_gray_ch0_q3",
+        "questionEn": "How did Lord Henry first hear the name of Dorian Gray?",
+        "questionAr": "كيف سمع اللورد هنري اسم دوريان غراي لأول مرة؟",
+        "options": [
+          "From a conversation at his aunt Lady Agatha's house",
+          "By reading about him in the local newspaper",
+          "From a mutual friend at the university",
+          "He saw the name written on the back of the portrait"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Lord Henry remembers hearing the name from his aunt, Lady Agatha, who mentioned Dorian was helping her in the East End.",
+        "explanationAr": "يتذكر اللورد هنري أنه سمع الاسم من عمته، الليدي أغاثا، التي ذكرت أن دوريان يساعدها في منطقة 'إيست إند'."
+      },
+      {
+        "id": "dorian_gray_ch0_q4",
+        "questionEn": "Why does Basil Hallward ask Lord Henry not to influence Dorian Gray?",
+        "questionAr": "لماذا يطلب باسل هالورد من اللورد هنري ألا يؤثر على دوريان غراي؟",
+        "explanationEn": "Basil believes that Dorian is his only inspiration and fears that Lord Henry's influence will spoil his friend's beautiful nature.",
+        "explanationAr": "يعتقد باسل أن دوريان هو مصدر إلهامه الوحيد، ويخشى أن يؤدي تأثير اللورد هنري إلى إفساد طبيعة صديقه الجميلة.",
+        "options": [
+          "Because Dorian is already heavily influenced by his aunt",
+          "Because he wants Dorian to become a famous painter himself",
+          "Because he believes Lord Henry's influence would be bad for his friend",
+          "Because he is jealous of the friendship between them"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "dorian_gray_ch0_q5",
+        "questionEn": "What does Lord Henry think about the social concerns discussed at his aunt's luncheon?",
+        "questionAr": "ما رأي اللورد هنري في القضايا الاجتماعية التي نوقشت في مأدبة غداء عمته؟",
+        "options": [
+          "He thinks they are vital for the progress of the nation",
+          "He finds the talk tedious and believes the rich are hypocritical",
+          "He feels inspired to join his aunt in charitable work",
+          "He believes labor issues should be discussed more often in high society"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Lord Henry finds the talk about the poor and thrift to be hypocritical because the people discussing it do not practice those virtues themselves.",
+        "explanationAr": "يجد اللورد هنري أن الحديث عن الفقراء والادخار منافق لأن الأشخاص الذين يناقشون هذه القضايا لا يمارسون تلك الفضائل بأنفسهم."
+      }
+    ],
+    "1": [
+      {
+        "id": "dorian_gray_ch1_q1",
+        "questionEn": "What musical instrument is Dorian Gray playing when Basil and Lord Henry enter the studio?",
+        "questionAr": "ما هي الآلة الموسيقية التي كان يعزف عليها دوريان غري عندما دخل باسيل ولورد هنري إلى الاستوديو؟",
+        "options": [
+          "A violin",
+          "A piano",
+          "A harp",
+          "A cello"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Dorian is introduced seated at the piano, turning over the pages of Schumann’s Forest Scenes.",
+        "explanationAr": "يتم تقديم دوريان وهو جالس على البيانو يقلب صفحات مقطوعات شومان 'مشاهد الغابة'."
+      },
+      {
+        "id": "dorian_gray_ch1_q2",
+        "questionEn": "Why does Basil Hallward initially ask Lord Henry to leave the studio?",
+        "questionAr": "لماذا طلب باسيل هالوورد في البداية من لورد هنري مغادرة الاستوديو؟",
+        "options": [
+          "Because Lord Henry was smoking too much",
+          "Because Basil wanted to finish Dorian's portrait in peace",
+          "Because Lord Henry insulted Lady Agatha",
+          "Because Basil had to leave for an appointment"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Basil wants to finish the portrait that day and asks if Lord Henry would mind leaving so he can work undisturbed.",
+        "explanationAr": "أراد باسيل الانتهاء من رسم اللوحة في ذلك اليوم وطلب من لورد هنري المغادرة لكي يتمكن من العمل دون إزعاج."
+      },
+      {
+        "id": "dorian_gray_ch1_q3",
+        "questionEn": "What reason does Dorian give for why he cannot dine with Basil at the end of the chapter?",
+        "questionAr": "ما السبب الذي يقدمه دوريان لعدم استطاعته تناول العشاء مع باسيل في نهاية الفصل؟",
+        "options": [
+          "He has promised to go to the theatre with Lord Henry",
+          "He is feeling too tired from sitting for the portrait",
+          "He has to attend a philanthropic club in Whitechapel",
+          "He promised to visit his Aunt Agatha in Curzon Street"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Dorian declines Basil's invitation to dine because he has already agreed to go to the theatre with Lord Henry.",
+        "explanationAr": "رفض دوريان دعوة باسيل للعشاء لأنه وافق مسبقاً على الذهاب إلى المسرح مع لورد هنري."
+      },
+      {
+        "id": "dorian_gray_ch1_q4",
+        "questionEn": "How does Basil feel about the finished portrait of Dorian?",
+        "questionAr": "ما هو شعور باسيل تجاه لوحة دوريان المكتملة؟",
+        "options": [
+          "He is worried because it captures Dorian's likeness too well and will never alter",
+          "He is disappointed because it does not capture Dorian's true beauty",
+          "He is excited because he plans to sell it for a large sum of money",
+          "He is indifferent because he prefers painting landscapes"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Basil sighs, noting that while the portrait resembles Dorian in appearance, it will never alter.",
+        "explanationAr": "تنهد باسيل مشيراً إلى أنه على الرغم من أن اللوحة تشبه دوريان في المظهر، إلا أنها لن تتغير أبداً."
+      },
+      {
+        "id": "dorian_gray_ch1_q5",
+        "questionEn": "According to Lord Henry, what is the only real colour-element left in modern life?",
+        "questionAr": "وفقاً لـ لورد هنري، ما هو العنصر اللوني الحقيقي الوحيد المتبقي في الحياة الحديثة؟",
+        "options": [
+          "Youth",
+          "Art",
+          "Sin",
+          "Philanthropy"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Lord Henry remarks that nineteenth-century costume is sombre and depressing, and that sin is the only real colour-element left.",
+        "explanationAr": "علق لورد هنري بأن زي القرن التاسع عشر كئيب ومحبط، وأن الخطيئة هي العنصر اللوني الحقيقي الوحيد المتبقي."
+      }
+    ],
+    "2": [
+      {
+        "id": "dorian_gray_ch2_q1",
+        "questionEn": "What does Lord Henry actually want from his uncle, Lord Fermor?",
+        "questionAr": " ماذا يريد لورد هنري حقاً من عمه لورد فيرمور؟",
+        "options": [
+          "Financial assistance to pay off his mounting debts",
+          "Information about Dorian Gray's family background",
+          "Political influence to secure a diplomatic post",
+          "An invitation to his country estate in the Midland counties"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Lord Henry visits Lord Fermor specifically to gain useless information, particularly about the lineage of Dorian Gray.",
+        "explanationAr": "يزور لورد هنري لورد فيرمور خصيصاً للحصول على معلومات عديمة الفائدة، ولا سيما حول أصل عائلة دوريان جراي."
+      },
+      {
+        "id": "dorian_gray_ch2_q2",
+        "questionEn": "How does Lord Fermor view modern entrance examinations?",
+        "questionAr": "كيف ينظر لورد فيرمور إلى امتحانات القبول الحديثة؟",
+        "options": [
+          "As a fair and necessary way to select capable diplomats",
+          "As pure humbug because true gentlemen do not need them",
+          "As an excellent method to weed out unqualified people",
+          "As too easy for the working class to pass"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Lord Fermor dismisses examinations as pure humbug, believing that a gentleman already knows enough.",
+        "explanationAr": "يرفض لورد فيرمور الامتحانات باعتبارها هراءً محضاً، معتقداً أن الرجل النبيل يعرف ما يكفي بالفعل."
+      },
+      {
+        "id": "dorian_gray_ch2_q3",
+        "questionEn": "What reason does Lord Henry give for why he does not write a novel himself?",
+        "questionAr": "ما السبب الذي يقدمه لورد هنري لعدم كتابة رواية بنفسه؟",
+        "options": [
+          "He believes the English public only appreciates newspapers and encyclopaedias",
+          "He lacks the imagination required to create a complex plot",
+          "He is far too busy managing his collieries in the Midlands",
+          "He prefers spending all his time travelling abroad"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Lord Henry states that there is no literary public in England for anything except newspapers, primers, and encyclopaedias.",
+        "explanationAr": "يصرح لورد هنري أنه ليس هناك جمهور أدبي في إنجلترا لأي شيء سوى الصحف والكتب التمهيدية والموسوعات."
+      },
+      {
+        "id": "dorian_gray_ch2_q4",
+        "questionEn": "What does Mr. Erskine humorously say the members do at the Athenaeum club?",
+        "questionAr": "ما الذي يقوله السيد أرسكين بطريقة فكاهية عما يفعله الأعضاء في نادي أثينيوم؟",
+        "options": [
+          "They debate intense political policies",
+          "They write competing literary reviews",
+          "They sleep in forty arm-chairs to practise for an academy",
+          "They plan elaborate dinners for visiting duchesses"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Mr. Erskine jokes that forty of them sleep in forty arm-chairs as practice for an English Academy of Letters.",
+        "explanationAr": "يمزح السيد أرسكين بأن أربعين منهم ينامون في أربعين كرسياً ذي مسندين كتدريب لأكاديمية الآداب الإنجليزية."
+      },
+      {
+        "id": "dorian_gray_ch2_q5",
+        "questionEn": "At the end of the chapter, whose request does Dorian Gray abandon to accompany Lord Henry?",
+        "questionAr": "في نهاية الفصل، طلب من يتخلى عنه دوريان جراي لمرافقة لورد هنري؟",
+        "options": [
+          "Basil Hallward",
+          "Lord Fermor",
+          "Mr. Erskine",
+          "Lady Agatha"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Dorian decides to break his promise to go see Basil Hallward so he can accompany Lord Henry to the park instead.",
+        "explanationAr": "يقرر دوريان إخلاف وعده بالذهاب لرؤية باسيل هالوارد لكي يتمكن من مرافقة لورد هنري إلى المنتزه بدلاً من ذلك."
+      }
+    ],
+    "3": [
+      {
+        "id": "dorian_gray_ch3_q1",
+        "questionEn": "What is Lord Henry's principle regarding punctuality?",
+        "questionAr": "ما هو مبدأ اللورد هنري بخصوص الالتزام بالمواعيد؟",
+        "options": [
+          "Punctuality is the soul of business.",
+          "Punctuality is the thief of time.",
+          "Punctuality is a virtue for the weak.",
+          "Punctuality is unnecessary for noblemen."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Lord Henry explicitly states his belief that punctuality is the thief of time.",
+        "explanationAr": "صرح اللورد هنري بوضوح عن اعتقاده بأن الالتزام بالمواعيد هو لص الوقت."
+      },
+      {
+        "id": "dorian_gray_ch3_q2",
+        "questionEn": "What does Lady Henry think about Wagner's music?",
+        "questionAr": "ما رأي الليدي هنري في موسيقى فاغنر؟",
+        "explanationEn": "She likes Wagner's music because it is loud enough for people to talk without being overheard.",
+        "explanationAr": "إنها تحب موسيقى فاغنر لأنها عالية بما يكفي لتمكين الناس من التحدث دون أن يسمعهم أحد.",
+        "options": [
+          "She finds it boring and too long.",
+          "She finds it romantic and spiritual.",
+          "She likes it because it is loud enough to hide her conversations.",
+          "She hates it because it makes her feel sad."
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "dorian_gray_ch3_q3",
+        "questionEn": "How does Lord Henry describe 'experience' in his reflections?",
+        "questionAr": "كيف يصف اللورد هنري 'التجربة' في تأملاته؟",
+        "options": [
+          "A valuable teacher for character development.",
+          "A mode of warning against future mistakes.",
+          "A source of moral wisdom and ethical truth.",
+          "Merely the name men give to their mistakes."
+        ],
+        "correctIndex": 3,
+        "explanationEn": "Lord Henry dismisses experience as having no ethical value, labeling it simply as what men call their mistakes.",
+        "explanationAr": "رفض اللورد هنري التجربة باعتبارها لا تحمل قيمة أخلاقية، واصفاً إياها بأنها مجرد الاسم الذي يطلقه الرجال على أخطائهم."
+      },
+      {
+        "id": "dorian_gray_ch3_q4",
+        "questionEn": "What does Lord Henry view as the 'only method' to analyze passions scientifically?",
+        "questionAr": "ما الذي يعتبره اللورد هنري 'الطريقة الوحيدة' لتحليل العواطف علمياً؟",
+        "options": [
+          "The experimental method.",
+          "The study of ancient philosophy.",
+          "The observation of religious rituals.",
+          "The interpretation of dreams."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Lord Henry believes that the experimental method is the only way to scientifically analyze human passions.",
+        "explanationAr": "يعتقد اللورد هنري أن المنهج التجريبي هو الطريقة الوحيدة لتحليل العواطف البشرية علمياً."
+      },
+      {
+        "id": "dorian_gray_ch3_q5",
+        "questionEn": "What news does Lord Henry receive from Dorian Gray at the end of the chapter?",
+        "questionAr": "ما الخبر الذي تلقاه اللورد هنري من دوريان غراي في نهاية الفصل؟",
+        "options": [
+          "That Dorian is leaving for Paris.",
+          "That Dorian is ending their friendship.",
+          "That Dorian is engaged to be married to Sibyl Vane.",
+          "That Dorian has bought a new painting."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Dorian sends a telegram to Lord Henry announcing his engagement to Sibyl Vane.",
+        "explanationAr": "يرسل دوريان برقية إلى اللورد هنري يعلن فيها خطوبته من سيبيل فاين."
+      }
+    ],
+    "4": [
+      {
+        "id": "dorian_gray_ch4_q1",
+        "questionEn": "Why does Sibyl Vane say she doesn't care about the money they owe Mr. Isaacs?",
+        "questionAr": "لماذا تقول سيبيل فاين إنها لا تهتم بالمال الذي يدينون به للسيد إسحاق؟",
+        "options": [
+          "She believes love is much more important than money.",
+          "Her brother James is going to pay off all the debts.",
+          "Mr. Isaacs has forgiven them the money they borrowed.",
+          "She has secretly saved enough money from her acting."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Sibyl dismisses her mother's financial worries by declaring that love matters more than money.",
+        "explanationAr": "تتجاهل سيبيل مخاوف والدتها المالية معلنة أن الحب أهم بكثير من المال."
+      },
+      {
+        "id": "dorian_gray_ch4_q2",
+        "questionEn": "What nickname does Sibyl use for the mysterious young man she has fallen in love with?",
+        "questionAr": "ما هو اللقب الذي تستخدمه سيبيل للشاب الغامض الذي وقعت في حبه؟",
+        "options": [
+          "Lord Henry",
+          "Prince Charming",
+          "Mr. Isaacs",
+          "The Duke"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Sibyl refers to her unknown lover romantically as Prince Charming.",
+        "explanationAr": "تشير سيبيل إلى حبيبها المجهول بطريقة رومانسية بلقب الأمير الساحر."
+      },
+      {
+        "id": "dorian_gray_ch4_q3",
+        "questionEn": "What shocking truth does James Vane's mother reveal when he questions her about his father?",
+        "questionAr": "ما هي الحقيقة الصادمة التي تكشفها والدة جيمس فاين عندما يسألها عن والده؟",
+        "options": [
+          "His father was actually Mr. Isaacs in disguise.",
+          "His father left them a massive fortune in a hidden will.",
+          "She was never legally married to his father.",
+          "His father abandoned them to live in Australia."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "When directly asked if she was married to the father, she admits 'No'.",
+        "explanationAr": "عندما سُئلت بشكل مباشر عما إذا كانت متزوجة من والده، اعترفت بـ 'لا'."
+      },
+      {
+        "id": "dorian_gray_ch4_q4",
+        "questionEn": "What is James Vane's dramatic threat regarding the man who is courting his sister Sibyl?",
+        "questionAr": "ما هو تهديد جيمس فاين الدرامي بشأن الرجل الذي يتقرب من أخته سيبيل؟",
+        "options": [
+          "He will challenge the man to a public duel in the theatre.",
+          "He will track him down and kill him like a dog if he wrongs her.",
+          "He will force the man to pay off all of their family debts.",
+          "He will report the man to the police for fraud."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "James swears that if the man wrongs his sister, he will track him down and kill him like a dog.",
+        "explanationAr": "يقسم جيمس بأنه إذا أساء هذا الرجل إلى أخته، فسوف يتعقبه ويقتله كالكلب."
+      },
+      {
+        "id": "dorian_gray_ch4_q5",
+        "questionEn": "How does Mrs. Vane react to James's violent and dramatic threat?",
+        "questionAr": "كيف تفاعلتر والدة جيمس مع تهديده العنيف والدرامي؟",
+        "options": [
+          "She is deeply horrified and begs him to calm down immediately.",
+          "She threatens to call the police if he does not apologize.",
+          "She ignores him completely because she is packing his trunks.",
+          "She admires her son and feels the scene made life more vivid."
+        ],
+        "correctIndex": 3,
+        "explanationEn": "Mrs. Vane actually admires her son's melodramatic threat and feels it made life seem more vivid.",
+        "explanationAr": "في الواقع، أعجبت والدة جيمس بتهديد ابنها الميلودرامي وشعرت أنه جعل الحياة تبدو أكثر حيوية."
+      }
+    ],
+    "5": [
+      {
+        "id": "dorian_gray_ch5_q1",
+        "questionEn": "What surprising news does Lord Henry share with Basil Hallward at the beginning of the chapter?",
+        "questionAr": "ما هي الأخبار المفاجئة التي يشاركها اللورد هنري مع باسيل هالوارد في بداية الفصل؟",
+        "options": [
+          "Dorian Gray has decided to leave London for Paris.",
+          "Dorian Gray is engaged to be married to an actress.",
+          "Basil's portrait of Dorian has been stolen.",
+          "Lord Henry is planning to write a novel about Dorian."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Lord Henry casually announces that Dorian Gray is engaged to be married to a young actress.",
+        "explanationAr": "يعلن اللورد هنري عرضاً أن دوريان جاري خطب للزواج من ممثلة شابة."
+      },
+      {
+        "id": "dorian_gray_ch5_q2",
+        "questionEn": "How does Basil react initially to the news of Dorian's engagement?",
+        "questionAr": "كيف كانت ردة فعل باسيل الأولية على خبر خطوبة دوريان؟",
+        "options": [
+          "He is overjoyed and congratulates Lord Henry.",
+          "He is indifferent and changes the subject to politics.",
+          "He is in complete disbelief, calling it impossible and absurd.",
+          "He immediately leaves the restaurant to find Dorian."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Basil is shocked and expresses absolute disbelief, considering the match unsuitable for Dorian's social position.",
+        "explanationAr": "يشعر باسيل بالصدمة ويعبر عن عدم تصديقه التام، معتبراً الزواج غير مناسب لمكانة دوريان الاجتماعية."
+      },
+      {
+        "id": "dorian_gray_ch5_q3",
+        "questionEn": "What is Lord Henry's philosophical stance regarding approval or disapproval?",
+        "questionAr": "ما هو موقف اللورد هنري الفلسفي فيما يتعلق بالقبول أو الرفض؟",
+        "options": [
+          "He believes people should strictly enforce moral standards.",
+          "He claims he never approves or disapproves of anything.",
+          "He thinks society must judge artistic choices harshly.",
+          "He only approves of traditional and conventional marriages."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Lord Henry states that he never approves or disapproves of anything, viewing moral prejudices as an absurd attitude toward life.",
+        "explanationAr": "صرح اللورد هنري أنه لا يوافق على أي شيء أو يرفضه أبداً، معتبراً التحيزات الأخلاقية موقفاً سخيفاً تجاه الحياة."
+      },
+      {
+        "id": "dorian_gray_ch5_q4",
+        "questionEn": "According to Lord Henry, what role does he play in Dorian's life?",
+        "questionAr": "وفقاً للورد هنري، ما هو الدور الذي يلعبه في حياة دوريان؟",
+        "options": [
+          "He acts as a strict moral guardian protecting him from harm.",
+          "He represents all the sins Dorian has never had the courage to commit.",
+          "He is simply a business manager handling his wealth.",
+          "He is a rival artist competing for public attention."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Lord Henry tells Dorian that he represents all the sins that Dorian never had the courage to commit himself.",
+        "explanationAr": "يخبرها اللورد هنري دوريان أنه يمثل كل الخطايا التي لم تكن لدى دوريان الشجاعة لارتكابها بنفسه."
+      },
+      {
+        "id": "dorian_gray_ch5_q5",
+        "questionEn": "How does Basil feel as he drives alone to the theatre at the end of the chapter?",
+        "questionAr": "كيف يشعر باسيل وهو يقود سيارته بمفرده إلى المسرح في نهاية الفصل؟",
+        "options": [
+          "Excited and eager to meet the young actress",
+          "Angry and vengeful toward Lord Henry",
+          "A strange sense of loss, feeling that life has come between him and Dorian",
+          "Relieved that Dorian is finally growing up"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Basil experiences a strange sense of loss and feels that Dorian will never be to him all he was in the past.",
+        "explanationAr": "يشعر باسيل بشعور غريب بالخسارة ويشعر بأن دوريان لن يكون له أبداً كما كان في الماضي."
+      }
+    ],
+    "6": [
+      {
+        "id": "dorian_gray_ch6_q1",
+        "questionEn": "How does Dorian describe the effect Sibyl Vane has on the audience in the theater?",
+        "questionAr": "كيف يصف دوريان تأثير سيبيل فاين على الجمهور في المسرح؟",
+        "options": [
+          "She makes them weep and laugh and connects them through a shared sense of humanity",
+          "She forces them to remain silent and motionless through her terrifying performance",
+          "She alienates the common people by performing roles they cannot understand",
+          "She causes the audience to become bored and leave before the play finishes"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Dorian explains that Sibyl spiritualizes the common audience, making them empathetic and responsive.",
+        "explanationAr": "يوضح دوريان أن سيبيل تضفي روحانية على الجمهور العادي، مما يجعلهم متعاطفين ومستجيبين."
+      },
+      {
+        "id": "dorian_gray_ch6_q2",
+        "questionEn": "What does Basil Hallward believe about the marriage between Dorian and Sibyl?",
+        "questionAr": "ماذا يعتقد بازل هولوارد بشأن زواج دوريان وسيبيل؟",
+        "explanationEn": "Basil changes his mind and decides the marriage is appropriate, believing Sibyl was created to complete Dorian.",
+        "explanationAr": "يغير بازل رأيه ويقرر أن الزواج مناسب، مؤمناً بأن سيبيل خُلقت لتكمل دوريان.",
+        "options": [
+          "He believes Sibyl is too poor to marry into Dorian's high social class",
+          "He feels that Sibyl is a bad influence on Dorian's artistic development",
+          "He admits the marriage is right and that Sibyl is worthy of adoration",
+          "He thinks Dorian is too young and impulsive to commit to a marriage"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "dorian_gray_ch6_q3",
+        "questionEn": "After the play, what does Dorian realize about his own role in Sibyl's suffering?",
+        "questionAr": "بعد المسرحية، ماذا يدرك دوريان بشأن دوره في معاناة سيبيل؟",
+        "options": [
+          "He believes he was entirely justified in his cruel behavior toward her",
+          "He regrets his callousness and acknowledges that he was selfish and cruel",
+          "He argues that women are naturally more suited to suffering than men",
+          "He blames Lord Henry for teaching him how to manipulate her emotions"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Dorian reflects on his selfish behavior and feels a sense of duty to make amends to Sibyl.",
+        "explanationAr": "يتأمل دوريان في سلوكه الأناني ويشعر بواجب إصلاح ما أفسده تجاه سيبيل."
+      },
+      {
+        "id": "dorian_gray_ch6_q4",
+        "questionEn": "What does the portrait come to represent for Dorian at the end of the passage?",
+        "questionAr": "ما الذي أصبحت تمثله اللوحة بالنسبة لدوريان في نهاية النص؟",
+        "options": [
+          "A source of endless pride and vanity regarding his physical appearance",
+          "A magical object that keeps him forever young regardless of his actions",
+          "A visible emblem of his conscience that will reflect his sins",
+          "A reminder of the talent of Basil Hallward as a painter"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Dorian views the changing portrait as a physical symbol of his conscience and potential sins.",
+        "explanationAr": "ينظر دوريان إلى اللوحة المتغيرة كرمز مادي لضميره وخطاياه المحتملة."
+      },
+      {
+        "id": "dorian_gray_ch6_q5",
+        "questionEn": "What immediate action does Dorian take regarding the portrait in the final part of the chapter?",
+        "questionAr": "ما هو الإجراء الفوري الذي يتخذه دوريان بخصوص اللوحة في الجزء الأخير من الفصل؟",
+        "options": [
+          "He burns the painting to destroy the evidence of his sins",
+          "He moves it to the attic where it can never be seen again",
+          "He invites Lord Henry to see the changes in the painting",
+          "He places a large screen in front of it to hide it from view"
+        ],
+        "correctIndex": 3,
+        "explanationEn": "Feeling horrified by the sight of the portrait, Dorian hides it behind a large screen.",
+        "explanationAr": "بسبب شعوره بالرعب عند رؤية اللوحة، يخفيها دوريان خلف حاجز كبير."
+      }
+    ],
+    "7": [
+      {
+        "id": "dorian_gray_ch7_q1",
+        "questionEn": "What time did Dorian Gray wake up in the morning?",
+        "questionAr": "في أي وقت استيقظ دوريان غراي في الصباح؟",
+        "options": [
+          "Early at sunrise",
+          "Long past noon",
+          "Around nine o'clock",
+          "Late in the afternoon"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The chapter opens by stating that it was long past noon when Dorian awoke.",
+        "explanationAr": "تبدأ الفصول ببيان أنه كان وقتاً متأخراً بعد الظهر عندما استيقظ دوريان."
+      },
+      {
+        "id": "dorian_gray_ch7_q2",
+        "questionEn": "What did Dorian find among his morning mail that he decided to put aside?",
+        "questionAr": "ماذا وجد دوريان بين بريده الصباحي والذي قرر وضعه جانباً؟",
+        "options": [
+          "A letter from Lord Henry",
+          "A bill for a silver toilet-set",
+          "An invitation to a charity concert",
+          "A message from his old-fashioned guardians"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Dorian received a letter from Lord Henry, hesitated for a moment, and then put it aside.",
+        "explanationAr": "تلقى دوريان رسالة من اللورد هنري، تردد لحظة ثم وضعها جانباً."
+      },
+      {
+        "id": "dorian_gray_ch7_q3",
+        "questionEn": "How did Dorian initially try to rationalize the strange change in the portrait?",
+        "questionAr": "كيف حاول دوريان في البداية تبرير التغير الغريب في اللوحة؟",
+        "options": [
+          "He thought the artist had repainted it.",
+          "He believed it was just his own imagination.",
+          "He suspected his valet had damaged the canvas.",
+          "He blamed the poor lighting in the library."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Dorian wondered if it had simply been his own imagination that made him see a look of evil.",
+        "explanationAr": "تساءل دوريان عما إذا كان خياله هو فقط ما جعله يرى نظرة شريرة."
+      },
+      {
+        "id": "dorian_gray_ch7_q4",
+        "questionEn": "Ultimately, what role did Dorian decide the portrait would play in his life?",
+        "questionAr": "في النهاية، ما الدور الذي قرر دوريان أن تلعبه اللوحة في حياته؟",
+        "options": [
+          "A reminder to repent for his sins",
+          "A warning device to stop his bad habits",
+          "The most magical of mirrors revealing his soul",
+          "A valuable investment to sell later"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Dorian decided the portrait would be to him the most magical of mirrors, revealing his own soul.",
+        "explanationAr": "قرر دوريان أن تكون اللوحة بالنسبة له المرآة الأكثر سحراً التي تكشف عن روحه."
+      },
+      {
+        "id": "dorian_gray_ch7_q5",
+        "questionEn": "Where did Dorian go an hour after his valet waited for him in the bedroom?",
+        "questionAr": "إلى أين ذهب دوريان بعد ساعة من انتظار خادمه له في غرفة النوم؟",
+        "options": [
+          "To Basil's art studio",
+          "To the opera",
+          "To a meeting with money-lenders",
+          "To a dinner party with his guardians"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The chapter ends by stating that an hour later he was at the opera, and Lord Henry was leaning over his chair.",
+        "explanationAr": "ينتهي الفصل بذكر أنه بعد ساعة كان في الأوبرا، وكان اللورد هنري ينحني فوق كرسيه."
+      }
+    ],
+    "8": [
+      {
+        "id": "dorian_gray_ch8_q1",
+        "questionEn": "Where was Dorian Gray when Basil Hallward came to see him the morning after Sibyl's death?",
+        "questionAr": "أين كان دوريان غراي عندما جاء باسيل هولورد لؤؤيته في صباح اليوم التالي لوفاة سيبيلا؟",
+        "options": [
+          "Sitting at breakfast sipping wine",
+          "Sleeping in his bedroom",
+          "Visiting Sibyl's mother",
+          "Working in Basil's art studio"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Dorian was sitting at breakfast next morning, sipping wine and looking bored when Basil arrived.",
+        "explanationAr": "كان دوريان جالساً على الإفطار في صباح اليوم التالي، يحتسي النبيذ ويبدو عليه الملل عندما وصل باسيل."
+      },
+      {
+        "id": "dorian_gray_ch8_q2",
+        "questionEn": "How did Dorian react when Basil confronted him about going to the opera after Sibyl Vane's death?",
+        "questionAr": "كيف كان رد فعل دوريان عندما واجهه باسيل بشأن ذهابه إلى الأوبرا بعد وفاة سيبيلا فاين؟",
+        "options": [
+          "He wept and begged for forgiveness",
+          "He became defensive and claimed what is past is past",
+          "He admitted he felt deeply guilty",
+          "He blamed Lord Henry for forcing him to go"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Dorian told Basil to stop, arguing that 'What is done is done. What is past is past.'",
+        "explanationAr": "أخبر دوريان باسيل أن يتوقف، متبجحاً بأن 'ما تم قد تم، وما مضى قد مضى'."
+      },
+      {
+        "id": "dorian_gray_ch8_q3",
+        "questionEn": "Whose influence does Basil blame for Dorian's cold and unfeeling attitude?",
+        "questionAr": "تأثير من يلومه باسيل على موقف دوريان البارد والعديم المشاعر؟",
+        "options": [
+          "Lady Gwendolen",
+          "Sibyl Vane",
+          "Lord Henry",
+          "The theatre manager"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Basil explicitly states that Dorian's lack of heart and pity is entirely due to Lord Henry's influence.",
+        "explanationAr": "يصرح باسيل صراحةً أن افتقار دوريان للقلب والشفقة يرجع بالكامل لتأثير اللورد هنري."
+      },
+      {
+        "id": "dorian_gray_ch8_q4",
+        "questionEn": "Why does Dorian refuse to let Basil look at the portrait again or sit for him in the future?",
+        "questionAr": "لماذا يرفض دوريان أن يدع باسيل ينظر إلى اللوحة مرة أخرى أو أن يجلس أمامه للرسم في المستقبل؟",
+        "options": [
+          "Because he hates painting now",
+          "Because he believes portraits are fatal and have a life of their own",
+          "Because Basil is a terrible artist",
+          "Because Lord Henry told him to burn it"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Dorian mentions that there is something fatal about a portrait because it has a life of its own.",
+        "explanationAr": "يذكر دوريان أن هناك شيئاً مهلكاً في البورتريه لأنه يمتلك حياة خاصة به."
+      },
+      {
+        "id": "dorian_gray_ch8_q5",
+        "questionEn": "What unexpected secret did Basil confess to Dorian before leaving?",
+        "questionAr": "ما هو السر غير المتوقع الذي اعترف به باسيل لدوريان قبل مغادرته؟",
+        "options": [
+          "He stole money from Dorian",
+          "He poisoned Sibyl Vane",
+          "He plans to move to Paris",
+          "He admired Dorian too much and put his worship into words"
+        ],
+        "correctIndex": 3,
+        "explanationEn": "Basil confessed that he admired Dorian too much, describing it as a confession of his artistic worship.",
+        "explanationAr": "اعترف باسيل بأنه كان معجباً بدوريان أكثر من اللازم، واصفاً ذلك بأنه اعتراف بعبادته الفنية له."
+      }
+    ],
+    "9": [
+      {
+        "id": "dorian_gray_ch9_q1",
+        "questionEn": "What did Dorian suspect about his servant, Victor, when he first entered the room?",
+        "questionAr": "ما الذي شك فيه دوريان بشأن خادمه فيكتور عندما دخل الغرفة لأول مرة؟",
+        "options": [
+          "He suspected Victor had stolen some valuables.",
+          "He wondered if Victor had peered behind the screen concealing the portrait.",
+          "He believed Victor was planning to quit his job.",
+          "He thought Victor was plotting against his life with Lord Henry."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Dorian looked at Victor and wondered if he had thought of peering behind the screen where the painting was hidden.",
+        "explanationAr": "نظر دوريان إلى فيكتور وتساؤل عما إذا كان قد فكر في التجسس خلف الشاشة التي تخفي اللوحة."
+      },
+      {
+        "id": "dorian_gray_ch9_q2",
+        "questionEn": "Why did Dorian ask Mrs. Leaf for the key to the old schoolroom?",
+        "questionAr": "لماذا طلب دوريان من السيدة ليف مفتاح غرفة الدراسة القديمة؟",
+        "options": [
+          "To hide the covered portrait away from prying eyes",
+          "To find some old childhood toys and memories",
+          "To clean and renovate the room for a guest",
+          "To store his collection of books and rare volumes"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Dorian wanted the schoolroom key so he could use a Venetian coverlet to hide the dreadful painted image there.",
+        "explanationAr": "أراد دوريان مفتاح غرفة الدراسة لكي يتمكن من استخدام غطاء فزقي لإخفاء الصورة المرعبة المرسومة هناك."
+      },
+      {
+        "id": "dorian_gray_ch9_q3",
+        "questionEn": "What did Dorian regret as he reflected on his situation?",
+        "questionAr": "ما الذي ندم عليه دوريان أثناء تفكره في وضعه؟",
+        "options": [
+          "That he had never traveled to Italy with his grandfather",
+          "That he had not told Basil the true reason for wanting to hide the picture",
+          "That he had accepted the strange book from Lord Henry",
+          "That he had treated his housekeeper, Mrs. Leaf, so poorly"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Dorian briefly regretted not telling Basil the truth, believing Basil could have helped save him from negative influences.",
+        "explanationAr": "ندم دوريان لفترة وجيزة على عدم إخبار باسيل الحقيقة، معتقداً أن باسيل كان يمكن أن يساعد في إنقاذه من التأثيرات السلبية."
+      },
+      {
+        "id": "dorian_gray_ch9_q4",
+        "questionEn": "How did Dorian describe the French novel given to him by Lord Henry?",
+        "questionAr": "كيف وصف دوريان الرواية الفرنسية التي أعماها له لورد هنري؟",
+        "options": [
+          "A boring and conventional romance story",
+          "An inspiring spiritual guide for medieval saints",
+          "A fascinating yet poisonous book with a strange psychological study",
+          "A straightforward historical account of nineteenth-century Paris"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Dorian found the novel to be a fascinating, poisonous book that served as a psychological study of a unique Parisian.",
+        "explanationAr": "وجد دوريان الرواية كتاباً ساحراً ولكنه سام بمثابة دراسة نفسية لباريسي فريد."
+      },
+      {
+        "id": "dorian_gray_ch9_q5",
+        "questionEn": "What distinction did Dorian make when speaking to Lord Henry about the book at the club?",
+        "questionAr": "ما هو الفرق الذي وضحه دوريان عندما تحدث إلى لورد هنري بشأن الكتاب في النادي؟",
+        "options": [
+          "He said he had not read it yet, only looked at the cover.",
+          "He insisted that he did not like the book, even though it fascinated him.",
+          "He claimed he wrote the book himself under a pseudonym.",
+          "He stated that he preferred reading poetry to French novels."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "When Lord Henry assumed he liked it, Dorian corrected him by saying, 'I didn’t say I liked it, Harry. I said it fascinated me. There is a great difference.'",
+        "explanationAr": "عندما افترض لورد هنري أنه يعجب به، صحح له دوريان قائلاً: 'لم أكن أقول إنني أحبه يا هاري، بل قلت إنه أسرني. هناك فرق كبير'."
+      }
+    ],
+    "10": [
+      {
+        "id": "dorian_gray_ch10_q1",
+        "questionEn": "How many copies of the first edition of the influential French novel did Dorian procure from Paris?",
+        "questionAr": "كم عدد نسخ الطبعة الأولى من الرواية الفرنسية المؤثرة التي جلبها دوريان من باريس؟",
+        "options": [
+          "Five copies",
+          "Nine large-paper copies",
+          "A dozen small copies",
+          "Only a single copy"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Dorian procured no less than nine large-paper copies of the first edition and had them bound in different colours.",
+        "explanationAr": "اشترى دوريان ما لا يقل عن تسع نسخ ورقية كبيرة من الطبعة الأولى وجعلها تُجلد بألوان مختلفة."
+      },
+      {
+        "id": "dorian_gray_ch10_q2",
+        "questionEn": "What advantage did Dorian feel he had over the fantastic hero of the novel he read?",
+        "questionAr": "ما هي الميزة التي شعر دوريان بأنها لديه مقارنة ببطل الرواية الخيالي الذي قرأه؟",
+        "options": [
+          "He was richer and more famous",
+          "He never developed a dread of mirrors and his own reflection",
+          "He had true friends who protected him",
+          "His soul was immune to any form of corruption"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Unlike the novel's hero, Dorian never knew the dread of mirrors and polished metal surfaces caused by aging.",
+        "explanationAr": "خلافاً لبطل الرواية، لم يعرف دوريان قط الخوف من المرايا والأسطح المعدنية المصقولة الناتج عن الشيخوخة."
+      },
+      {
+        "id": "dorian_gray_ch10_q3",
+        "questionEn": "How did people generally react when Dorian Gray entered a room despite the evil rumours about him?",
+        "questionAr": "كيف كان رد فعل الناس عموماً عندما دخل دوريان جรاي إلى الغرفة على الرغم من الشائعات الشريرة عنه؟",
+        "options": [
+          "They would immediately flee in terror",
+          "Men who talked grossly became silent because of the purity of his face",
+          "They openly accused him of his hidden crimes",
+          "They ignored him completely"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Men who talked grossly became silent when he entered because the purity of his face rebuked them.",
+        "explanationAr": "كان الرجال الذين يتحدثون بفظاظة يصمتون عند دخوله لأن نقاء وجهه كان يوبخهم."
+      },
+      {
+        "id": "dorian_gray_ch10_q4",
+        "questionEn": "What did Dorian frequently do upon returning home from his mysterious and prolonged absences?",
+        "questionAr": "ما الذي كان يفعله دوريان بشكل متكرر عند عودته إلى منزله من غياباته الغامضة والطويلة؟",
+        "options": [
+          "He would pray for forgiveness in his bedroom",
+          "He would write detailed journal entries about his sins",
+          "He would stand with a mirror in front of Basil's portrait, comparing his face to the canvas",
+          "He would burn all his expensive French books"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "He would go to the locked room to compare his own fair face with the evil and aging face on Basil's portrait.",
+        "explanationAr": "كان يذهب إلى الغرفة المغلقة ليقارن وجهه الجميل بالوجه الشرير والمهرم في لوحة باسيل."
+      },
+      {
+        "id": "dorian_gray_ch10_q5",
+        "questionEn": "According to the final lines of the chapter, by what medium had Dorian Gray ultimately been poisoned?",
+        "questionAr": "وفقاً للسطرين الأخيرين من الفصل، بأي وسيلة تم تسميم دوريان جراي في النهاية؟",
+        "options": [
+          "By a poisoned glass of wine",
+          "By a book",
+          "By an amber chain",
+          "By corrupt friends in London clubs"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The chapter concludes by stating that Dorian Gray had been poisoned by a book.",
+        "explanationAr": "يختتم الفصل بالقول إن دوريان جراي قد تسمم بسبب كتاب."
+      }
+    ],
+    "11": [
+      {
+        "id": "dorian_gray_ch11_q1",
+        "questionEn": "Where was Basil Hallward planning to go when he met Dorian in the fog?",
+        "questionAr": "إلى أين كان باسل هالوارد يخطط للذهاب عندما التقى بدوريان في الضباب؟",
+        "options": [
+          "To a club in London",
+          "To Paris by the midnight train",
+          "To his own art studio in Italy",
+          "To visit Lord Henry"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Basil told Dorian he was off to Paris by the midnight train and had only brought a small bag.",
+        "explanationAr": "أخبر باسل دوريان أنه متوجه إلى باريس بقطار منتصف الليل ولم يقلب معه سوى حقيبة صغيرة."
+      },
+      {
+        "id": "dorian_gray_ch11_q2",
+        "questionEn": "How did Basil spend his time while waiting for Dorian to return home?",
+        "questionAr": "كيف قضى باسل وقته أثناء انتظاره لعودة دوريان إلى المنزل؟",
+        "options": [
+          "He waited in the cold fog outside the house.",
+          "He slept in Dorian's guest bedroom.",
+          "He waited in the library, treated hospitably by Dorian's servant.",
+          "He painted a quick sketch of the street."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Basil had been waiting in Dorian's library since nine o'clock, provided with everything he wanted by the servant.",
+        "explanationAr": "كان باسل ينتظر في مكتبة دوريان منذ الساعة التاسعة، وقد قدم له الخادم كل ما يحتاجه."
+      },
+      {
+        "id": "dorian_gray_ch11_q3",
+        "questionEn": "What did Basil say he wanted to discuss with Dorian?",
+        "questionAr": "ماذا قال باسل إنه يريد مناقشته مع دوريان؟",
+        "options": [
+          "His new painting project in Paris",
+          "The terrible rumors and charges made against Dorian's character",
+          "Lord Henry's recent marriage",
+          "A business investment in France"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Basil wanted Dorian to answer the horrible charges and rumors circulating about his corrupt behavior.",
+        "explanationAr": "أراد باسل من دوريان أن يجيب على الاتهامات والشائعات الرهيبة المتداولة حول سلوكه الفاسد."
+      },
+      {
+        "id": "dorian_gray_ch11_q4",
+        "questionEn": "Why did Basil miss his midnight train?",
+        "questionAr": "لماذا فات باسل قطار منتصف الليل؟",
+        "options": [
+          "He lost his Gladstone bag in the fog.",
+          "He stayed talking with Dorian and engaged in a serious confrontation.",
+          "The train left early because of the heavy fog.",
+          "He fell asleep by the library fire."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Basil missed his train because he stayed behind to confront Dorian about the rumors and to see the secret upstairs.",
+        "explanationAr": "فاته القطار لأنه بقي لمواجهة دوريان بشأن الشائعات ولرؤية السر في الطابق العلوي."
+      },
+      {
+        "id": "dorian_gray_ch11_q5",
+        "questionEn": "What does Dorian offer to show Basil upstairs instead of just answering with words?",
+        "questionAr": "ماذا يعرض دوريان أن يري باسل إياه في الطابق العلوي بدلاً من مجرد الإجابة بالكلمات؟",
+        "options": [
+          "A collection of old letters from Lord Henry",
+          "His diary documenting his daily life",
+          "The hidden portrait that reflects his soul",
+          "A new masterpiece he painted himself"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Dorian decides to show Basil the cursed portrait, calling it his soul and his own handiwork.",
+        "explanationAr": "يقرر دوريان أن يري باسل اللوحة الملعونة، مسمياً إياها روحه وصنعه الخاص."
+      }
+    ],
+    "12": [
+      {
+        "id": "dorian_gray_ch12_q1",
+        "questionEn": "What did Basil Hallward see when Dorian tore the curtain away from the hidden picture?",
+        "questionAr": "ماذا رأى بازل هالوورد عندما نزع دوريان الستار عن اللوحة المخفية؟",
+        "options": [
+          "A blank canvas covered in dust",
+          "A portrait of Basil himself",
+          "A hideous, altered portrait of Dorian Gray",
+          "A painting of a landscape in Flanders"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Basil was horrified to see Dorian's own face on the canvas, distorted by a hideous and wicked expression.",
+        "explanationAr": "صُدم بازل عندما رأى وجه دوريان نفسه على اللوحة، وقد تشوه بتعبير قبيح وشرير."
+      },
+      {
+        "id": "dorian_gray_ch12_q2",
+        "questionEn": "How did Basil recognize that the monstrous painting was genuinely his own work?",
+        "questionAr": "كيف أدرك بازل أن اللوحة البشعة هي عمله الخاص حقاً؟",
+        "options": [
+          "He remembered painting it right before leaving for Paris.",
+          "He recognized his own brushwork and his name traced in vermilion in the corner.",
+          "Dorian told him the exact date he finished painting it.",
+          "The frame was stamped with his personal seal."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Basil recognized his own brush style and saw his name written in bright vermilion in the corner of the canvas.",
+        "explanationAr": "تعرف بازل على أسلوب فرشاه ورأى اسمه مكتوباً باللون القرمزي الساطع في زاوية اللوحة."
+      },
+      {
+        "id": "dorian_gray_ch12_q3",
+        "questionEn": "How did Dorian behave while watching Basil's horrified reaction to the painting?",
+        "questionAr": "كيف تصرف دوريان أثناء مراقبته لرد فعل بازل المرعوب تجاه اللوحة؟",
+        "options": [
+          "He panicked and begged Basil for forgiveness.",
+          "He cried and expressed deep remorse for his sins.",
+          "He leaned against the mantelshelf, watching with the detached passion of a spectator.",
+          "He ran out of the room and locked Basil inside."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Dorian leaned against the mantelshelf, watching Basil with the calm curiosity of someone absorbed in a play.",
+        "explanationAr": "اتكأ دوريان على رف المدفأة، وهو يراقب بازل بفضول هادئ لشخص مندمج في مسرحية."
+      },
+      {
+        "id": "dorian_gray_ch12_q4",
+        "questionEn": "What alibi did Dorian set up with his valet Francis upon returning late at night?",
+        "questionAr": "ما هي الذريعة التي رتبها دوريان مع خادمه فرانسيس عند عودته في وقت متأخر من الليل؟",
+        "options": [
+          "That Basil had left for Paris by the midnight train after visiting earlier",
+          "That Dorian had been sleeping at a hotel in Mayfair all evening",
+          "That a burglar had broken into the house while they were away",
+          "That Basil was still waiting upstairs in the locked room"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Dorian confirmed with Francis that Basil had visited earlier and left to catch his train to Paris, creating a misleading timeline.",
+        "explanationAr": "أكد دوريان مع فرانسيس أن بازل زاره في وقت سابق وغادر لحاقاً بقطار باريس، مما خلق جدولاً زمنياً مضللاً."
+      },
+      {
+        "id": "dorian_gray_ch12_q5",
+        "questionEn": "At the very end of the chapter, whose name and address did Dorian look up in the Blue Book?",
+        "questionAr": "في نهاية الفصل تماماً، عن اسم وعنوان من بحث دوريان في الكتاب الأزرق؟",
+        "options": [
+          "Lord Henry Wotton",
+          "Alan Campbell",
+          "Francis the valet",
+          "The Chief of Police"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Dorian looked up Alan Campbell's address in Mayfair, intending to contact him next.",
+        "explanationAr": "بحث دوريان عن عنوان ألان كامبل في مايفير، نادراً للتواصل معه بعد ذلك."
+      }
+    ],
+    "13": [
+      {
+        "id": "dorian_gray_ch13_q1",
+        "questionEn": "How did Dorian wake up the morning after murdering Basil Hallward?",
+        "questionAr": "كيف استيقظ دوريان في الصباح التالي لقتل باسيل هالوارد؟",
+        "options": [
+          "Sleeping peacefully and looking like a boy tired from play",
+          "Screaming in terror from nightmares about the crime",
+          "Waking up early in a panic about the police",
+          "Suffering from a severe fever and hallucinations"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Dorian slept peacefully and looked like an innocent boy who was just tired out with play or study.",
+        "explanationAr": "نام دوريان بسلام وبدو كصبي بريء متعب من اللعب أو الدراسة."
+      },
+      {
+        "id": "dorian_gray_ch13_q2",
+        "questionEn": "To whom did Dorian send a letter via his servant Francis?",
+        "questionAr": "إلى من أرسل دوريان رسالة عبر خادمه فرانسيس؟",
+        "options": [
+          "Lord Henry Wotton",
+          "Mr. Alan Campbell",
+          "Basil Hallward's sister",
+          "A local police inspector"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Dorian sent a letter to Mr. Alan Campbell at 152, Hertford Street.",
+        "explanationAr": "أرسل دوريان رسالة إلى السيد ألان كامبل في 152 شارع هيرتفورد."
+      },
+      {
+        "id": "dorian_gray_ch13_q3",
+        "questionEn": "What disturbing detail did Dorian notice when he drew human faces on a piece of paper?",
+        "questionAr": "ما التفصيل المزعج الذي لاحظه دوريان عندما رسم وجوهاً بشرية على قطعة ورقة؟",
+        "options": [
+          "They all looked like Lord Henry.",
+          "They were blank and faceless.",
+          "They all had a fantastic likeness to Basil Hallward.",
+          "They resembled his own portrait in the attic."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Dorian noticed that every face he drew seemed to have a fantastic likeness to Basil Hallward.",
+        "explanationAr": "لاحظ دوريان أن كل وجه رسمه بدا وكأنه شبيه بشكل عجيب لباسيل هالوارد."
+      },
+      {
+        "id": "dorian_gray_ch13_q4",
+        "questionEn": "What horrifying sight did Dorian see on the hand of his portrait when he opened the schoolroom door?",
+        "questionAr": "ما المنظر المرعب الذي رآه دوريان على يد لوحته عندما فتح باب غرفة الدراسة؟",
+        "options": [
+          "A ring that he had lost years ago",
+          "Loathsome red dew that looked like the canvas had sweated blood",
+          "Black ink dripping from the fingers",
+          "A deep slash mark across the palm"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "He saw loathsome red dew gleaming on one of the hands, as though the canvas had sweated blood.",
+        "explanationAr": "رأى ندى أحمر مقزز يلمع على إحدى اليدين، وكأن القماش قد أفرز دمًا."
+      },
+      {
+        "id": "dorian_gray_ch13_q5",
+        "questionEn": "What substance did Alan Campbell use that left a strong chemical smell in the room afterward?",
+        "questionAr": "ما المادة التي استخدمها ألان كامبل والتي تركت رائحة كيميائية قوية في الغرفة بعد ذلك؟",
+        "options": [
+          "Sulfuric acid",
+          "Hydrochloric acid",
+          "Nitric acid",
+          "Turpentine"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "There was a horrible smell of nitric acid left in the room after Campbell completed his task.",
+        "explanationAr": "كانت هناك رائحة كريهة لحمض النتريك متبقية في الغرفة بعد أن أتم كامبل مهمته."
+      }
+    ],
+    "14": [
+      {
+        "id": "dorian_gray_ch14_q1",
+        "questionEn": "How does Dorian Gray feel while attending Lady Narborough’s party despite the recent tragedy?",
+        "questionAr": "كيف يشعر دوريان غراي أثناء حضوره حفلة السيدة ناربورو رغم المأساة التي حدثت مؤخراً؟",
+        "options": [
+          "He is overcome by visible grief and remorse",
+          "He feels excited by the pleasure of living a double life",
+          "He is paralyzed by fear that the guests will discover his secret",
+          "He is bored and eager to leave the party immediately"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Dorian marvels at his own calm demeanor and finds a terrible pleasure in successfully maintaining his double life.",
+        "explanationAr": "يتعجب دوريان من هدوء تصرفاته ويشعر بمتعة رهيبة في قدرته على الحفاظ على حياته المزدوجة."
+      },
+      {
+        "id": "dorian_gray_ch14_q2",
+        "questionEn": "What does Dorian do after returning home from the party?",
+        "questionAr": "ماذا يفعل دوريان بعد عودته إلى المنزل من الحفلة؟",
+        "options": [
+          "He hides Basil Hallward's body in the garden",
+          "He calls the police to confess his crime",
+          "He burns Basil Hallward’s belongings in the fireplace",
+          "He invites Lord Henry over to discuss his future"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Dorian destroys the evidence of his crime by burning Basil's coat and bag in a large fire.",
+        "explanationAr": "يتخلص دوريان من أدلة جريمته عن طريق حرق معطف باسل وحقيبته في المدفأة."
+      },
+      {
+        "id": "dorian_gray_ch14_q3",
+        "questionEn": "What object does Dorian retrieve from the Florentine cabinet?",
+        "questionAr": "ما هو الشيء الذي يستخرجه دوريان من الخزانة الفلورنسية؟",
+        "options": [
+          "A collection of old love letters",
+          "A small Chinese box containing green paste",
+          "A portrait of himself as a young man",
+          "A dangerous weapon he used in the murder"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "He finds a small, elaborately wrought Chinese box inside the cabinet containing a waxy green substance.",
+        "explanationAr": "يجد علبة صينية صغيرة ومصنوعة بإتقان داخل الخزانة تحتوي على مادة شمعية خضراء."
+      },
+      {
+        "id": "dorian_gray_ch14_q4",
+        "questionEn": "What does Lady Narborough reveal about her daughter's visit?",
+        "questionAr": "ماذا تكشف السيدة ناربورو عن زيارة ابنتها؟",
+        "options": [
+          "She is delighted to have her daughter and son-in-law staying with her",
+          "She finds the country life of her daughter and son-in-law incredibly dull",
+          "She is worried that her daughter has discovered a scandal",
+          "She believes her son-in-law is planning to leave her daughter"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Lady Narborough complains that her daughter's life in the country is boring and devoid of any excitement.",
+        "explanationAr": "تشتكي السيدة ناربورو من أن حياة ابنتها في الريف مملة وتفتقر إلى أي إثارة."
+      },
+      {
+        "id": "dorian_gray_ch14_q5",
+        "questionEn": "How does Dorian convince the hansom cab driver to take him to his destination?",
+        "questionAr": "كيف يقنع دوريان سائق العربة بأخذه إلى وجهته؟",
+        "options": [
+          "By threatening him with a weapon",
+          "By pretending to be a police officer on official business",
+          "By offering him a large sum of money",
+          "By promising him a recommendation to a royal employer"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Dorian offers the driver a sovereign and promises another one if he drives quickly to his destination.",
+        "explanationAr": "يعرض دوريان على السائق عملة ذهبية ويعده بواحدة أخرى إذا قاد بسرعة إلى وجهته."
+      }
+    ],
+    "15": [
+      {
+        "id": "dorian_gray_ch15_q1",
+        "questionEn": "What specific method does Dorian Gray seek in the foggy city to help him forget his sins and escape his guilt?",
+        "questionAr": "ما هي الطريقة المحددة التي يبحث عنها دوريان غاري في المدينة الضبابية لمساعدته على نسيان خطاياه والهروب من شعوره بالذنب؟",
+        "options": [
+          "Visiting an art gallery to admire classical paintings",
+          "Going to opium dens to find oblivion through new sensations",
+          "Attending a church service to seek genuine spiritual repentance",
+          "Meeting Lord Henry for a philosophical discussion on morality"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Dorian travels to opium dens hoping that the madness of new sensations will destroy the memory of his old sins.",
+        "explanationAr": "يسافر دوريان إلى أوكار الأفيون على أمل أن تؤدي جنون الأحاسيس الجديدة إلى تدمير ذكرى خطاياه القديمة."
+      },
+      {
+        "id": "dorian_gray_ch15_q2",
+        "questionEn": "Whose philosophical words does Dorian repeatedly whisper to himself during his carriage ride?",
+        "questionAr": "كلمات من الفلسفية يكرر دوريان همسها مراراً وتكراراً لنفسه أثناء رحلته بالمركبة؟",
+        "options": [
+          "Basil Hallward",
+          "Lord Henry",
+          "James Vane",
+          "Prince Charming"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Dorian repeatedly recites Lord Henry's phrase about curing the soul through the senses and the senses through the soul.",
+        "explanationAr": "يردد دوريان مراراً عبارة اللورد هنري حول علاج الروح عن طريق الحواس والحواس عن طريق الروح."
+      },
+      {
+        "id": "dorian_gray_ch15_q3",
+        "questionEn": "Why does James Vane ultimately decide not to kill Dorian Gray?",
+        "questionAr": "لماذا يقرر جيمس فيان في النهاية عدم قتل دوريان غاري؟",
+        "options": [
+          "He recognizes Dorian as an old childhood friend who once saved his life.",
+          "Dorian convinces him through a logical argument that revenge is legally wrong.",
+          "He believes Dorian is too young to be the man who ruined his sister's life eighteen years ago.",
+          "The police arrive suddenly and force James to drop his weapon and run away."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "James lets Dorian go because Dorian's youthful appearance makes him believe he cannot be the man who destroyed his sister nearly two decades ago.",
+        "explanationAr": "يدع جيمس دوريان يذهب لأن مظهر دوريان الشاب يجعله يعتقد أنه لا يمكن أن يكون الرجل الذي دمر حياة أخته قبل ما يقرب من عقدين من الزمن."
+      },
+      {
+        "id": "dorian_gray_ch15_q4",
+        "questionEn": "What crucial piece of information does the drunken woman reveal to James Vane after Dorian leaves?",
+        "questionAr": "ما هي المعلومات الحاسمة التي تكشف عنها المرأة السكرية لجيمس فيان بعد مغادرة دوريان؟",
+        "options": [
+          "She tells him that Dorian actually sold his soul to the devil and has not aged in eighteen years.",
+          "She reveals that Dorian is carrying a hidden pistol and plenty of stolen money.",
+          "She confesses that she was the one who originally introduced his sister to Dorian.",
+          "She admits that she lied about Dorian's identity because she wanted him arrested."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The woman swears that Dorian is the same man known as Prince Charming from eighteen years ago and claims he has not aged.",
+        "explanationAr": "تقسم المرأة أن دوريان هو نفس الرجل المعروف باسم الأمير الساحر منذ ثمانية عشر عاماً وتدعي أنه لم يتقدم في السن."
+      },
+      {
+        "id": "dorian_gray_ch15_q5",
+        "questionEn": "How does Dorian view his past actions regarding the spilled innocent blood in this chapter?",
+        "questionAr": "كيف ينظر دوريان إلى أفعاله السابقة المتعلقة بسفك الدماء البريئة في هذا الفصل؟",
+        "options": [
+          "He feels deep remorse and desperately seeks true spiritual forgiveness.",
+          "He believes forgiveness is impossible, but he is determined to completely forget and stamp it out.",
+          "He blames Basil Hallward entirely for forcing him to commit those terrible acts.",
+          "He feels completely indifferent and denies that any innocent blood was ever spilled."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Dorian concludes that while forgiveness is impossible, forgetfulness is achievable, and he is determined to crush his guilt.",
+        "explanationAr": "يخلص دوريان إلى أنه في حين أن المغفرة مستحيلة، فإن النسيان يمكن تحقيقه، وهو مصمم على سحق شعوره بالذنب."
+      }
+    ],
+    "16": [
+      {
+        "id": "dorian_gray_ch16_q1",
+        "questionEn": "What specific complaint does Lord Henry express about the way things are named in contemporary society?",
+        "questionAr": "ما هي الشكوى المحددة التي يعبر عنها اللورد هنري بخصوص طريقة تسمية الأشياء في المجتمع المعاصر؟",
+        "options": [
+          "People use names that are too long and difficult to pronounce",
+          "People have lost the ability to give beautiful, poetic names to objects",
+          "People change their names too frequently to hide their identities",
+          "People rely too much on Latin names rather than English ones"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Lord Henry argues that society has lost the 'faculty of giving lovely names to things' and dislikes vulgar realism.",
+        "explanationAr": "يجادل اللورد هنري بأن المجتمع فقد القدرة على إعطاء أسماء جميلة للأشياء، كما أنه يكره الواقعية المبتذلة."
+      },
+      {
+        "id": "dorian_gray_ch16_q2",
+        "questionEn": "How does Lord Henry describe the relationship between beauty and goodness in his conversation with the Duchess?",
+        "questionAr": "كيف يصف اللورد هنري العلاقة بين الجمال والخير في محادثته مع الدوقة؟",
+        "options": [
+          "He believes that beauty and goodness are exactly the same thing",
+          "He claims it is better to be beautiful than good, and better to be good than ugly",
+          "He argues that beauty is a sign of moral corruption",
+          "He suggests that goodness is the only thing that truly matters in life"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Lord Henry admits he thinks it is better to be beautiful than good, but notes that being good is still better than being ugly.",
+        "explanationAr": "يعترف اللورد هنري بأنه يرى أن كون المرء جميلاً أفضل من كونه صالحاً، لكنه يضيف أن كونه صالحاً أفضل من كونه قبيحاً."
+      },
+      {
+        "id": "dorian_gray_ch16_q3",
+        "questionEn": "What happens to Dorian while he is in the conservatory looking for orchids?",
+        "questionAr": "ماذا حدث لدوريان بينما كان في المشتل يبحث عن بساتين الفاكهة؟",
+        "explanationEn": "Dorian faints after seeing the face of James Vane watching him through the conservatory window.",
+        "explanationAr": "أُغمي على دوريان بعد أن رأى وجه جيمس فين يراقبه من خلال نافذة المشتل.",
+        "options": [
+          "He gets into a physical altercation with a gardener",
+          "He discovers a secret letter hidden among the plants",
+          "He experiences a deathlike swoon after seeing James Vane's face",
+          "He accidentally breaks a valuable piece of the duchess's china"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "dorian_gray_ch16_q4",
+        "questionEn": "Why is Dorian terrified to be alone after he recovers from his fainting spell?",
+        "questionAr": "لماذا يشعر دوريان بالرعب من أن يكون وحيداً بعد أن استعاد وعيه من نوبة الإغماء؟",
+        "options": [
+          "He fears the servants are planning to rob the house",
+          "He is worried that he has lost his sanity permanently",
+          "He believes his illness is a sign of a looming, fatal disease",
+          "He is haunted by the memory of seeing James Vane watching him"
+        ],
+        "correctIndex": 3,
+        "explanationEn": "Dorian is terrified because he realized that James Vane, a threat to his life, was watching him through the conservatory window.",
+        "explanationAr": "يشعر دوريان بالرعب لأنه أدرك أن جيمس فين، الذي يشكل تهديداً لحياته، كان يراقبه عبر نافذة المشتل."
+      },
+      {
+        "id": "dorian_gray_ch16_q5",
+        "questionEn": "What metaphor does the Duchess of Monmouth use to describe the flirtatious interaction between her and Lord Henry?",
+        "questionAr": "ما الاستعارة التي تستخدمها دوقة مونماوث لوصف التفاعل الغزلي بينها وبين اللورد هنري؟",
+        "options": [
+          "A battle between the Greeks and the Trojans",
+          "A dance between a lion and a lamb",
+          "A game of chess played in silence",
+          "A shipwreck in a calm sea"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The Duchess and Lord Henry compare their witty, flirtatious dialogue to the Trojan War, with the Duchess siding with the Trojans.",
+        "explanationAr": "تشبه الدوقة واللورد هنري حوارهما الذكي والغزلي بحرب طروادة، حيث انحازت الدوقة إلى جانب الطرواديين."
+      }
+    ],
+    "17": [
+      {
+        "id": "dorian_gray_ch17_q1",
+        "questionEn": "What is the primary reason Dorian feels terror at the beginning of the chapter?",
+        "questionAr": "ما هو السبب الرئيسي لشعور دوريان بالرعب في بداية الفصل؟",
+        "options": [
+          "He is worried about losing his wealth.",
+          "He believes James Vane is hunting him for revenge.",
+          "He is afraid of the aging process of his portrait.",
+          "He fears that Lord Henry knows his secret."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Dorian is overwhelmed by the fear that Sibyl Vane's brother has returned to kill him as retribution for his sister's death.",
+        "explanationAr": "يغمر دوريان الخوف من أن يكون شقيق سيبيل فاين قد عاد لقتله انتقاماً لموت أخته."
+      },
+      {
+        "id": "dorian_gray_ch17_q2",
+        "questionEn": "How does Dorian eventually rationalize his fear of James Vane before he receives news of the sailor's death?",
+        "questionAr": "كيف يبرر دوريان في النهاية خوفه من جيمس فاين قبل أن يتلقى نبأ وفاة البحار؟",
+        "occasion": "He decides it was merely a product of his own imagination.",
+        "options": [
+          "He believes the police have already captured him.",
+          "He decides it was merely a product of his own imagination.",
+          "He assumes James Vane has forgiven him.",
+          "He thinks the vision was actually a ghost."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Dorian concludes that his imagination created the phantom of the sailor and that he was never actually in danger.",
+        "explanationAr": "يستنتج دوريان أن خياله هو الذي خلق طيف البحار وأنه لم يكن في خطر حقيقي."
+      },
+      {
+        "id": "dorian_gray_ch17_q3",
+        "questionEn": "What news does the man bring to Dorian that changes his emotional state?",
+        "questionAr": "ما الخبر الذي ينقله الرجل إلى دوريان ويغير حالته العاطفية؟",
+        "options": [
+          "That a mysterious sailor has been found dead.",
+          "That the police are investigating a murder in the thicket.",
+          "That Lord Henry is planning to reveal his secret.",
+          "That the portrait has significantly changed in appearance."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "A man reports finding a dead sailor, which leads Dorian to hope his pursuer is gone.",
+        "explanationAr": "يبلغ رجل عن العثور على بحار ميت، مما يدفع دوريان للأمل في أن مطارده قد اختفى."
+      },
+      {
+        "id": "dorian_gray_ch17_q4",
+        "questionEn": "What is Dorian's reaction when he finally sees the dead body in the stable?",
+        "questionAr": "ما هي رد فعل دوريان عندما يرى الجثة في الإسطبل أخيراً؟",
+        "options": [
+          "He feels deep sorrow and regret for the man's death.",
+          "He is horrified and faints from the shock.",
+          "He lets out a cry of joy because he knows he is safe.",
+          "He tries to hide the body to avoid being implicated."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Upon identifying James Vane, Dorian realizes he is no longer threatened and feels a sense of relief.",
+        "explanationAr": "عندما يتعرف على جيمس فاين، يدرك دوريان أنه لم يعد مهدداً ويشعر بالارتياح."
+      },
+      {
+        "id": "dorian_gray_ch17_q5",
+        "questionEn": "How does Dorian characterize the nature of his own 'great' sorrows and loves in this chapter?",
+        "questionAr": "كيف يصف دوريان طبيعة أحزانه وحبه 'العظيم' في هذا الفصل؟",
+        "options": [
+          "They are easily forgotten by the passage of time.",
+          "They are destroyed by their own intensity and plenitude.",
+          "They serve to make him a more moral person.",
+          "They are shallow and do not affect his daily life."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Dorian reflects that intense passions are self-destructive, eventually wearing the person down.",
+        "explanationAr": "يتأمل دوريان أن العواطف الجياشة مدمرة للذات، حيث تؤدي في النهاية إلى إرهاق الشخص."
+      }
+    ],
+    "18": [
+      {
+        "id": "dorian_gray_ch18_q1",
+        "questionEn": "What does Lord Henry suggest is the reason why people living in the country are 'uncivilized'?",
+        "questionAr": "ما الذي يقترحه اللورد هنري كسبب لكون الأشخاص الذين يعيشون في الريف 'غير متحضرين'؟",
+        "options": [
+          "They are too busy working to learn manners",
+          "They have no opportunity to be either cultured or corrupt",
+          "They refuse to interact with people from the city",
+          "They lack the financial resources to buy books"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Lord Henry argues that civilization requires being either cultured or corrupt, and country life offers neither.",
+        "explanationAr": "يجادل اللورد هنري بأن الحضارة تتطلب أن يكون المرء مثقفاً أو فاسداً، والحياة الريفية لا توفر أياً منهما."
+      },
+      {
+        "id": "dorian_gray_ch18_q2",
+        "questionEn": "What act of 'goodness' does Dorian reveal he performed in the country?",
+        "questionAr": "ما هو عمل 'الخير' الذي يكشف دوريان أنه قام به في الريف؟",
+        "explanationEn": "Dorian decided to leave a village girl named Hetty 'flowerlike' by ending their relationship instead of taking her away.",
+        "explanationAr": "قرر دوريان ترك فتاة قروية تُدعى هيتي 'كما وجدها' (براءة) بإنهاء علاقتهما بدلاً من الهروب معها.",
+        "options": [
+          "He donated his fortune to a village charity",
+          "He helped a village girl find a job in the city",
+          "He decided to leave a girl he loved as innocent as he found her",
+          "He built a house for a poor family in the orchard"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "dorian_gray_ch18_q3",
+        "questionEn": "How does Lord Henry react to Dorian's claim that he is trying to be good?",
+        "questionAr": "كيف يتفاعل اللورد هنري مع ادعاء دوريان بأنه يحاول أن يكون صالحاً؟",
+        "options": [
+          "He encourages him to continue his reform",
+          "He mocks him and suggests his actions are superficial",
+          "He becomes angry and refuses to speak to him",
+          "He expresses deep pride in Dorian's maturity"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Lord Henry dismisses Dorian's reformation as a 'boyish mood' and mocks his moralistic behavior.",
+        "explanationAr": "يستهين اللورد هنري بإصلاح دوريان ويصفه بأنه 'مزاج صبياني' ويسخر من سلوكه الأخلاقي."
+      },
+      {
+        "id": "dorian_gray_ch18_q4",
+        "questionEn": "What does Dorian blame for the negative changes in his life during his conversation with Lord Henry?",
+        "questionAr": "ما الذي يلومه دوريان على التغييرات السلبية في حياته خلال محادثته مع اللورد هنري؟",
+        "options": [
+          "His lack of education",
+          "The influence of a book Lord Henry gave him",
+          "His association with the Duchess Gladys",
+          "His decision to live in the countryside"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Dorian specifically mentions that Lord Henry 'poisoned' him with a book that he now regrets.",
+        "explanationAr": "ذكر دوريان تحديداً أن اللورد هنري 'سممه' بكتاب يندم الآن على قراءته."
+      },
+      {
+        "id": "dorian_gray_ch18_q5",
+        "questionEn": "What is Lord Henry's perspective on the influence of art/literature on human action?",
+        "questionAr": "ما هي وجهة نظر اللورد هنري حول تأثير الفن/الأدب على تصرفات الإنسان؟",
+        "options": [
+          "Art is the primary driver of all human moral behavior",
+          "Books are dangerous and should be strictly censored",
+          "Art has no influence on action and is completely sterile",
+          "Literature is the only way to save a corrupt soul"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Lord Henry believes art is 'superbly sterile' and has no power to influence how people actually act.",
+        "explanationAr": "يعتقد اللورد هنري أن الفن 'عقيم بامتياز' وليس لديه القدرة على التأثير في كيفية تصرف الناس فعلياً."
+      }
+    ],
+    "19": [
+      {
+        "id": "dorian_gray_ch19_q1",
+        "questionEn": "What specific realization does Dorian have about his own beauty by the end of the chapter?",
+        "questionAr": "ما الذي أدركه دوريان بخصوص جماله في نهاية الفصل؟",
+        "options": [
+          "It was a gift that allowed him to perform good deeds.",
+          "It was the source of his ruin and a mask for his true nature.",
+          "It was the only thing that could save him from his past.",
+          "It was a divine reward for his youthful choices."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Dorian concludes that his beauty and youth were essentially a mask and a mockery that led to his moral downfall.",
+        "explanationAr": "يستنتج دوريان أن جماله وشبابه كانا في الأساس قناعاً وسخرية أديا إلى انهياره الأخلاقي."
+      },
+      {
+        "id": "dorian_gray_ch19_q2",
+        "questionEn": "What does Dorian decide to do with the portrait in his final moments?",
+        "questionAr": "ما الذي قرر دوريان فعله باللوحة في لحظاته الأخيرة؟",
+        "explanationEn": "Dorian decides to destroy the portrait, viewing it as the final piece of evidence of his crimes and as his own conscience.",
+        "explanationAr": "قرر دوريان تدمير اللوحة، معتبراً إياها الدليل الأخير على جرائمه وضميره الشخصي.",
+        "options": [
+          "He plans to give it to the police as a confession.",
+          "He intends to hide it in the cellar forever.",
+          "He decides to destroy it to kill his past and find peace.",
+          "He wants to paint over it to hide the signs of aging."
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "dorian_gray_ch19_q3",
+        "questionEn": "What does the text suggest about the relationship between punishment and redemption for Dorian?",
+        "questionAr": "ما الذي يوحي به النص بشأن العلاقة بين العقاب والخلاص بالنسبة لدوريان؟",
+        "options": [
+          "He believes that God prefers forgiveness over justice.",
+          "He thinks that punishment is a necessary path to purification.",
+          "He believes that redemption is impossible regardless of any punishment.",
+          "He argues that he should be exempt from punishment due to his youth."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Dorian reflects that there is purification in punishment, suggesting he should have faced the consequences of his sins earlier.",
+        "explanationAr": "يفكر دوريان في أن العقاب يحمل تطهيراً، مما يوحي بأنه كان ينبغي عليه مواجهة عواقب خطاياه في وقت أبكر."
+      },
+      {
+        "id": "dorian_gray_ch19_q4",
+        "questionEn": "How do the servants identify the dead man on the floor?",
+        "questionAr": "كيف تعرف الخدم على الرجل الميت الموجود على الأرض؟",
+        "options": [
+          "By recognizing his face immediately.",
+          "By looking at the portrait hanging above him.",
+          "By identifying the rings he was wearing.",
+          "By the clothes he was wearing."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Because the body was withered and wrinkled, the servants had to identify the master by the rings he wore.",
+        "explanationAr": "لأن الجثة كانت ذابلة ومتجعدة، اضطر الخدم إلى التعرف على سيدهم من خلال الخواتم التي كان يرتديها."
+      },
+      {
+        "id": "dorian_gray_ch19_q5",
+        "questionEn": "What is the final state of the portrait when the servants enter the room?",
+        "questionAr": "ما هي الحالة النهائية للوحة عندما دخل الخدم الغرفة؟",
+        "options": [
+          "It depicts a withered, old man.",
+          "It is destroyed and torn into pieces.",
+          "It shows Dorian as he looked in his youth and beauty.",
+          "It has vanished completely from the wall."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The portrait returns to its original, beautiful state, while Dorian’s physical body takes on the damage of his sins.",
+        "explanationAr": "عادت اللوحة إلى حالتها الأصلية الجميلة، بينما انتقلت آثار خطايا دوريان إلى جسده الحقيقي."
+      }
+    ]
+  }
+}

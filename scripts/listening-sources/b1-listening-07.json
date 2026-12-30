@@ -1,0 +1,376 @@
+{
+  "id": "b1-listening-07",
+  "level": "B1",
+  "orderInLevel": 7,
+  "titleAr": "مواقف غير متوقعة في يوم السفر",
+  "titleEn": "Missed Connections on Travel Day",
+  "scenarioAr": "يصل المسافر فادي متأخراً لاهثاً إلى قاعة المؤتمر فتستقبله المنسقة سارة والمضيف خالد. يحكي لهما سلسلة الأحداث الأقدم التي تسببت في فوات القطار السريع، ثم يفاجأ بأن موعد جلسته قد تغيّر أيضاً قبل وصوله.",
+  "scenarioEn": "Business traveler Fadi rushes into a conference hall and catches up with coordinator Sara and host Khaled. He recounts the chain of earlier mishaps—from an unplugged phone charger to a departed express train—only to discover his speaking slot had shifted twenty minutes later as well.",
+  "shortScenarioAr": "يروي فادي لسارة والمضيف خالد سلسلة المواقف التي عطّلت سفره صباحاً.",
+  "shortScenarioEn": "Fadi explains his chaotic travel morning to Sara and host Khaled.",
+  "topicAr": "الماضي التام (had + past participle)",
+  "shortTopicEn": "Past Perfect",
+  "shortTopicAr": "الماضي التام",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Fadi",
+      "roleEn": "Business Traveler",
+      "roleAr": "مسافر عمل",
+      "voice": "orpheus",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Sara",
+      "roleEn": "Event Coordinator",
+      "roleAr": "منسقة فعاليات",
+      "voice": "cora",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Khaled",
+      "roleEn": "Conference Host",
+      "roleAr": "مضيف المؤتمر",
+      "voice": "hyperion",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b1-07-t1",
+      "speaker": "B",
+      "text": "Fadi! You finally made it to the conference hall! How was your early express train?",
+      "translationAr": "فادي! وصلتَ أخيراً إلى قاعة المؤتمر! كيف كان قطارك السريع المبكر؟"
+    },
+    {
+      "id": "b1-07-t2",
+      "speaker": "A",
+      "text": "Don't even ask! By the time I reached Platform 4, the train had already pulled out!",
+      "translationAr": "لا تسألي أصلاً! بحلول وصولي إلى الرصيف الرابع، كان القطار قد غادر بالفعل!"
+    },
+    {
+      "id": "b1-07-t3",
+      "speaker": "C",
+      "text": "Oh no! Why were you running behind schedule? Didn't you set two morning alarms?",
+      "translationAr": "يا إلهي! لماذا كنت متأخراً عن الجدول؟ ألم تضبط منبهَين صباحيَين؟"
+    },
+    {
+      "id": "b1-07-t4",
+      "speaker": "A",
+      "text": "I had packed my bag the night before, yet my brother had switched off the power strip accidentally.",
+      "translationAr": "كنت قد حزمت حقيبتي في الليلة السابقة، لكن أخي كان قد أطفأ موزع الكهرباء بالخطأ."
+    },
+    {
+      "id": "b1-07-t5",
+      "speaker": "B",
+      "text": "So your phone had lost battery before sunrise! How did you reach here so fast anyway?",
+      "translationAr": "إذن فقد هاتفك بطاريته قبل الفجر! كيف وصلت إلى هنا بهذه السرعة على أي حال؟"
+    },
+    {
+      "id": "b1-07-t6",
+      "speaker": "A",
+      "text": "Thankfully, my neighbor had offered me a spare ride the night before, so he drove me to the bus.",
+      "translationAr": "لحسن الحظ، كان جاري قد عرض عليّ توصيلة احتياطية الليلة الماضية، فأوصلني إلى الحافلة."
+    },
+    {
+      "id": "b1-07-t7",
+      "speaker": "C",
+      "text": "What a lifesaver! Had you ever taken that regional express bus before today?",
+      "translationAr": "يا له من منقذ! هل سبق لك أن ركبت تلك الحافلة الإقليمية السريعة قبل اليوم؟"
+    },
+    {
+      "id": "b1-07-t8",
+      "speaker": "A",
+      "text": "Never! And by the time I sat down, I realized I had forgotten my printed slide deck at home.",
+      "translationAr": "أبداً! وبحلول جلوسي، أدركتُ أنني نسيت شرائح العرض المطبوعة في المنزل."
+    },
+    {
+      "id": "b1-07-t9",
+      "speaker": "B",
+      "text": "Wait—no problem! Remember you had emailed me the cloud backup yesterday afternoon?",
+      "translationAr": "لحظة—لا مشكلة! أتذكر أنك كنت قد أرسلت لي النسخة الاحتياطية السحابية عصر أمس؟"
+    },
+    {
+      "id": "b1-07-t10",
+      "speaker": "C",
+      "text": "And I had already printed twenty handouts before our registration desk opened at eight!",
+      "translationAr": "وقد كنت طبعتُ بالفعل عشرين نسخة توزيع قبل أن يفتح مكتب التسجيل في الثامنة!"
+    },
+    {
+      "id": "b1-07-t11",
+      "speaker": "A",
+      "text": "Oh, thank goodness! Wait—isn't my opening talk supposed to start in five minutes?",
+      "translationAr": "أوه، الحمد لله! لحظة—أليس من المفترض أن تبدأ كلمتي الافتتاحية خلال خمس دقائق؟"
+    },
+    {
+      "id": "b1-07-t12",
+      "speaker": "B",
+      "text": "Good news—before you even arrived, Khaled had pushed your slot back by twenty minutes.",
+      "translationAr": "خبر سعيد—قبل أن تصل أصلاً، كان خالد قد أخّر موعدك عشرين دقيقة."
+    },
+    {
+      "id": "b1-07-t13",
+      "speaker": "C",
+      "text": "Yes, the lighting crew had noticed a flicker on stage, so we gave ourselves extra setup time.",
+      "translationAr": "نعم، لاحظ فريق الإضاءة وميضاً على المسرح، فمنحنا أنفسنا وقت تجهيز إضافياً."
+    },
+    {
+      "id": "b1-07-t14",
+      "speaker": "A",
+      "text": "Honestly, I hadn't eaten breakfast yet either—I rushed straight out without even grabbing toast.",
+      "translationAr": "بصراحة، لم أكن قد تناولت فطوري بعد أيضاً—خرجت مسرعاً دون حتى أخذ قطعة خبز."
+    },
+    {
+      "id": "b1-07-t15",
+      "speaker": "B",
+      "text": "We've got you covered! The coffee stand had just opened when I walked past ten minutes ago.",
+      "translationAr": "لا تقلق! كان كشك القهوة قد افتتح للتو عندما مررت به قبل عشر دقائق."
+    },
+    {
+      "id": "b1-07-t16",
+      "speaker": "C",
+      "text": "And I saved you a croissant and warm mint tea behind the speaker podium.",
+      "translationAr": "وحجزتُ لك كرواسون وشاي نعناع دافئاً خلف منصة المتحدثين."
+    },
+    {
+      "id": "b1-07-t17",
+      "speaker": "A",
+      "text": "You two are amazing! I'd thought this morning was ruined before I even walked through these doors.",
+      "translationAr": "أنتما رائعان! كنت قد ظننتُ أن هذا الصباح قد فسد قبل أن أدخل من هذه الأبواب."
+    },
+    {
+      "id": "b1-07-t18",
+      "speaker": "B",
+      "text": "Not at all! Take five minutes to breathe and eat—your microphone is tested and ready.",
+      "translationAr": "على الإطلاق! خذ خمس دقائق لتتنفس وتأكل—الميكروفون مختبر وجاهز."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Show clearly which of two past events happened first using had + past participle.",
+    "roleAr": "تُستخدم لتوضيح أي حدثين ماضيين وقع أولاً باستخدام had + التصريف الثالث.",
+    "topicEn": "Past Perfect (had + past participle)",
+    "topicAr": "الماضي التام لبيان الحدث الأقدم قبل حدث ماضٍ آخر",
+    "patternFormula": "Earlier event: had (+ not) + past participle | Later event: Past Simple | With: by the time / before / when / already / just",
+    "explanationAr": "عندما نروي حدثين في الماضي ونريد إظهار أيهما وقع أولاً بوضوح، نضع الحدث الأقدم في الماضي التام (had + التصريف الثالث: had pulled out, had switched off, had printed, hadn't eaten)، والحدث اللاحق في الماضي البسيط (reached, realized, opened). وفي السؤال نبدأ بـ Had + الفاعل + التصريف الثالث: Had you ever taken that bus? تذكّر عدم استخدام التصريف الثاني بدل الثالث بعد had (خطأ: had forgot؛ الصواب: had forgotten).",
+    "explanationEn": "Use Past Perfect (had + past participle) for the EARLIER of two past actions, and Past Simple for the later one: By the time I reached Platform 4, the train had already pulled out. In negatives use hadn't + past participle (I hadn't eaten yet). In questions put Had before the subject (Had you ever taken that bus?). Always use the past participle after had (forgotten, NOT forgot).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "By the time I reached ... had already pulled out",
+        "noteAr": "مغادرة القطار سبقت وصول فادي للرصيف (الحدث الأقدم).",
+        "noteEn": "The train left (had pulled out) BEFORE Fadi reached the platform."
+      },
+      {
+        "segmentIndex": 3,
+        "highlight": "had packed ... had switched off",
+        "noteAr": "حدثان سبقا صباح السفر وكلاهما في الماضي التام.",
+        "noteEn": "Two earlier events before morning, both using had + past participle."
+      },
+      {
+        "segmentIndex": 6,
+        "highlight": "Had you ever taken",
+        "noteAr": "صيغة السؤال في الماضي التام: Had + الفاعل + التصريف الثالث.",
+        "noteEn": "Past Perfect question order: Had + subject + past participle."
+      },
+      {
+        "segmentIndex": 13,
+        "highlight": "I hadn't eaten breakfast yet",
+        "noteAr": "صيغة النفي في الماضي التام مع yet.",
+        "noteEn": "Negative Past Perfect using hadn't + past participle + yet."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "made it",
+      "ipa": "/meɪd ɪt/",
+      "meaningEn": "arrived safely or succeeded despite trouble",
+      "meaningAr": "وصل أخيراً / لحق",
+      "wordType": "verb phrase",
+      "example": "Despite missing the train, Fadi made it to the hall."
+    },
+    {
+      "chunk": "pulled out",
+      "ipa": "/pʊld aʊt/",
+      "meaningEn": "left a station platform (for trains or buses)",
+      "meaningAr": "انطلق مغادراً المحطة",
+      "wordType": "phrasal verb",
+      "example": "The train had already pulled out of Platform 4."
+    },
+    {
+      "chunk": "behind schedule",
+      "ipa": "/bɪˈhaɪnd ˈskedʒuːl/",
+      "meaningEn": "running later than planned",
+      "meaningAr": "متأخر عن الجدول",
+      "wordType": "phrase",
+      "example": "His alarm failed, putting him behind schedule."
+    },
+    {
+      "chunk": "power strip",
+      "ipa": "/ˈpaʊər strɪp/",
+      "meaningEn": "a multi-socket electrical extension bar",
+      "meaningAr": "موزّع كهرباء",
+      "wordType": "noun phrase",
+      "example": "His brother accidentally turned off the power strip."
+    },
+    {
+      "chunk": "spare ride",
+      "ipa": "/sper raɪd/",
+      "meaningEn": "an extra seat offered by a driver as backup",
+      "meaningAr": "توصيلة احتياطية",
+      "wordType": "noun phrase",
+      "example": "His neighbor had offered him a spare ride."
+    },
+    {
+      "chunk": "what a lifesaver",
+      "ipa": "/wʌt ə ˈlaɪfseɪvər/",
+      "meaningEn": "praise for someone who saves you from a big problem",
+      "meaningAr": "يا له من منقذ",
+      "wordType": "phrase",
+      "example": "Driving Fadi to the bus was such a lifesaver!"
+    },
+    {
+      "chunk": "cloud backup",
+      "ipa": "/klaʊd ˈbækʌp/",
+      "meaningEn": "a copy of files saved safely online",
+      "meaningAr": "نسخة احتياطية سحابية",
+      "wordType": "noun phrase",
+      "example": "Sara already had the cloud backup in her inbox."
+    },
+    {
+      "chunk": "pushed your slot back",
+      "ipa": "/pʊʃt jʊr slɑːt bæk/",
+      "meaningEn": "moved a scheduled speaking time to later",
+      "meaningAr": "أخّر موعدك",
+      "wordType": "verb phrase",
+      "example": "Khaled pushed his slot back by twenty minutes."
+    },
+    {
+      "chunk": "speaker podium",
+      "ipa": "/ˈspiːkər ˈpoʊdiəm/",
+      "meaningEn": "the raised stand where a presenter speaks",
+      "meaningAr": "منصة المتحدثين",
+      "wordType": "noun phrase",
+      "example": "Tea and a croissant waited behind the speaker podium."
+    },
+    {
+      "chunk": "we've got you covered",
+      "ipa": "/wiːv ɡɑːt juː ˈkʌvərd/",
+      "meaningEn": "we have already taken care of what you need",
+      "meaningAr": "كل شيء جاهز ولا تقلق",
+      "wordType": "idiom",
+      "example": "Don't worry about breakfast—we've got you covered!"
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b1-07-q1",
+      "questionEn": "Why did Fadi's phone lose battery before morning?",
+      "questionAr": "لماذا نفدت بطارية هاتف فادي قبل الصباح؟",
+      "options": [
+        "His brother had accidentally switched off the power strip",
+        "He forgot his phone on the train",
+        "He left his phone at the hotel",
+        "The charger broke at the station"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "قال فادي إن أخاه أطفأ موزع الكهرباء بالخطأ فلم يُشحن الهاتف.",
+      "explanationEn": "Fadi says his brother accidentally switched off the power strip."
+    },
+    {
+      "id": "b1-07-q2",
+      "questionEn": "How were Fadi's forgotten handouts solved?",
+      "questionAr": "كيف حُلّت مشكلة نسخ العرض التي نسيها فادي؟",
+      "options": [
+        "His neighbor drove back for them",
+        "Fadi had emailed a cloud backup, and Khaled had printed twenty handouts",
+        "He canceled his talk",
+        "He drew them on a whiteboard"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "كان فادي قد أرسل النسخة السحابية لسارة، وطبع خالد عشرين نسخة مسبقاً.",
+      "explanationEn": "Sara had the cloud backup and Khaled had already printed twenty handouts."
+    },
+    {
+      "id": "b1-07-q3",
+      "questionEn": "Who moved Fadi's speaking slot back by twenty minutes?",
+      "questionAr": "من أخّر موعد كلمة فادي عشرين دقيقة؟",
+      "options": [
+        "Fadi's neighbor",
+        "Khaled, the conference host",
+        "The bus driver",
+        "Fadi's brother"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت سارة إن خالد أخّر موعد فادي عشرين دقيقة بسبب وميض الإضاءة.",
+      "explanationEn": "Sara tells Fadi that Khaled had pushed his slot back by twenty minutes."
+    },
+    {
+      "id": "b1-07-q4",
+      "questionEn": "What did Khaled save for Fadi behind the speaker podium?",
+      "questionAr": "ماذا حجز خالد لفادي خلف منصة المتحدثين؟",
+      "options": [
+        "An extra charger",
+        "A croissant and warm mint tea",
+        "A spare jacket",
+        "His printed train ticket"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال خالد إنه حجز له كرواسون وشاي نعناع دافئاً خلف المنصة.",
+      "explanationEn": "Khaled says he saved Fadi a croissant and warm mint tea behind the podium."
+    },
+    {
+      "id": "b1-07-q5",
+      "questionEn": "Which sentence orders two past events accurately?",
+      "questionAr": "أي جملة ترتب حدثين في الماضي بدقة باستخدام الماضي التام؟",
+      "options": [
+        "By the time I had reached Platform 4, the train left.",
+        "By the time I reached Platform 4, the train had already pulled out.",
+        "Before morning, he had forgot to plug in the strip.",
+        "When I arrived, the stand just opened had."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الحدث الأسبق (مغادرة القطار) يأخذ had pulled out، واللاحق reached.",
+      "explanationEn": "The earlier action uses had pulled out, and the later one uses Past Simple (reached).",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-07-q6",
+      "questionEn": "Complete the sentence: He realized he ___ his slides at home.",
+      "questionAr": "أكمل الجملة: He realized he ___ his slides at home.",
+      "options": [
+        "had forgot",
+        "had forgotten",
+        "has forgotten",
+        "forgot had"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "بعد had نضع التصريف الثالث دائماً (forgotten وليس forgot).",
+      "explanationEn": "Past Perfect requires the past participle: had forgotten.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-07-q7",
+      "questionEn": "Choose the correct question: ___ you ever taken that bus before?",
+      "questionAr": "اختر السؤال الصحيح: ___ you ever taken that bus before?",
+      "options": [
+        "Did",
+        "Had",
+        "Was",
+        "Have did"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "مع التصريف الثالث taken قبل زمن ماضٍ نبدأ السؤال بـ Had.",
+      "explanationEn": "Use Had before the subject with a past participle (taken).",
+      "testsGrammar": true
+    }
+  ]
+}

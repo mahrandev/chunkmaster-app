@@ -1,0 +1,146 @@
+{
+  "bookId": "sinbad",
+  "mode": "book",
+  "questions": [
+    {
+      "id": "sinbad_q1",
+      "questionEn": "What did Sinbad love listening to when he was a young man?",
+      "questionAr": "ما الذي كان سندباد يحب الاستماع إليه عندما كان شاباً؟",
+      "options": [
+        "Stories told by travelers about distant ports",
+        "Songs sung by sailors on the ship",
+        "Stories about the king of Baghdad",
+        "Fairy tales about giant birds"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "The text states that as a young man, he loved listening to travelers tell stories about distant ports and mysterious islands.",
+      "explanationAr": "يذكر النص أنه كشاب، كان يحب الاستماع إلى المسافرين وهم يروون قصصاً عن موانئ بعيدة."
+    },
+    {
+      "id": "sinbad_q2",
+      "questionEn": "What happened to the ground while the sailors were resting on the small island?",
+      "questionAr": "ماذا حدث للأرض بينما كان البحارة يستريحون على الجزيرة الصغيرة؟",
+      "options": [
+        "It turned into a volcano",
+        "It began to shake beneath their feet",
+        "It sank slowly into the mud",
+        "It started to bloom with flowers"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The text says that suddenly, the ground began to shake beneath their feet because it was actually a giant whale.",
+      "explanationAr": "يقول النص إن الأرض بدأت فجأة تهتز تحت أقدامهم لأنها كانت في الواقع حوتاً عملاقاً."
+    },
+    {
+      "id": "sinbad_q3",
+      "questionEn": "How did Sinbad survive after falling into the water from the moving island?",
+      "questionAr": "كيف نجا سندباد بعد سقوطه في الماء من الجزيرة المتحركة؟",
+      "options": [
+        "He swam all the way to Baghdad",
+        "A dolphin pushed him to the shore",
+        "He held tightly to a wooden board and drifted",
+        "He climbed onto a floating tree branch"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Sinbad held tightly to a wooden board and drifted through the dark night until morning.",
+      "explanationAr": "أمسك سندباد بقوة بخوحة خشبية وتجول عبر الليلة المظلمة حتى الصباح."
+    },
+    {
+      "id": "sinbad_q4",
+      "questionEn": "Who did Sinbad meet after washing onto the shore of the rocky island in Chapter II?",
+      "questionAr": "من تقابل سندباد بعد أن جرفته الأمواج إلى شاطئ الجزيرة الصخرية في الفصل الثاني؟",
+      "options": [
+        "A group of dangerous pirates",
+        "Friendly guards who took him to the king",
+        "Lost merchants looking for diamonds",
+        "His shipmates from Baghdad"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The text mentions that he met friendly guards who took him to the island's king.",
+      "explanationAr": "يذكر النص أنه التقى بحراس ودودين أخذوه إلى ملك الجزيرة."
+    },
+    {
+      "id": "sinbad_q5",
+      "questionEn": "What was the enormous white dome that Sinbad saw on his second voyage?",
+      "questionAr": "ما هي القبة البيضاء الضخمة التي رآها سندباد في رحلته الثانية؟",
+      "options": [
+        "A giant white tent",
+        "The egg of a Roc bird",
+        "A palace built on the mountain",
+        "A large rock formation"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "It was the egg of a Roc—a giant mythical bird with wings like storm clouds.",
+      "explanationAr": "لقد كانت بيضة طائر الرخ، وهو طائر أسطوري عملاق له أجنحة كالسحب العاصفة."
+    },
+    {
+      "id": "sinbad_q6",
+      "questionEn": "How did Sinbad escape from the deep valley of diamonds?",
+      "questionAr": "كيف هرب سندباد من وادي الماس العميق؟",
+      "options": [
+        "He climbed up the tall cliffs using a rope",
+        "He tied himself to a piece of meat carried by an eagle",
+        "He rode on the back of the Roc bird",
+        "He sailed out on an underground river"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Sinbad tied a large piece of meat to his back and waited for an eagle to lift him out.",
+      "explanationAr": "ربط سندباد قطعة كبيرة من اللحم بظهره وانتظر نسراً ليُخرجه."
+    },
+    {
+      "id": "sinbad_q7",
+      "questionEn": "What did Sinbad find sparkling on the floor of the valley?",
+      "questionAr": "ماذا وجد سندباد يلمع في قاع الوادي؟",
+      "options": [
+        "Thousands of bright diamonds",
+        "Piles of gold coins",
+        "Shiny seashells",
+        "Glowing stones"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "The floor of the valley sparkled with thousands of bright diamonds.",
+      "explanationAr": "كان أرضية الوادي تتلألأ بآلاف الألماس الساطع."
+    },
+    {
+      "id": "sinbad_q8",
+      "questionEn": "What did the astonished merchants on the cliff offer Sinbad?",
+      "questionAr": "ماذا عرض التجار المندهشون على الجرف على سندباد؟",
+      "options": [
+        "A job as a ship captain",
+        "A share of food and safe passage aboard a ship",
+        "A large bag of gold and silver",
+        "A map to find more islands"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The merchants offered him a share of food and safe passage aboard the very next ship.",
+      "explanationAr": "عرض عليه التجار نصيباً من الطعام والمرور الآمن على متن السفينة التالية."
+    },
+    {
+      "id": "sinbad_q9",
+      "questionEn": "How did Sinbad react when a storm grew dangerous during his journeys?",
+      "questionAr": "كيف كان تفاعل سندباد عندما أصبحت العاصفة خطيرة خلال رحلاته؟",
+      "options": [
+        "He hid inside his cabin in fear",
+        "He shouted at the crew members",
+        "He stayed calm and worked alongside the crew",
+        "He prayed for the ship to sink"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "No matter how dangerous a storm grew, he stayed calm and worked alongside the crew.",
+      "explanationAr": "بغض النظر عن مدى خطورة العاصفة، ظل هادئاً وعمل جنباً إلى جنب مع طاقم السفينة."
+    },
+    {
+      "id": "sinbad_q10",
+      "questionEn": "What did Sinbad do every evening after returning to Baghdad?",
+      "questionAr": "ماذا كان يفعل سندباد كل مساء بعد عودته إلى بغداد؟",
+      "options": [
+        "He welcomed neighbors and poor travelers to share warm meals",
+        "He planned his next dangerous voyage",
+        "He sold all his diamonds in the market",
+        "He stayed alone in his big palace"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "Every evening, he welcomed neighbors and poor travelers to his courtyard to share warm meals.",
+      "explanationAr": "كل مساء، كان يرحّب بالجيران والمسافرين الفقراء في فنائه لتناول وجبات دافئة."
+    }
+  ]
+}

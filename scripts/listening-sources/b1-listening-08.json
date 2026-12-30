@@ -1,0 +1,376 @@
+{
+  "id": "b1-listening-08",
+  "level": "B1",
+  "orderInLevel": 8,
+  "titleAr": "الموازنة بين أنماط العمل بإنصاف",
+  "titleEn": "Comparing Work Modes Fairly",
+  "scenarioAr": "يناقش قائد المنتج مازن وشريكة الموارد البشرية هنا والمطور المبتدئ عادل نتائج تجربة العمل الهجين. رغم قوة الإنتاجية عن بُعد، يكشف عادل عن صعوبة طلب المساعدة السريعة عبر الدردشة فيتفقون على جدول متوازن مع إرشاد مباشر.",
+  "scenarioEn": "Product lead Mazen, HR partner Hana, and junior developer Adel review their team's hybrid work trial. Although productivity stayed high at home, Adel explains why newer teammates hesitated to ask complex questions on chat, leading the trio to pilot two shared office days with mentoring.",
+  "shortScenarioAr": "يوازن مازن وهنا وعادل بين نتائج العمل الهجين وأيام المكتب المشتركة.",
+  "shortScenarioEn": "Mazen, Hana, and Adel weigh hybrid trial results and shared office days.",
+  "topicAr": "روابط التناقض (although / however / despite)",
+  "shortTopicEn": "Contrast Connectors",
+  "shortTopicAr": "روابط التناقض",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Mazen",
+      "roleEn": "Product Lead",
+      "roleAr": "قائد المنتج",
+      "voice": "apollo",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Hana",
+      "roleEn": "HR Partner",
+      "roleAr": "شريكة الموارد البشرية",
+      "voice": "juno",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Adel",
+      "roleEn": "Junior Developer",
+      "roleAr": "مطور مبتدئ",
+      "voice": "draco",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b1-08-t1",
+      "speaker": "A",
+      "text": "Hana and Adel, we reviewed the hybrid trial results. Although productivity stayed strong, teamwork felt slower on complex bugs.",
+      "translationAr": "هنا وعادل، راجعنا نتائج تجربة العمل الهجين. رغم أن الإنتاجية بقيت قوية، بدا العمل الجماعي أبطأ في الأعطال المعقدة."
+    },
+    {
+      "id": "b1-08-t2",
+      "speaker": "B",
+      "text": "That matches our survey! Despite saving two hours of commuting, several junior members felt hesitant on chat.",
+      "translationAr": "هذا يطابق استبياننا! رغم توفير ساعتين من المواصلات، تردد عدة أعضاء مبتدئين في السؤال عبر الدردشة."
+    },
+    {
+      "id": "b1-08-t3",
+      "speaker": "C",
+      "text": "Honestly, I love working quietly at home; however, typing a tricky bug question often takes twenty minutes.",
+      "translationAr": "بصراحة، أحب العمل بهدوء في المنزل؛ غير أن كتابة سؤال عطل معقد تستغرق عشرين دقيقة غالباً."
+    },
+    {
+      "id": "b1-08-t4",
+      "speaker": "A",
+      "text": "Exactly! Quick whiteboard chats solve design doubts in ten minutes, even though remote days boost deep focus.",
+      "translationAr": "بالضبط! نقاشات السبورة السريعة تحل شكوك التصميم في عشر دقائق، رغم أن الأيام عن بُعد تعزز التركيز العميق."
+    },
+    {
+      "id": "b1-08-t5",
+      "speaker": "B",
+      "text": "In spite of those small hurdles, nearly ninety percent asked to keep at least two remote days each week.",
+      "translationAr": "وبالرغم من تلك العقبات الصغيرة، طلب قرابة تسعين بالمئة الإبقاء على يومين عن بُعد على الأقل أسبوعياً."
+    },
+    {
+      "id": "b1-08-t6",
+      "speaker": "C",
+      "text": "Count me in that group! Despite my quiet home setup, I still miss learning directly beside senior engineers.",
+      "translationAr": "احسبوني معهم! فرغم هدوء تجهيزي المنزلي، ما زلت أفتقد التعلم مباشرة بجانب المهندسين الأقدم."
+    },
+    {
+      "id": "b1-08-t7",
+      "speaker": "A",
+      "text": "Then a balanced split makes sense: Tuesday and Wednesday in the office, while Monday and Thursday stay remote.",
+      "translationAr": "إذن التقسيم المتوازن منطقي: الثلاثاء والأربعاء بالمكتب، بينما يبقى الإثنين والخميس عن بُعد."
+    },
+    {
+      "id": "b1-08-t8",
+      "speaker": "B",
+      "text": "Wait—what about Friday mornings? Some teams worry Friday calls feel scattered across time zones.",
+      "translationAr": "لحظة—وماذا عن صباح الجمعة؟ بعض الفرق تقلق من تبعثر مكالمات الجمعة عبر المناطق الزمنية."
+    },
+    {
+      "id": "b1-08-t9",
+      "speaker": "C",
+      "text": "Even though I usually log in early on Fridays, pairing remote mornings with clear chat updates works well.",
+      "translationAr": "رغم أنني أدخل مبكراً عادة أيام الجمعة، فإن ربط الصباحات عن بُعد بتحديثات دردشة واضحة ينجح جيداً."
+    },
+    {
+      "id": "b1-08-t10",
+      "speaker": "A",
+      "text": "Good idea! Remote Fridays remain optional; however, every team will keep one shared afternoon review.",
+      "translationAr": "فكرة جيدة! يبقى عمل الجمعة عن بُعد اختيارياً؛ غير أن كل فريق سيحتفظ بمراجعة مشتركة واحدة بعد الظهر."
+    },
+    {
+      "id": "b1-08-t11",
+      "speaker": "B",
+      "text": "Although commuters will face traffic twice a week, pairing office days with live mentoring looks very promising.",
+      "translationAr": "مع أن المتنقلين سيواجهون الزحام مرتين أسبوعياً، فإن ربط أيام المكتب بالإرشاد المباشر يبدو واعداً جداً."
+    },
+    {
+      "id": "b1-08-t12",
+      "speaker": "C",
+      "text": "Yes! Having dedicated Tuesday office hours with mentors helps new developers avoid getting stuck alone.",
+      "translationAr": "نعم! تخصيص ساعات مكتب الثلاثاء مع الموجهين يساعد المطورين الجدد على تجنب التعثر بمفردهم."
+    },
+    {
+      "id": "b1-08-t13",
+      "speaker": "A",
+      "text": "In spite of the online debate about remote work, our goal isn't picking one extreme—it's balance.",
+      "translationAr": "ورغم الجدل الدائر عبر الإنترنت حول العمل عن بُعد، فهدفنا ليس اختيار أحد الطرفين—بل التوازن."
+    },
+    {
+      "id": "b1-08-t14",
+      "speaker": "B",
+      "text": "Let's pilot this rhythm for one month and gather anonymous feedback from every member.",
+      "translationAr": "لنجرّب هذا الإيقاع لمدة شهر ونجمع ملاحظات مجهولة الهوية من كل عضو."
+    },
+    {
+      "id": "b1-08-t15",
+      "speaker": "C",
+      "text": "Despite being nervous about speaking up before, I feel excited to share honest feedback next month.",
+      "translationAr": "ورغم توتري سابقاً من إبداء رأيي، أشعر بالحماس لمشاركة ملاحظات صادقة الشهر القادم."
+    },
+    {
+      "id": "b1-08-t16",
+      "speaker": "A",
+      "text": "Glad to hear that, Adel. Every model needs small tweaks; however, trust makes those adjustments easy.",
+      "translationAr": "يسعدني سماع ذلك يا عادل. كل نظام يحتاج تعديلات طفيفة؛ غير أن الثقة تجعل تلك التعديلات سهلة."
+    },
+    {
+      "id": "b1-08-t17",
+      "speaker": "B",
+      "text": "I'll send the updated calendar invite before lunch so nobody misses the first Tuesday session.",
+      "translationAr": "سأرسل دعوة التقويم المحدثة قبل الغداء حتى لا يفوت أحد أول جلسة ثلاثاء."
+    },
+    {
+      "id": "b1-08-t18",
+      "speaker": "C",
+      "text": "Thanks, both of you! Our team truly thrives when flexibility meets clear structure.",
+      "translationAr": "شكراً لكما! يزدهر فريقنا حقاً عندما تلتقي المرونة بالتنظيم الواضح."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Connect contrasting ideas with the correct clause or noun structure after although, despite, in spite of, and however.",
+    "roleAr": "تُستخدم لربط الأفكار المتناقضة بالتركيب الصحيح بعد although وdespite وin spite of وhowever.",
+    "topicEn": "Contrast Connectors (although / even though vs. despite / in spite of vs. however)",
+    "topicAr": "روابط التناقض وقواعد الجملة والاسم بعدها",
+    "patternFormula": "Although / Even though + Subject + Verb | Despite / In spite of + Noun / verb-ing (NO 'of' after despite!) | Sentence; however, Sentence",
+    "explanationAr": "أهم فرق نحوي في روابط التناقض هو ما يأتي بعد الرابط: (1) although وeven though يتبعهما جملة كاملة (فاعل + فعل): Although productivity stayed strong / Even though remote days boost focus. (2) despite وin spite of يتبعهما اسم أو عبارة اسمية أو verb-ing (وليس جملة كاملة، وممنوع وضع of بعد despite أبداً! خطأ شائع: despite of saving): Despite saving two hours / In spite of those small hurdles. (3) however تأتي بين جملتين مستقلتين مع فاصلة منقوطة أو نقطة ثم فاصلة بعدها: ; however, typing a question takes twenty minutes.",
+    "explanationEn": "Choose the right structure after each contrast connector: (1) although / even though + full clause (Subject + Verb): Although productivity stayed strong. (2) despite / in spite of + noun phrase or verb-ing (NEVER write despite of!): Despite saving two hours / In spite of those hurdles. (3) however starts a new statement followed by a comma: ...at home; however, typing takes twenty minutes.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "Although productivity stayed strong",
+        "noteAr": "جملة كاملة (فاعل productivity + فعل stayed) بعد Although.",
+        "noteEn": "Although is followed by a full subject + verb clause."
+      },
+      {
+        "segmentIndex": 1,
+        "highlight": "Despite saving two hours",
+        "noteAr": "verb-ing مباشرة بعد Despite وبدون حرف الجر of.",
+        "noteEn": "Despite takes verb-ing directly—NEVER add of."
+      },
+      {
+        "segmentIndex": 2,
+        "highlight": "home; however, typing",
+        "noteAr": "however بين جملتين مستقلتين مع فاصلة منقوطة قبلها وفاصلة بعدها.",
+        "noteEn": "However links two independent sentences with ; however, punctuation."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "In spite of those small hurdles",
+        "noteAr": "In spite of تتبع بعبارة اسمية (those small hurdles).",
+        "noteEn": "In spite of is followed by a noun phrase, just like despite."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "hybrid trial",
+      "ipa": "/ˈhaɪbrɪd ˈtraɪəl/",
+      "meaningEn": "a test period mixing office days and remote days",
+      "meaningAr": "تجربة العمل الهجين",
+      "wordType": "noun phrase",
+      "example": "The team reviewed their hybrid trial results."
+    },
+    {
+      "chunk": "complex bugs",
+      "ipa": "/ˈkɑːmpleks bʌɡz/",
+      "meaningEn": "difficult software errors that need teamwork",
+      "meaningAr": "أعطال برمجية معقدة",
+      "wordType": "noun phrase",
+      "example": "Complex bugs are solved faster on a whiteboard."
+    },
+    {
+      "chunk": "design doubts",
+      "ipa": "/dɪˈzaɪn daʊts/",
+      "meaningEn": "uncertainties about layout or technical plans",
+      "meaningAr": "شكوك التصميم",
+      "wordType": "noun phrase",
+      "example": "Whiteboard chats clear up design doubts quickly."
+    },
+    {
+      "chunk": "deep focus",
+      "ipa": "/diːp ˈfoʊkəs/",
+      "meaningEn": "long, uninterrupted concentration",
+      "meaningAr": "التركيز العميق",
+      "wordType": "noun phrase",
+      "example": "Quiet mornings at home boost deep focus."
+    },
+    {
+      "chunk": "small hurdles",
+      "ipa": "/smɔːl ˈhɜːrdəlz/",
+      "meaningEn": "minor obstacles that can be solved step by step",
+      "meaningAr": "عقبات صغيرة",
+      "wordType": "noun phrase",
+      "example": "Most members stayed positive despite small hurdles."
+    },
+    {
+      "chunk": "balanced split",
+      "ipa": "/ˈbælənst splɪt/",
+      "meaningEn": "a fair division of time between two options",
+      "meaningAr": "تقسيم متوازن",
+      "wordType": "noun phrase",
+      "example": "Two days in and two days remote is a balanced split."
+    },
+    {
+      "chunk": "live mentoring",
+      "ipa": "/laɪv ˈmentɔːrɪŋ/",
+      "meaningEn": "real-time guidance from experienced colleagues",
+      "meaningAr": "إرشاد مباشر",
+      "wordType": "noun phrase",
+      "example": "Adel benefits most from live mentoring on Tuesdays."
+    },
+    {
+      "chunk": "anonymous feedback",
+      "ipa": "/əˈnɑːnɪməs ˈfiːdbæk/",
+      "meaningEn": "opinions shared without revealing the writer's name",
+      "meaningAr": "ملاحظات مجهولة الهوية",
+      "wordType": "noun phrase",
+      "example": "Hana will collect anonymous feedback after one month."
+    },
+    {
+      "chunk": "small tweaks",
+      "ipa": "/smɔːl twiːks/",
+      "meaningEn": "minor adjustments that make a system work better",
+      "meaningAr": "تعديلات طفيفة",
+      "wordType": "noun phrase",
+      "example": "Every schedule needs small tweaks over time."
+    },
+    {
+      "chunk": "clear structure",
+      "ipa": "/klɪr ˈstrʌktʃər/",
+      "meaningEn": "well-organized rules and expectations",
+      "meaningAr": "تنظيم واضح",
+      "wordType": "noun phrase",
+      "example": "Teams thrive when flexibility meets clear structure."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b1-08-q1",
+      "questionEn": "What challenge did junior members face during the remote trial?",
+      "questionAr": "ما التحدي الذي واجهه الأعضاء المبتدئون خلال تجربة العمل عن بُعد؟",
+      "options": [
+        "They had no laptops",
+        "They hesitated to ask tricky questions on chat",
+        "Commuting took longer",
+        "Productivity collapsed"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "تردد الأعضاء الجدد في طرح أسئلة معقدة عبر الدردشة مقارنةً بالسبورة.",
+      "explanationEn": "Junior members felt hesitant to ask quick complex questions over chat."
+    },
+    {
+      "id": "b1-08-q2",
+      "questionEn": "Which two days are chosen as shared office days?",
+      "questionAr": "أي يومين اختيرَا للعمل المشترك من المكتب؟",
+      "options": [
+        "Monday and Thursday",
+        "Tuesday and Wednesday",
+        "Wednesday and Friday",
+        "Monday and Friday"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "اختاروا الثلاثاء والأربعاء بالمكتب، بينما يبقى الإثنين والخميس عن بُعد.",
+      "explanationEn": "Mazen proposes Tuesday and Wednesday in the office."
+    },
+    {
+      "id": "b1-08-q3",
+      "questionEn": "Who says typing a tricky bug question takes twenty minutes on chat?",
+      "questionAr": "من يقول إن كتابة سؤال عطل معقد تستغرق عشرين دقيقة عبر الدردشة؟",
+      "options": [
+        "Mazen",
+        "Hana",
+        "Adel, the junior developer",
+        "The HR director"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "عادل المطور المبتدئ هو من أوضح أن كتابة سؤال عطل معقد تأخذ 20 دقيقة.",
+      "explanationEn": "Adel says typing a tricky bug question often takes twenty minutes."
+    },
+    {
+      "id": "b1-08-q4",
+      "questionEn": "How long will they pilot this hybrid schedule before collecting anonymous feedback?",
+      "questionAr": "كم مدة تجربة الجدول الجديد قبل جمع الملاحظات مجهولة الهوية؟",
+      "options": [
+        "Two weeks",
+        "One month",
+        "Three months",
+        "One year"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "اقترحت هنا تجربة هذا الإيقاع لمدة شهر وجمع ملاحظات مجهولة الهوية.",
+      "explanationEn": "Hana suggests piloting this rhythm for one month and gathering anonymous feedback."
+    },
+    {
+      "id": "b1-08-q5",
+      "questionEn": "Which sentence uses 'despite' correctly?",
+      "questionAr": "أي جملة تستخدم الرابط despite بشكل صحيح؟",
+      "options": [
+        "Despite of saving two hours, they missed chat.",
+        "Despite saving two hours, junior staff missed mentoring.",
+        "Despite he saved two hours, he arrived late.",
+        "Although saving two hours, teamwork slowed."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "بعد despite نضع verb-ing أو اسماً مباشرة دون حرف الجر of.",
+      "explanationEn": "Despite takes verb-ing or a noun phrase directly, NEVER of or a full clause.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-08-q6",
+      "questionEn": "Complete the sentence: ___ productivity stayed strong, teamwork felt slower.",
+      "questionAr": "أكمل الجملة: ___ productivity stayed strong, teamwork felt slower.",
+      "options": [
+        "Despite",
+        "In spite of",
+        "Although",
+        "However"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "لدينا جملة كاملة (productivity stayed strong) فنحتاج Although.",
+      "explanationEn": "Because a full clause follows (subject + verb), use Although.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-08-q7",
+      "questionEn": "Choose the properly punctuated sentence with 'however':",
+      "questionAr": "اختر الجملة المرقَّمة بشكل صحيح مع however:",
+      "options": [
+        "I love working at home however typing takes long.",
+        "I love working at home; however, typing takes long.",
+        "However the quiet room, I miss mentoring.",
+        "I love working however, at home typing takes long."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "تأتي however بين جملتين مستقلتين مع فاصلة منقوطة قبلها وفاصلة بعدها.",
+      "explanationEn": "Link two sentences with ; however, before the contrasting idea.",
+      "testsGrammar": true
+    }
+  ]
+}

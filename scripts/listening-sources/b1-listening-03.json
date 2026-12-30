@@ -1,0 +1,376 @@
+{
+  "id": "b1-listening-03",
+  "level": "B1",
+  "orderInLevel": 3,
+  "titleAr": "داخل ورشة إعادة تدوير الورق",
+  "titleEn": "Inside a Paper Recycling Studio",
+  "scenarioAr": "يقوم الزائر كريم بجولة داخل ورشة إعادة تدوير الورق بصحبة المرشدة أمينة والمصمم الأقدم العم سامي. تشرح أمينة مراحل جمع الورق ونقعه وكبسه، ويتعطل صينية لب الورق فجأة فيصلحها العم سامي ويروي تاريخ المكبسة الخشبية.",
+  "scenarioEn": "Graduate visitor Kareem tours a paper recycling studio with guide Amina and senior workshop designer Uncle Sami. They walk through how donated sheets are sorted, soaked, and bound into notebooks, then quickly clear a jammed pulp tray while hearing how the 1998 wooden press was crafted.",
+  "shortScenarioAr": "يقوم كريم بجولة في ورشة تدوير الورق مع أمينة والعم سامي.",
+  "shortScenarioEn": "Kareem tours a paper recycling studio with Amina and Uncle Sami.",
+  "topicAr": "المبني للمجهول في المضارع والماضي",
+  "shortTopicEn": "Passive Voice",
+  "shortTopicAr": "المبني للمجهول",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Kareem",
+      "roleEn": "Graduate Visitor",
+      "roleAr": "زائر دراسات عليا",
+      "voice": "hermes",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Amina",
+      "roleEn": "Studio Guide",
+      "roleAr": "مرشدة الورشة",
+      "voice": "luna",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Uncle Sami",
+      "roleEn": "Senior Workshop Designer",
+      "roleAr": "مصمم الورشة الأقدم",
+      "voice": "hyperion",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b1-03-t1",
+      "speaker": "A",
+      "text": "Thanks for the tour, Amina! Where is all this waste paper collected from each week?",
+      "translationAr": "شكراً على الجولة يا أمينة! من أين يُجمع كل هذا الورق المستعمل كل أسبوع؟"
+    },
+    {
+      "id": "b1-03-t2",
+      "speaker": "B",
+      "text": "Most of our boxes are donated by local schools and printing offices every Tuesday morning.",
+      "translationAr": "معظم صناديقنا يتم التبرع بها من المدارس المحلية والمطابع صباح كل ثلاثاء."
+    },
+    {
+      "id": "b1-03-t3",
+      "speaker": "C",
+      "text": "And before anything starts, every box is weighed and sorted by color right beside that door.",
+      "translationAr": "وقبل أن يبدأ أي شيء، يُوزن كل صندوق ويُفرز حسب اللون بجانب ذلك الباب."
+    },
+    {
+      "id": "b1-03-t4",
+      "speaker": "A",
+      "text": "Smart system! How is the dark ink removed before you press fresh notebook pages?",
+      "translationAr": "نظام ذكي! كيف يُزال الحبر الداكن قبل أن تكبسوا صفحات دفاتر جديدة؟"
+    },
+    {
+      "id": "b1-03-t5",
+      "speaker": "B",
+      "text": "First, metal clips are taken out by hand. Then the paper is soaked in warm water naturally.",
+      "translationAr": "أولاً، تُنزع الدبابيس المعدنية يدوياً. ثم يُنقع الورق في ماء دافئ بشكل طبيعي."
+    },
+    {
+      "id": "b1-03-t6",
+      "speaker": "C",
+      "text": "No harsh bleach is added here—only gentle plant soap so the fibers stay strong.",
+      "translationAr": "لا يُضاف أي مبيّض قاسٍ هنا—فقط صابون نباتي لطيف كي تبقى الألياف قوية."
+    },
+    {
+      "id": "b1-03-t7",
+      "speaker": "A",
+      "text": "Wait—why did that drying belt just stop moving? Is the pulp tray jammed?",
+      "translationAr": "لحظة—لماذا توقف حزام التجفيف عن الحركة للتو؟ هل صينية لب الورق عالقة؟"
+    },
+    {
+      "id": "b1-03-t8",
+      "speaker": "B",
+      "text": "Oh, yes! Sometimes a thick corner gets caught when the wet sheets aren't flattened evenly.",
+      "translationAr": "أوه، نعم! أحياناً تعلق زاوية سميكة عندما لا تُفرد الأوراق المبتلة بالتساوي."
+    },
+    {
+      "id": "b1-03-t9",
+      "speaker": "C",
+      "text": "Easy fix—the tray just gets lifted cleanly, and the loose sheet is put back into the tub.",
+      "translationAr": "إصلاح سهل—تُرفع الصينية بلطف، وتُعاد الورقة المفكوكة إلى الحوض."
+    },
+    {
+      "id": "b1-03-t10",
+      "speaker": "A",
+      "text": "That wooden press in the corner looks historic! When was that giant machine built?",
+      "translationAr": "تلك المكبسة الخشبية في الزاوية تبدو تاريخية! متى بُنيت تلك الآلة الضخمة؟"
+    },
+    {
+      "id": "b1-03-t11",
+      "speaker": "C",
+      "text": "It was crafted by two retired carpenters in 1998, and it is still oiled every winter.",
+      "translationAr": "صُنعت على يد نجارَين متقاعدَين عام 1998، وما زالت تُزيّت كل شتاء."
+    },
+    {
+      "id": "b1-03-t12",
+      "speaker": "B",
+      "text": "Even our heavy brass handle was repaired locally five years ago when a bolt cracked.",
+      "translationAr": "حتى مقبضنا النحاسي الثقيل أُصلح محلياً قبل خمس سنوات عندما تشقّق أحد البراغي."
+    },
+    {
+      "id": "b1-03-t13",
+      "speaker": "A",
+      "text": "Impressive craftsmanship! Were these colorful notebooks really made from recycled pulp?",
+      "translationAr": "حرفية مذهلة! هل صُنعت هذه الدفاتر الملونة حقاً من لب الورق المعاد تدويره؟"
+    },
+    {
+      "id": "b1-03-t14",
+      "speaker": "B",
+      "text": "Yes! Last month, four hundred notebooks were bound right here and sent to neighborhood libraries.",
+      "translationAr": "نعم! الشهر الماضي، جُلّد أربعمئة دفتر هنا وأُرسلت إلى مكتبات الحي."
+    },
+    {
+      "id": "b1-03-t15",
+      "speaker": "C",
+      "text": "And every cover is stamped with our leaf logo before the batch leaves the studio.",
+      "translationAr": "ويُختم كل غلاف بشعار الورقة لدينا قبل أن تغادر الدفعة الورشة."
+    },
+    {
+      "id": "b1-03-t16",
+      "speaker": "A",
+      "text": "Could I buy two notebooks for my architecture thesis notes before I head out?",
+      "translationAr": "هل يمكنني شراء دفترين لملاحظات رسالتي في العمارة قبل المغادرة؟"
+    },
+    {
+      "id": "b1-03-t17",
+      "speaker": "B",
+      "text": "Of course—two blue ones were set aside on the gift shelf for visitors just this morning.",
+      "translationAr": "بالطبع—وُضع دفتران أزرقان جانباً على رف الهدايا للزوار هذا الصباح."
+    },
+    {
+      "id": "b1-03-t18",
+      "speaker": "C",
+      "text": "Take good care of them, young man—every sheet inside was given a brand-new second life!",
+      "translationAr": "اعتنِ بهما جيداً يا بني—كل ورقة بالداخل مُنحت حياة ثانية جديدة تماماً!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Focus on the action or object instead of the doer in present and past routines and events.",
+    "roleAr": "تُستخدم لتسليط الضوء على الإجراء أو المفعول بدلاً من الفاعل في الحاضر والماضي.",
+    "topicEn": "Passive Voice (Present Simple & Past Simple)",
+    "topicAr": "المبني للمجهول في المضارع البسيط والماضي البسيط",
+    "patternFormula": "Present: am/is/are (+ not) + past participle | Past: was/were (+ not) + past participle | Add 'by + agent' only when needed",
+    "explanationAr": "نستخدم المبني للمجهول عندما يكون الإجراء أو المنتج أهم من الشخص الذي قام به، مثل خطوات التصنيع والوقائع التاريخية. يتكوّن في المضارع من is / are + التصريف الثالث (is soaked, are donated, are taken out, isn't added)، وفي الماضي من was / were + التصريف الثالث (was crafted, was repaired, were bound, were set aside). تذكّر مطابقة المفرد والجمع بدقة (notebooks were bound وليس was bound)، واستخدام by فقط عند إضافة معلومة مهمة عن المنفّذ.",
+    "explanationEn": "Use Passive Voice when the action or object matters more than who did it. Present Simple passive: is/are (+ not) + past participle (are donated, is soaked, is added). Past Simple passive: was/were (+ not) + past participle (was crafted, were bound, was given). Always match singular/plural (four hundred notebooks WERE bound, not was). Use by only when naming the doer adds helpful detail.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "Most of our boxes are donated by local schools",
+        "noteAr": "مجهول مضارع للروتين المتكرر مع by لذكر المتبرع.",
+        "noteEn": "Present passive for a weekly routine, adding by to name the donors."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "clips are taken out ... paper is soaked",
+        "noteAr": "تطابق are مع الجمع (clips) وis مع غير المعدود (paper).",
+        "noteEn": "Match are with plural clips and is with uncountable paper."
+      },
+      {
+        "segmentIndex": 10,
+        "highlight": "was crafted by two retired carpenters",
+        "noteAr": "مجهول ماضٍ بسيط لوصف واقعة بناء تاريخية عام 1998.",
+        "noteEn": "Past simple passive describes a historical event from 1998."
+      },
+      {
+        "segmentIndex": 13,
+        "highlight": "four hundred notebooks were bound",
+        "noteAr": "الفاعل الجمع notebooks يأخذ were + التصريف الثالث bound.",
+        "noteEn": "Plural notebooks takes were + past participle (bound)."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "waste paper",
+      "ipa": "/weɪst ˈpeɪpər/",
+      "meaningEn": "used paper collected to be recycled",
+      "meaningAr": "الورق المستعمل",
+      "wordType": "noun phrase",
+      "example": "Schools donate boxes of waste paper every Tuesday."
+    },
+    {
+      "chunk": "taken out",
+      "ipa": "/ˈteɪkən aʊt/",
+      "meaningEn": "removed from inside something else",
+      "meaningAr": "تُنزع / تُخرج",
+      "wordType": "phrasal verb",
+      "example": "Metal clips are taken out before soaking."
+    },
+    {
+      "chunk": "warm water",
+      "ipa": "/wɔːrm ˈwɔːtər/",
+      "meaningEn": "comfortably heated water used for soaking",
+      "meaningAr": "ماء دافئ",
+      "wordType": "noun phrase",
+      "example": "The sheets are soaked in warm water."
+    },
+    {
+      "chunk": "harsh bleach",
+      "ipa": "/hɑːrʃ bliːtʃ/",
+      "meaningEn": "strong chemical cleaner that whitens fibers",
+      "meaningAr": "مبيّض كيميائي قاسٍ",
+      "wordType": "noun phrase",
+      "example": "No harsh bleach is added to the pulp."
+    },
+    {
+      "chunk": "drying belt",
+      "ipa": "/ˈdraɪɪŋ belt/",
+      "meaningEn": "a moving strip that carries wet sheets to dry",
+      "meaningAr": "حزام التجفيف",
+      "wordType": "noun phrase",
+      "example": "The drying belt paused when a sheet jammed."
+    },
+    {
+      "chunk": "pulp tray",
+      "ipa": "/pʌlp treɪ/",
+      "meaningEn": "the flat holder shaping wet paper fibers",
+      "meaningAr": "صينية لب الورق",
+      "wordType": "noun phrase",
+      "example": "Uncle Sami lifted the stuck pulp tray smoothly."
+    },
+    {
+      "chunk": "retired carpenters",
+      "ipa": "/rɪˈtaɪərd ˈkɑːrpəntərz/",
+      "meaningEn": "skilled woodworkers who no longer work full time",
+      "meaningAr": "نجارون متقاعدون",
+      "wordType": "noun phrase",
+      "example": "Two retired carpenters crafted the wooden press."
+    },
+    {
+      "chunk": "impressive craftsmanship",
+      "ipa": "/ɪmˈpresɪv ˈkræftsmənʃɪp/",
+      "meaningEn": "high skill shown in handmade objects",
+      "meaningAr": "حرفية يدوية مبهرة",
+      "wordType": "noun phrase",
+      "example": "The wooden press shows impressive craftsmanship."
+    },
+    {
+      "chunk": "set aside",
+      "ipa": "/set əˈsaɪd/",
+      "meaningEn": "saved or reserved separately for a purpose",
+      "meaningAr": "يُوضع جانباً / يُحجز",
+      "wordType": "phrasal verb",
+      "example": "Two blue notebooks were set aside for visitors."
+    },
+    {
+      "chunk": "second life",
+      "ipa": "/ˈsekənd laɪf/",
+      "meaningEn": "a new useful purpose after being reused",
+      "meaningAr": "حياة ثانية جديدة",
+      "wordType": "noun phrase",
+      "example": "Recycling gives old paper a second life."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b1-03-q1",
+      "questionEn": "Who donates most of the waste paper every Tuesday?",
+      "questionAr": "من يتبرع بمعظم الورق المستعمل كل ثلاثاء؟",
+      "options": [
+        "Local schools and printing offices",
+        "Neighborhood parks",
+        "City libraries",
+        "Architecture offices"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "قالت أمينة إن المدارس المحلية والمطابع تتبرع بمعظم الصناديق صباح كل ثلاثاء.",
+      "explanationEn": "Amina says most boxes are donated by local schools and printing offices."
+    },
+    {
+      "id": "b1-03-q2",
+      "questionEn": "Why did the drying belt stop moving during the tour?",
+      "questionAr": "لماذا توقف حزام التجفيف عن الحركة أثناء الجولة؟",
+      "options": [
+        "The power went out",
+        "A thick wet corner got caught in the pulp tray",
+        "A brass bolt cracked",
+        "They ran out of warm water"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "تعلق زاوية سميكة من الأوراق المبتلة إذا لم تُفرد بالتساوي.",
+      "explanationEn": "A thick corner gets caught when wet sheets aren't flattened evenly."
+    },
+    {
+      "id": "b1-03-q3",
+      "questionEn": "Who explains that the 1998 wooden press is oiled every winter?",
+      "questionAr": "من يوضح أن المكبسة الخشبية المصنوعة عام 1998 تُزيّت كل شتاء؟",
+      "options": [
+        "Kareem",
+        "Amina",
+        "Uncle Sami, the senior designer",
+        "A neighborhood librarian"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "العم سامي هو من ذكر أن نجارَين متقاعدَين صنعاها عام 1998 وأنها تُزيّت كل شتاء.",
+      "explanationEn": "Uncle Sami explains it was crafted in 1998 and is still oiled every winter."
+    },
+    {
+      "id": "b1-03-q4",
+      "questionEn": "What were the four hundred notebooks sent to last month?",
+      "questionAr": "إلى أين أُرسلت الدفاتر الأربعمئة الشهر الماضي؟",
+      "options": [
+        "Local printing offices",
+        "Neighborhood libraries",
+        "Gift shops abroad",
+        "Kareem's university"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت أمينة إنها جُلّدت هنا وأُرسلت إلى مكتبات الحي.",
+      "explanationEn": "Amina says four hundred notebooks were bound and sent to neighborhood libraries."
+    },
+    {
+      "id": "b1-03-q5",
+      "questionEn": "Which Passive Voice sentence is grammatically correct?",
+      "questionAr": "أي جملة مبني للمجهول صحيحة نحوياً؟",
+      "options": [
+        "Four hundred notebooks was bound last month.",
+        "Four hundred notebooks were bound last month.",
+        "The wooden press crafted in 1998.",
+        "Ink is remove with warm water."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الفاعل الجمع notebooks يحتاج إلى were + التصريف الثالث bound.",
+      "explanationEn": "Plural notebooks requires were + past participle (bound).",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-03-q6",
+      "questionEn": "Complete the present passive: No harsh bleach ___ here.",
+      "questionAr": "أكمل المجهول في المضارع: No harsh bleach ___ here.",
+      "options": [
+        "is add",
+        "is added",
+        "are added",
+        "was adding"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "bleach اسم غير معدود (يعامل مفرداً) فيأخذ is + التصريف الثالث added.",
+      "explanationEn": "Uncountable bleach takes singular is + past participle: is added.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-03-q7",
+      "questionEn": "Choose the correct question: When ___ that wooden press ___?",
+      "questionAr": "اختر السؤال الصحيح: When ___ that wooden press ___?",
+      "options": [
+        "did / build",
+        "was / built",
+        "were / built",
+        "is / building"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "السؤال في الماضي المجهول عن آلة مفردة: When was that press built?",
+      "explanationEn": "Past simple passive question for one machine: When was ... built?",
+      "testsGrammar": true
+    }
+  ]
+}

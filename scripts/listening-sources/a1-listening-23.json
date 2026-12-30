@@ -1,0 +1,251 @@
+{
+  "id": "a1-listening-23",
+  "level": "A1",
+  "orderInLevel": 23,
+  "titleAr": "الاتفاق على استراحة بعد المذاكرة",
+  "titleEn": "Taking a Study Break Together",
+  "scenarioAr": "يقترح زميلا دراسة أنشطة مختلفة للاستراحة ويردان بالقبول أو الاعتذار المهذب حتى يتفقا.",
+  "scenarioEn": "Two study partners make suggestions for a break and accept or politely decline until they agree on a plan.",
+  "shortScenarioAr": "يقترح زميلا دراسة أنشطة للاستراحة حتى يتفقا على خطة.",
+  "shortScenarioEn": "Two study partners suggest break activities until they agree on a plan.",
+  "topicAr": "تقديم الاقتراحات والدعوات اليومية والرد عليها بلباقة",
+  "shortTopicEn": "Suggestions & Invitations",
+  "shortTopicAr": "الاقتراحات والدعوات اليومية",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Rana",
+      "roleEn": "Study Partner",
+      "roleAr": "زميلة الدراسة",
+      "voice": "iris",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Kamil",
+      "roleEn": "Study Partner",
+      "roleAr": "زميل الدراسة",
+      "voice": "mars",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a1-23-t1",
+      "speaker": "A",
+      "text": "Phew, we studied vocabulary for two hours! Let's take a short break now.",
+      "translationAr": "أوف، لقد ذاكرنا المفردات لمدة ساعتين! هيا نأخذ استراحة قصيرة الآن."
+    },
+    {
+      "id": "a1-23-t2",
+      "speaker": "B",
+      "text": "Good idea! My eyes are tired. Shall we order some coffee or go outside?",
+      "translationAr": "فكرة جيدة! عيناي متعبتان. هل نطلب بعض القهوة أم نخرج إلى الهواء الطلق؟"
+    },
+    {
+      "id": "a1-23-t3",
+      "speaker": "A",
+      "text": "Let's go outside for fresh air! How about walking to the small park down the street?",
+      "translationAr": "لنخرج لتنشّق الهواء النقي! ما رأيك في المشي إلى الحديقة الصغيرة آخر الشارع؟"
+    },
+    {
+      "id": "a1-23-t4",
+      "speaker": "B",
+      "text": "I'd love to, but it looks pretty hot out there. Why don't we sit in the shaded courtyard instead?",
+      "translationAr": "أودّ ذلك، لكن الجو يبدو حاراً جداً هناك. لمَ لا نجلس في الفناء المظلّل بدلاً من ذلك؟"
+    },
+    {
+      "id": "a1-23-t5",
+      "speaker": "A",
+      "text": "Sounds great! What about grabbing two glasses of fresh mango juice on the way?",
+      "translationAr": "يبدو رائعاً! ماذا عن إحضار كوبين من عصير المانجو الطازج في طريقنا؟"
+    },
+    {
+      "id": "a1-23-t6",
+      "speaker": "B",
+      "text": "Yes, let's! Also, let's not check our phones during the break so we can really relax.",
+      "translationAr": "نعم، هيا بنا! وأيضاً، دعينا لا نتفقد هواتفنا أثناء الاستراحة لنرتاح حقاً."
+    },
+    {
+      "id": "a1-23-t7",
+      "speaker": "A",
+      "text": "Deal! Shall we invite Omar and Salma to join us at the juice bar?",
+      "translationAr": "اتفقنا! هل ندعو عمر وسلمى للانضمام إلينا عند محل العصير؟"
+    },
+    {
+      "id": "a1-23-t8",
+      "speaker": "B",
+      "text": "Sure, why don't we call them right now? Oh, how about playing a quick word game later?",
+      "translationAr": "بالتأكيد، لمَ لا نتصل بهما الآن؟ أوه، ما رأيكِ في لعب لعبة كلمات سريعة لاحقاً؟"
+    },
+    {
+      "id": "a1-23-t9",
+      "speaker": "A",
+      "text": "I'd love to, but I have a dentist appointment at five. Maybe tomorrow after class?",
+      "translationAr": "يسعدني ذلك، لكن لديّ موعد طبيب أسنان الساعة الخامسة. ربما غداً بعد الحصة؟"
+    },
+    {
+      "id": "a1-23-t10",
+      "speaker": "B",
+      "text": "Sounds good! Let's grab our jackets and head downstairs now.",
+      "translationAr": "يبدو جيداً! لنأخذ سترتينا وننزل إلى الطابق السفلي الآن."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Suggest activities, invite others, accept warmly, or decline politely.",
+    "roleAr": "تُستخدم لاقتراح الأنشطة وتوجيه الدعوات والقبول أو الاعتذار بلباقة.",
+    "topicEn": "Everyday Suggestions & Invitations",
+    "topicAr": "تقديم الاقتراحات والدعوات اليومية والرد عليها بلباقة",
+    "patternFormula": "Let's + base verb | Shall we + base verb? | Why don't we + base verb? | How about / What about + verb-ing / noun?",
+    "explanationAr": "لتقديم اقتراح يومي نميّز بين صيغتين رئيسيتين: الصيغ التي يتبعها الفعل في المصدر المجرد دائماً بدون to هي Let's (وفي النفي Let's not) و Shall we...? و Why don't we...? (مثل Let's take a break). أما How about و What about فيتبعهما دائماً فعل مضاف إليه -ing أو اسم (مثل How about walking? / What about grabbing?). وللرد بلباقة نقبل بـ Good idea! / Sounds great! / Yes, let's! أو نعتذر باقتراح بديل عبر I'd love to, but... Maybe tomorrow?",
+    "explanationEn": "Keep two suggestion patterns clear: Let's (and negative Let's not), Shall we, and Why don't we always take a base verb with no to (Let's go, Shall we order). How about and What about always take verb-ing or a noun (How about walking?). Accept politely with Good idea! or Sounds great!, and decline softly with I'd love to, but...",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 2,
+        "highlight": "Let's go ... How about walking",
+        "noteAr": "Let's يتبعها المصدر المجرد (go)، بينما How about يتبعها verb-ing (walking).",
+        "noteEn": "Let's takes base go, while How about takes walking (-ing)."
+      },
+      {
+        "segmentIndex": 3,
+        "highlight": "I'd love to, but ... Why don't we sit",
+        "noteAr": "اعتذار مهذب مع سبب، يليه اقتراح بديل بـ Why don't we + المصدر (sit).",
+        "noteEn": "I'd love to, but declines politely; Why don't we takes base sit."
+      },
+      {
+        "segmentIndex": 5,
+        "highlight": "Yes, let's ... let's not check",
+        "noteAr": "الرد المختصر بالقبول (Yes, let's) وصيغة النفي الصحيحة (let's not + مصدر).",
+        "noteEn": "Yes, let's agrees warmly, and let's not + base verb makes a negative suggestion."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "take a short break",
+      "ipa": "/teɪk ə ʃɔːrt breɪk/",
+      "meaningEn": "to stop studying or working for a brief rest",
+      "meaningAr": "يأخذ استراحة قصيرة",
+      "wordType": "collocation",
+      "example": "Let's take a short break after finishing this unit."
+    },
+    {
+      "chunk": "fresh air",
+      "ipa": "/frɛʃ ɛr/",
+      "meaningEn": "clean, cool outdoor air",
+      "meaningAr": "هواء نقي / طلق",
+      "wordType": "noun phrase",
+      "example": "Let's walk outside for some fresh air."
+    },
+    {
+      "chunk": "down the street",
+      "ipa": "/daʊn ðə striːt/",
+      "meaningEn": "a short distance along the same road",
+      "meaningAr": "على امتداد الشارع / آخر الشارع",
+      "wordType": "prepositional phrase",
+      "example": "There is a nice cafe just down the street."
+    },
+    {
+      "chunk": "sounds great",
+      "ipa": "/saʊndz ɡreɪt/",
+      "meaningEn": "an enthusiastic way to accept a suggestion",
+      "meaningAr": "يبدو رائعاً / فكرة ممتازة",
+      "wordType": "expression",
+      "example": "Coffee in the courtyard? Sounds great!"
+    },
+    {
+      "chunk": "instead",
+      "ipa": "/ɪnˈstɛd/",
+      "meaningEn": "in place of the earlier option",
+      "meaningAr": "بدلاً من ذلك",
+      "wordType": "adverb",
+      "example": "Let's sit in the shade instead."
+    },
+    {
+      "chunk": "head downstairs",
+      "ipa": "/hɛd ˌdaʊnˈstɛrz/",
+      "meaningEn": "to walk down to a lower floor",
+      "meaningAr": "يتوجه إلى الطابق السفلي",
+      "wordType": "verb phrase",
+      "example": "Grab your bag and let's head downstairs."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a1-23-q1",
+      "questionEn": "How long did Rana and Kamil study vocabulary before taking a break?",
+      "questionAr": "كم مدة مذاكرة رنا وكميل للمفردات قبل أخذ الاستراحة؟",
+      "options": [
+        "Thirty minutes",
+        "One hour",
+        "Two hours",
+        "Three hours"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قالت رنا: we studied vocabulary for two hours!",
+      "explanationEn": "Rana says they studied vocabulary for two hours."
+    },
+    {
+      "id": "a1-23-q2",
+      "questionEn": "Where do they agree to sit during their break?",
+      "questionAr": "أين اتفقا على الجلوس أثناء الاستراحة؟",
+      "options": [
+        "In the shaded courtyard",
+        "In the park down the street",
+        "Inside the library hall",
+        "At the dentist's office"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "اقترح كميل الجلوس في الفناء المظلل (the shaded courtyard) بدلاً من الحديقة الحارة ووافقت رنا.",
+      "explanationEn": "Kamil suggests sitting in the shaded courtyard instead of the hot park, and Rana agrees."
+    },
+    {
+      "id": "a1-23-q3",
+      "questionEn": "Why does Rana decline playing a word game at five?",
+      "questionAr": "لماذا اعتذرت رنا عن لعب لعبة كلمات الساعة الخامسة؟",
+      "options": [
+        "She feels too hungry",
+        "She has a dentist appointment",
+        "She forgot her phone upstairs",
+        "She wants to go home alone"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت رنا بلباقة: I'd love to, but I have a dentist appointment at five.",
+      "explanationEn": "Rana says she has a dentist appointment at five."
+    },
+    {
+      "id": "a1-23-q4",
+      "questionEn": "Choose the grammatically correct suggestion sentence:",
+      "questionAr": "اختر صيغة الاقتراح الصحيحة نحوياً:",
+      "options": [
+        "Let's to grab two glasses of mango juice.",
+        "How about go to the shaded courtyard?",
+        "Why don't we to call Omar and Salma?",
+        "How about walking to the small park?"
+      ],
+      "correctIndex": 3,
+      "explanationAr": "بعد How about يأتي الفعل بصيغة -ing (walking)، بينما Let's و Why don't we يأخذان المصدر بدون to.",
+      "explanationEn": "How about takes verb-ing (walking), with no to.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a1-23-q5",
+      "questionEn": "Which negative suggestion uses the correct form?",
+      "questionAr": "أي اقتراح منفي يستخدم الصيغة الصحيحة؟",
+      "options": [
+        "Let's don't check our phones right now.",
+        "Let's not check our phones during the break.",
+        "Let's not to check our phones now.",
+        "Shall we don't invite them?"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "ننفي الاقتراح بـ Let's not + الفعل في المصدر المجرد مباشرة بدون don't أو to.",
+      "explanationEn": "Negative suggestions use Let's not + base verb directly.",
+      "testsGrammar": true
+    }
+  ]
+}

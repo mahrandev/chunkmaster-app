@@ -1,0 +1,376 @@
+{
+  "id": "b1-listening-06",
+  "level": "B1",
+  "orderInLevel": 6,
+  "titleAr": "بناء عادة مذاكرة مستمرة",
+  "titleEn": "Building a Lasting Study Habit",
+  "scenarioAr": "تساعد الموجّهة اللغوية يارا المتعلّم تامر والطالبة نهى على اكتشاف سبب تأجيلهما للمذاكرة اليومية. يكتشفان أن الجلسات الطويلة تدفعهما لتجنب التدريب، فيتفقون على روتين واقعي قصير ومتوازن.",
+  "scenarioEn": "Language mentor Yara meets graduate learner Tamer and university student Noha to figure out why they keep putting off daily English practice. After spotting that oversized study plans trigger burnout, the three build a practical fifteen-minute routine they can sustain.",
+  "shortScenarioAr": "تساعد يارا تامر ونهى على بناء عادة مذاكرة يومية قصيرة وثابتة.",
+  "shortScenarioEn": "Yara helps Tamer and Noha build a steady fifteen-minute English habit.",
+  "topicAr": "الفرق بين المصدر (to + verb) وصيغة -ing (Gerunds)",
+  "shortTopicEn": "Gerunds vs. Infinitives",
+  "shortTopicAr": "المصدر والاسم الفعلي",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Yara",
+      "roleEn": "Language Mentor",
+      "roleAr": "موجّهة لغوية",
+      "voice": "aurora",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Tamer",
+      "roleEn": "Graduate Learner",
+      "roleAr": "متعلّم دراسات عليا",
+      "voice": "mars",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Noha",
+      "roleEn": "University Student",
+      "roleAr": "طالبة جامعية",
+      "voice": "iris",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b1-06-t1",
+      "speaker": "B",
+      "text": "Yara, I really want to improve my listening speed, yet I keep putting off practice every night.",
+      "translationAr": "يارا، أريد حقاً تحسين سرعة استماعي، ومع ذلك أواصل تأجيل التدريب كل ليلة."
+    },
+    {
+      "id": "b1-06-t2",
+      "speaker": "C",
+      "text": "Same here! I promise to study for an hour after dinner, then I avoid opening my app.",
+      "translationAr": "نفس الشيء هنا! أعد نفسي بالمذاكرة ساعة بعد العشاء، ثم أتجنب فتح التطبيق."
+    },
+    {
+      "id": "b1-06-t3",
+      "speaker": "A",
+      "text": "Honestly, most learners avoid studying when sessions feel too heavy. Try shrinking your goal first.",
+      "translationAr": "بصراحة، معظم المتعلمين يتجنبون المذاكرة حين تبدو الجلسات ثقيلة جداً. جربا تصغير هدفكما أولاً."
+    },
+    {
+      "id": "b1-06-t4",
+      "speaker": "B",
+      "text": "That makes sense! I enjoy listening to five-minute dialogues while making my morning coffee.",
+      "translationAr": "هذا منطقي! أنا أستمتع بالاستماع إلى حوارات من خمس دقائق أثناء تحضير قهوة الصباح."
+    },
+    {
+      "id": "b1-06-t5",
+      "speaker": "C",
+      "text": "Oh, I like that idea! Do you mind sharing which playlist you finish listening to first?",
+      "translationAr": "أوه، تعجبني تلك الفكرة! هل تمانع في مشاركة قائمة التشغيل التي تُنهي سماعها أولاً؟"
+    },
+    {
+      "id": "b1-06-t6",
+      "speaker": "A",
+      "text": "Wait—before picking more playlists, I suggest keeping one simple rule for the whole month.",
+      "translationAr": "لحظة—قبل اختيار المزيد من القوائم، أقترح الالتزام بقاعدة بسيطة واحدة طوال الشهر."
+    },
+    {
+      "id": "b1-06-t7",
+      "speaker": "B",
+      "text": "Sure! What rule? I hope to pass my speaking check without feeling stressed all week.",
+      "translationAr": "بالتأكيد! ما القاعدة؟ آمل أن أجتاز تقييم التحدث دون الشعور بالتوتر طوال الأسبوع."
+    },
+    {
+      "id": "b1-06-t8",
+      "speaker": "A",
+      "text": "Decide to review just ten flashcards right afterward, and refuse to skip easy days.",
+      "translationAr": "قرّرا مراجعة عشر بطاقات فقط بعدها مباشرة، وارفضا تفويت الأيام السهلة."
+    },
+    {
+      "id": "b1-06-t9",
+      "speaker": "C",
+      "text": "Ten cards sounds doable! Wait—I always pause every two seconds to write words down. Is that bad?",
+      "translationAr": "عشر بطاقات تبدو ممكنة! لحظة—أنا دائماً أتوقف كل ثانيتين لأدوّن الكلمات. هل ذلك سيئ؟"
+    },
+    {
+      "id": "b1-06-t10",
+      "speaker": "B",
+      "text": "Oh, I do that too, and I always lose the story! I never finish listening to the ending.",
+      "translationAr": "أوه، أفعل ذلك أيضاً وأفقد القصة دائماً! لا أنتهي أبداً من سماع النهاية."
+    },
+    {
+      "id": "b1-06-t11",
+      "speaker": "A",
+      "text": "Definitely stop pausing on the first listen! Wait until it finishes, then check the script.",
+      "translationAr": "بالتأكيد توقفا عن الإيقاف المؤقت في الاستماع الأول! انتظرا حتى ينتهي ثم راجعا النص."
+    },
+    {
+      "id": "b1-06-t12",
+      "speaker": "C",
+      "text": "That's huge! I promise to follow that rule tonight, and I'll avoid reading captions early.",
+      "translationAr": "هذا رائع! أعدك أن أتبع تلك القاعدة الليلة، وسأتجنب قراءة الترجمة مبكراً."
+    },
+    {
+      "id": "b1-06-t13",
+      "speaker": "B",
+      "text": "Me too! How do we keep going when exams get busy and we want to quit?",
+      "translationAr": "وأنا أيضاً! كيف نستمر عندما تشتد الامتحانات ونرغب في التوقف؟"
+    },
+    {
+      "id": "b1-06-t14",
+      "speaker": "A",
+      "text": "Plan to study for just five minutes on exam days—you'll manage to protect your streak easily.",
+      "translationAr": "خططا للمذاكرة خمس دقائق فقط أيام الامتحان—وستتمكنان من حماية سلسلتكما بسهولة."
+    },
+    {
+      "id": "b1-06-t15",
+      "speaker": "C",
+      "text": "I can't stand losing a twenty-day streak, so five minutes feels like a lifesaver!",
+      "translationAr": "لا أحتمل خسارة سلسلة من عشرين يوماً، لذا فخمس دقائق تبدو كمنقذ لي!"
+    },
+    {
+      "id": "b1-06-t16",
+      "speaker": "B",
+      "text": "And I'll practice speaking aloud with Noha on Fridays so we both stay accountable.",
+      "translationAr": "وسأتدرّب على التحدث بصوت عالٍ مع نهى أيام الجمعة لنبقى ملتزمَين معاً."
+    },
+    {
+      "id": "b1-06-t17",
+      "speaker": "C",
+      "text": "Deal! I actually enjoy practicing with a partner way more than studying completely alone.",
+      "translationAr": "اتفقنا! أنا فعلاً أستمتع بالتدرب مع شريك أكثر بكثير من المذاكرة وحدي تماماً."
+    },
+    {
+      "id": "b1-06-t18",
+      "speaker": "A",
+      "text": "Wonderful! Keep celebrating small wins together—consistency matters far more than perfection.",
+      "translationAr": "رائع! استمرا في الاحتفاء بالإنجازات الصغيرة معاً—فالاستمرارية أهم بكثير من المثالية."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Choose verb-ing or to + base verb after common verbs according to fixed patterns.",
+    "roleAr": "تُستخدم لاختيار صيغة الفعل المناسبة بعد الأفعال الشائعة وفق أنماط ثابتة.",
+    "topicEn": "Gerunds (verb-ing) vs. Infinitives (to + base verb)",
+    "topicAr": "الفرق بين صيغة -ing (Gerund) وصيغة (to + المصدر)",
+    "patternFormula": "Gerund (-ing): enjoy / avoid / keep / finish / mind / suggest / practice + verb-ing | Infinitive: want / decide / promise / hope / plan / refuse / manage + to + verb",
+    "explanationAr": "تنقسم الأفعال الشائعة إلى مجموعتين واضحتين: (1) أفعال يتبعها verb-ing (Gerund) مثل enjoy وavoid وkeep وfinish وmind وsuggest وpractice (مثال: avoid studying، enjoy listening، mind sharing، suggest keeping، practice speaking). (2) أفعال النية والقرار والوعد يتبعها to + المصدر المجرد مثل want وdecide وpromise وhope وplan وrefuse وmanage (مثال: promise to follow، decide to review، hope to pass، manage to protect). لا نقول أبداً enjoy to listen أو avoid to study!",
+    "explanationEn": "Learn common verbs in two clear groups: (1) Verbs followed by verb-ing (gerund): enjoy, avoid, keep, finish, mind, suggest, practice (avoid studying, enjoy listening, mind sharing). (2) Verbs followed by to + base verb (infinitive): want, decide, promise, hope, plan, refuse, manage (promise to follow, decide to review, hope to pass). Never say enjoy to listen or avoid to study.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 2,
+        "highlight": "avoid studying",
+        "noteAr": "الفعل avoid يتبعه verb-ing دائماً.",
+        "noteEn": "Avoid is always followed by verb-ing (studying)."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "mind sharing ... finish listening",
+        "noteAr": "كل من mind وfinish يأخذ صيغة verb-ing.",
+        "noteEn": "Both mind and finish require verb-ing after them."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "Decide to review ... refuse to skip",
+        "noteAr": "الفعلان decide وrefuse يأخذان to + المصدر.",
+        "noteEn": "Decide and refuse both take to + base verb."
+      },
+      {
+        "segmentIndex": 13,
+        "highlight": "Plan to study ... manage to protect",
+        "noteAr": "plan وmanage يتبعهما to + المصدر دائماً.",
+        "noteEn": "Plan and manage are followed by to + base verb."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "putting off",
+      "ipa": "/ˈpʊtɪŋ ɔːf/",
+      "meaningEn": "delaying a task until a later time",
+      "meaningAr": "يؤجّل / يماطل",
+      "wordType": "phrasal verb",
+      "example": "He kept putting off his evening listening practice."
+    },
+    {
+      "chunk": "shrinking your goal",
+      "ipa": "/ˈʃrɪŋkɪŋ jʊr ɡoʊl/",
+      "meaningEn": "making a target smaller so it feels easier to start",
+      "meaningAr": "تصغير الهدف ليسهل بدؤه",
+      "wordType": "verb phrase",
+      "example": "Shrinking your goal makes habits easier to build."
+    },
+    {
+      "chunk": "right afterward",
+      "ipa": "/raɪt ˈæftərwərd/",
+      "meaningEn": "immediately after finishing the first action",
+      "meaningAr": "بعد ذلك مباشرة",
+      "wordType": "phrase",
+      "example": "Review ten flashcards right afterward."
+    },
+    {
+      "chunk": "speaking check",
+      "ipa": "/ˈspiːkɪŋ tʃek/",
+      "meaningEn": "a short spoken assessment test",
+      "meaningAr": "تقييم التحدث",
+      "wordType": "noun phrase",
+      "example": "Tamer hopes to pass his speaking check calmly."
+    },
+    {
+      "chunk": "lose the story",
+      "ipa": "/luːz ðə ˈstɔːri/",
+      "meaningEn": "stop following the main meaning while listening",
+      "meaningAr": "تفقد خيط القصة",
+      "wordType": "verb phrase",
+      "example": "Pausing too often makes you lose the story."
+    },
+    {
+      "chunk": "follow that rule",
+      "ipa": "/ˈfɑːloʊ ðæt ruːl/",
+      "meaningEn": "stick steadily to an agreed guideline",
+      "meaningAr": "يلتزم بتلك القاعدة",
+      "wordType": "verb phrase",
+      "example": "Noha promised to follow that rule tonight."
+    },
+    {
+      "chunk": "protect your streak",
+      "ipa": "/prəˈtekt jʊr striːk/",
+      "meaningEn": "keep a daily chain of study days unbroken",
+      "meaningAr": "يحافظ على سلسلة الالتزام اليومية",
+      "wordType": "verb phrase",
+      "example": "Five minutes on busy days protects your streak."
+    },
+    {
+      "chunk": "stay accountable",
+      "ipa": "/steɪ əˈkaʊntəbəl/",
+      "meaningEn": "help each other keep promises and goals",
+      "meaningAr": "يحافظ على الالتزام المتبادل",
+      "wordType": "verb phrase",
+      "example": "Practicing with a friend helps you stay accountable."
+    },
+    {
+      "chunk": "small wins",
+      "ipa": "/smɔːl wɪnz/",
+      "meaningEn": "modest daily achievements that build momentum",
+      "meaningAr": "إنجازات يومية صغيرة",
+      "wordType": "noun phrase",
+      "example": "Celebrate small wins every single week."
+    },
+    {
+      "chunk": "far more than",
+      "ipa": "/fɑːr mɔːr ðæn/",
+      "meaningEn": "much greater in value or importance",
+      "meaningAr": "أهم بكثير من",
+      "wordType": "phrase",
+      "example": "Consistency matters far more than perfection."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b1-06-q1",
+      "questionEn": "Why do learners often avoid studying, according to Yara?",
+      "questionAr": "لماذا يتجنب المتعلمون المذاكرة غالباً وفقاً ليارا؟",
+      "options": [
+        "Sessions feel too heavy and long",
+        "Apps have too few words",
+        "Morning coffee makes them sleepy",
+        "Exams are too easy"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "قالت يارا إن المتعلمين يتجنبون المذاكرة عندما تبدو الجلسات ثقيلة وطويلة.",
+      "explanationEn": "Yara says most learners avoid studying when sessions feel too heavy."
+    },
+    {
+      "id": "b1-06-q2",
+      "questionEn": "What happens when Noha and Tamer pause every two seconds?",
+      "questionAr": "ماذا يحدث عندما تتوقف نهى وتامر كل ثانيتين؟",
+      "options": [
+        "They finish twice as fast",
+        "They lose the story and miss the ending",
+        "Their streaks disappear",
+        "Their audio improves"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال تامر إنه يفقد خيط القصة ولا ينتهي من سماع النهاية أبداً.",
+      "explanationEn": "Tamer says pausing every two seconds makes him lose the story."
+    },
+    {
+      "id": "b1-06-q3",
+      "questionEn": "Who asks to share a playlist while listening with morning coffee?",
+      "questionAr": "من تطلب مشاركة قائمة التشغيل للاستماع مع قهوة الصباح؟",
+      "options": [
+        "Yara",
+        "Tamer",
+        "Noha, the university student",
+        "Tamer's teacher"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "نهى هي التي سألت تامر إن كان يمانع في مشاركة قائمة التشغيل التي يستمع لها.",
+      "explanationEn": "Noha asks Tamer if he minds sharing which playlist he listens to first."
+    },
+    {
+      "id": "b1-06-q4",
+      "questionEn": "How do Tamer and Noha plan to stay accountable on Fridays?",
+      "questionAr": "كيف يخطط تامر ونهى للحفاظ على الالتزام أيام الجمعة؟",
+      "options": [
+        "Study for three hours alone",
+        "Practice speaking aloud together",
+        "Skip flashcards on weekends",
+        "Read subtitles first"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال تامر إنه سيتدرب على التحدث بصوت عالٍ مع نهى كل جمعة.",
+      "explanationEn": "Tamer says he and Noha will practice speaking aloud together on Fridays."
+    },
+    {
+      "id": "b1-06-q5",
+      "questionEn": "Which verb pairing is grammatically correct?",
+      "questionAr": "أي اقتران فعلي صحيح نحوياً؟",
+      "options": [
+        "I enjoy to listen daily.",
+        "She decided starting early.",
+        "Most learners avoid studying heavy sessions.",
+        "He promised following the rule."
+      ],
+      "correctIndex": 2,
+      "explanationAr": "الفعل avoid يأخذ verb-ing (studying)، بينما enjoy أيضاً تأخذ -ing وdecide/promise تأخذان to.",
+      "explanationEn": "Avoid takes verb-ing (avoid studying); decide and promise take to + verb.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-06-q6",
+      "questionEn": "Complete the sentence: Do you mind ___ your study playlist with me?",
+      "questionAr": "أكمل الجملة: Do you mind ___ your study playlist with me?",
+      "options": [
+        "to share",
+        "sharing",
+        "share",
+        "for sharing"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الفعل mind يتبعه دائماً verb-ing (sharing).",
+      "explanationEn": "Mind is always followed by verb-ing: mind sharing.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-06-q7",
+      "questionEn": "Choose the right verb form: You'll manage ___ your streak easily.",
+      "questionAr": "اختر الصيغة الصحيحة: You'll manage ___ your streak easily.",
+      "options": [
+        "protecting",
+        "to protect",
+        "protect",
+        "for protect"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الفعل manage يتبعه دائماً to + المصدر (to protect).",
+      "explanationEn": "Manage takes to + base verb: manage to protect.",
+      "testsGrammar": true
+    }
+  ]
+}

@@ -1,0 +1,398 @@
+{
+  "id": "b2-listening-13",
+  "level": "B2",
+  "orderInLevel": 13,
+  "titleAr": "تنسيق صيانة الاستوديو مع الموردين",
+  "titleEn": "Coordinating Equipment Maintenance and Vendor Support",
+  "scenarioAr": "تنسّق منسقة الإنتاج إيمان مع مهندس الصوت سامي وفني الكاميرا بدر ومديرة الاستوديو كلير صيانة المعدات قبل أسبوع التصوير الكبير. يحددون من يتولى فحص الميكروفونات وتمديد الضمان، وما يحتاج إلى معايرة، وأهمية إشراك الفنيين في القرارات.",
+  "scenarioEn": "Production coordinator Iman, audio engineer Sami, camera technician Badr, and studio manager Claire coordinate equipment repairs ahead of a major shoot week. They divide vendor calls, spot gear that needs recalibrating, and highlight how much freelancers appreciate being consulted before schedule changes.",
+  "shortScenarioAr": "ينسق إيمان وسامي وبدر وكلير صيانة أجهزة الاستوديو وتمديد الضمان.",
+  "shortScenarioEn": "Iman, Sami, Badr, and Claire coordinate studio repairs and vendor support.",
+  "topicAr": "دقائق المبني للمجهول والسببية (have sb do / get sb to do / being + PP / need -ing)",
+  "shortTopicEn": "Advanced Passive & Causative",
+  "shortTopicAr": "دقائق المجهول والسببية المتقدمة",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Iman",
+      "roleEn": "Production Coordinator",
+      "roleAr": "منسقة إنتاج",
+      "voice": "iris",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Sami",
+      "roleEn": "Audio Engineer",
+      "roleAr": "مهندس صوت",
+      "voice": "odysseus",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Badr",
+      "roleEn": "Camera Technician",
+      "roleAr": "فني كاميرا",
+      "voice": "mars",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    },
+    {
+      "id": "D",
+      "name": "Claire",
+      "roleEn": "Studio Manager",
+      "roleAr": "مديرة استوديو",
+      "voice": "juno",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b2-13-t1",
+      "speaker": "A",
+      "text": "Good morning, everyone. Before next Monday's shoot, let's clear every repair item on our studio list.",
+      "translationAr": "صباح الخير جميعاً. قبل تصوير الإثنين القادم لنُنهِ كل بند صيانة في قائمة الاستوديو."
+    },
+    {
+      "id": "b2-13-t2",
+      "speaker": "B",
+      "text": "Good timing—boom mic two definitely needs adjusting; it keeps picking up a faint floor hum.",
+      "translationAr": "توقيت ممتاز—الميكروفون المعلّق الثاني يحتاج قطعاً إلى ضبط؛ إنه يلتقط طنيناً خفيفاً من الأرضية."
+    },
+    {
+      "id": "b2-13-t3",
+      "speaker": "C",
+      "text": "And camera B's tripod lock got jammed during Friday's location move—I couldn't fold the left leg.",
+      "translationAr": "وقفل حامل الكاميرا الثانية انحشر أثناء نقل موقع التصوير يوم الجمعة—لم أستطع طيّ الرجل اليسرى."
+    },
+    {
+      "id": "b2-13-t4",
+      "speaker": "D",
+      "text": "Oh, good catch. Iman, please have the vendor inspect both the mixer console and the floor cables tomorrow.",
+      "translationAr": "ملاحظة ممتازة. إيمان، من فضلكِ اطلبي من المورد فحص وحدة المزج وكابلات الأرضية غداً."
+    },
+    {
+      "id": "b2-13-t5",
+      "speaker": "A",
+      "text": "Will do—and I'll try to get the vendor to extend our lens warranty by six extra months for free.",
+      "translationAr": "سأفعل—وسأحاول إقناع المورد بتمديد ضمان العدسات ستة أشهر إضافية مجاناً."
+    },
+    {
+      "id": "b2-13-t6",
+      "speaker": "B",
+      "text": "Wait, remember how our soundproof panels need cleaning too? Dust built up behind the acoustic foam.",
+      "translationAr": "انتظروا، هل تتذكرون أن ألواح العزل الصوتي تحتاج للتنظيف أيضاً؟ تراكم الغبار خلف الإسفنج العازل."
+    },
+    {
+      "id": "b2-13-t7",
+      "speaker": "C",
+      "text": "Speaking of dust, I hate being rushed on lens prep—let's reserve an extra quiet hour Sunday.",
+      "translationAr": "وبالحديث عن الغبار، أكره أن أُستعجَل أثناء تجهيز العدسات—لنحجز ساعة هادئة إضافية يوم الأحد."
+    },
+    {
+      "id": "b2-13-t8",
+      "speaker": "D",
+      "text": "Completely fair! Freelancers really appreciate being consulted before we lock Sunday call sheets.",
+      "translationAr": "عادل تماماً! يقدّر المتعاونون المستقلون حقاً استشارتهم قبل اعتماد جداول حضور الأحد."
+    },
+    {
+      "id": "b2-13-t9",
+      "speaker": "A",
+      "text": "Also, I got my courier pass rejected at the loading dock yesterday, so deliveries got delayed two hours.",
+      "translationAr": "كما رُفض تصريح الساعي الخاص بي عند رصيف التحميل أمس، فتأخرت التوصيلات ساعتين."
+    },
+    {
+      "id": "b2-13-t10",
+      "speaker": "B",
+      "text": "Let's have security update the visitor roster today so drivers expect to be cleared without waiting.",
+      "translationAr": "لنطلب من الأمن تحديث قائمة الزوار اليوم كي يتوقع السائقون المرور دون انتظار."
+    },
+    {
+      "id": "b2-13-t11",
+      "speaker": "C",
+      "text": "Oh, and the overhead rail lighting wants checking too—one dimmer slider flickers past seventy percent.",
+      "translationAr": "أوه، وإضاءة السكة العلوية تحتاج للفحص أيضاً—فأحد منزلقات التعتيم يومض بعد سبعين بالمئة."
+    },
+    {
+      "id": "b2-13-t12",
+      "speaker": "D",
+      "text": "Good eye, Badr. I'll get the licensed electrician to replace that dimmer switch before Friday afternoon.",
+      "translationAr": "عين دقيقة يا بدر. سأطلب من الكهربائي المرخص استبدال مفتاح التعتيم ذاك قبل عصر الجمعة."
+    },
+    {
+      "id": "b2-13-t13",
+      "speaker": "A",
+      "text": "Should we also have an external colorist calibrate the two editing monitors while she's here?",
+      "translationAr": "هل نطلب أيضاً من مختص ألوان خارجي معايرة شاشتي المونتاج أثناء وجودها هنا؟"
+    },
+    {
+      "id": "b2-13-t14",
+      "speaker": "B",
+      "text": "Yes—directors dislike being surprised by shifted skin tones during final client screenings.",
+      "translationAr": "نعم—يكره المخرجون أن يُفاجؤوا بتغير درجات ألوان البشرة أثناء العروض النهائية للعملاء."
+    },
+    {
+      "id": "b2-13-t15",
+      "speaker": "C",
+      "text": "Just don't forget to notify our lighting assistant—nobody wants to be left off the revised crew email.",
+      "translationAr": "لا تنسَي فقط إبلاغ مساعد الإضاءة—لا أحد يريد أن يُستبعد من بريد الطاقم المعدّل."
+    },
+    {
+      "id": "b2-13-t16",
+      "speaker": "D",
+      "text": "Of course, everyone on the shoot expects to be notified forty-eight hours in advance.",
+      "translationAr": "بالطبع، يتوقع كل مشارك في التصوير أن يُبلّغ قبل ثمانٍ وأربعين ساعة."
+    },
+    {
+      "id": "b2-13-t17",
+      "speaker": "A",
+      "text": "I'll also get the rental house to drop off two spare tripod plates in case Friday's repair runs late.",
+      "translationAr": "سأقنع شركة التأجير أيضاً بتوصيل قاعدتي حامل احتياطيتين تحسباً لتأخر إصلاح الجمعة."
+    },
+    {
+      "id": "b2-13-t18",
+      "speaker": "B",
+      "text": "Smart backup! Yesterday the spare battery charger got misplaced until someone checked the green case.",
+      "translationAr": "احتياطي ذكي! أمس فُقد شاحن البطارية الاحتياطي في مكانه الخطأ حتى فحص أحدهم الحقيبة الخضراء."
+    },
+    {
+      "id": "b2-13-t19",
+      "speaker": "C",
+      "text": "I'll label every green case tonight—clearly our storage shelves need reorganizing too.",
+      "translationAr": "سأضع ملصقات على كل حقيبة خضراء الليلة—من الواضح أن رفوف التخزين تحتاج لإعادة ترتيب أيضاً."
+    },
+    {
+      "id": "b2-13-t20",
+      "speaker": "D",
+      "text": "Thanks, team! With those fixes lined up, Monday's studio shoot will run like clockwork.",
+      "translationAr": "شكراً أيها الفريق! مع ترتيب هذه الإصلاحات سيسير تصوير الإثنين في الاستوديو كالساعة."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Delegate tasks precisely with 'have/get someone', use passive -ing/infinitive forms, and express repairs with 'need -ing'.",
+    "roleAr": "تُستخدم لتفويض المهام بدقة وصياغة الجراند والمصدر المجهولين والتعبير عن حاجة الشيء للإصلاح.",
+    "topicEn": "Advanced Passive & Causative Nuances",
+    "topicAr": "دقائق المبني للمجهول والسببية (have sb do / get sb to do / being + PP / need -ing)",
+    "patternFormula": "have + person + base verb (NO to) | get + person + TO + base verb | get + obj + PP (accident/informal) | being + PP (passive gerund) | to be + PP (passive inf.) | need/want + verb-ing",
+    "explanationAr": "أدق قواعد السببية والمجهول في B2: (1) تفويض شخص: have + شخص + مصدر مجرد بدون to (have the vendor inspect / have security update)، مقابل get + شخص + TO + مصدر (بمعنى إقناع/ترتيب: get the vendor TO extend / get the electrician TO replace). (2) المجهول مع الحوادث أو العامية: get + تصريف ثالث (got jammed / got delayed / got misplaced). (3) المبني للمجهول للجراند والمصدر: appreciate / hate / dislike + being + PP (appreciate being consulted)، وexpect / want + to be + PP (expects to be notified). (4) دلالة المجهول المختصرة: need / want + verb-ing تساوي need to be + PP (needs adjusting = needs to be adjusted).",
+    "explanationEn": "High-precision B2 passive and causative tools: (1) Delegating a person: 'have + person + BARE verb' (have the vendor inspect) vs. 'get + person + TO + verb' (get the vendor TO extend — persuasion/arranging). (2) Informal/accidental passive: 'get + PP' (got jammed, got delayed). (3) Passive gerund ('being + PP': appreciate being consulted) vs. passive infinitive ('to be + PP': expect to be notified). (4) Passive shortcut: 'need / want + verb-ing' = 'need to be + PP' (needs adjusting).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "needs adjusting",
+        "noteAr": "need + verb-ing تحمل معنى مبنياً للمجهول (= needs to be adjusted).",
+        "noteEn": "'Needs adjusting' carries passive meaning (= needs to be adjusted)."
+      },
+      {
+        "segmentIndex": 3,
+        "highlight": "have the vendor inspect",
+        "noteAr": "مع have + شخص يُحذف to وجوباً ويأتي المصدر المجرد (inspect).",
+        "noteEn": "'Have + person' takes the bare verb directly with NO 'to'."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "get the vendor to extend",
+        "noteAr": "مع get + شخص يجب وضع to قبل المصدر (to extend).",
+        "noteEn": "'Get + person' always requires 'to' + base verb (to extend)."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "appreciate being consulted",
+        "noteAr": "بعد appreciate نستخدم جراند مبنياً للمجهول (being + PP).",
+        "noteEn": "Passive gerund after appreciate: being + past participle."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "boom mic",
+      "ipa": "/buːm maɪk/",
+      "meaningEn": "a directional microphone mounted on a long overhead pole",
+      "meaningAr": "ميكروفون معلّق على ذراع",
+      "wordType": "noun phrase",
+      "example": "Boom mic two kept picking up a floor hum."
+    },
+    {
+      "chunk": "faint floor hum",
+      "ipa": "/feɪnt flɔːr hʌm/",
+      "meaningEn": "a soft steady low buzzing noise traveling through the floor",
+      "meaningAr": "طنين خفيف من الأرضية",
+      "wordType": "noun phrase",
+      "example": "The engineer traced the faint floor hum to loose cables."
+    },
+    {
+      "chunk": "mixer console",
+      "ipa": "/ˈmɪksər ˈkɑːnsoʊl/",
+      "meaningEn": "the control board balancing studio microphone audio levels",
+      "meaningAr": "وحدة مزج الصوت",
+      "wordType": "noun phrase",
+      "example": "The vendor will inspect the mixer console tomorrow."
+    },
+    {
+      "chunk": "acoustic foam",
+      "ipa": "/əˈkuːstɪk foʊm/",
+      "meaningEn": "soft ridged wall padding that absorbs room echo",
+      "meaningAr": "الإسفنج العازل للصوت",
+      "wordType": "noun phrase",
+      "example": "Dust gathered behind the studio's acoustic foam."
+    },
+    {
+      "chunk": "call sheets",
+      "ipa": "/kɔːl ʃiːts/",
+      "meaningEn": "daily schedules telling cast and crew when to arrive",
+      "meaningAr": "جداول حضور طاقم التصوير",
+      "wordType": "noun phrase",
+      "example": "Crew appreciate input before locking call sheets."
+    },
+    {
+      "chunk": "dimmer slider",
+      "ipa": "/ˈdɪmər ˈslaɪdər/",
+      "meaningEn": "a sliding control that smoothly adjusts lamp brightness",
+      "meaningAr": "منزلق تعتيم الإضاءة",
+      "wordType": "noun phrase",
+      "example": "One dimmer slider flickers past seventy percent."
+    },
+    {
+      "chunk": "colorist",
+      "ipa": "/ˈkʌlərɪst/",
+      "meaningEn": "a specialist who balances visual color tones in video",
+      "meaningAr": "مختص تصحيح الألوان",
+      "wordType": "noun",
+      "example": "An external colorist will calibrate both monitors."
+    },
+    {
+      "chunk": "client screenings",
+      "ipa": "/ˈklaɪənt ˈskriːnɪŋz/",
+      "meaningEn": "private preview viewings showing near-final video to clients",
+      "meaningAr": "عروض المعاينة للعملاء",
+      "wordType": "noun phrase",
+      "example": "Bad monitors ruin colors during client screenings."
+    },
+    {
+      "chunk": "tripod plates",
+      "ipa": "/ˈtraɪpɑːd pleɪts/",
+      "meaningEn": "quick-release metal mounts locking cameras onto stands",
+      "meaningAr": "قواعد تثبيت الحامل الثلاثي",
+      "wordType": "noun phrase",
+      "example": "Iman requested two spare tripod plates."
+    },
+    {
+      "chunk": "run like clockwork",
+      "ipa": "/rʌn laɪk ˈklɑːkwɜːrk/",
+      "meaningEn": "operate smoothly, reliably, and right on time",
+      "meaningAr": "يسير بانتظام ودقة متناهية",
+      "wordType": "idiom",
+      "example": "Prep work ensures Monday's shoot runs like clockwork."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b2-13-q1",
+      "questionEn": "What is wrong with boom mic two?",
+      "questionAr": "ما المشكلة في الميكروفون المعلّق الثاني؟",
+      "options": [
+        "Its cable is missing",
+        "It keeps picking up a faint floor hum",
+        "Its battery exploded",
+        "It fell off the ceiling"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "أوضح سامي أن الميكروفون المعلّق الثاني يلتقط طنيناً خفيفاً من الأرضية ويحتاج لضبط.",
+      "explanationEn": "Sami says boom mic two needs adjusting because it picks up a faint floor hum."
+    },
+    {
+      "id": "b2-13-q2",
+      "questionEn": "Who asks Iman to have the vendor inspect the mixer console and floor cables?",
+      "questionAr": "من تطلب من إيمان أن تكلف المورد بفحص وحدة المزج وكابلات الأرضية؟",
+      "options": [
+        "Sami",
+        "Badr",
+        "Claire, the studio manager",
+        "The colorist"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "كلير مديرة الاستوديو هي التي طلبت من إيمان استدعاء المورد غداً.",
+      "explanationEn": "Claire instructs Iman to have the vendor inspect both items tomorrow."
+    },
+    {
+      "id": "b2-13-q3",
+      "questionEn": "How far in advance does every shoot member expect to be notified of updates?",
+      "questionAr": "كم ساعة قبل الموعد يتوقع كل عضو بالطاقم أن يُبلّغ بالتحديثات؟",
+      "options": [
+        "Six hours",
+        "Twelve hours",
+        "Twenty-four hours",
+        "Forty-eight hours"
+      ],
+      "correctIndex": 3,
+      "explanationAr": "قالت كلير إن الجميع يتوقع أن يُبلّغ قبل ثمانٍ وأربعين ساعة.",
+      "explanationEn": "Claire states everyone on the shoot expects to be notified forty-eight hours in advance."
+    },
+    {
+      "id": "b2-13-q4",
+      "questionEn": "Why does Iman request two spare tripod plates from the rental house?",
+      "questionAr": "لماذا تطلب إيمان قاعدتي حامل احتياطيتين من شركة التأجير؟",
+      "options": [
+        "To sell them to a freelancer",
+        "In case Friday's repair runs late",
+        "Because Badr lost all plates",
+        "To mount extra microphones"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "طلبت إيمان القطعتين الاحتياطيتين تحسباً لأن يتأخر إصلاح الجمعة.",
+      "explanationEn": "She requests spare tripod plates in case Friday's repair runs late."
+    },
+    {
+      "id": "b2-13-q5",
+      "questionEn": "Choose the grammatically correct contrast between 'have' and 'get' with a person:",
+      "questionAr": "اختر الجملة الصحيحة التي تفرّق بين have وget مع الشخص:",
+      "options": [
+        "We had the vendor to inspect it and got him extend the warranty.",
+        "We had the vendor inspect it and got him to extend the warranty.",
+        "We had the vendor inspecting it and got him extending the warranty.",
+        "We got the vendor inspect it and had him to extend the warranty."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "مع have + شخص نحذف to، ومع get + شخص يجب إثبات to قبل المصدر.",
+      "explanationEn": "Use 'have + person + bare verb' vs. 'get + person + TO + base verb'.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-13-q6",
+      "questionEn": "Complete the passive gerund: Freelancers really appreciate ___ before we lock call sheets.",
+      "questionAr": "أكمل الجراند المجهول: Freelancers really appreciate ___ before we lock call sheets.",
+      "options": [
+        "to consult",
+        "being consulted",
+        "consult",
+        "be consulted"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الفعل appreciate يتبعه جراند، وفي المجهول تكون الصيغة being + التصريف الثالث.",
+      "explanationEn": "'Appreciate' takes a gerund; its passive form is 'being consulted'.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-13-q7",
+      "questionEn": "What does 'The microphone needs adjusting' mean?",
+      "questionAr": "ماذا تعني جملة 'The microphone needs adjusting'؟",
+      "options": [
+        "The microphone can adjust itself.",
+        "The microphone needs to be adjusted.",
+        "Someone already adjusted the microphone.",
+        "Nobody should adjust the microphone."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "تركيب need + verb-ing يحمل دلالة المبني للمجهول (= needs to be adjusted).",
+      "explanationEn": "'Need + verb-ing' has passive meaning: needs to be adjusted.",
+      "testsGrammar": true
+    }
+  ]
+}

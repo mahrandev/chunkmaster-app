@@ -1,0 +1,398 @@
+{
+  "id": "b2-listening-11",
+  "level": "B2",
+  "orderInLevel": 11,
+  "titleAr": "مراجعة إدارة المخاطر بعد تدارك أزمة تقنية",
+  "titleEn": "Conducting a Post-Incident Risk Briefing",
+  "scenarioAr": "يجتمع مهندس النظم كريم وقائدة الأمن ياسمين ومطور السحابة إلياس ومستشارة المخاطر د. رشا بعد تدارك عطل أمني كاد يوقف نظام الدفع. يحللون ما كان سيحدث لولا التدخل السريع، ويصوغون قواعد الطوارئ الرسمية بدون تكرار if.",
+  "scenarioEn": "Systems engineer Karim, security lead Yasmin, cloud developer Elias, and risk consultant Dr. Rasha hold a post-incident briefing after averting a major payment-gateway outage. They examine what would have happened without quick backups and draft formal response rules using inverted conditionals.",
+  "shortScenarioAr": "يحلل كريم وياسمين وإلياس ود. رشا كيف تفادوا أزمة أمنية بنجاح.",
+  "shortScenarioEn": "Karim, Yasmin, Elias, and Dr. Rasha debrief how they averted a major outage.",
+  "topicAr": "الشرط المقلوب بدون if والبدائل الشرطية المتقدمة (Had we / Were they to / But for)",
+  "shortTopicEn": "Inverted Conditionals",
+  "shortTopicAr": "الشرط المقلوب والبدائل المتقدمة",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Karim",
+      "roleEn": "Systems Engineer",
+      "roleAr": "مهندس نظم",
+      "voice": "draco",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Yasmin",
+      "roleEn": "Security Lead",
+      "roleAr": "قائدة الأمن السيبراني",
+      "voice": "helena",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Elias",
+      "roleEn": "Cloud Developer",
+      "roleAr": "مطور سحابة",
+      "voice": "arcas",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    },
+    {
+      "id": "D",
+      "name": "Dr. Rasha",
+      "roleEn": "Risk Consultant",
+      "roleAr": "مستشارة مخاطر",
+      "voice": "theia",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b2-11-t1",
+      "speaker": "A",
+      "text": "Thanks for assembling quickly. Had we not caught that expired certificate at six, payments would have stopped.",
+      "translationAr": "شكراً لتجمعكم السريع. لولا أننا رصدنا تلك الشهادة المنتهية في السادسة لتوقفت المدفوعات."
+    },
+    {
+      "id": "b2-11-t2",
+      "speaker": "B",
+      "text": "Absolutely. But for Elias's automated alert script, nobody would have woken up until customer calls flooded in.",
+      "translationAr": "بكل تأكيد. لولا نص التنبيه الآلي الذي كتبه إلياس لما استيقظ أحد حتى تتدفق مكالمات العملاء."
+    },
+    {
+      "id": "b2-11-t3",
+      "speaker": "C",
+      "text": "Honestly, had I known the renewal email went to spam, I would have escalated it last Tuesday.",
+      "translationAr": "بصراحة، لو كنت أعلم أن بريد التجديد ذهب للرسائل المزعجة لرفعتُ الأمر الثلاثاء الماضي."
+    },
+    {
+      "id": "b2-11-t4",
+      "speaker": "D",
+      "text": "Let's formalize the lessons carefully: should you ever spot a certificate below thirty days, notify security immediately.",
+      "translationAr": "لنصغ الدروس رسمياً بعناية: إذا رصدتم يوماً شهادة تقل عن ثلاثين يوماً، أبلغوا الأمن فوراً."
+    },
+    {
+      "id": "b2-11-t5",
+      "speaker": "A",
+      "text": "Agreed. What if another vendor certificate expires over a long holiday weekend?",
+      "translationAr": "متفق. ماذا لو انتهت صلاحية شهادة مورد آخر خلال عطلة نهاية أسبوع طويلة؟"
+    },
+    {
+      "id": "b2-11-t6",
+      "speaker": "B",
+      "text": "Were a third-party gateway to fail then, our backup processor would take over within ninety seconds.",
+      "translationAr": "لو تعطلت بوابة طرف ثالث حينها، لتولى معالجنا الاحتياطي الأمر خلال تسعين ثانية."
+    },
+    {
+      "id": "b2-11-t7",
+      "speaker": "C",
+      "text": "Wait—without a shared staging mirror, testing those failovers monthly stays painfully slow.",
+      "translationAr": "انتظروا—بدون بيئة اختبار تجريبية مشتركة يظل اختبار التحويلات الاحتياطية شهرياً بطيئاً جداً."
+    },
+    {
+      "id": "b2-11-t8",
+      "speaker": "D",
+      "text": "Fair point. Suppose the board approved twenty thousand dollars—could we automate mirror resets right away?",
+      "translationAr": "نقطة عادلة. لنفترض أن المجلس وافق على عشرين ألف دولار—هل يمكننا أتمتة إعادة ضبط البيئة فوراً؟"
+    },
+    {
+      "id": "b2-11-t9",
+      "speaker": "A",
+      "text": "Yes, within three sprints! Were I in charge of the Q1 budget, I'd fund that mirror before anything else.",
+      "translationAr": "نعم، خلال ثلاث دورات عمل! لو كنت مسؤولاً عن ميزانية الربع الأول لموّلتُ تلك البيئة قبل أي شيء آخر."
+    },
+    {
+      "id": "b2-11-t10",
+      "speaker": "B",
+      "text": "Same here. Had we run one full failover drill in April, this morning's panic would never have occurred.",
+      "translationAr": "وأنا أيضاً. لو كنا أجرينا تجربة تحويل كاملة في أبريل لما حدث ذعر هذا الصباح أبداً."
+    },
+    {
+      "id": "b2-11-t11",
+      "speaker": "C",
+      "text": "Also, I'm fixing the shared mailbox filter. Should the finance team need escalation contacts, they'll be pinned upstairs.",
+      "translationAr": "كما أنني أصلح مرشح البريد المشترك. وإذا احتاج فريق المالية جهات تصعيد، فستكون مثبتة بالأعلى."
+    },
+    {
+      "id": "b2-11-t12",
+      "speaker": "D",
+      "text": "Smart! Remember, in our written policy, avoid blaming individuals—but for clear teamwork, losses could have been severe.",
+      "translationAr": "ذكي! تذكروا في سياستنا المكتوبة تجنب لوم الأفراد—فلولا العمل الجماعي الواضح لكانت الخسائر جسيمة."
+    },
+    {
+      "id": "b2-11-t13",
+      "speaker": "A",
+      "text": "Wait—should any auditor ask why alerts weren't routed to Slack earlier, do we show them the patch date?",
+      "translationAr": "لحظة—لو سأل أي مدقق لماذا لم تُوجّه التنبيهات إلى سلاك مبكراً، هل نريه تاريخ التحديث؟"
+    },
+    {
+      "id": "b2-11-t14",
+      "speaker": "B",
+      "text": "Yes, full transparency builds trust. Had we not saved the raw logs, explaining the timeline would be much harder.",
+      "translationAr": "نعم، الشفافية الكاملة تبني الثقة. لولا أننا حفظنا السجلات الخام لكان شرح التسلسل الزمني أصعب بكثير."
+    },
+    {
+      "id": "b2-11-t15",
+      "speaker": "C",
+      "text": "Agreed! Let's also mirror alerts via SMS in case headquarters Wi-Fi drops during an incident.",
+      "translationAr": "متفق! ولنكرر التنبيهات عبر الرسائل النصية أيضاً تحسباً لانقطاع شبكة المقر أثناء أي حادث."
+    },
+    {
+      "id": "b2-11-t16",
+      "speaker": "D",
+      "text": "Were every department to adopt this calm post-mortem habit, our operational risk score would drop sharply.",
+      "translationAr": "لو اعتمد كل قسم عادة المراجعة الهادئة هذه لانخفض مؤشر المخاطر التشغيلية لدينا بشدة."
+    },
+    {
+      "id": "b2-11-t17",
+      "speaker": "A",
+      "text": "I'll draft the updated risk charter this afternoon so the executive committee can review it Monday.",
+      "translationAr": "سأعد مسودة ميثاق المخاطر المحدّث بعد الظهر كي تراجعها اللجنة التنفيذية الإثنين."
+    },
+    {
+      "id": "b2-11-t18",
+      "speaker": "B",
+      "text": "And I'll attach the vendor escalation numbers plus the ninety-second backup diagram.",
+      "translationAr": "وسأرفق أرقام تصعيد الموردين ومخطط النسخة الاحتياطية خلال تسعين ثانية."
+    },
+    {
+      "id": "b2-11-t19",
+      "speaker": "C",
+      "text": "Without this morning's close call, we probably would have left those spam filters untouched all year.",
+      "translationAr": "ولولا الموقف الحرج هذا الصباح لربما تركنا مرشحات البريد المزعج دون لمس طوال العام."
+    },
+    {
+      "id": "b2-11-t20",
+      "speaker": "D",
+      "text": "Well put, Elias—now let's turn a lucky save into a rock-solid permanent safeguard!",
+      "translationAr": "أحسنتَ قولاً يا إلياس—والآن لنحوّل هذا الإنقاذ المحظوظ إلى ضمانة دائمة راسخة!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Replace 'if' with formal inverted clauses and 'but for / without' phrases for authoritative writing and briefings.",
+    "roleAr": "تُستخدم للاستغناء عن if بأسلوب رسمي راقٍ بالقلب النحوي وعبارات الاستثناء مثل but for.",
+    "topicEn": "Inverted & Alternative Conditionals",
+    "topicAr": "الشرط المقلوب بدون if والبدائل الشرطية المتقدمة (Had we / Were they to / But for)",
+    "patternFormula": "Type 1: Should + S + base verb | Type 2: Were + S + to + base verb (or Were I) | Type 3: Had + S + PP | Negative: Had S NOT + PP (NEVER Hadn't S) | But for / Without + noun",
+    "explanationAr": "الشرط المقلوب يرفع مستوى أسلوبك في B2 بحذف if وتقديم الفعل المساعد: (1) الأولى: Should + فاعل + مصدر (Should you ever spot...). (2) الثانية: Were + فاعل + to + مصدر (Were a gateway to fail... / Were I in charge...). (3) الثالثة: Had + فاعل + تصريف ثالث (Had we run one drill...). **تحذير حاسم في النفي:** نضع not بعد الفاعل دائماً ولا نختصر Hadn't أبداً في البداية! (Had we NOT caught — خطأ فادح: Hadn't we caught!). (4) البدائل: But for / Without + اسم (But for Elias's script = If it hadn't been for...).",
+    "explanationEn": "Formal B2 conditionals drop 'if' and invert the auxiliary: (1) First: Should + subject + base verb. (2) Second: Were + subject + TO + base verb (or 'Were I...'). (3) Third: Had + subject + past participle. CRITICAL NEGATIVE RULE: put 'not' AFTER the subject (Had we NOT caught — NEVER 'Hadn't we caught!'). (4) Alternatives: 'But for / Without' + noun phrase, or 'Suppose + past'.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "Had we not caught",
+        "noteAr": "في الشرط المقلوب المنفي يأتي not بعد الفاعل (ويُمنع Hadn't we caught).",
+        "noteEn": "Negative inverted third conditional places 'not' after the subject—never 'Hadn't we'."
+      },
+      {
+        "segmentIndex": 1,
+        "highlight": "But for Elias's automated alert script",
+        "noteAr": "But for + عبارة اسمية تعني 'لولا' وتعوّض جملة شرطية كاملة.",
+        "noteEn": "'But for' + noun phrase replaces 'if it had not been for'."
+      },
+      {
+        "segmentIndex": 3,
+        "highlight": "should you ever spot",
+        "noteAr": "الشرطية الأولى المقلوبة الرسمية: Should + فاعل + مصدر مجرد.",
+        "noteEn": "Inverted first conditional: Should + subject + base verb."
+      },
+      {
+        "segmentIndex": 5,
+        "highlight": "Were a third-party gateway to fail",
+        "noteAr": "الشرطية الثانية المقلوبة مع فعل حركة تتطلب to قبل المصدر (to fail).",
+        "noteEn": "Inverted second conditional requires 'to' before action verbs: Were + S + to + verb."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "expired certificate",
+      "ipa": "/ɪkˈspaɪərd sərˈtɪfɪkət/",
+      "meaningEn": "a digital security key that passed its valid end date",
+      "meaningAr": "شهادة أمان منتهية الصلاحية",
+      "wordType": "noun phrase",
+      "example": "An expired certificate nearly stopped all payments."
+    },
+    {
+      "chunk": "flooded in",
+      "ipa": "/ˈflʌdɪd ɪn/",
+      "meaningEn": "arrived suddenly in very large numbers",
+      "meaningAr": "تدفّقت بأعداد كبيرة",
+      "wordType": "phrasal verb",
+      "example": "Customer calls would have flooded in by sunrise."
+    },
+    {
+      "chunk": "third-party gateway",
+      "ipa": "/ˌθɜːrd ˈpɑːrti ˈɡeɪtweɪ/",
+      "meaningEn": "an external company's payment-processing bridge",
+      "meaningAr": "بوابة دفع خارجية",
+      "wordType": "noun phrase",
+      "example": "The backup handles a failed third-party gateway."
+    },
+    {
+      "chunk": "backup processor",
+      "ipa": "/ˈbækʌp ˈprɑːsesər/",
+      "meaningEn": "a secondary payment service ready to take over automatically",
+      "meaningAr": "معالج دفع احتياطي",
+      "wordType": "noun phrase",
+      "example": "Their backup processor activates in ninety seconds."
+    },
+    {
+      "chunk": "staging mirror",
+      "ipa": "/ˈsteɪdʒɪŋ ˈmɪrər/",
+      "meaningEn": "a safe test copy matching the real production system",
+      "meaningAr": "بيئة اختبار مطابقة للإنتاج",
+      "wordType": "noun phrase",
+      "example": "A staging mirror speeds up monthly failover drills."
+    },
+    {
+      "chunk": "failover drill",
+      "ipa": "/ˈfeɪloʊvər drɪl/",
+      "meaningEn": "a practice test switching smoothly to a backup system",
+      "meaningAr": "تجربة التحويل الاحتياطي",
+      "wordType": "noun phrase",
+      "example": "Regular failover drills prevent morning panic."
+    },
+    {
+      "chunk": "escalation contacts",
+      "ipa": "/ˌeskəˈleɪʃən ˈkɑːntækts/",
+      "meaningEn": "senior staff to call when an urgent problem grows",
+      "meaningAr": "جهات التصعيد العاجل",
+      "wordType": "noun phrase",
+      "example": "Pin escalation contacts clearly for the finance team."
+    },
+    {
+      "chunk": "raw logs",
+      "ipa": "/rɔː lɔːɡz/",
+      "meaningEn": "unedited system event records showing exact timestamps",
+      "meaningAr": "السجلات التقنية الخام",
+      "wordType": "noun phrase",
+      "example": "Raw logs proved exactly how the team reacted."
+    },
+    {
+      "chunk": "close call",
+      "ipa": "/kloʊs kɔːl/",
+      "meaningEn": "a risky situation where disaster was narrowly avoided",
+      "meaningAr": "موقف حرج تم تفاديه بصعوبة",
+      "wordType": "idiom",
+      "example": "That close call pushed them to fix spam filters."
+    },
+    {
+      "chunk": "permanent safeguard",
+      "ipa": "/ˈpɜːrmənənt ˈseɪfɡɑːrd/",
+      "meaningEn": "a lasting protection built to stop future failures",
+      "meaningAr": "ضمانة حماية دائمة",
+      "wordType": "noun phrase",
+      "example": "They turned a lucky catch into a permanent safeguard."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b2-11-q1",
+      "questionEn": "Why did Elias not escalate the certificate renewal email earlier?",
+      "questionAr": "لماذا لم يرفع إلياس بريد تجديد الشهادة في وقت أبكر؟",
+      "options": [
+        "He was on vacation",
+        "The renewal email went to spam",
+        "He deleted the mailbox",
+        "Security asked him to wait"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال إلياس إنه لو كان يعلم أن البريد ذهب لمجلد الرسائل المزعجة لرفع الأمر الثلاثاء الماضي.",
+      "explanationEn": "Elias says the renewal email went to spam without him knowing."
+    },
+    {
+      "id": "b2-11-q2",
+      "questionEn": "Who wrote the automated alert script that saved the morning?",
+      "questionAr": "من كتب نص التنبيه الآلي الذي أنقذ الموقف صباحاً؟",
+      "options": [
+        "Karim",
+        "Yasmin",
+        "Elias, the cloud developer",
+        "Dr. Rasha"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قالت ياسمين إن لولا نص التنبيه الآلي لإلياس لما استيقظ أحد.",
+      "explanationEn": "Yasmin credits Elias's automated alert script for waking the team up."
+    },
+    {
+      "id": "b2-11-q3",
+      "questionEn": "How fast would the backup processor take over if a third-party gateway failed?",
+      "questionAr": "بأي سرعة سيتولى المعالج الاحتياطي المهمة لو تعطلت بوابة دفع خارجية؟",
+      "options": [
+        "Fifteen seconds",
+        "Ninety seconds",
+        "Ten minutes",
+        "One hour"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "أوضحت ياسمين أن المعالج الاحتياطي يتولى الأمر خلال تسعين ثانية.",
+      "explanationEn": "Yasmin states the backup processor takes over within ninety seconds."
+    },
+    {
+      "id": "b2-11-q4",
+      "questionEn": "What policy rule does Dr. Rasha remind the team to keep in the written report?",
+      "questionAr": "ما القاعدة التي ذكّرتهم بها د. رشا في التقرير المكتوب؟",
+      "options": [
+        "Hide the raw logs from auditors",
+        "Avoid blaming individuals",
+        "Cancel monthly staging tests",
+        "Fire the third-party vendor"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "نصحت د. رشا بتجنب لوم الأفراد والتركيز على العمل الجماعي والضمانات الدائمة.",
+      "explanationEn": "Dr. Rasha reminds them to avoid blaming individuals in the written policy."
+    },
+    {
+      "id": "b2-11-q5",
+      "questionEn": "Choose the grammatically correct negative inverted conditional:",
+      "questionAr": "اختر الجملة الصحيحة للشرط المقلوب المنفي:",
+      "options": [
+        "Hadn't we caught that error, payments would have stopped.",
+        "Had we not caught that error, payments would have stopped.",
+        "If had we not caught that error, payments would have stopped.",
+        "Had not we caught that error, payments would have stopped."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "في الشرط المقلوب المنفي يُمنع اختصار Hadn't؛ الصيغة الصحيحة: Had + فاعل + not + تصريف ثالث.",
+      "explanationEn": "Never start an inverted conditional with 'Hadn't'—use 'Had we not caught'.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-11-q6",
+      "questionEn": "Complete the formal second conditional: ___ a gateway to fail, backups would activate.",
+      "questionAr": "أكمل الشرطية الثانية المقلوبة: ___ a gateway to fail, backups would activate.",
+      "options": [
+        "Were",
+        "Had",
+        "Did",
+        "Should"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "نستخدم Were + فاعل + to + مصدر للشرطية الثانية المقلوبة (Were a gateway to fail).",
+      "explanationEn": "Inverted second conditionals follow the pattern: Were + subject + to + verb.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-11-q7",
+      "questionEn": "Which phrase correctly replaces 'If it hadn't been for Elias's script'?",
+      "questionAr": "أي عبارة تحل محل 'If it hadn't been for Elias's script' بشكل صحيح؟",
+      "options": [
+        "But for Elias's script",
+        "Unless Elias's script",
+        "Had Elias's script",
+        "Should Elias's script"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "But for + اسم تعني 'لولا' وتحل محل If it hadn't been for.",
+      "explanationEn": "'But for' + noun phrase cleanly replaces 'If it hadn't been for'.",
+      "testsGrammar": true
+    }
+  ]
+}

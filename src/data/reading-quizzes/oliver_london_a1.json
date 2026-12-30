@@ -1,0 +1,146 @@
+{
+  "bookId": "oliver_london_a1",
+  "mode": "book",
+  "questions": [
+    {
+      "id": "oliver_london_a1_q1",
+      "questionEn": "What does Oliver look like?",
+      "questionAr": "كيف يبدو أوليفر؟",
+      "options": [
+        "A black cat with green eyes",
+        "An orange cat with white paws and a fluffy tail",
+        "A white cat with brown spots",
+        "A gray cat with no tail"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The text states that Oliver is a curious orange cat with four white paws and a very fluffy tail.",
+      "explanationAr": "ينص النص على أن أوليفر قطة برتقالية فضولية ذات أربع مخالب بيضاء وذيل رقيق للغاية."
+    },
+    {
+      "id": "oliver_london_a1_q2",
+      "questionEn": "What wonderful smell makes Oliver leave the house?",
+      "questionAr": "ما هي الرائحة الرائعة التي تجعل أوليفر يغادر المنزل؟",
+      "options": [
+        "Warm cinnamon bread from the bakery",
+        "Fresh fish from the market",
+        "Hot tea and cookies",
+        "Sweet strawberries"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "Warm cinnamon bread from the bakery down the street floats through the window and tempts Oliver.",
+      "explanationAr": "خبز القرفة الدافئ من المخبز الموجود في نهاية الشارع يطفو عبر النافذة ويغري أوليفر."
+    },
+    {
+      "id": "oliver_london_a1_q3",
+      "questionEn": "Where does Oliver go after leaving the bakery?",
+      "questionAr": "إلى أين يذهب أوليفر بعد مغادرة المخبز؟",
+      "options": [
+        "He climbs a tall tree",
+        "He gets on a big red double-decker bus",
+        "He runs back inside his house",
+        "He goes to the train station"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Oliver sees a big red bus stop nearby and trots quietly onto it.",
+      "explanationAr": "يرى أوليفر حافلة حمراء كبيرة تتوقف بالقرب منه ويهرول بهدوء عليها."
+    },
+    {
+      "id": "oliver_london_a1_q4",
+      "questionEn": "What animal surprises Oliver in Hyde Park?",
+      "questionAr": "ما هو الحيوان الذي يفاجئ أوليفر في هايد بارك؟",
+      "options": [
+        "A big brown dog",
+        "A loud white and brown duck",
+        "A little gray mouse",
+        "A small green frog"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "One brave duck swims closer, lets out a loud 'Quack!', and surprises Oliver.",
+      "explanationAr": "تسبح بطة شجاعة واحدة أقرب، وتطلق صوت \"كواك\" عالٍ، وتفاجئ أوليفر."
+    },
+    {
+      "id": "oliver_london_a1_q5",
+      "questionEn": "Why does Oliver go inside the bookshop?",
+      "questionAr": "لماذا يدخل أوليفر إلى مكتبة الكتب؟",
+      "options": [
+        "To buy a book",
+        "To find Mrs. Brown",
+        "To get out of the rain",
+        "To look for food"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Oliver runs quickly inside the cozy bookshop out of the rain.",
+      "explanationAr": "يرق أوليفر بسرعة داخل مكتبة الكتب المريحة هرباً من المطر."
+    },
+    {
+      "id": "oliver_london_a1_q6",
+      "questionEn": "Where does Oliver sleep in the bookshop?",
+      "questionAr": "أين ينام أوليفر في مكتبة الكتب؟",
+      "options": [
+        "On a soft red cushion beside travel books",
+        "Under the front door",
+        "On the wooden floor",
+        "Inside a cardboard box"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "He finds a soft red cushion sitting beside a low shelf of travel books and falls asleep.",
+      "explanationAr": "يجد وسادة حمراء ناعمة بجوار رف منخفض لكتب السفر ويغرق في النوم."
+    },
+    {
+      "id": "oliver_london_a1_q7",
+      "questionEn": "What is the problem when Oliver wakes up from his nap?",
+      "questionAr": "ما هي المشكلة عندما يستيقظ أوليفر من قيلولته؟",
+      "options": [
+        "He is very hungry",
+        "He is locked inside",
+        "He does not know the way home",
+        "His tail hurts"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Oliver wakes up and realizes he does not know the way home.",
+      "explanationAr": "يستيقظ أوليفر ويدرك أنه لا يعرف طريق العودة إلى البيت."
+    },
+    {
+      "id": "oliver_london_a1_q8",
+      "questionEn": "Who helps Oliver when he is lost?",
+      "questionAr": "من يساعد أوليفر عندما يضيع؟",
+      "options": [
+        "A friendly boy wearing a blue scarf",
+        "The milkman",
+        "A police officer",
+        "Mrs. Brown"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "A friendly boy wearing a blue scarf kneels down and checks Oliver's collar tag.",
+      "explanationAr": "صبي ودود يرتدي وشاحاً أزرق يركع ويتفقد بطاقة طوق أوليفر."
+    },
+    {
+      "id": "oliver_london_a1_q9",
+      "questionEn": "How does Mrs. Brown find Oliver's address?",
+      "questionAr": "كيف تجد مسز براون عنوان أوليفر؟",
+      "options": [
+        "By following his footprints",
+        "From the metal tag on his collar",
+        "By asking the baker",
+        "Through a social media post"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The boy reads the tiny silver bell and metal tag that says 'Oliver — 14 Maple Road'.",
+      "explanationAr": "يقرأ الصبي الجرس الفضي الصغير والبطاقة المعدنية التي تقول 'أوليفر - 14 شارع ميبل'."
+    },
+    {
+      "id": "oliver_london_a1_q10",
+      "questionEn": "What does Oliver decide about his big day at the end?",
+      "questionAr": "ماذا يقرر أوليفر بشأن يومه الكبير في النهاية؟",
+      "options": [
+        "He wants to run away again tomorrow",
+        "He thinks home tastes much sweeter",
+        "He never wants to ride a bus again",
+        "He prefers the park to his house"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Oliver realizes that riding buses is fun, yet home tastes much sweeter.",
+      "explanationAr": "يدرك أوليفر أن ركوب الحافلات ممتع، لكن المنزل يبدو أحلى بكثير."
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "id": "b2-listening-17",
+  "level": "B2",
+  "orderInLevel": 17,
+  "titleAr": "ذكريات السفر العائلي وعادات الزملاء الطريفة",
+  "titleEn": "Reminiscing About Family Road Trips",
+  "scenarioAr": "يجهّز الشقيقان رامي ودينا حقائب رحلة صيفية بصحبة خالهما المعلم المتقاعد نبيل. يستعيدان ذكريات الساحل القديمة ويفرقان بين الحالات الماضية الدائمة والأفعال المتكررة، كما يتبادلان تعليقات طريفة حول عادات العائلة اليومية المزعجة والمألوفة.",
+  "scenarioEn": "Siblings Rami and Dina pack the trunk for a summer drive alongside their retired uncle Nabil. Reminiscing over childhood coastal trips, they contrast lasting past states with repeated summer rituals and joke about everyone's predictable present-day habits.",
+  "shortScenarioAr": "يستعيد رامي ودينا والخال نبيل ذكريات السفر وعادات العائلة الطريفة.",
+  "shortScenarioEn": "Rami, Dina, and Uncle Nabil recall old road trips and funny family habits.",
+  "topicAr": "دقائق عادات الماضي والحاضر (would / used to / will / always + -ing)",
+  "shortTopicEn": "Past & Present Habit Nuances",
+  "shortTopicAr": "دقائق عادات الماضي والحاضر",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Rami",
+      "roleEn": "Civil Engineer",
+      "roleAr": "مهندس مدني",
+      "voice": "apollo",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Dina",
+      "roleEn": "Architect",
+      "roleAr": "مهندسة معمارية",
+      "voice": "aurora",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Uncle Nabil",
+      "roleEn": "Retired Teacher",
+      "roleAr": "معلم متقاعد",
+      "voice": "zeus",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b2-17-t1",
+      "speaker": "A",
+      "text": "Pass me the cooler, Dina! Packing this trunk reminds me how we used to own that tiny blue sedan.",
+      "translationAr": "ناوليني المبرّدة يا دينا! ترتيب صندوق السيارة يذكّرني بأننا كنا نملك تلك السيارة الزرقاء الصغيرة."
+    },
+    {
+      "id": "b2-17-t2",
+      "speaker": "B",
+      "text": "Oh, that car! Every July, Dad would pile four folding chairs on the roof before sunrise.",
+      "translationAr": "أوه، تلك السيارة! كل يوليو كان أبي يكدّس أربعة كراسٍ قابلة للطي فوق السقف قبل شروق الشمس."
+    },
+    {
+      "id": "b2-17-t3",
+      "speaker": "C",
+      "text": "And we used to live only two blocks from the old highway entrance—no GPS needed back then.",
+      "translationAr": "وكنا نسكن على بُعد شارعين فقط من مدخل الطريق السريع القديم—لم نكن نحتاج إلى خرائط آنذاك."
+    },
+    {
+      "id": "b2-17-t4",
+      "speaker": "A",
+      "text": "Right! Wait—do you remember how you'd always stop at that dusty orchard stand for cold peaches?",
+      "translationAr": "صحيح! لحظة—هل تتذكر كيف كنت تتوقف دائماً عند كشك البستان المغبّر ذاك لشراء الخوخ البارد؟"
+    },
+    {
+      "id": "b2-17-t5",
+      "speaker": "C",
+      "text": "I sure did! And Rami, you're still always leaving your sunglasses on top of the car hood!",
+      "translationAr": "بالفعل! وأنت يا رامي، ما زلت تترك نظارتك الشمسية دائماً فوق غطاء محرك السيارة!"
+    },
+    {
+      "id": "b2-17-t6",
+      "speaker": "B",
+      "text": "Haha, typical Rami! He'll often spend twenty minutes searching the kitchen while they're perched right on his cap.",
+      "translationAr": "هذا طبع رامي! كثيراً ما يقضي عشرين دقيقة يبحث في المطبخ بينما هي مستقرة فوق قبعته."
+    },
+    {
+      "id": "b2-17-t7",
+      "speaker": "A",
+      "text": "Hey, you're constantly misplacing the toll card inside five different tote bags, Dina!",
+      "translationAr": "مهلاً، وأنتِ تضعين بطاقة الرسوم باستمرار في المكان الخطأ داخل خمس حقائب قماشية مختلفة يا دينا!"
+    },
+    {
+      "id": "b2-17-t8",
+      "speaker": "C",
+      "text": "Kids, please! Honestly, your grandmother used to love those noisy car debates more than reaching the sea.",
+      "translationAr": "يا أولاد، رفقاً! بصراحة، كانت جدتكما تحب تلك النقاشات الصاخبة بالسيارة أكثر من الوصول للبحر."
+    },
+    {
+      "id": "b2-17-t9",
+      "speaker": "B",
+      "text": "True—she would pack extra thermos flasks and hand everyone cinnamon biscuits whenever traffic slowed.",
+      "translationAr": "صحيح—كانت تجهّز ترمسات إضافية وتوزع بسكويت القرفة على الجميع كلما تباطأت الحركة."
+    },
+    {
+      "id": "b2-17-t10",
+      "speaker": "A",
+      "text": "Wait—didn't the coastal café by the lighthouse use to have wooden benches right on the sand?",
+      "translationAr": "لحظة—ألم يكن مقهى الساحل قرب المنارة يملك مقاعد خشبية مباشرة على الرمل؟"
+    },
+    {
+      "id": "b2-17-t11",
+      "speaker": "C",
+      "text": "It did! It used to be a quiet fishermen's shack before tourists discovered the sunset pier.",
+      "translationAr": "بلى! كان كوخ صيادين هادئاً قبل أن يكتشف السياح رصيف الغروب."
+    },
+    {
+      "id": "b2-17-t12",
+      "speaker": "B",
+      "text": "Even now, Uncle Nabil will still wake up at five thirty on vacation just to watch empty waves.",
+      "translationAr": "وحتى الآن، لا يزال الخال نبيل يستيقظ في الخامسة والنصف أثناء الإجازة فقط لمشاهدة الأمواج الهادئة."
+    },
+    {
+      "id": "b2-17-t13",
+      "speaker": "C",
+      "text": "Old habits die hard! And my neighbor back home is forever watering his ferns right when it starts raining.",
+      "translationAr": "العادات القديمة يصعب تغييرها! وجاري في الحي يسقي نباتاته باستمرار تماماً حين يبدأ المطر."
+    },
+    {
+      "id": "b2-17-t14",
+      "speaker": "A",
+      "text": "Wait, at work too—my junior teammate is always scheduling quick syncs five minutes before lunch ends.",
+      "translationAr": "وانتظر، في العمل أيضاً—زميلي الجديد يجدول دائماً اجتماعات سريعة قبل انتهاء الغداء بخمس دقائق."
+    },
+    {
+      "id": "b2-17-t15",
+      "speaker": "B",
+      "text": "Ouch! My manager will regularly send polite midnight ideas and apologize the next morning.",
+      "translationAr": "مؤلم! ومديري يرسل بانتظام أفكاراً مهذبة منتصف الليل ثم يعتذر صباح اليوم التالي."
+    },
+    {
+      "id": "b2-17-t16",
+      "speaker": "C",
+      "text": "Well, today nobody checks work email on the road. Let's buy fresh peaches and drive slow like we used to.",
+      "translationAr": "حسناً، اليوم لن يفحص أحد بريد العمل في الطريق. لنشترِ خوخاً طازجاً ونقد ببطء كما كنا نفعل."
+    },
+    {
+      "id": "b2-17-t17",
+      "speaker": "A",
+      "text": "Deal! I just tucked my sunglasses inside the dashboard pocket—and kept the toll card right beside them.",
+      "translationAr": "اتفقنا! وضعتُ نظارتي للتو داخل جيب الطبلون—وأبقيتُ بطاقة الرسوم بجانبها مباشرة."
+    },
+    {
+      "id": "b2-17-t18",
+      "speaker": "B",
+      "text": "Miracles really happen! Seatbelts on, everyone—the coast road is waiting for us.",
+      "translationAr": "المعجزات تحدث فعلاً! اربطوا الأحزمة جميعاً—الطريق الساحلي ينتظرنا."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Separate past states from repeated past actions, describe typical present behavior, and highlight annoying habits.",
+    "roleAr": "تُستخدم للتفريق بين الحالات الماضية والعادات المتكررة، ووصف السلوك المتوقع والعادات المزعجة في الحاضر.",
+    "topicEn": "Past & Present Habits Nuances (would / used to / will / always -ing)",
+    "topicAr": "دقائق عادات الماضي والحاضر (would / used to / will / always + -ing)",
+    "patternFormula": "Past ACTION habit: used to / would + verb | Past STATE (be, live, own, love): used to ONLY (NEVER would) | Typical present habit: will + verb | Annoying habit: be + always/constantly/forever + verb-ing",
+    "explanationAr": "دقائق التعبير عن العادات في B2: (1) في الماضي: تقبل **الأفعال الحركية المتكررة** (في إطار زمني واضح مثل Every July) كلاً من used to وwould (Dad would pile chairs / she would pack flasks). أما **الحالات الدائمة** (own, live, be, love, have) فتقبل **used to فقط ويُمنع would**! (we used to live — خطأ: we would live / we used to own — خطأ: we would own). (2) في الحاضر: نستخدم will + المصدر لوصف سلوك معتاد متوقع من شخص (He'll often spend... / Uncle Nabil will still wake up...). (3) لإبراز عادة متكررة مزعجة أو لافتة نستخدم المضارع المستمر مع always / constantly / forever (you're always leaving / you're constantly misplacing).",
+    "explanationEn": "Nuanced B2 habit forms: (1) Past repeated ACTIONS (with a time frame like 'Every July') accept BOTH 'used to' and 'would' (Dad would pile chairs). Past STATES (be, live, own, love, have) take 'used to' ONLY—NEVER 'would' (we used to live, NOT we would live). (2) Present typical behavior uses 'will' + base verb (He'll often spend twenty minutes...). (3) Annoying or striking habits use 'be + always / constantly / forever + verb-ing' (you're always leaving...).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "used to own",
+        "noteAr": "فعل حالة وملكية في الماضي (own) لذا نستخدم used to فقط (يُمنع would own).",
+        "noteEn": "'Own' is a past state, so only 'used to' is correct—never 'would own'."
+      },
+      {
+        "segmentIndex": 1,
+        "highlight": "Every July, Dad would pile",
+        "noteAr": "عادة حركية متكررة في إطار زمني واضح (Every July) ← تصح would هنا.",
+        "noteEn": "Repeated past action with a clear time frame ('Every July') naturally uses 'would'."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "you're still always leaving",
+        "noteAr": "المضارع المستمر مع always يُبرز عادة متكررة مزعجة أو مثيرة للتذمر.",
+        "noteEn": "Present continuous + 'always' highlights an annoying or frequent habit."
+      },
+      {
+        "segmentIndex": 5,
+        "highlight": "He'll often spend",
+        "noteAr": "will للحاضر هنا تصف سلوكاً معتاداً متوقعاً من شخص، لا مستقبلاً.",
+        "noteEn": "Here 'will' describes typical predictable present behavior, not the future."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "folding chairs",
+      "ipa": "/ˈfoʊldɪŋ tʃerz/",
+      "meaningEn": "light portable seats that flatten easily for travel",
+      "meaningAr": "كراسٍ قابلة للطي",
+      "wordType": "noun phrase",
+      "example": "Dad piled four folding chairs on the car roof."
+    },
+    {
+      "chunk": "orchard stand",
+      "ipa": "/ˈɔːrtʃərd stænd/",
+      "meaningEn": "a small roadside stall selling fruit grown nearby",
+      "meaningAr": "كشك فواكه بجانب البستان",
+      "wordType": "noun phrase",
+      "example": "They stopped at the dusty orchard stand for peaches."
+    },
+    {
+      "chunk": "car hood",
+      "ipa": "/kɑːr hʊd/",
+      "meaningEn": "the hinged metal cover over a car's front engine",
+      "meaningAr": "غطاء محرك السيارة",
+      "wordType": "noun phrase",
+      "example": "Rami kept leaving sunglasses on the car hood."
+    },
+    {
+      "chunk": "toll card",
+      "ipa": "/toʊl kɑːrd/",
+      "meaningEn": "a small payment card used at highway fee gates",
+      "meaningAr": "بطاقة رسوم الطريق السريع",
+      "wordType": "noun phrase",
+      "example": "Dina often lost the toll card inside tote bags."
+    },
+    {
+      "chunk": "thermos flasks",
+      "ipa": "/ˈθɜːrməs flæsks/",
+      "meaningEn": "insulated bottles that keep drinks hot or cold for hours",
+      "meaningAr": "ترمسات لحفظ الحرارة",
+      "wordType": "noun phrase",
+      "example": "Grandmother packed thermos flasks for traffic delays."
+    },
+    {
+      "chunk": "sunset pier",
+      "ipa": "/ˈsʌnset pɪr/",
+      "meaningEn": "a wooden seaside walkway popular for evening views",
+      "meaningAr": "رصيف بحري لمشاهدة الغروب",
+      "wordType": "noun phrase",
+      "example": "Tourists crowded the café near the sunset pier."
+    },
+    {
+      "chunk": "old habits die hard",
+      "ipa": "/oʊld ˈhæbɪts daɪ hɑːrd/",
+      "meaningEn": "long-time routines are very difficult to change",
+      "meaningAr": "العادات القديمة يصعب تركها",
+      "wordType": "idiom",
+      "example": "He wakes at five even on vacation—old habits die hard."
+    },
+    {
+      "chunk": "quick syncs",
+      "ipa": "/kwɪk sɪŋks/",
+      "meaningEn": "brief check-in meetings to align team updates",
+      "meaningAr": "اجتماعات تنسيق قصيرة",
+      "wordType": "noun phrase",
+      "example": "His teammate schedules quick syncs right before lunch."
+    },
+    {
+      "chunk": "dashboard pocket",
+      "ipa": "/ˈdæʃbɔːrd ˈpɑːkɪt/",
+      "meaningEn": "the small storage shelf inside the front car panel",
+      "meaningAr": "جيب لوحة قيادة السيارة",
+      "wordType": "noun phrase",
+      "example": "Rami tucked his sunglasses in the dashboard pocket."
+    },
+    {
+      "chunk": "miracles really happen",
+      "ipa": "/ˈmɪrəkəlz ˈrɪəli ˈhæpən/",
+      "meaningEn": "a playful phrase for a surprising positive change",
+      "meaningAr": "المعجزات تحدث حقاً (تعبير مرح)",
+      "wordType": "idiom",
+      "example": "Dina joked that miracles really happen."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b2-17-q1",
+      "questionEn": "What used to sit beside the lighthouse before tourists discovered the sunset pier?",
+      "questionAr": "ماذا كان يوجد قرب المنارة قبل أن يكتشف السياح رصيف الغروب؟",
+      "options": [
+        "A modern shopping mall",
+        "A quiet fishermen's shack",
+        "A noisy highway gate",
+        "A fruit warehouse"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال الخال نبيل إن المقهى كان كوخ صيادين هادئاً في السابق.",
+      "explanationEn": "Uncle Nabil says it used to be a quiet fishermen's shack."
+    },
+    {
+      "id": "b2-17-q2",
+      "questionEn": "Who always misplaces the highway toll card inside five tote bags?",
+      "questionAr": "من التي تضع بطاقة رسوم الطريق باستمرار داخل خمس حقائب مختلفة؟",
+      "options": [
+        "Rami",
+        "Dina, the architect",
+        "Uncle Nabil",
+        "Their grandmother"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "مازح رامي أخته دينا بأنها دائماً تضيع بطاقة الرسوم داخل خمس حقائب قماشية.",
+      "explanationEn": "Rami teases Dina for constantly misplacing the toll card inside tote bags."
+    },
+    {
+      "id": "b2-17-q3",
+      "questionEn": "What annoying habit does Rami mention from his workplace?",
+      "questionAr": "ما العادة المزعجة التي ذكرها رامي في مكان عمله؟",
+      "options": [
+        "Forgetting office keys",
+        "A junior teammate scheduling quick syncs five minutes before lunch ends",
+        "Watering ferns in the rain",
+        "Driving too slowly"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال رامي إن زميله الجديد يجدول اجتماعات سريعة قبل انتهاء الغداء بخمس دقائق.",
+      "explanationEn": "Rami mentions a teammate scheduling quick syncs five minutes before lunch ends."
+    },
+    {
+      "id": "b2-17-q4",
+      "questionEn": "Where does Rami put both his sunglasses and the toll card at the end?",
+      "questionAr": "أين يضع رامي نظارته وبطاقة الرسوم في النهاية؟",
+      "options": [
+        "On the car hood",
+        "In the kitchen",
+        "Inside the dashboard pocket",
+        "Under the folding chairs"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قال رامي إنه وضعهما معاً داخل جيب الطبلون في السيارة.",
+      "explanationEn": "Rami tucks both items safely inside the dashboard pocket."
+    },
+    {
+      "id": "b2-17-q5",
+      "questionEn": "Which sentence describing a PAST STATE is grammatically correct?",
+      "questionAr": "أي جملة تصف حالة ماضية بشكل صحيح؟",
+      "options": [
+        "We would live two blocks from the highway.",
+        "We used to live two blocks from the highway.",
+        "We would own a tiny blue sedan.",
+        "It would be a quiet fishermen's shack."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الأفعال التقريرية/الحالات الماضية (live, own, be) تقبل used to فقط ويُمنع معها would.",
+      "explanationEn": "Past states (live, own, be) take 'used to' ONLY—never 'would'.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-17-q6",
+      "questionEn": "What does 'always' + present continuous show in 'You're always leaving your sunglasses on the hood'?",
+      "questionAr": "علامَ يدل استخدام always مع المضارع المستمر في تلك الجملة؟",
+      "options": [
+        "A scientific fact",
+        "A future travel reservation",
+        "An annoying or striking repeated habit",
+        "A finished past event"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "استخدام المضارع المستمر مع always/constantly يعبر عن عادة متكررة مزعجة أو لافتة.",
+      "explanationEn": "Be + always/constantly + verb-ing emphasizes an annoying or frequent habit.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-17-q7",
+      "questionEn": "In 'Uncle Nabil will still wake up at five thirty on vacation', what does 'will' express?",
+      "questionAr": "ماذا تعبّر كلمة will في هذه الجملة؟",
+      "options": [
+        "A one-time future promise",
+        "A typical, predictable present habit",
+        "An impossible past regret",
+        "A strict command"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "هنا will تصف سلوكاً معتاداً ومتوقعاً من الخال نبيل في الحاضر.",
+      "explanationEn": "Here 'will' describes typical, predictable present behavior.",
+      "testsGrammar": true
+    }
+  ]
+}

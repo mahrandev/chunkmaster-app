@@ -1,0 +1,398 @@
+{
+  "id": "b1-listening-19",
+  "level": "B1",
+  "orderInLevel": 19,
+  "titleAr": "مراجعة ملفات المتقدمين لوظيفة جديدة",
+  "titleEn": "Reviewing Candidate Portfolios for a Junior Role",
+  "scenarioAr": "يجتمع مسؤول التوظيف هاني ومديرة المنتج سهى والمطور نادر ومصممة التجربة تالا لفرز ملفات المتقدمين للوظيفة الجديدة. يناقشون أصحاب المشاريع المميزة، والسبب الذي دفع أحدهم لتغيير مجاله، والمكاتب والأدوات التي اعتمدوا عليها، قبل اختيار اثنين للمقابلة النهائية.",
+  "scenarioEn": "HR recruiter Hani, product director Soha, frontend developer Nader, and UX designer Tala review portfolios for a junior product role. They weigh each candidate's projects, the reasons behind career switches, and the tools applicants rely on before shortlisting two finalists.",
+  "shortScenarioAr": "يفرز هاني وسهى ونادر وتالا ملفات المرشحين لاختيار اثنين للمقابلة.",
+  "shortScenarioEn": "Hani, Soha, Nader, and Tala shortlist two finalists from junior portfolios.",
+  "topicAr": "جمل الوصل المتوسعة (whose / when / why / حذف الضمير وحروف الجر)",
+  "shortTopicEn": "Relative Clauses Expansion",
+  "shortTopicAr": "توسيع جمل الوصل وحذف الضمير",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Hani",
+      "roleEn": "HR Recruiter",
+      "roleAr": "مسؤول توظيف",
+      "voice": "orion",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Soha",
+      "roleEn": "Product Director",
+      "roleAr": "مديرة منتج",
+      "voice": "athena",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Nader",
+      "roleEn": "Frontend Developer",
+      "roleAr": "مطور واجهات أمامية",
+      "voice": "arcas",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    },
+    {
+      "id": "D",
+      "name": "Tala",
+      "roleEn": "UX Designer",
+      "roleAr": "مصممة تجربة مستخدم",
+      "voice": "luna",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b1-19-t1",
+      "speaker": "A",
+      "text": "Let's narrow these four portfolios down to two. First, did everyone read the notes I shared yesterday?",
+      "translationAr": "لنقلّص هذه الملفات الأربعة إلى اثنين. أولاً، هل قرأ الجميع الملاحظات التي شاركتها أمس؟"
+    },
+    {
+      "id": "b1-19-t2",
+      "speaker": "B",
+      "text": "Yes, thanks, Hani. The candidate whose portfolio caught my eye immediately is Omar—his app feels effortless.",
+      "translationAr": "نعم، شكراً يا هاني. المرشح الذي لفت ملف أعماله نظري فوراً هو عمر—تطبيقه يبدو سلساً للغاية."
+    },
+    {
+      "id": "b1-19-t3",
+      "speaker": "C",
+      "text": "Agreed! The clean code he submitted loads twice as fast as every other demo we tested.",
+      "translationAr": "متفق! الكود النظيف الذي قدّمه يتحمل بسرعة مضاعفة مقارنة بكل تجربة أخرى اختبرناها."
+    },
+    {
+      "id": "b1-19-t4",
+      "speaker": "D",
+      "text": "Plus, he linked an accessibility audit whose color-contrast tables match our exact design standards.",
+      "translationAr": "وفوق ذلك، أرفق تدقيقاً لسهولة الوصول تتطابق جداول تباين الألوان فيه مع معاييرنا تماماً."
+    },
+    {
+      "id": "b1-19-t5",
+      "speaker": "A",
+      "text": "Remember the career-switch letter from Nadia? That explains the reason why she left accounting last spring.",
+      "translationAr": "هل تتذكرون خطاب تغيير المسار من نادية؟ ذلك يفسّر السبب الذي جعلها تترك المحاسبة الربيع الماضي."
+    },
+    {
+      "id": "b1-19-t6",
+      "speaker": "B",
+      "text": "Right—I love applicants who build real tools to solve everyday headaches, not just textbook exercises.",
+      "translationAr": "صحيح—أحب المتقدمين الذين يبنون أدوات حقيقية لحل مشكلات يومية، لا مجرد تمارين كتب."
+    },
+    {
+      "id": "b1-19-t7",
+      "speaker": "C",
+      "text": "Wait, the budget tracker I checked on Nadia's profile actually had a few mobile scrolling bugs.",
+      "translationAr": "انتظروا، متعقّب الميزانية الذي فحصته في ملف نادية كانت به بالفعل بعض أخطاء التمرير على الجوال."
+    },
+    {
+      "id": "b1-19-t8",
+      "speaker": "D",
+      "text": "True, though she flagged those bugs herself in the README—that shows the honesty I look for in teammates.",
+      "translationAr": "صحيح، رغم أنها أشارت لتلك الأخطاء بنفسها في ملف التوثيق—وهذا يظهر الصراحة التي أبحث عنها في الزملاء."
+    },
+    {
+      "id": "b1-19-t9",
+      "speaker": "A",
+      "text": "What about the bootcamp graduate who emailed us right on the day when applications closed?",
+      "translationAr": "ماذا عن خريج المعسكر التدريبي الذي راسلنا في اليوم الذي أُغلق فيه التقديم؟"
+    },
+    {
+      "id": "b1-19-t10",
+      "speaker": "B",
+      "text": "Tariq? His visuals are sharp, yet I couldn't find the research studio he trained at on his resume.",
+      "translationAr": "طارق؟ تصميماته حادة وجذابة، لكنني لم أجد استوديو الأبحاث الذي تدرّب فيه مذكوراً بسيرته الذاتية."
+    },
+    {
+      "id": "b1-19-t11",
+      "speaker": "C",
+      "text": "Oh, the tiny agency I spoke to last week confirmed he interned there for two busy months.",
+      "translationAr": "أوه، الوكالة الصغيرة التي تحدثتُ معها الأسبوع الماضي أكدت أنه تدرّب هناك لشهرين مزدحمين."
+    },
+    {
+      "id": "b1-19-t12",
+      "speaker": "D",
+      "text": "Still, Nadia's user-testing videos beat Tariq's mockups, especially the prototype the testers praised most.",
+      "translationAr": "ومع ذلك، تتفوق فيديوهات اختبار المستخدم لدى نادية على نماذج طارق، خصوصاً النموذج الذي أثنى عليه المختبرون أكثر."
+    },
+    {
+      "id": "b1-19-t13",
+      "speaker": "A",
+      "text": "What about the fourth file? The applicant whose references never replied didn't make today's list.",
+      "translationAr": "وماذا عن الملف الرابع؟ المتقدم الذي لم يرد معرّفوه لم يدخل قائمة اليوم."
+    },
+    {
+      "id": "b1-19-t14",
+      "speaker": "B",
+      "text": "Fair call. So it's Omar for sure—and between Nadia and Tariq, which one do we invite?",
+      "translationAr": "قرار عادل. إذن عمر مؤكد—وبين نادية وطارق، أيهما ندعو؟"
+    },
+    {
+      "id": "b1-19-t15",
+      "speaker": "C",
+      "text": "I'd pick Nadia. The database skills she already brings are exactly what our junior team depends on.",
+      "translationAr": "أختار نادية. مهارات قواعد البيانات التي تمتلكها بالفعل هي تحديداً ما يعتمد عليه فريقنا الناشئ."
+    },
+    {
+      "id": "b1-19-t16",
+      "speaker": "D",
+      "text": "And I'll share the whiteboard task we designed so both finalists know the time when the call begins.",
+      "translationAr": "وسأشارك مهمة السبورة التي صممناها كي يعرف المتأهلان الوقت الذي تبدأ فيه المكالمة."
+    },
+    {
+      "id": "b1-19-t17",
+      "speaker": "A",
+      "text": "Great! Friday morning is the slot when all four interviewers are completely free to join.",
+      "translationAr": "ممتاز! صباح الجمعة هو الموعد الذي يكون فيه المحاورون الأربعة متاحين تماماً للانضمام."
+    },
+    {
+      "id": "b1-19-t18",
+      "speaker": "B",
+      "text": "Let's also write Tariq a kind note explaining the reason why we paused his application for future roles.",
+      "translationAr": "ولنكتب لطارق أيضاً رسالة لطيفة تشرح السبب الذي جعلنا نؤجل طلبه لأدوار مستقبلية."
+    },
+    {
+      "id": "b1-19-t19",
+      "speaker": "C",
+      "text": "Good idea—anyone who builds a crisp portfolio deserves honest, respectful feedback.",
+      "translationAr": "فكرة طيبة—أي شخص يبني ملف أعمال أنيق يستحق ملاحظات صادقة ومحترمة."
+    },
+    {
+      "id": "b1-19-t20",
+      "speaker": "D",
+      "text": "Agreed! Let's send the invites now and wrap up this review on schedule.",
+      "translationAr": "متفقون! لنرسل الدعوات الآن وننهي هذه المراجعة في موعدها."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Add ownership, time, reason, and natural short descriptions inside relative clauses.",
+    "roleAr": "تُستخدم لإضافة الملكية والزمان والسبب وحروف الجر وحذف ضمير الوصل المفعول.",
+    "topicEn": "Relative Clauses Expansion (whose, when, why, Prepositions & Omission)",
+    "topicAr": "جمل الوصل المتوسعة (whose / when / why / حذف الضمير وحروف الجر)",
+    "patternFormula": "noun + whose + noun (possession) | day/time + when | reason + why | Object omission: the notes (that) I shared | Preposition at end: the studio he trained at",
+    "explanationAr": "قواعد توسع جمل الوصل في B1: (1) whose للملكية للعاقل وغير العاقل (The candidate whose portfolio... / an audit whose color-contrast tables...) — وتختلف عن who's (= who is). (2) when للزمان (the day when applications closed) وwhy للسبب (the reason why she left). (3) يجوز حذف ضمير الوصل إذا كان مفعولاً (the notes I shared = the notes that I shared)، ويُحظر حذفه إذا كان فاعلاً (applicants who build...). (4) في المحادثة اليومية يوضع حرف الجر في نهاية الوصل (the studio he trained at). تنبيه مهم للمتعلم العربي: لا تضف ضميراً عائداً مثل it أو him! (خطأ: the notes that I shared them).",
+    "explanationEn": "Key B1 relative clause tools: (1) whose shows ownership for people AND things (whose portfolio / whose tables), different from who's (= who is). (2) when describes a time and why describes a reason. (3) You can DROP who/which/that when it is the OBJECT (the notes I shared), but NEVER when it is the SUBJECT (applicants who build). (4) Everyday speech puts prepositions at the end (the studio he trained at). NEVER add an extra pronoun like 'it' or 'them' (WRONG: the notes I shared them).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "whose portfolio caught my eye",
+        "noteAr": "whose للملكية (التي تعني 'ملف أعماله') وتليها مباشرة كلمة اسمية (portfolio).",
+        "noteEn": "Whose expresses possession and is followed directly by a noun (portfolio)."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "the reason why she left",
+        "noteAr": "why تربط عبارة السبب بعد كلمة the reason.",
+        "noteEn": "Why introduces the reason clause right after the reason."
+      },
+      {
+        "segmentIndex": 0,
+        "highlight": "the notes I shared yesterday",
+        "noteAr": "حُذف ضمير الوصل (that/which) لأنه مفعول، ولم يُضف ضمير عائد مثل them.",
+        "noteEn": "Object pronoun 'that' is omitted naturally—never add 'them' at the end."
+      },
+      {
+        "segmentIndex": 9,
+        "highlight": "the research studio he trained at",
+        "noteAr": "حرف الجر (at) يأتي في نهاية جملة الوصل في الإنجليزية المحكية الطبيعية.",
+        "noteEn": "In spoken English, the preposition (at) sits naturally at the end."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "caught my eye",
+      "ipa": "/kɔːt maɪ aɪ/",
+      "meaningEn": "immediately attracted my attention",
+      "meaningAr": "لفت نظري فوراً",
+      "wordType": "idiom",
+      "example": "Omar's clean portfolio caught my eye first."
+    },
+    {
+      "chunk": "accessibility audit",
+      "ipa": "/əkˌsesəˈbɪləti ˈɔːdɪt/",
+      "meaningEn": "a check ensuring everyone, including disabled users, can use a product",
+      "meaningAr": "تدقيق سهولة الوصول",
+      "wordType": "noun phrase",
+      "example": "He included an accessibility audit with contrast tables."
+    },
+    {
+      "chunk": "career-switch letter",
+      "ipa": "/kəˈrɪr swɪtʃ ˈletər/",
+      "meaningEn": "a short note explaining why someone moved to a new profession",
+      "meaningAr": "خطاب تغيير المسار المهني",
+      "wordType": "noun phrase",
+      "example": "Her career-switch letter explained leaving accounting."
+    },
+    {
+      "chunk": "everyday headaches",
+      "ipa": "/ˈevrideɪ ˈhedeɪks/",
+      "meaningEn": "annoying daily problems people want solved",
+      "meaningAr": "مشكلات يومية مزعجة",
+      "wordType": "noun phrase",
+      "example": "Great builders solve everyday headaches."
+    },
+    {
+      "chunk": "flagged those bugs",
+      "ipa": "/flæɡd ðoʊz bʌɡz/",
+      "meaningEn": "pointed out known errors clearly",
+      "meaningAr": "أشارت إلى تلك الأخطاء بوضوح",
+      "wordType": "verb phrase",
+      "example": "She honestly flagged those bugs in the README."
+    },
+    {
+      "chunk": "bootcamp graduate",
+      "ipa": "/ˈbuːtkæmp ˈɡrædʒuət/",
+      "meaningEn": "someone who completed an intensive short coding course",
+      "meaningAr": "خريج معسكر تدريبي مكثف",
+      "wordType": "noun phrase",
+      "example": "The bootcamp graduate applied on the final day."
+    },
+    {
+      "chunk": "user-testing videos",
+      "ipa": "/ˈjuːzər ˈtestɪŋ ˈvɪdioʊz/",
+      "meaningEn": "recordings showing real people trying out a design",
+      "meaningAr": "فيديوهات اختبار المستخدمين",
+      "wordType": "noun phrase",
+      "example": "Nadia's user-testing videos impressed the designer."
+    },
+    {
+      "chunk": "finalists",
+      "ipa": "/ˈfaɪnəlɪsts/",
+      "meaningEn": "the top remaining candidates invited to the last round",
+      "meaningAr": "المتأهلون للجولة النهائية",
+      "wordType": "noun",
+      "example": "Both finalists will receive the whiteboard task."
+    },
+    {
+      "chunk": "whiteboard task",
+      "ipa": "/ˈwaɪtbɔːrd tæsk/",
+      "meaningEn": "a live problem-solving exercise during a job interview",
+      "meaningAr": "مهمة السبورة في المقابلة",
+      "wordType": "noun phrase",
+      "example": "Tala prepared a clear whiteboard task for Friday."
+    },
+    {
+      "chunk": "crisp portfolio",
+      "ipa": "/krɪsp pɔːrtˈfoʊlioʊ/",
+      "meaningEn": "a neat, sharp, easy-to-scan collection of work",
+      "meaningAr": "ملف أعمال أنيق وواضح",
+      "wordType": "noun phrase",
+      "example": "Anyone with a crisp portfolio deserves kind feedback."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b1-19-q1",
+      "questionEn": "Which two candidates are shortlisted for the final interview?",
+      "questionAr": "أي مرشحين تم اختيارهما للمقابلة النهائية؟",
+      "options": [
+        "Omar and Tariq",
+        "Nadia and Tariq",
+        "Omar and Nadia",
+        "Tariq and the fourth applicant"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "اتفق الفريق على اختيار عمر ونادية للمقابلة النهائية يوم الجمعة.",
+      "explanationEn": "The team unanimously selects Omar and Nadia as the two finalists."
+    },
+    {
+      "id": "b1-19-q2",
+      "questionEn": "Why does Tala respect Nadia even though her app has scrolling bugs?",
+      "questionAr": "لماذا تحترم تالا نادية رغم وجود أخطاء تمرير في تطبيقها؟",
+      "options": [
+        "Because Nadia fixed them during the call",
+        "Because Nadia honestly flagged those bugs in the README",
+        "Because the bugs only happen on desktops",
+        "Because nobody cares about mobile design"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "أوضحت تالا أن نادية ذكرت تلك الأخطاء بنفسها في ملف التوثيق وهذا يعكس صراحتها.",
+      "explanationEn": "Tala appreciates that Nadia flagged the scrolling bugs herself in the README."
+    },
+    {
+      "id": "b1-19-q3",
+      "questionEn": "Who confirms that Tariq actually interned at the small agency for two months?",
+      "questionAr": "من أكد أن طارق تدرّب بالفعل في الوكالة الصغيرة لمدة شهرين؟",
+      "options": [
+        "Hani",
+        "Soha",
+        "Nader, the frontend developer",
+        "Tala"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "نادر هو من تواصل مع الوكالة الصغيرة وأكد تدريبه هناك لمدة شهرين.",
+      "explanationEn": "Nader confirms he spoke to the small agency about Tariq's two-month internship."
+    },
+    {
+      "id": "b1-19-q4",
+      "questionEn": "When is the final interview scheduled?",
+      "questionAr": "متى حُدد موعد المقابلة النهائية؟",
+      "options": [
+        "Monday afternoon",
+        "Wednesday night",
+        "Friday morning",
+        "Sunday evening"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قال هاني إن صباح الجمعة هو الموعد الذي يكون فيه المحاورون الأربعة متفرغين.",
+      "explanationEn": "Hani says Friday morning is when all four interviewers are completely free."
+    },
+    {
+      "id": "b1-19-q5",
+      "questionEn": "Choose the grammatically correct sentence without an extra pronoun:",
+      "questionAr": "اختر الجملة الصحيحة الخالية من الضمير العائد الزائد:",
+      "options": [
+        "Did you read the notes that I shared them?",
+        "Did you read the notes I shared?",
+        "Did you read the notes which I shared it?",
+        "Did you read the notes who I shared?"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "لا نضيف ضميراً عائداً (them/it) في نهاية جملة الوصل الإنجليزية، ويمكن حذف that للمفعول.",
+      "explanationEn": "Never add an extra pronoun like 'them' or 'it'—object relative pronouns can simply be dropped.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-19-q6",
+      "questionEn": "Complete the sentence: We met the designer ___ portfolio won first prize.",
+      "questionAr": "أكمل الجملة: We met the designer ___ portfolio won first prize.",
+      "options": [
+        "who's",
+        "whose",
+        "which",
+        "whom"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "whose تستخدم للملكية (التي ملفها فاز بالجائزة)، بينما who's اختصار لـ who is.",
+      "explanationEn": "Whose expresses possession; who's is a contraction meaning 'who is'.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-19-q7",
+      "questionEn": "In which sentence can you NOT omit the relative pronoun?",
+      "questionAr": "في أي جملة لا يجوز حذف ضمير الوصل؟",
+      "options": [
+        "The candidate who built that app is sharp.",
+        "The notes that I shared yesterday helped.",
+        "The prototype which testers praised won.",
+        "The agency that I spoke to replied."
+      ],
+      "correctIndex": 0,
+      "explanationAr": "في الجملة الأولى who هو الفاعل للفعل built، ولذلك يُمنع حذفه.",
+      "explanationEn": "In 'who built that app', who is the subject of 'built', so it cannot be omitted.",
+      "testsGrammar": true
+    }
+  ]
+}

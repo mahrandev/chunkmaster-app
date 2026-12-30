@@ -1,0 +1,376 @@
+{
+  "id": "a2-listening-20",
+  "level": "A2",
+  "orderInLevel": 20,
+  "titleAr": "تبادل الانطباعات بعد فيلم وثائقي عن الطبيعة",
+  "titleEn": "Talking Outside After a Nature Documentary",
+  "scenarioAr": "تخرج عالمة الأحياء البحرية ملاك والمصمم رامي والأستاذ الجامعي د. خليل من صالة السينما بعد عرض فيلم وثائقي عن الشعاب المرجانية. يتفقون حول جمال التصوير وموسيقى الفيلم، ويعبرون عن استيائهم من تأخر العرض وبعض المقاعد غير المريحة قبل أن يقرروا العودة الأسبوع القادم.",
+  "scenarioEn": "Marine biologist Malak, graphic designer Rami, and university professor Dr. Khalil step out of a cinema after a coral-reef documentary. They agree on the vivid filming and share complaints about the late start and noisy seats before planning to attend next week's talk.",
+  "shortScenarioAr": "يتبادل ملاك ورامي والدكتور خليل آراءهم بعد فيلم وثائقي عن الطبيعة.",
+  "shortScenarioEn": "Malak, Rami, and Dr. Khalil share reactions after a nature documentary.",
+  "topicAr": "التوكيد بـ (so / such) وأساليب الموافقة المختصرة (So do I / Neither do I)",
+  "shortTopicEn": "So, Such & Short Agreement",
+  "shortTopicAr": "أدوات التوكيد والموافقة المختصرة",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Malak",
+      "roleEn": "Marine Biologist",
+      "roleAr": "عالمة أحياء بحرية",
+      "voice": "luna",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Rami",
+      "roleEn": "Graphic Designer",
+      "roleAr": "مصمم جرافيك",
+      "voice": "arcas",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Dr. Khalil",
+      "roleEn": "University Professor",
+      "roleAr": "أستاذ جامعي",
+      "voice": "zeus",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a2-20-t1",
+      "speaker": "A",
+      "text": "Wow, that documentary was so peaceful! I felt like I was actually swimming underwater.",
+      "translationAr": "يا إلهي، كان ذلك الفيلم الوثائقي هادئاً جداً! شعرت وكأنني أسبح تحت الماء فعلاً."
+    },
+    {
+      "id": "a2-20-t2",
+      "speaker": "B",
+      "text": "So did I! It was such a gripping film, and the reef had such bright colors.",
+      "translationAr": "وأنا أيضاً! لقد كان فيلماً مشوّقاً جداً، وكانت للشعاب ألوان زاهية للغاية."
+    },
+    {
+      "id": "a2-20-t3",
+      "speaker": "C",
+      "text": "I'm glad you both enjoyed it. The underwater camera team did such careful work.",
+      "translationAr": "أنا سعيد بأنكما استمتعتما به. لقد قام فريق التصوير تحت الماء بعمل دقيق جداً."
+    },
+    {
+      "id": "a2-20-t4",
+      "speaker": "A",
+      "text": "Still, I'm a little annoyed that the show started twenty minutes late tonight.",
+      "translationAr": "ومع ذلك، أنا منزعجة قليلاً لأن العرض بدأ متأخراً عشرين دقيقة الليلة."
+    },
+    {
+      "id": "a2-20-t5",
+      "speaker": "B",
+      "text": "So am I. And I didn't like how loud those folding seats squeaked in row five.",
+      "translationAr": "وأنا أيضاً. ولم يعجبني مدى ارتفاع صرير تلك المقاعد القابلة للطي في الصف الخامس."
+    },
+    {
+      "id": "a2-20-t6",
+      "speaker": "C",
+      "text": "Neither did I! Next time we should sit closer to the middle aisle.",
+      "translationAr": "ولا أنا أيضاً! في المرة القادمة يجب أن نجلس أقرب إلى الممر الأوسط."
+    },
+    {
+      "id": "a2-20-t7",
+      "speaker": "A",
+      "text": "Honestly, I have never seen baby sea turtles move so quickly across wet sand.",
+      "translationAr": "بصراحة، لم أرَ صغار السلاحف البحرية أبداً تتحرك بهذه السرعة على الرمل الرطب."
+    },
+    {
+      "id": "a2-20-t8",
+      "speaker": "C",
+      "text": "Neither have I, even after twenty years of teaching marine ecology!",
+      "translationAr": "ولا أنا أيضاً، حتى بعد عشرين عاماً من تدريس علم البيئة البحرية!"
+    },
+    {
+      "id": "a2-20-t9",
+      "speaker": "B",
+      "text": "That turtle scene gave me such strong inspiration for my ocean poster project.",
+      "translationAr": "منحني مشهد السلحفاة ذاك إلهاماً قوياً جداً لمشروع ملصق المحيط الخاص بي."
+    },
+    {
+      "id": "a2-20-t10",
+      "speaker": "A",
+      "text": "I love that! I always bring a small notebook to evening films for quick notes.",
+      "translationAr": "يعجبني ذلك! أنا دائماً أحضر دفتراً صغيراً إلى الأفلام المسائية لتدوين ملاحظات سريعة."
+    },
+    {
+      "id": "a2-20-t11",
+      "speaker": "C",
+      "text": "So do I! When the lights dim, I still write down key facts for my lectures.",
+      "translationAr": "وأنا أيضاً! عندما تخفت الأضواء، أظل أدوّن الحقائق الرئيسية لمحاضراتي."
+    },
+    {
+      "id": "a2-20-t12",
+      "speaker": "B",
+      "text": "I can't wait to see the director's second film about desert wildlife next month.",
+      "translationAr": "لا أستطيع الانتظار لمشاهدة الفيلم الثاني للمخرج عن الحياة البرية الصحراوية الشهر القادم."
+    },
+    {
+      "id": "a2-20-t13",
+      "speaker": "A",
+      "text": "Neither can I! Oh, wait—I'm not hungry for a full dinner right now.",
+      "translationAr": "ولا أنا أيضاً! أوه، لحظة—لست جائعة لعشاء كامل الآن."
+    },
+    {
+      "id": "a2-20-t14",
+      "speaker": "C",
+      "text": "Neither am I. How about warm mint tea at that quiet courtyard café instead?",
+      "translationAr": "ولا أنا أيضاً. ما رأيكما بشاي نعناع دافئ في ذلك المقهى الهادئ بالفناء بدلاً من ذلك؟"
+    },
+    {
+      "id": "a2-20-t15",
+      "speaker": "B",
+      "text": "Yes, please! The evening breeze feels so fresh after sitting inside for two hours.",
+      "translationAr": "نعم من فضلكما! نسيم المساء يبدو منعشاً جداً بعد الجلوس بالداخل لساعتين."
+    },
+    {
+      "id": "a2-20-t16",
+      "speaker": "A",
+      "text": "Wait—Dr. Khalil, I can share the director's Q&A schedule with our lab group tomorrow.",
+      "translationAr": "لحظة، دكتور خليل، يمكنني مشاركة جدول جلسة الأسئلة والأجوبة مع مجموعة مختبرنا غداً."
+    },
+    {
+      "id": "a2-20-t17",
+      "speaker": "C",
+      "text": "So can I—I'll email it to my first-year class too. It's such a rare chance.",
+      "translationAr": "وأنا أيضاً يمكنني—سأرسله بالبريد لطلاب السنة الأولى أيضاً. إنها فرصة نادرة جداً."
+    },
+    {
+      "id": "a2-20-t18",
+      "speaker": "B",
+      "text": "What a night! I don't usually stay out this late, but this was worth it.",
+      "translationAr": "يا لها من ليلة! لا أبقى خارجاً حتى هذا الوقت المتأخر عادةً، لكن الأمر استحق ذلك."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Emphasize qualities with so or such and agree briefly with positive and negative statements.",
+    "roleAr": "تُستخدم للتوكيد باستعمال so وsuch والموافقة المختصرة على الجمل المثبتة والمنفية.",
+    "topicEn": "So vs. Such (a/an) & Agreeing (So do I / Neither do I)",
+    "topicAr": "التوكيد بـ so / such وأساليب الموافقة المختصرة",
+    "patternFormula": "so + adj/adv | such + (a/an) + adj + noun | Agree (+): So + aux + I | Agree (-): Neither + aux + I",
+    "explanationAr": "نستخدم so قبل الصفة أو الظرف بمفردهما (so peaceful، وso quickly، وso fresh)، بينما نستخدم such قبل اسم موصوف: ومع المفرد المعدود نضيف a/an (such a gripping film، وsuch a rare chance)، ومع الجمع أو غير المعدود نضعها بدون أداة (such bright colors، وsuch careful work، وsuch strong inspiration). أما للموافقة المختصرة فنطابق الفعل المساعد في الجملة الأولى: مع الإثبات نستخدم So + الفعل المساعد + I (I'm annoyed ← So am I، وI bring ← So do I، وI felt ← So did I، وI can ← So can I)، ومع النفي نستخدم Neither + الفعل المساعد + I (I didn't like ← Neither did I، وI have never ← Neither have I، وI'm not ← Neither am I).",
+    "explanationEn": "Use so before an adjective or adverb alone: so peaceful, so quickly, so fresh. Use such before a noun phrase: with a singular countable noun add a/an (such a gripping film, such a rare chance), and with plural or uncountable nouns use no article (such bright colors, such careful work). To agree briefly, match the helper verb: positive uses So + aux + I (So am I, So do I, So did I, So can I). Negative uses Neither + aux + I (Neither am I, Neither did I, Neither have I, Neither can I).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "so peaceful",
+        "noteAr": "جاءت صفة مفردة بدون اسم بعدها، لذا نستخدم so.",
+        "noteEn": "Peaceful is an adjective without a noun after it, so we use so."
+      },
+      {
+        "segmentIndex": 1,
+        "highlight": "such a gripping film ... such bright colors",
+        "noteAr": "اسم مفرد معدود يأخذ such a، واسم جمع يأخذ such بدون أداة.",
+        "noteEn": "Use such a before a singular countable noun and such before a plural noun."
+      },
+      {
+        "segmentIndex": 5,
+        "highlight": "Neither did I",
+        "noteAr": "للموافقة على جملة ماضية منفية (didn't like) نطابق الفعل المساعد: Neither did I.",
+        "noteEn": "To agree with a negative past sentence (didn't like), match did: Neither did I."
+      },
+      {
+        "segmentIndex": 16,
+        "highlight": "So can I",
+        "noteAr": "للموافقة على جملة مثبتة بها can نستخدم So can I لا So do I.",
+        "noteEn": "To agree with a positive sentence using can, say So can I, not So do I."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "nature documentary",
+      "ipa": "/ˈneɪtʃər ˌdɑːkjəˈmentəri/",
+      "meaningEn": "a film showing real animals and places in nature",
+      "meaningAr": "فيلم وثائقي عن الطبيعة",
+      "wordType": "noun phrase",
+      "example": "They watched a nature documentary about coral reefs."
+    },
+    {
+      "chunk": "gripping film",
+      "ipa": "/ˈɡrɪpɪŋ fɪlm/",
+      "meaningEn": "a movie so exciting it holds your attention",
+      "meaningAr": "فيلم مشوّق جداً",
+      "wordType": "noun phrase",
+      "example": "It was such a gripping film from start to finish."
+    },
+    {
+      "chunk": "bright colors",
+      "ipa": "/braɪt ˈkʌlərz/",
+      "meaningEn": "strong, vivid shades that stand out",
+      "meaningAr": "ألوان زاهية",
+      "wordType": "noun phrase",
+      "example": "The reef had such bright colors underwater."
+    },
+    {
+      "chunk": "middle aisle",
+      "ipa": "/ˈmɪdəl aɪl/",
+      "meaningEn": "the walkway running down the center of seats",
+      "meaningAr": "الممر الأوسط",
+      "wordType": "noun phrase",
+      "example": "Next time let's sit near the middle aisle."
+    },
+    {
+      "chunk": "sea turtles",
+      "ipa": "/siː ˈtɜːrtəlz/",
+      "meaningEn": "large turtles that live mostly in the ocean",
+      "meaningAr": "سلاحف بحرية",
+      "wordType": "noun phrase",
+      "example": "Baby sea turtles moved fast across the sand."
+    },
+    {
+      "chunk": "marine ecology",
+      "ipa": "/məˈriːn ɪˈkɑːlədʒi/",
+      "meaningEn": "the study of living things in the ocean",
+      "meaningAr": "علم البيئة البحرية",
+      "wordType": "noun phrase",
+      "example": "Dr. Khalil teaches marine ecology at the university."
+    },
+    {
+      "chunk": "lights dim",
+      "ipa": "/laɪts dɪm/",
+      "meaningEn": "the room lights slowly become darker",
+      "meaningAr": "تخفت الأضواء",
+      "wordType": "verb phrase",
+      "example": "He writes notes even when the lights dim."
+    },
+    {
+      "chunk": "courtyard café",
+      "ipa": "/ˈkɔːrtjɑːrd kæˈfeɪ/",
+      "meaningEn": "an outdoor coffee shop inside an open space",
+      "meaningAr": "مقهى بالفناء",
+      "wordType": "noun phrase",
+      "example": "They walked to a quiet courtyard café for tea."
+    },
+    {
+      "chunk": "evening breeze",
+      "ipa": "/ˈiːvnɪŋ briːz/",
+      "meaningEn": "a gentle cool wind at night",
+      "meaningAr": "نسيم المساء",
+      "wordType": "noun phrase",
+      "example": "The evening breeze felt fresh outside the cinema."
+    },
+    {
+      "chunk": "rare chance",
+      "ipa": "/rer tʃæns/",
+      "meaningEn": "a special opportunity that does not happen often",
+      "meaningAr": "فرصة نادرة",
+      "wordType": "noun phrase",
+      "example": "Meeting the director is such a rare chance."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a2-20-q1",
+      "questionEn": "What is the documentary mainly about?",
+      "questionAr": "عمّ يدور الفيلم الوثائقي بشكل أساسي؟",
+      "options": [
+        "Mountain birds and snow",
+        "Coral reefs and ocean life",
+        "Desert towns at night",
+        "City trains and bridges"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "يدور الفيلم حول الشعاب المرجانية والحياة تحت الماء مثل صغار السلاحف البحرية.",
+      "explanationEn": "The documentary focuses on coral reefs and underwater wildlife such as baby sea turtles."
+    },
+    {
+      "id": "a2-20-q2",
+      "questionEn": "Why was Malak slightly annoyed tonight?",
+      "questionAr": "لماذا كانت ملاك منزعجة قليلاً الليلة؟",
+      "options": [
+        "She forgot her glasses",
+        "The show started twenty minutes late",
+        "The movie ended too early",
+        "The café had no mint tea"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت ملاك إنها منزعجة قليلاً لأن العرض بدأ متأخراً عشرين دقيقة.",
+      "explanationEn": "Malak says she was annoyed that the show started twenty minutes late."
+    },
+    {
+      "id": "a2-20-q3",
+      "questionEn": "Who says the turtle scene gave them inspiration for a poster project?",
+      "questionAr": "من يقول إن مشهد السلحفاة منحه إلهاماً لمشروع ملصق؟",
+      "options": [
+        "Malak",
+        "Dr. Khalil",
+        "Rami, the graphic designer",
+        "The film director"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "رامي المصمم هو من قال إن مشهد السلحفاة ألهمه لمشروع ملصق المحيط.",
+      "explanationEn": "Rami, the graphic designer, says the turtle scene inspired his ocean poster project."
+    },
+    {
+      "id": "a2-20-q4",
+      "questionEn": "What do the three friends decide to do right after talking?",
+      "questionAr": "ماذا يقرر الأصدقاء الثلاثة فعله مباشرة بعد حديثهم؟",
+      "options": [
+        "Go home to sleep immediately",
+        "Watch the movie a second time",
+        "Have warm mint tea at a courtyard café",
+        "Buy tickets for the desert film tonight"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "اقترح د. خليل شرب شاي النعناع الدافئ في المقهى الهادئ بالفناء بدلاً من عشاء كامل.",
+      "explanationEn": "Dr. Khalil suggests having warm mint tea at the quiet courtyard café."
+    },
+    {
+      "id": "a2-20-q5",
+      "questionEn": "Choose the correct phrase: It was ___ gripping film!",
+      "questionAr": "اختر العبارة الصحيحة: It was ___ gripping film!",
+      "options": [
+        "so",
+        "such a",
+        "so a",
+        "such"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "لدينا اسم مفرد معدود مع صفة (gripping film)، فنستخدم such a.",
+      "explanationEn": "Before a singular countable noun phrase (gripping film), use such a.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-20-q6",
+      "questionEn": "How do you agree with: 'I'm not hungry right now.'?",
+      "questionAr": "كيف توافق على الجملة: 'I'm not hungry right now.'؟",
+      "options": [
+        "So am I.",
+        "Neither do I.",
+        "Neither am I.",
+        "So do I."
+      ],
+      "correctIndex": 2,
+      "explanationAr": "الجملة منفية بالفعل المساعد am، فتكون الموافقة: Neither am I.",
+      "explanationEn": "The sentence is negative with am, so the matching reply is Neither am I.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-20-q7",
+      "questionEn": "How do you agree with: 'I can share the schedule tomorrow.'?",
+      "questionAr": "كيف توافق على الجملة: 'I can share the schedule tomorrow.'؟",
+      "options": [
+        "So do I.",
+        "So can I.",
+        "Neither can I.",
+        "So did I."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الجملة مثبتة وتستخدم الفعل المساعد can، لذا نرد بـ So can I.",
+      "explanationEn": "Match the positive helper verb can with So can I.",
+      "testsGrammar": true
+    }
+  ]
+}

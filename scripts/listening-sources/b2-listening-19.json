@@ -1,0 +1,376 @@
+{
+  "id": "b2-listening-19",
+  "level": "B2",
+  "orderInLevel": 19,
+  "titleAr": "فرز نتائج المتقدمين للمنحة البحثية",
+  "titleEn": "Evaluating Scholarship Applicants With a Panel",
+  "scenarioAr": "يفحص الأستاذ د. حسن والمحاضرة مريم وطالب الدراسات العليا مصطفى نتائج ثلاثين متقدماً لمنحة بحثية دولية. يحددون المعايير التي بُني عليها التقييم، وأعداد المؤهلين، والأثر غير المتوقع لإضافة عرض مرئي قصير على دقة القرار.",
+  "scenarioEn": "Research professor Dr. Hassan, lecturer Mariam, and graduate student Mostafa evaluate thirty scholarship applicants. Using formal preposition + whom/which clauses, quantifier relatives, and sentential ', which' comments, they narrow the pool down cleanly and flag a strong candidate who missed one attachment.",
+  "shortScenarioAr": "يفرز د. حسن ومريم ومصطفى نتائج ثلاثين متقدماً لمنحة بحثية.",
+  "shortScenarioEn": "Dr. Hassan, Mariam, and Mostafa review thirty scholarship applicants.",
+  "topicAr": "جمل الوصل المعقدة (حرف جر + whom/which وof whom و, which)",
+  "shortTopicEn": "Complex Relative Clauses",
+  "shortTopicAr": "جمل الوصل المعقدة والرسمية",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr. Hassan",
+      "roleEn": "Research Professor",
+      "roleAr": "أستاذ باحث",
+      "voice": "hyperion",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Mariam",
+      "roleEn": "Academic Lecturer",
+      "roleAr": "محاضرة أكاديمية",
+      "voice": "pandora",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Mostafa",
+      "roleEn": "Graduate Student",
+      "roleAr": "طالب دراسات عليا",
+      "voice": "arcas",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b2-19-t1",
+      "speaker": "A",
+      "text": "Welcome, panel! We received thirty applications, most of whom bring strong rural fieldwork experience.",
+      "translationAr": "أهلاً باللجنة! تلقينا ثلاثين طلباً، معظم أصحابها يمتلكون خبرة ميدانية ريفية قوية."
+    },
+    {
+      "id": "b2-19-t2",
+      "speaker": "B",
+      "text": "Yes—and I printed the rubric, on which our final ranking officially depends.",
+      "translationAr": "نعم—وقد طبعتُ معيار التقييم الذي يعتمد عليه ترتيبنا النهائي رسمياً."
+    },
+    {
+      "id": "b2-19-t3",
+      "speaker": "C",
+      "text": "Wait, the portal grouped essays into four themes, two of which focus on clean-water testing.",
+      "translationAr": "انتظرا، صنّفت البوابة المقالات في أربعة محاور، اثنان منها يركزان على فحص المياه النظيفة."
+    },
+    {
+      "id": "b2-19-t4",
+      "speaker": "A",
+      "text": "That balance pleases me! Also, remember the retired dean from whom we inherited this endowment?",
+      "translationAr": "هذا التوازن يسعدني! وأيضاً، هل تتذكران العميد المتقاعد الذي ورثنا عنه هذا الوقف التعليمي؟"
+    },
+    {
+      "id": "b2-19-t5",
+      "speaker": "B",
+      "text": "Of course—his fund backs five annual stipends, none of which restrict applicants by nationality.",
+      "translationAr": "بالطبع—صندوقه يدعم خمس منح سنوية، ولا واحدة منها تقيّد المتقدمين بالجنسية."
+    },
+    {
+      "id": "b2-19-t6",
+      "speaker": "C",
+      "text": "Adding a three-minute video prompt helped enormously, which saved our panel hours of extra guessing.",
+      "translationAr": "إضافة سؤال فيديو من ثلاث دقائق ساعد كثيراً، وهو ما وفّر على لجنتنا ساعات من التخمين."
+    },
+    {
+      "id": "b2-19-t7",
+      "speaker": "A",
+      "text": "True! Look at the eight shortlisted fellows, half of whom already published in open-access journals.",
+      "translationAr": "صحيح! انظرا إلى الزملاء الثمانية المتأهلين، نصفهم نشروا بالفعل في مجلات مفتوحة الوصول."
+    },
+    {
+      "id": "b2-19-t8",
+      "speaker": "B",
+      "text": "Wait, let's check Candidate Twelve—the student to whom Professor Salem sent a glowing reference last week.",
+      "translationAr": "انتظرا، لنفحص المرشح الثاني عشر—الطالب الذي أرسل له الأستاذ سالم خطاب توصية حاراً الأسبوع الماضي."
+    },
+    {
+      "id": "b2-19-t9",
+      "speaker": "C",
+      "text": "Oh, he attached two lab reports, neither of which contained his supervisor's signature yet.",
+      "translationAr": "أوه، لقد أرفق تقريرَي مختبر، لا يحمل أيٌّ منهما توقيع مشرفه بعد."
+    },
+    {
+      "id": "b2-19-t10",
+      "speaker": "A",
+      "text": "Good catch! Let's give him forty-eight hours to supply the signature—it's the fairness standard by which we judge everyone.",
+      "translationAr": "ملاحظة ممتازة! لنمنحه ثمانياً وأربعين ساعة لتوفير التوقيع—فهذا معيار الإنصاف الذي نحكم به على الجميع."
+    },
+    {
+      "id": "b2-19-t11",
+      "speaker": "B",
+      "text": "Agreed! Notice also the three community-college transfers, all of whom scored above ninety on data design.",
+      "translationAr": "متفق! ولاحظا أيضاً طلاب التحويل الثلاثة من كليات المجتمع، جميعهم سجلوا فوق التسعين في تصميم البيانات."
+    },
+    {
+      "id": "b2-19-t12",
+      "speaker": "C",
+      "text": "Their essays felt wonderfully grounded, which proves passion matters as much as famous university labels.",
+      "translationAr": "مقالاتهم بدت واقعية وعميقة جداً، مما يثبت أن الشغف مهم بقدر أسماء الجامعات الشهيرة."
+    },
+    {
+      "id": "b2-19-t13",
+      "speaker": "A",
+      "text": "Well said! And let's note the twelve lab mentors with whom our awardees will pair this autumn.",
+      "translationAr": "أحسنتَ قولاً! ولندوّن أيضاً المرشدين المخبريين الاثني عشر الذين سيعمل معهم الفائزون هذا الخريف."
+    },
+    {
+      "id": "b2-19-t14",
+      "speaker": "B",
+      "text": "Wait—several mentors requested flexible meeting hours, several of whom teach evening classes across town.",
+      "translationAr": "انتظرا—طلب عدة مرشدين ساعات اجتماع مرنة، فعدد منهم يدرّسون حصصاً مسائية عبر المدينة."
+    },
+    {
+      "id": "b2-19-t15",
+      "speaker": "C",
+      "text": "Easy fix: we can match them by time zone first, which prevents scheduling clashes right from week one.",
+      "translationAr": "حل سهل: يمكننا مطابقتهم حسب التوقيت أولاً، مما يمنع تضارب المواعيد منذ الأسبوع الأول."
+    },
+    {
+      "id": "b2-19-t16",
+      "speaker": "A",
+      "text": "Also, I'm attaching the ethics checklist—every award has conditions under which funding can be renewed.",
+      "translationAr": "كما أُرفق قائمة الأخلاقيات—فكل منحة لها شروط يمكن بموجبها تجديد التمويل."
+    },
+    {
+      "id": "b2-19-t17",
+      "speaker": "B",
+      "text": "All set then! I'll email Candidate Twelve immediately so the missing signature doesn't cost him a seat.",
+      "translationAr": "كل شيء جاهز إذن! سأراسل المرشح الثاني عشر فوراً كي لا يُفقد التوقيع الناقص مقعده."
+    },
+    {
+      "id": "b2-19-t18",
+      "speaker": "C",
+      "text": "Thanks, Mariam—and thanks for letting a student rep sit in on a panel that genuinely weighs every story!",
+      "translationAr": "شكراً يا مريم—وشكراً لإتاحة الفرصة لممثل طلابي لحضور لجنة تزن كل قصة بصدق!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Build formal academic relative clauses using 'prep + whom/which', quantifiers with 'of whom/which', and sentential ', which'.",
+    "roleAr": "تُستخدم لبناء جمل وصل رسمية بحرف الجر قبل whom/which ومحددات الكمية و, which العائدة على الجملة.",
+    "topicEn": "Complex Relative Clauses (prep + whom/which, of whom, sentential , which)",
+    "topicAr": "جمل الوصل المعقدة (حرف جر + whom/which وof whom و, which)",
+    "patternFormula": "Formal: prep + whom (person) / which (thing) | Quantifier + of whom / of which (after comma!) | Sentential: [Full Clause], which + singular verb",
+    "explanationAr": "أرقى أشكال جمل الوصل في B2: (1) نقل حرف الجر قبل ضمير الوصل الرسمي: the rubric **on which** it depends / the dean **from whom** we inherited / the mentors **with whom** they pair (**تحذير:** يُمنع استخدام who أو that مباشرةً بعد حرف الجر! خطأ: for who / on that). (2) محددات الكمية بعد فاصلة: thirty applications, **most of whom**... / four themes, **two of which**... / two reports, **neither of which**... (خطأ شائع: قول most of them بدون نقطة أو رابط!). (3) الوصل الجُمَلي: `, which` يعود على **فكرة الجملة السابقة بأكملها** ويأخذ فعلاً مفرداً دائماً (helped enormously, **which saved** hours).",
+    "explanationEn": "Formal B2 relative clauses: (1) Move prepositions before 'whom' (people) or 'which' (things): 'on which', 'from whom', 'with whom' (NEVER 'on that' or 'for who'). (2) Quantifier relatives after a comma: 'most of whom', 'two of which', 'neither of which', 'none of which' (NEVER comma + 'most of them'). (3) Sentential ', which' comments on the ENTIRE preceding clause and takes a singular verb (..., which saved us hours).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "on which our final ranking officially depends",
+        "noteAr": "نقل حرف الجر (on) قبل which في الأسلوب الرسمي (ولا يصح on that).",
+        "noteEn": "Formal 'prep + which' places 'on' before 'which' (never 'on that')."
+      },
+      {
+        "segmentIndex": 2,
+        "highlight": "four themes, two of which focus",
+        "noteAr": "بعد الفاصلة نربط المحدد الكمي بـ of which للأشياء (وليس two of them).",
+        "noteEn": "Quantifier + 'of which' links smoothly after a comma (avoid comma splice 'of them')."
+      },
+      {
+        "segmentIndex": 3,
+        "highlight": "from whom we inherited",
+        "noteAr": "بعد حرف الجر للعاقل نستخدم whom حصراً (يُمنع from who).",
+        "noteEn": "After a preposition for people, always use 'whom' (never 'from who')."
+      },
+      {
+        "segmentIndex": 5,
+        "highlight": ", which saved our panel hours",
+        "noteAr": "فاصلة + which تعود على الجملة السابقة كاملة وليس على كلمة واحدة فقط.",
+        "noteEn": "Sentential ', which' refers to the entire previous clause."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "fieldwork experience",
+      "ipa": "/ˈfiːldwɜːrk ɪkˈspɪriəns/",
+      "meaningEn": "practical research done directly outside labs or offices",
+      "meaningAr": "خبرة عمل ميداني",
+      "wordType": "noun phrase",
+      "example": "Most applicants brought strong rural fieldwork experience."
+    },
+    {
+      "chunk": "rubric",
+      "ipa": "/ˈruːbrɪk/",
+      "meaningEn": "an official grading guide showing scoring criteria",
+      "meaningAr": "معيار التقييم المعتمد",
+      "wordType": "noun",
+      "example": "Final rankings depend on the published rubric."
+    },
+    {
+      "chunk": "endowment",
+      "ipa": "/ɪnˈdaʊmənt/",
+      "meaningEn": "a permanent donated fund financing scholarships yearly",
+      "meaningAr": "وقف مالي تعليمي",
+      "wordType": "noun",
+      "example": "A retired dean created the scholarship endowment."
+    },
+    {
+      "chunk": "stipends",
+      "ipa": "/ˈstaɪpendz/",
+      "meaningEn": "regular living allowances paid to fellows or students",
+      "meaningAr": "مخصصات مالية للباحثين",
+      "wordType": "noun",
+      "example": "The endowment funds five annual stipends."
+    },
+    {
+      "chunk": "open-access journals",
+      "ipa": "/ˌoʊpən ˈækses ˈdʒɜːrnəlz/",
+      "meaningEn": "research publications free for anyone to read online",
+      "meaningAr": "مجلات علمية مفتوحة الوصول",
+      "wordType": "noun phrase",
+      "example": "Half the finalists published in open-access journals."
+    },
+    {
+      "chunk": "glowing reference",
+      "ipa": "/ˈɡloʊɪŋ ˈrefərəns/",
+      "meaningEn": "an enthusiastically positive recommendation letter",
+      "meaningAr": "توصية حارة وممتازة",
+      "wordType": "noun phrase",
+      "example": "Professor Salem sent him a glowing reference."
+    },
+    {
+      "chunk": "shortlisted fellows",
+      "ipa": "/ˈʃɔːrtlɪstɪd ˈfeloʊz/",
+      "meaningEn": "final-round scholarship candidates chosen for review",
+      "meaningAr": "الزملاء المتأهلون للقائمة القصيرة",
+      "wordType": "noun phrase",
+      "example": "Eight shortlisted fellows advanced to panel review."
+    },
+    {
+      "chunk": "wonderfully grounded",
+      "ipa": "/ˈwʌndərfəli ˈɡraʊndɪd/",
+      "meaningEn": "sensible, practical, and rooted in real life",
+      "meaningAr": "واقعية ومرتبطة بالواقع تماماً",
+      "wordType": "adjective phrase",
+      "example": "Their essays sounded wonderfully grounded."
+    },
+    {
+      "chunk": "scheduling clashes",
+      "ipa": "/ˈskedʒuːlɪŋ ˈklæʃɪz/",
+      "meaningEn": "two meetings accidentally booked at the exact same time",
+      "meaningAr": "تضارب في المواعيد",
+      "wordType": "noun phrase",
+      "example": "Matching by time zone prevents scheduling clashes."
+    },
+    {
+      "chunk": "ethics checklist",
+      "ipa": "/ˈeθɪks ˈtʃeklɪst/",
+      "meaningEn": "a list confirming research follows fair, safe standards",
+      "meaningAr": "قائمة التحقق الأخلاقي",
+      "wordType": "noun phrase",
+      "example": "Dr. Hassan attached the renewal ethics checklist."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b2-19-q1",
+      "questionEn": "How many annual stipends does the retired dean's endowment fund?",
+      "questionAr": "كم منحة سنوية يموّلها وقف العميد المتقاعد؟",
+      "options": [
+        "Two",
+        "Five",
+        "Twelve",
+        "Thirty"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت مريم إن الصندوق يدعم خمس منح سنوية دون تقييد بالجنسية.",
+      "explanationEn": "Mariam says the fund backs five annual stipends with no nationality restriction."
+    },
+    {
+      "id": "b2-19-q2",
+      "questionEn": "Who points out that Candidate Twelve's two lab reports lack his supervisor's signature?",
+      "questionAr": "من يلاحظ أن تقريرَي المختبر للمرشح الثاني عشر يفتقران لتوقيع مشرفه؟",
+      "options": [
+        "Dr. Hassan",
+        "Mariam",
+        "Mostafa, the graduate student",
+        "Professor Salem"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "مصطفى طالب الدراسات العليا هو من اكتشف غياب توقيع المشرف عن التقريرين.",
+      "explanationEn": "Mostafa spots that neither lab report carries the supervisor's signature yet."
+    },
+    {
+      "id": "b2-19-q3",
+      "questionEn": "How long do they give Candidate Twelve to send the missing signature?",
+      "questionAr": "كم ساعة يمنحون المرشح الثاني عشر لإرسال التوقيع الناقص؟",
+      "options": [
+        "Twelve hours",
+        "Twenty-four hours",
+        "Forty-eight hours",
+        "One week"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قرّر د. حسن منحه ثمانياً وأربعين ساعة التزاماً بمعيار الإنصاف.",
+      "explanationEn": "Dr. Hassan decides to give him forty-eight hours to supply the signature."
+    },
+    {
+      "id": "b2-19-q4",
+      "questionEn": "How does Mostafa propose avoiding scheduling clashes with mentors?",
+      "questionAr": "كيف يقترح مصطفى تجنب تضارب المواعيد مع المرشدين؟",
+      "options": [
+        "Canceling mentor meetings",
+        "Matching fellows and mentors by time zone first",
+        "Meeting only on Sundays",
+        "Asking mentors to quit evening classes"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "اقترح مصطفى مطابقتهم حسب التوقيت أولاً لمنع تضارب المواعيد.",
+      "explanationEn": "Mostafa proposes matching fellows and mentors by time zone first."
+    },
+    {
+      "id": "b2-19-q5",
+      "questionEn": "Choose the grammatically correct formal 'preposition + relative pronoun' clause:",
+      "questionAr": "اختر الجملة الرسمية الصحيحة مع حرف الجر قبل ضمير الوصل:",
+      "options": [
+        "The dean from who we inherited the fund retired.",
+        "The dean from whom we inherited the fund retired.",
+        "The rubric on that our score depends is online.",
+        "The mentors with who they pair teach evenings."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "بعد حرف الجر مباشرة للعاقل نستخدم whom فقط (from whom)، وللأشياء which فقط.",
+      "explanationEn": "Directly after a preposition, use 'whom' for people and 'which' for things.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-19-q6",
+      "questionEn": "Fix the comma splice: We got thirty applications, ___ had strong fieldwork experience.",
+      "questionAr": "صحّح وصل الجمل: We got thirty applications, ___ had strong fieldwork experience.",
+      "options": [
+        "most of them",
+        "most of whom",
+        "most of who",
+        "most which"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "بعد الفاصلة لربط المحدد الكمي بالأشخاص نستخدم most of whom (وليس most of them).",
+      "explanationEn": "After a comma referring to people, use 'most of whom' to avoid a comma splice.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-19-q7",
+      "questionEn": "In 'Adding a video prompt helped enormously, which saved us hours', what does 'which' refer to?",
+      "questionAr": "علامَ تعود كلمة which في تلك الجملة؟",
+      "options": [
+        "Only the word 'hours'",
+        "Only the word 'video'",
+        "The entire idea that adding a video prompt helped enormously",
+        "The panel members"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "الوصل الجُمَلي (, which) يشير إلى مضمون الجملة السابقة بأكملها.",
+      "explanationEn": "Sentential ', which' refers to the entire preceding clause.",
+      "testsGrammar": true
+    }
+  ]
+}

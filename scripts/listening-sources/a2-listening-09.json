@@ -1,0 +1,376 @@
+{
+  "id": "a2-listening-09",
+  "level": "A2",
+  "orderInLevel": 9,
+  "titleAr": "الاستعداد ليوم التبني في ملجأ الحيوانات",
+  "titleEn": "Preparing for Adoption Day",
+  "scenarioAr": "يساعد المتطوع الجديد يوسف مديرة الملجأ مريم والطبيب البيطري الدكتور عادل في تجهيز يوم التبني. يقارنون بين الفترات المستمرة حتى الآن مع for / since وبين الأحداث الماضية المنتهية مع ago / when / in.",
+  "scenarioEn": "Community volunteer Youssef helps shelter manager Mariam and clinic doctor Dr. Adel prepare forms and kennels for adoption day. They contrast continuing periods (Present Perfect with for/since) against finished past moments (Past Simple with ago/in/when).",
+  "shortScenarioAr": "يجهّز يوسف ومريم والدكتور عادل ملجأ الحيوانات ليوم التبني.",
+  "shortScenarioEn": "Youssef, Mariam, and Dr. Adel prepare the animal shelter for adoption day.",
+  "topicAr": "المضارع التام مع for / since مقابل الماضي البسيط مع ago / when",
+  "shortTopicEn": "Present Perfect vs. Past Simple",
+  "shortTopicAr": "المضارع التام مقابل الماضي البسيط",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Youssef",
+      "roleEn": "Community Volunteer",
+      "roleAr": "متطوع مجتمعي",
+      "voice": "arcas",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Mariam",
+      "roleEn": "Shelter Manager",
+      "roleAr": "مديرة الملجأ",
+      "voice": "theia",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Dr. Adel",
+      "roleEn": "Clinic Doctor",
+      "roleAr": "الطبيب البيطري",
+      "voice": "hermes",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a2-09-t1",
+      "speaker": "A",
+      "text": "Morning, everyone! I'm really excited about my first adoption day here. What should I handle first?",
+      "translationAr": "صباح الخير جميعاً! أنا متحمس جداً لأول يوم تبنٍ لي هنا. بمَ أبدأ أولاً؟"
+    },
+    {
+      "id": "a2-09-t2",
+      "speaker": "B",
+      "text": "Morning, Youssef! Welcome aboard. How long have you lived in this neighborhood?",
+      "translationAr": "صباح الخير يا يوسف! أهلاً بك معنا. منذ متى تعيش في هذا الحي؟"
+    },
+    {
+      "id": "a2-09-t3",
+      "speaker": "A",
+      "text": "I've lived here for three years. I moved down the street three years ago.",
+      "translationAr": "أعيش هنا منذ ثلاث سنوات. انتقلت إلى هذا الشارع قبل ثلاث سنوات."
+    },
+    {
+      "id": "a2-09-t4",
+      "speaker": "C",
+      "text": "Nice! And when did you first start volunteering with rescue animals?",
+      "translationAr": "رائع! ومتى بدأت التطوع مع الحيوانات المنقذة لأول مرة؟"
+    },
+    {
+      "id": "a2-09-t5",
+      "speaker": "A",
+      "text": "I started at a dog rescue center two years ago, and I've helped here since January.",
+      "translationAr": "بدأت في مركز لإنقاذ الكلاب قبل سنتين، وأساعد هنا منذ شهر يناير."
+    },
+    {
+      "id": "a2-09-t6",
+      "speaker": "B",
+      "text": "That's wonderful! I've worked here for five years—I started in 2021 after graduation.",
+      "translationAr": "هذا رائع! أعمل هنا منذ خمس سنوات — بدأت عام 2021 بعد التخرج."
+    },
+    {
+      "id": "a2-09-t7",
+      "speaker": "C",
+      "text": "Time flies! I've been the clinic doctor for this shelter since 2019.",
+      "translationAr": "الوقت يمر بسرعة! أنا الطبيب البيطري لهذا الملجأ منذ عام 2019."
+    },
+    {
+      "id": "a2-09-t8",
+      "speaker": "A",
+      "text": "Oh, wow! How long have you been the shelter manager, Mariam?",
+      "translationAr": "أوه، واو! منذ متى وأنتِ مديرة الملجأ يا مريم؟"
+    },
+    {
+      "id": "a2-09-t9",
+      "speaker": "B",
+      "text": "I've been the manager since last summer. Before that, I trained volunteers for two years.",
+      "translationAr": "أنا المديرة منذ الصيف الماضي. قبل ذلك درّبت المتطوعين لمدة سنتين."
+    },
+    {
+      "id": "a2-09-t10",
+      "speaker": "C",
+      "text": "And I just finished checking the kennels—every single dog got its health certificate yesterday.",
+      "translationAr": "وانتهيت للتو من فحص الأقفاص — كل كلب حصل على شهادته الصحية أمس."
+    },
+    {
+      "id": "a2-09-t11",
+      "speaker": "A",
+      "text": "I love that photo on the wall! Is that your own dog, Mariam?",
+      "translationAr": "أحب تلك الصورة على الحائط! هل هذا كلبك أنتِ يا مريم؟"
+    },
+    {
+      "id": "a2-09-t12",
+      "speaker": "B",
+      "text": "Yes, that's Rocky! I've had him since I adopted him right here three years ago.",
+      "translationAr": "نعم، هذا روكي! هو معي منذ أن تبنيته من هنا قبل ثلاث سنوات."
+    },
+    {
+      "id": "a2-09-t13",
+      "speaker": "C",
+      "text": "I still remember the afternoon he arrived—he barely stopped wagging his tail!",
+      "translationAr": "ما زلت أتذكر العصر الذي وصل فيه — بالكاد توقف عن هز ذيله!"
+    },
+    {
+      "id": "a2-09-t14",
+      "speaker": "A",
+      "text": "He looks so happy! I haven't had a pet since I moved to the city.",
+      "translationAr": "يبدو سعيداً جداً! لم يكن لدي حيوان أليف منذ أن انتقلت إلى المدينة."
+    },
+    {
+      "id": "a2-09-t15",
+      "speaker": "B",
+      "text": "Well, visitors start arriving at ten, so let's fill in the welcome forms now.",
+      "translationAr": "حسناً، يبدأ الزوار بالوصول في العاشرة، فلنملأ استمارات الترحيب الآن."
+    },
+    {
+      "id": "a2-09-t16",
+      "speaker": "C",
+      "text": "I'll stand by the clinic desk in case families ask about food or checkups.",
+      "translationAr": "سأقف قرب مكتب العيادة تحسباً إذا سألت العائلات عن الطعام أو الفحوصات."
+    },
+    {
+      "id": "a2-09-t17",
+      "speaker": "A",
+      "text": "Great! I'll set up fresh water bowls near the clean kennels right away.",
+      "translationAr": "رائع! سأضع أوعية ماء طازج قرب الأقفاص النظيفة فوراً."
+    },
+    {
+      "id": "a2-09-t18",
+      "speaker": "B",
+      "text": "Thanks, both of you! With this team, I know every dog will find a warm home.",
+      "translationAr": "شكراً لكما! مع هذا الفريق، أعلم أن كل كلب سيجد بيتاً دافئاً."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Talk about situations continuing from a starting point versus events finished at a past time.",
+    "roleAr": "تُستخدم للتفريق بين ما بدأ في الماضي وما زال مستمراً وبين أحداث انتهت في وقت ماضٍ محدد.",
+    "topicEn": "Present Perfect (for / since) vs. Past Simple (ago / in / when)",
+    "topicAr": "المضارع التام مع for / since مقابل الماضي البسيط مع ago / in / when",
+    "patternFormula": "have/has + PP + for (duration) / since (start point) | How long have you...? | Past Simple + ago / in + year / yesterday | When did...?",
+    "explanationAr": "نستخدم المضارع التام (have/has + التصريف الثالث) لما بدأ في الماضي وما زال مستمراً الآن: for مع المدة (for three years)، و since مع نقطة بداية محددة (since January) أو مع جملة ماضٍ بسيط (since I adopted him). أما الماضي البسيط فنستعمله مع وقت منتهٍ: ago، أو سنة ماضية (in 2021)، أو yesterday.",
+    "explanationEn": "Use Present Perfect (have/has + past participle) for states or actions starting in the past and continuing now. Use for with a duration (for three years) and since with a start point (since January, since 2019, since I moved). Use Past Simple with finished time markers like ago, yesterday, or in 2021.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 2,
+        "highlight": "I've lived here for three years. I moved down the street three years ago",
+        "noteAr": "مقارنة مباشرة: المضارع التام مع for للمدة المستمرة، والماضي البسيط مع ago للحدث المنتهي.",
+        "noteEn": "Direct contrast: present perfect with for (continuing now) vs. past simple with ago (finished)."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "I've helped here since January",
+        "noteAr": "since تأتي مع نقطة بداية محددة (يناير).",
+        "noteEn": "Since marks the exact starting point (January)."
+      },
+      {
+        "segmentIndex": 6,
+        "highlight": "I've been the clinic doctor for this shelter since 2019",
+        "noteAr": "since + سنة محددة مع المضارع التام للاستمرارية حتى اليوم.",
+        "noteEn": "Since + year shows the role started in 2019 and continues today."
+      },
+      {
+        "segmentIndex": 11,
+        "highlight": "I've had him since I adopted him right here three years ago",
+        "noteAr": "since متبوعة بجملة ماضٍ بسيط + ago.",
+        "noteEn": "Since can introduce a past simple clause ending with ago."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "adoption day",
+      "ipa": "/əˈdɑːpʃən deɪ/",
+      "meaningEn": "a special event when families adopt shelter animals",
+      "meaningAr": "يوم التبني",
+      "wordType": "noun phrase",
+      "example": "Our shelter holds an adoption day every month."
+    },
+    {
+      "chunk": "welcome aboard",
+      "ipa": "/ˈwelkəm əˈbɔːrd/",
+      "meaningEn": "friendly greeting for someone joining a team",
+      "meaningAr": "أهلاً بك في الفريق",
+      "wordType": "expression",
+      "example": "Morning, Youssef! Welcome aboard."
+    },
+    {
+      "chunk": "dog rescue center",
+      "ipa": "/dɔːɡ ˈreskjuː ˈsentər/",
+      "meaningEn": "a place that protects homeless dogs",
+      "meaningAr": "مركز إنقاذ الكلاب",
+      "wordType": "noun phrase",
+      "example": "He started at a dog rescue center two years ago."
+    },
+    {
+      "chunk": "since January",
+      "ipa": "/sɪns ˈdʒænjueri/",
+      "meaningEn": "from January up to the present moment",
+      "meaningAr": "منذ يناير",
+      "wordType": "phrase",
+      "example": "I've helped at this shelter since January."
+    },
+    {
+      "chunk": "time flies",
+      "ipa": "/taɪm flaɪz/",
+      "meaningEn": "time seems to pass very quickly",
+      "meaningAr": "الوقت يمر بسرعة",
+      "wordType": "expression",
+      "example": "Time flies—I've been here since 2019!"
+    },
+    {
+      "chunk": "health certificate",
+      "ipa": "/helθ sərˈtɪfɪkət/",
+      "meaningEn": "an official doctor's note confirming an animal is healthy",
+      "meaningAr": "شهادة صحية رسمية",
+      "wordType": "noun phrase",
+      "example": "Every dog got its health certificate yesterday."
+    },
+    {
+      "chunk": "wagging his tail",
+      "ipa": "/ˈwæɡɪŋ hɪz teɪl/",
+      "meaningEn": "moving its tail side to side happily",
+      "meaningAr": "يهز ذيله فرحاً",
+      "wordType": "verb phrase",
+      "example": "Rocky barely stopped wagging his tail."
+    },
+    {
+      "chunk": "fill in",
+      "ipa": "/fɪl ɪn/",
+      "meaningEn": "write required details on a paper form",
+      "meaningAr": "يملأ استمارة",
+      "wordType": "phrasal verb",
+      "example": "Let's fill in the welcome forms now."
+    },
+    {
+      "chunk": "water bowls",
+      "ipa": "/ˈwɔːtər boʊlz/",
+      "meaningEn": "shallow dishes holding drinking water for pets",
+      "meaningAr": "أوعية ماء للحيوانات",
+      "wordType": "noun phrase",
+      "example": "Set up fresh water bowls near the kennels."
+    },
+    {
+      "chunk": "warm home",
+      "ipa": "/wɔːrm hoʊm/",
+      "meaningEn": "a caring, comfortable family house",
+      "meaningAr": "بيت دافئ ومحِب",
+      "wordType": "noun phrase",
+      "example": "Every dog will find a warm home."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a2-09-q1",
+      "questionEn": "How long has Youssef lived in the neighborhood?",
+      "questionAr": "منذ متى يسكن يوسف في هذا الحي؟",
+      "options": [
+        "For three years",
+        "Since January",
+        "For five years",
+        "Since 2019"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "قال يوسف: I've lived here for three years.",
+      "explanationEn": "Youssef says he has lived there for three years."
+    },
+    {
+      "id": "a2-09-q2",
+      "questionEn": "Since when has Dr. Adel been the clinic doctor for the shelter?",
+      "questionAr": "منذ متى يعمل الدكتور عادل طبيباً للعيادة في الملجأ؟",
+      "options": [
+        "Since last summer",
+        "Since 2021",
+        "Since 2019",
+        "Since January"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قال الدكتور عادل إنه طبيب العيادة منذ عام 2019.",
+      "explanationEn": "Dr. Adel says he has been the clinic doctor since 2019."
+    },
+    {
+      "id": "a2-09-q3",
+      "questionEn": "What did every dog receive yesterday?",
+      "questionAr": "على ماذا حصل كل كلب يوم أمس؟",
+      "options": [
+        "A welcome form",
+        "A health certificate",
+        "A new tail brush",
+        "A photo frame"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "أوضح الدكتور عادل أن كل كلب حصل على شهادته الصحية أمس.",
+      "explanationEn": "Dr. Adel confirms every dog received its health certificate yesterday."
+    },
+    {
+      "id": "a2-09-q4",
+      "questionEn": "What task will Youssef do right away before visitors arrive?",
+      "questionAr": "ما المهمة التي سيفعلها يوسف فوراً قبل وصول الزوار؟",
+      "options": [
+        "Adopt Rocky",
+        "Set up fresh water bowls near the clean kennels",
+        "Take wall photos",
+        "Check health certificates"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال يوسف إنه سيضع أوعية ماء طازج قرب الأقفاص النظيفة فوراً.",
+      "explanationEn": "Youssef offers to set up fresh water bowls near the clean kennels."
+    },
+    {
+      "id": "a2-09-q5",
+      "questionEn": "Choose the correct sentence using for / since:",
+      "questionAr": "اختر الجملة الصحيحة مع for / since:",
+      "options": [
+        "I have lived here since three years.",
+        "I have lived here for three years.",
+        "I live here since three years.",
+        "I moved here for three years ago."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "مع المدة المستمرة (three years) نستخدم المضارع التام و for لا since.",
+      "explanationEn": "Use present perfect with for before a duration like three years.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-09-q6",
+      "questionEn": "Which question correctly asks about a finished past moment?",
+      "questionAr": "أي سؤال يسأل بشكل صحيح عن وقت ماضٍ منتهٍ؟",
+      "options": [
+        "How long have you started volunteering?",
+        "When did you start volunteering?",
+        "When have you started volunteering?",
+        "How long did you start volunteering?"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "نسأل عن وقت ماضٍ منتهٍ بـ When did + المصدر.",
+      "explanationEn": "Use When did plus the base verb to ask about a finished past time.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-09-q7",
+      "questionEn": "Fill in the blank: 'I haven't had a pet ___ I moved to the city.'",
+      "questionAr": "املأ الفراغ: 'I haven't had a pet ___ I moved to the city.'",
+      "options": [
+        "for",
+        "ago",
+        "since",
+        "when"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "نستخدم since قبل جملة ماضٍ بسيط تمثّل نقطة البداية.",
+      "explanationEn": "Use since before a past simple clause marking the starting point.",
+      "testsGrammar": true
+    }
+  ]
+}

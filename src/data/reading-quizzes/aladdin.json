@@ -1,0 +1,146 @@
+{
+  "bookId": "aladdin",
+  "mode": "book",
+  "questions": [
+    {
+      "id": "aladdin_q1",
+      "questionEn": "Who was the tall stranger who claimed to be Aladdin's uncle?",
+      "questionAr": "من كان الغريب طويل القامة الذي ادعى أنه عم علاء الدين؟",
+      "options": [
+        "A greedy magician",
+        "A friendly merchant",
+        "Aladdin's real uncle",
+        "The city sultan"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "The text explains that the man who claimed to be Aladdin's uncle was actually a greedy magician.",
+      "explanationAr": "يوضح النص أن الرجل الذي ادعى أنه عم علاء الدين كان في الحقيقة ساحرًا جشعًا."
+    },
+    {
+      "id": "aladdin_q2",
+      "questionEn": "Why did the stranger buy Aladdin fine clothes and make promises to him?",
+      "questionAr": "لماذا اشترى الغريب ملابس فاخرة لعلاء الدين وقدم له الوعود؟",
+      "options": [
+        "To adopt him as his son",
+        "To trick Aladdin into helping him find a lamp",
+        "To prepare him to marry the princess",
+        "To teach him a new trade"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The magician wanted Aladdin's trust so that Aladdin would enter the cave and retrieve the lamp for him.",
+      "explanationAr": "أراد الساحر كسب ثقة علاء الدين حتى يدخل الكهف ويحضر له المصباح."
+    },
+    {
+      "id": "aladdin_q3",
+      "questionEn": "What did the magician give Aladdin before he went down into the cave?",
+      "questionAr": "ماذا أعطى الساحر لعلاء الدين قبل أن ينزل إلى الكهف؟",
+      "options": [
+        "A bag of gold coins",
+        "A magical sword",
+        "A silver ring for protection",
+        "A basket for jewels"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "The magician placed a silver ring on Aladdin's finger to keep him safe.",
+      "explanationAr": "وضع الساحر خاتمًا فضيًا في إصبع علاء الدين ليحميه ويبقيه آمنًا."
+    },
+    {
+      "id": "aladdin_q4",
+      "questionEn": "Why did the magician trap Aladdin inside the dark cave?",
+      "questionAr": "لماذا حبس الساحر علاء الدين داخل الكهف المظلم؟",
+      "options": [
+        "Aladdin broke the stone door",
+        "Aladdin touched the forbidden fruits",
+        "Aladdin tried to steal the ring",
+        "Aladdin refused to give the lamp before climbing out"
+      ],
+      "correctIndex": 3,
+      "explanationEn": "The magician grew furious and shut the cave because Aladdin wanted to climb out before handing over the lamp.",
+      "explanationAr": "غضب الساحر وأغلق الكهف لأن علاء الدين أراد الخروج أولاً قبل تسليم المصباح."
+    },
+    {
+      "id": "aladdin_q5",
+      "questionEn": "How did Aladdin call the first genie while trapped in the cave?",
+      "questionAr": "كيف استدعى علاء الدين الجني الأول أثناء حبسه في الكهف؟",
+      "options": [
+        "By speaking a secret spell",
+        "By accidentally rubbing the silver ring",
+        "By lighting the brass lamp",
+        "By crying for help loudly"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Aladdin rubbed his hands together in despair and accidentally rubbed the silver ring, which summoned the genie.",
+      "explanationAr": "فرك علاء الدين يديه يأسًا ففرك الخاتم الفضي بالخطأ، مما أدى إلى ظهور الجني."
+    },
+    {
+      "id": "aladdin_q6",
+      "questionEn": "What happened when Aladdin's mother cleaned the brass lamp?",
+      "questionAr": "ماذا حدث عندما قامت والدة علاء الدين بتنظيف المصباح النحاسي؟",
+      "options": [
+        "A powerful genie came out of the lamp",
+        "The lamp broke into several pieces",
+        "It turned into bright gold",
+        "A cloud of smoke put out the fire"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "A mightier genie burst out from the lamp's spout when Aladdin's mother began cleaning it.",
+      "explanationAr": "خرج جني أكثر قوة من فوهة المصباح عندما بدأت والدة علاء الدين في تنظيفه."
+    },
+    {
+      "id": "aladdin_q7",
+      "questionEn": "What did Aladdin ask the genie to build after he fell in love with Princess Jasmine?",
+      "questionAr": "ماذا طلب علاء الدين من الجني أن يبني بعد أن وقع في حب الأميرة ياسمين؟",
+      "options": [
+        "A fleet of sailing ships",
+        "A high protective wall around the city",
+        "A magnificent palace",
+        "A large market square"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Aladdin used the lamp to build a magnificent palace so he could ask the Sultan for Jasmine's hand.",
+      "explanationAr": "استخدم علاء الدين المصباح لبناء قصر مهيب ليتمكن من طلب يد ياسمين من السلطان."
+    },
+    {
+      "id": "aladdin_q8",
+      "questionEn": "How did the magician trick Princess Jasmine into giving him the brass lamp?",
+      "questionAr": "كيف خدع الساحر الأميرة ياسمين لتتخلى عن المصباح النحاسي؟",
+      "options": [
+        "He stole it while she was asleep",
+        "He cast a sleeping spell on the guards",
+        "He pretended to be a palace servant",
+        "He offered to trade new lamps for old lamps"
+      ],
+      "correctIndex": 3,
+      "explanationEn": "Disguised as a peddler, the magician traded shiny new lamps for old ones, and Jasmine gave away the brass lamp.",
+      "explanationAr": "تنكر الساحر في زي بائع متجول يبدل المصابيح القديمة بأخرى جديدة لامعة، فتنازلت ياسمين عن المصباح النحاسي."
+    },
+    {
+      "id": "aladdin_q9",
+      "questionEn": "How was Aladdin able to reach the distant desert where his palace was moved?",
+      "questionAr": "كيف تمكن علاء الدين من الوصول إلى الصحراء البعيدة التي نُقل إليها قصره؟",
+      "options": [
+        "He asked the genie of the silver ring to take him there",
+        "He rode the Sultan's fastest white horse",
+        "He followed a magical map left by the magician",
+        "He flew across the desert on a magic carpet"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "Aladdin remembered the silver ring on his finger and asked its genie to take him straight to his wife.",
+      "explanationAr": "تذكر علاء الدين الخاتم الفضي في إصبعه وطلب من جنيه أن ينقله مباشرة إلى زوجته."
+    },
+    {
+      "id": "aladdin_q10",
+      "questionEn": "What did Aladdin do with the magic lamp at the end of the story?",
+      "questionAr": "ماذا فعل علاء الدين بالمصباح السحري في نهاية القصة؟",
+      "options": [
+        "He threw it into the deep sea",
+        "He gave it to the Sultan as a gift",
+        "He destroyed it so no one could use it",
+        "He hid it carefully to keep it safe"
+      ],
+      "correctIndex": 3,
+      "explanationEn": "The text states that Aladdin hid the lamp carefully after returning home safely.",
+      "explanationAr": "يذكر النص أن علاء الدين أخفى المصباح بعناية بعد عودتهما بأمان إلى الديار."
+    }
+  ]
+}

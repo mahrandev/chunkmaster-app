@@ -1,0 +1,398 @@
+{
+  "id": "b2-listening-20",
+  "level": "B2",
+  "orderInLevel": 20,
+  "titleAr": "التنسيق السريع قبل انطلاق المؤتمر",
+  "titleEn": "Coordinating Last-Minute Conference Logistics",
+  "scenarioAr": "تتبادل منظمة المؤتمر أميرة وموظف استقبال الفندق طارق والمتحدثة كلوي وفني الصوت جورج تنسيقاً سريعاً قبيل فتح أبواب القاعة الرئيسية. يحسمون الميكروفونات والمطبوعات وإغلاق القاعة باستخدام ردود طبيعية مختصرة تخلو من التكرار الممل.",
+  "scenarioEn": "Event organizer Amira, concierge Tarek, speaker Chloe, and audio technician George run through fast pre-opening checks in a busy convention lobby. Through natural ellipsis and substitution—'I hope so', 'I'm afraid not', 'do so', and 'one/ones'—they solve a missing clicker and late badges minutes before doors open.",
+  "shortScenarioAr": "تحسم أميرة وطارق وكلوي وجورج ترتيبات المؤتمر الأخيرة قبيل الفتح.",
+  "shortScenarioEn": "Amira, Tarek, Chloe, and George finalize logistics minutes before doors open.",
+  "topicAr": "الحذف والاستعاضة لتجنب التكرار (so / not / do so / one / ones)",
+  "shortTopicEn": "Ellipsis & Substitution",
+  "shortTopicAr": "الحذف والاستعاضة لتجنب التكرار",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Amira",
+      "roleEn": "Event Organizer",
+      "roleAr": "منظمة فعاليات",
+      "voice": "helena",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Tarek",
+      "roleEn": "Hotel Concierge",
+      "roleAr": "موظف استقبال الفندق",
+      "voice": "orion",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Chloe",
+      "roleEn": "Tech Presenter",
+      "roleAr": "مقدمة تقنية",
+      "voice": "luna",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    },
+    {
+      "id": "D",
+      "name": "George",
+      "roleEn": "Audio Technician",
+      "roleAr": "فني صوت",
+      "voice": "jupiter",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b2-20-t1",
+      "speaker": "A",
+      "text": "Quick check, everyone! Did the extra printed badges arrive from the copy shop yet?",
+      "translationAr": "فحص سريع جميعاً! هل وصلت بطاقات الاسم المطبوعة الإضافية من محل النسخ بعد؟"
+    },
+    {
+      "id": "b2-20-t2",
+      "speaker": "B",
+      "text": "I'm afraid not, Amira—their courier got stuck behind roadwork near the station.",
+      "translationAr": "أخشى أن الإجابة لا يا أميرة—فقد علق ساعيهم خلف أعمال الطريق قرب المحطة."
+    },
+    {
+      "id": "b2-20-t3",
+      "speaker": "C",
+      "text": "Will that hold up registration? I've got to test my slides before crowds pour in.",
+      "translationAr": "هل سيؤخّر ذلك التسجيل؟ عليّ اختبار شرائحي قبل أن يتدفق الحضور."
+    },
+    {
+      "id": "b2-20-t4",
+      "speaker": "A",
+      "text": "I hope not! Tarek, grab the blank sticker badges—the blue ones on the reception shelf.",
+      "translationAr": "آمل ألا يحدث ذلك! طارق، أحضر البطاقات اللاصقة الفارغة—الزرقاء الموجودة على رف الاستقبال."
+    },
+    {
+      "id": "b2-20-t5",
+      "speaker": "B",
+      "text": "Got them! Wait, do you think two hundred blank ones will cover early arrivals?",
+      "translationAr": "أخذتها! لحظة، هل تعتقدين أن مئتي بطاقة فارغة ستغطي القادمين مبكراً؟"
+    },
+    {
+      "id": "b2-20-t6",
+      "speaker": "A",
+      "text": "I believe so—and anyone wishing to pick up a laminated badge later may do so after noon.",
+      "translationAr": "أعتقد ذلك—وأي شخص يرغب في استلام بطاقة مغلفة لاحقاً يمكنه فعل ذلك بعد الظهر."
+    },
+    {
+      "id": "b2-20-t7",
+      "speaker": "C",
+      "text": "George, did you manage to pair my wireless slide clicker with the main hall laptop?",
+      "translationAr": "جورج، هل تمكنت من ربط جهاز تقليب الشرائح اللاسلكي بحاسوب القاعة الرئيسية؟"
+    },
+    {
+      "id": "b2-20-t8",
+      "speaker": "D",
+      "text": "I meant to, Chloe, but its receiver vanished from the green cable pouch.",
+      "translationAr": "كنت أنوي فعل ذلك يا كلوي، لكن مستقبل الإشارة اختفى من حقيبة الكابلات الخضراء."
+    },
+    {
+      "id": "b2-20-t9",
+      "speaker": "C",
+      "text": "Oh no! Do we have a spare one anywhere backstage?",
+      "translationAr": "يا إلهي! هل لدينا جهاز احتياطي في أي مكان خلف الكواليس؟"
+    },
+    {
+      "id": "b2-20-t10",
+      "speaker": "D",
+      "text": "Yes, I always carry two! Do you prefer the slim black one or the larger gray one?",
+      "translationAr": "نعم، أحمل اثنين دائماً! هل تفضلين الأسود النحيف أم الرمادي الأكبر؟"
+    },
+    {
+      "id": "b2-20-t11",
+      "speaker": "C",
+      "text": "The slim black one, please—I haven't dropped a clicker mid-talk yet, and I don't plan to!",
+      "translationAr": "الأسود النحيف من فضلك—لم أسقط جهاز تقليب وسط حديثي بعد، ولا أنوي ذلك!"
+    },
+    {
+      "id": "b2-20-t12",
+      "speaker": "B",
+      "text": "Speaking of backup gear, has catering dropped off the cold water jugs for VIP row yet?",
+      "translationAr": "وبالحديث عن الاحتياط، هل أوصل فريق الضيافة أباريق الماء البارد لصف كبار الضيوف؟"
+    },
+    {
+      "id": "b2-20-t13",
+      "speaker": "A",
+      "text": "I don't think so—let me check! Wait, George, didn't your assistant promise to plug in the lectern mic?",
+      "translationAr": "لا أعتقد ذلك—دعني أتحقق! لحظة يا جورج، ألم يعد مساعدك بتوصيل ميكروفون المنصة؟"
+    },
+    {
+      "id": "b2-20-t14",
+      "speaker": "D",
+      "text": "He hasn't yet, though our trainee already has—levels sound crisp and loud.",
+      "translationAr": "هو لم يفعل بعد، لكن متدربنا قد فعل بالفعل—المستويات تبدو نقية وواضحة."
+    },
+    {
+      "id": "b2-20-t15",
+      "speaker": "C",
+      "text": "Huge relief! Will the Q&A microphone reach guests seated along the back balcony?",
+      "translationAr": "ارتياح كبير! هل سيصل ميكروفون الأسئلة إلى الضيوف الجالسين في الشرفة الخلفية؟"
+    },
+    {
+      "id": "b2-20-t16",
+      "speaker": "D",
+      "text": "I expect so—I tested that exact range ten minutes ago and had zero static.",
+      "translationAr": "أتوقع ذلك—اختبرتُ ذلك المدى تماماً قبل عشر دقائق ولم يكن هناك أي تشويش."
+    },
+    {
+      "id": "b2-20-t17",
+      "speaker": "B",
+      "text": "Great news too: the copy shop just texted! They want to deliver the laminated badges by ten thirty.",
+      "translationAr": "أخبار رائعة أيضاً: أرسل محل النسخ رسالة للتو! يعتزمون تسليم البطاقات المغلفة بحلول العاشرة والنصف."
+    },
+    {
+      "id": "b2-20-t18",
+      "speaker": "A",
+      "text": "Perfect timing! Anyone who asked to switch breakout rooms earlier may do so at Desk B.",
+      "translationAr": "توقيت مثالي! أي شخص طلب تغيير قاعة الورش الفرعية مبكراً يمكنه فعل ذلك عند المكتب B."
+    },
+    {
+      "id": "b2-20-t19",
+      "speaker": "C",
+      "text": "Would you like me to greet early attendees inside the hall while you handle the lobby?",
+      "translationAr": "هل تودين أن أرحّب بالحضور المبكر داخل القاعة بينما تتولين أمر الردهة؟"
+    },
+    {
+      "id": "b2-20-t20",
+      "speaker": "A",
+      "text": "I'd love you to, Chloe—let's open those double doors and welcome everyone warmly!",
+      "translationAr": "يسعدني ذلك يا كلوي—لنفتح تلك الأبواب المزدوجة ونرحب بالجميع بحرارة!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Avoid repeating long clauses in fast conversation using 'so/not', 'do so', 'one/ones', and auxiliary/'to' ellipsis.",
+    "roleAr": "تُستخدم لتجنب تكرار الجمل الطويلة في المحادثة السريعة عبر الاستعاضة والحذف الطبيعي.",
+    "topicEn": "Ellipsis & Substitution (so / not, do so, one / ones)",
+    "topicAr": "الحذف والاستعاضة لتجنب التكرار (so / not / do so / one / ones)",
+    "patternFormula": "hope / expect / believe / suppose + so (yes) / not (no) | I don't think so | do so / did so (verb phrase) | one / ones (countable noun) | Aux / 'to' ellipsis (I meant to / He hasn't yet)",
+    "explanationAr": "أهم أسرار الطلاقة الطبيعية بدون تكرار ممل في B2: (1) بعد أفعال الظن والأمل (hope, believe, expect, suppose, be afraid): نستخدم **so** للإثبات (I believe so / I expect so) و**not** للنفي (**تحذير:** نقول I hope **not** / I'm afraid **not**، ويُمنع قول I hope no!). أما think فتُنفى غالباً بـ **I don't think so**. (2) الاستعاضة عن عبارة فعلية كاملة: **may do so / did so**. (3) الاستعاضة عن اسم معدود فقط: **one / ones** (a spare one / the blue ones). (4) الحذف بعد to المصدرية أو الفعل المساعد: I meant **to** / I don't plan **to** / He hasn't yet, though our trainee already **has**.",
+    "explanationEn": "Sound crisp and natural by avoiding repetition: (1) After 'hope / believe / expect / suppose / be afraid', replace a whole clause with 'so' (yes) or 'not' (no): 'I'm afraid not', 'I hope not' (NEVER 'I hope no'). With 'think', prefer 'I don't think so'. (2) 'do so' formally replaces a repeated verb phrase. (3) 'one / ones' replaces COUNTABLE nouns only. (4) Leave out repeated verbs after 'to' or an auxiliary: 'I meant to', 'He hasn't yet, though our trainee already has'.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "I'm afraid not",
+        "noteAr": "استعاضة طبيعية عن الجملة المنفية كاملة (ويُمنع I'm afraid no).",
+        "noteEn": "Substitutes for the whole negative clause (never 'I'm afraid no')."
+      },
+      {
+        "segmentIndex": 5,
+        "highlight": "I believe so ... may do so",
+        "noteAr": "believe so تعوّض جملة الإثبات، وdo so تعوّض العبارة الفعلية (pick up a badge).",
+        "noteEn": "'I believe so' replaces the clause; 'do so' replaces the verb phrase."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "I meant to,",
+        "noteAr": "حذف الفعل المتكرر بعد to المصدرية اختصاراً أنيقاً.",
+        "noteEn": "Infinitive ellipsis omits the repeated verb phrase after 'to'."
+      },
+      {
+        "segmentIndex": 13,
+        "highlight": "He hasn't yet, though our trainee already has",
+        "noteAr": "حذف الفعل المتكرر مع الإبقاء على الفعل المساعد (hasn't / has) فقط.",
+        "noteEn": "Auxiliary ellipsis keeps only 'hasn't / has' without repeating the main verb."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "printed badges",
+      "ipa": "/ˈprɪntɪd ˈbædʒɪz/",
+      "meaningEn": "name cards created ahead of time for conference guests",
+      "meaningAr": "بطاقات الأسماء المطبوعة",
+      "wordType": "noun phrase",
+      "example": "The extra printed badges were delayed by roadwork."
+    },
+    {
+      "chunk": "laminated badge",
+      "ipa": "/ˈlæmɪneɪtɪd bædʒ/",
+      "meaningEn": "a durable name card sealed inside clear protective plastic",
+      "meaningAr": "بطاقة اسم مغلّفة بالبلاستيك",
+      "wordType": "noun phrase",
+      "example": "Guests can swap sticker tags for a laminated badge later."
+    },
+    {
+      "chunk": "slide clicker",
+      "ipa": "/slaɪd ˈklɪkər/",
+      "meaningEn": "a handheld remote advancing presentation slides onstage",
+      "meaningAr": "جهاز تقليب الشرائح عن بُعد",
+      "wordType": "noun phrase",
+      "example": "George carried two wireless slide clickers as backups."
+    },
+    {
+      "chunk": "cable pouch",
+      "ipa": "/ˈkeɪbəl paʊtʃ/",
+      "meaningEn": "a zippered bag storing cords and small adapters",
+      "meaningAr": "حقيبة الكابلات والمحوّلات",
+      "wordType": "noun phrase",
+      "example": "The receiver was missing from the green cable pouch."
+    },
+    {
+      "chunk": "backstage",
+      "ipa": "/ˌbækˈsteɪdʒ/",
+      "meaningEn": "the private staff area behind the main presentation stage",
+      "meaningAr": "خلف الكواليس",
+      "wordType": "adverb",
+      "example": "Spare receivers are stored backstage."
+    },
+    {
+      "chunk": "mid-talk",
+      "ipa": "/ˌmɪd ˈtɔːk/",
+      "meaningEn": "right in the middle of giving a speech",
+      "meaningAr": "في منتصف الحديث",
+      "wordType": "adverb",
+      "example": "Chloe has never dropped a clicker mid-talk."
+    },
+    {
+      "chunk": "lectern mic",
+      "ipa": "/ˈlektərn maɪk/",
+      "meaningEn": "the microphone mounted on the speaker's standing desk",
+      "meaningAr": "ميكروفون منصة الخطابة",
+      "wordType": "noun phrase",
+      "example": "The trainee plugged in the lectern mic early."
+    },
+    {
+      "chunk": "zero static",
+      "ipa": "/ˈzɪroʊ ˈstætɪk/",
+      "meaningEn": "completely clean sound without crackling interference",
+      "meaningAr": "انعدام التشويش الصوتي تماماً",
+      "wordType": "noun phrase",
+      "example": "The balcony microphone had zero static during tests."
+    },
+    {
+      "chunk": "breakout rooms",
+      "ipa": "/ˈbreɪkaʊt ruːmz/",
+      "meaningEn": "smaller side halls used for parallel conference workshops",
+      "meaningAr": "قاعات الورش الفرعية",
+      "wordType": "noun phrase",
+      "example": "Attendees switched breakout rooms at Desk B."
+    },
+    {
+      "chunk": "double doors",
+      "ipa": "/ˈdʌbəl dɔːrz/",
+      "meaningEn": "a wide pair of swinging doors leading into a main hall",
+      "meaningAr": "الأبواب المزدوجة للقاعة",
+      "wordType": "noun phrase",
+      "example": "They opened the double doors right on time."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b2-20-q1",
+      "questionEn": "Why are the extra printed badges late?",
+      "questionAr": "لماذا تأخرت بطاقات الأسماء المطبوعة الإضافية؟",
+      "options": [
+        "The printer broke down",
+        "The courier got stuck behind roadwork near the station",
+        "Amira gave the wrong hotel address",
+        "They were never ordered"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال طارق إن ساعي محل النسخ علق خلف أعمال الطريق قرب المحطة.",
+      "explanationEn": "Tarek says the courier got stuck behind roadwork near the station."
+    },
+    {
+      "id": "b2-20-q2",
+      "questionEn": "Who actually plugged in the lectern microphone?",
+      "questionAr": "من الذي قام فعلياً بتوصيل ميكروفون المنصة؟",
+      "options": [
+        "George",
+        "George's assistant",
+        "The trainee",
+        "Tarek"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "أوضح جورج أن مساعده لم يفعل بعد، ولكن المتدرب قام بتوصيله بالفعل.",
+      "explanationEn": "George clarifies his assistant hasn't yet, though their trainee already has."
+    },
+    {
+      "id": "b2-20-q3",
+      "questionEn": "Which spare clicker does Chloe choose?",
+      "questionAr": "أي جهاز تقليب شرائح احتياطي تختاره كلوي؟",
+      "options": [
+        "The green wired one",
+        "The larger gray one",
+        "The slim black one",
+        "Her phone app"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "اختارت كلوي الجهاز الأسود النحيف (the slim black one).",
+      "explanationEn": "Chloe picks the slim black one."
+    },
+    {
+      "id": "b2-20-q4",
+      "questionEn": "When does the copy shop promise to deliver the laminated badges?",
+      "questionAr": "متى يعد محل النسخ بتسليم البطاقات المغلفة؟",
+      "options": [
+        "Nine o'clock",
+        "Ten thirty",
+        "Two p.m.",
+        "Tomorrow morning"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "أرسل محل النسخ رسالة تفيد بأنهم سيسلمونها بحلول العاشرة والنصف.",
+      "explanationEn": "Tarek says the copy shop wants to deliver them by ten thirty."
+    },
+    {
+      "id": "b2-20-q5",
+      "questionEn": "Choose the natural negative substitution reply to 'Will that delay registration?'",
+      "questionAr": "اختر الرد الطبيعي المختصر بالنفي على سؤال 'هل سيؤخر ذلك التسجيل؟':",
+      "options": [
+        "I hope no.",
+        "I hope not.",
+        "I hope don't.",
+        "I don't hope so."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "مع الفعل hope نستخدم not في النفي المختصر (I hope not)، ويُمنع I hope no.",
+      "explanationEn": "Use 'I hope not' (never 'I hope no') to negate a whole clause concisely.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-20-q6",
+      "questionEn": "Complete the formal substitution: Anyone wishing to switch rooms may ___ at Desk B.",
+      "questionAr": "أكمل الاستعاضة الرسمية: Anyone wishing to switch rooms may ___ at Desk B.",
+      "options": [
+        "do it so",
+        "do so",
+        "make so",
+        "be so"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "العبارة الرسمية لاستبدال عبارة فعلية متكررة هي do so.",
+      "explanationEn": "Use 'do so' to avoid repeating a previously stated verb phrase.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-20-q7",
+      "questionEn": "Which reply correctly uses 'to' ellipsis after 'Did you pair my clicker?'",
+      "questionAr": "أي رد يستخدم الحذف الصحيح بعد to المصدرية؟",
+      "options": [
+        "I meant, but it vanished.",
+        "I meant to, but its receiver vanished.",
+        "I meant so, but it vanished.",
+        "I meant to doing, but it vanished."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "نحتفظ بـ to المصدرية (I meant to) ونحذف الفعل المتكرر بعدها فقط.",
+      "explanationEn": "Keep 'to' after verbs like 'mean / plan / love' when omitting the repeated verb.",
+      "testsGrammar": true
+    }
+  ]
+}

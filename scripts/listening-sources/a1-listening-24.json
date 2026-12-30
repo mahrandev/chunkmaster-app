@@ -1,0 +1,251 @@
+{
+  "id": "a1-listening-24",
+  "level": "A1",
+  "orderInLevel": 24,
+  "titleAr": "حديث حول وجبات اليوم واللغات والهوايات",
+  "titleEn": "Chatting About Favorite Meals and Hobbies",
+  "scenarioAr": "يتحدث صديقان حول الإفطار واللغات والرياضات والمواصلات ومقارنة المعنى العام بالمحدد باستخدام الأدوات.",
+  "scenarioEn": "Two friends chat over coffee about daily meals, commutes, languages, and sports, contrasting general nouns with specific ones.",
+  "shortScenarioAr": "يتحدث صديقان على القهوة عن الوجبات اليومية واللغات والهوايات.",
+  "shortScenarioEn": "Two friends chat over coffee about daily meals, languages, and hobbies.",
+  "topicAr": "حالات عدم استخدام أي أداة مقابل a و an و the",
+  "shortTopicEn": "Zero Article vs. a/an/the",
+  "shortTopicAr": "عدم استخدام أداة التعريف",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dina",
+      "roleEn": "Coworker",
+      "roleAr": "زميلة عمل",
+      "voice": "juno",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Hossam",
+      "roleEn": "Coworker",
+      "roleAr": "زميل عمل",
+      "voice": "orpheus",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a1-24-t1",
+      "speaker": "A",
+      "text": "Good morning, Hossam! I always have breakfast at seven before work. What about you?",
+      "translationAr": "صباح الخير يا حسام! أنا أتناول الإفطار دائماً الساعة السابعة قبل العمل. ماذا عنك؟"
+    },
+    {
+      "id": "a1-24-t2",
+      "speaker": "B",
+      "text": "Same here! I usually eat eggs and cheese, and I drink coffee every morning.",
+      "translationAr": "أنا أيضاً! عادةً آكل البيض والجبن، وأشرب القهوة كل صباح."
+    },
+    {
+      "id": "a1-24-t3",
+      "speaker": "A",
+      "text": "Oh, coffee wakes me up too! By the way, the coffee in this blue cup is super hot—careful!",
+      "translationAr": "أوه، القهوة توقظني أيضاً! بالمناسبة، القهوة في هذا الكوب الأزرق ساخنة جداً — انتبه!"
+    },
+    {
+      "id": "a1-24-t4",
+      "speaker": "B",
+      "text": "Thanks for the warning! Wait, how do you get to your office? Do you drive?",
+      "translationAr": "شكراً على التحذير! انتظري، كيف تصلين إلى مكتبكِ؟ هل تقودين السيارة؟"
+    },
+    {
+      "id": "a1-24-t5",
+      "speaker": "A",
+      "text": "No, I always go to work by bus. I like reading books on the bus!",
+      "translationAr": "لا، أذهب دائماً إلى العمل بالحافلة. وأحب قراءة الكتب في الحافلة!"
+    },
+    {
+      "id": "a1-24-t6",
+      "speaker": "B",
+      "text": "Nice! Are you still learning a new language? I know you speak Arabic and English fluently.",
+      "translationAr": "جميل! هل ما زلتِ تتعلمين لغة جديدة؟ أعلم أنكِ تتحدثين العربية والإنجليزية بطلاقة."
+    },
+    {
+      "id": "a1-24-t7",
+      "speaker": "A",
+      "text": "Yes, I study Spanish twice a week at a language center near home.",
+      "translationAr": "نعم، أدرس الإسبانية مرتين في الأسبوع في مركز لغات قريب من المنزل."
+    },
+    {
+      "id": "a1-24-t8",
+      "speaker": "B",
+      "text": "That's awesome! Look, a new bookshop just opened next door. The bookshop has great Spanish novels.",
+      "translationAr": "هذا رائع! انظري، لقد افتتحت مكتبة جديدة في المبنى المجاور للتو. المكتبة لديها روايات إسبانية رائعة."
+    },
+    {
+      "id": "a1-24-t9",
+      "speaker": "A",
+      "text": "Really? After work, I normally go home, cook dinner, and play tennis on Fridays.",
+      "translationAr": "حقاً؟ بعد العمل، أعود عادةً للمنزل، وأطبخ العشاء، وألعب التنس أيام الجمعة."
+    },
+    {
+      "id": "a1-24-t10",
+      "speaker": "B",
+      "text": "I love sports too! I play football with my brothers, and tonight I am staying at home to rest.",
+      "translationAr": "أحب الرياضة أيضاً! ألعب كرة القدم مع إخوتي، والليلة سأبقى في المنزل لأرتاح."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Choose when to omit articles for general ideas and when to use a, an, or the.",
+    "roleAr": "تُستخدم لتحديد متى نحذف أداة التعريف مع المفاهيم العامة ومتى نستعمل أدوات التعريف والتنكير.",
+    "topicEn": "Zero Article (Ø) vs. a / an / the (Foundational Rules)",
+    "topicAr": "حالات عدم استخدام أي أداة مقابل a و an و the",
+    "patternFormula": "Ø + meals / sports / languages / general plural or uncountable nouns | Ø + at home / go to school / by bus | vs. a/an (first mention) & the (specific)",
+    "explanationAr": "في الإنجليزية لا نضع أداة تعريف (the) قبل الأسماء العامة والمجردة كما نفعل بالـ التعريف في العربية: نحذف الأداة تماماً (Zero Article) قبل الوجبات (have breakfast, cook dinner)، والرياضات (play tennis, play football)، واللغات والمواد الدراسية (speak Arabic, study Spanish)، والجمع أو غير المعدود عند الحديث العام (reading books, coffee wakes me up). وكذلك في عبارات ثابتة مثل go to work و at home و by bus. أما a/an فنستخدمها لذكر مفرد نكرة لأول مرة (a new bookshop)، ونستخدم the فقط عند الإشارة لشيء محدد معروف للسامع (the coffee in this blue cup, The bookshop).",
+    "explanationEn": "Do not put the before general ideas, meals (have breakfast, cook dinner), sports (play tennis), languages (speak Arabic, study Spanish), or fixed phrases (go to work, at home, by bus). Use a or an for one general item the first time you mention it (a new bookshop), and use the only for a specific thing both speakers know (the coffee in this blue cup).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "have breakfast",
+        "noteAr": "الوجبات اليومية (breakfast, lunch, dinner) لا تأخذ the عند الحديث عنها عموماً.",
+        "noteEn": "Meals like breakfast use no article (no the or a)."
+      },
+      {
+        "segmentIndex": 2,
+        "highlight": "coffee wakes me up ... the coffee in this blue cup",
+        "noteAr": "الفرق الدقيق: القهوة عموماً بدون أداة، والقهوة المحددة في الكوب الأزرق مع the.",
+        "noteEn": "General coffee has no article; the coffee in this blue cup is specific."
+      },
+      {
+        "segmentIndex": 6,
+        "highlight": "study Spanish",
+        "noteAr": "أسماء اللغات (Arabic, English, Spanish) تأتي دائماً بدون the.",
+        "noteEn": "Names of languages never take the."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "have breakfast",
+      "ipa": "/hæv ˈbrɛkfəst/",
+      "meaningEn": "to eat the first meal of the day in the morning",
+      "meaningAr": "يتناول وجبة الإفطار",
+      "wordType": "collocation",
+      "example": "I always have breakfast before seven thirty."
+    },
+    {
+      "chunk": "same here",
+      "ipa": "/seɪm hɪr/",
+      "meaningEn": "a friendly way to say 'me too' or 'it is the same for me'",
+      "meaningAr": "وأنا كذلك / نفس الشيء عندي",
+      "wordType": "expression",
+      "example": "You drink coffee at seven? Same here!"
+    },
+    {
+      "chunk": "wakes me up",
+      "ipa": "/weɪks miː ʌp/",
+      "meaningEn": "helps me feel alert and awake",
+      "meaningAr": "يوقظني / ينعشني",
+      "wordType": "phrasal verb",
+      "example": "A cold glass of water wakes me up fast."
+    },
+    {
+      "chunk": "by bus",
+      "ipa": "/baɪ bʌs/",
+      "meaningEn": "traveling using a public bus",
+      "meaningAr": "بالحافلة / بالأتوبيس",
+      "wordType": "prepositional phrase",
+      "example": "Many students go to university by bus."
+    },
+    {
+      "chunk": "twice a week",
+      "ipa": "/twaɪs ə wiːk/",
+      "meaningEn": "two times during each seven-day week",
+      "meaningAr": "مرتين في الأسبوع",
+      "wordType": "time expression",
+      "example": "I study Spanish twice a week."
+    },
+    {
+      "chunk": "at home",
+      "ipa": "/æt hoʊm/",
+      "meaningEn": "inside your own house or apartment",
+      "meaningAr": "في المنزل",
+      "wordType": "prepositional phrase",
+      "example": "Tonight we are cooking dinner at home."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a1-24-q1",
+      "questionEn": "How does Dina usually travel to her office?",
+      "questionAr": "كيف تذهب دينا عادةً إلى مكتبها؟",
+      "options": [
+        "By car",
+        "By bus",
+        "By train",
+        "On foot"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت دينا: I always go to work by bus.",
+      "explanationEn": "Dina says she always goes to work by bus."
+    },
+    {
+      "id": "a1-24-q2",
+      "questionEn": "Which new language is Dina studying twice a week?",
+      "questionAr": "ما اللغة الجديدة التي تدرسها دينا مرتين في الأسبوع؟",
+      "options": [
+        "French",
+        "Arabic",
+        "Spanish",
+        "German"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "ذكرت دينا أنها تدرس الإسبانية مرتين في الأسبوع (I study Spanish twice a week).",
+      "explanationEn": "Dina says she studies Spanish twice a week."
+    },
+    {
+      "id": "a1-24-q3",
+      "questionEn": "What is Hossam doing tonight?",
+      "questionAr": "ماذا سيفعل حسام الليلة؟",
+      "options": [
+        "Visiting the new bookshop",
+        "Playing tennis with Dina",
+        "Staying at home to rest",
+        "Studying Spanish at a center"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قال حسام: tonight I am staying at home to rest.",
+      "explanationEn": "Hossam says he is staying at home tonight to rest."
+    },
+    {
+      "id": "a1-24-q4",
+      "questionEn": "Choose the sentence that uses zero article vs. 'the' correctly:",
+      "questionAr": "اختر الجملة التي تستخدم غياب الأداة مقابل the بشكل صحيح:",
+      "options": [
+        "I speak the Arabic, and I have the breakfast at seven.",
+        "The coffee wakes me up, so I like reading the books.",
+        "I play tennis on Fridays, and the coffee in this cup is hot.",
+        "I go to the work by the bus every morning."
+      ],
+      "correctIndex": 2,
+      "explanationAr": "الرياضات (play tennis) تأتي بدون أداة، بينما القهوة المحددة في هذا الكوب تأخذ the.",
+      "explanationEn": "Play tennis takes no article, while the coffee in this cup is specific.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a1-24-q5",
+      "questionEn": "Which sentence introduces a new place and refers to it again correctly?",
+      "questionAr": "أي جملة تذكر مكاناً لأول مرة ثم تشير إليه مرة أخرى بشكل صحيح؟",
+      "options": [
+        "I found a bookshop nearby. The bookshop sells Spanish novels.",
+        "I found the bookshop nearby. A bookshop sells Spanish novels.",
+        "I study the Spanish at home and cook the dinner.",
+        "We play the football at the home on Fridays."
+      ],
+      "correctIndex": 0,
+      "explanationAr": "في الذكر الأول للمفرد النكرة نستخدم a bookshop، وعند تكرار نفس المكان نستخدم the bookshop.",
+      "explanationEn": "Use a for the first mention (a bookshop) and the when referring back to it.",
+      "testsGrammar": true
+    }
+  ]
+}

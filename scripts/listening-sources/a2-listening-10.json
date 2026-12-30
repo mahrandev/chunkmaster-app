@@ -1,0 +1,376 @@
+{
+  "id": "a2-listening-10",
+  "level": "A2",
+  "orderInLevel": 10,
+  "titleAr": "تنسيق اليوم المفتوح في مختبر الجامعة",
+  "titleEn": "Coordinating a Lab Open Day",
+  "scenarioAr": "تراجع المنسقة هناء مع الباحث طارق والمتدربة سلمى مواعيد اليوم المفتوح في مختبر الجامعة. يميزون بين الجداول الرسمية الثابتة (المضارع البسيط) والترتيبات الشخصية المؤكدة (المضارع المستمر).",
+  "scenarioEn": "Event coordinator Hana, science researcher Tarek, and lab intern Salma verify the university lab open-day plan. They distinguish fixed timetables (trains, gates, talks) using Present Simple from personal confirmed arrangements using Present Continuous.",
+  "shortScenarioAr": "تراجع هناء وطارق وسلمى جدول اليوم المفتوح وترتيباته بالمختبر.",
+  "shortScenarioEn": "Hana, Tarek, and intern Salma align schedules for a university lab open day.",
+  "topicAr": "المضارع المستمر للترتيبات المستقبلية المؤكدة والمضارع البسيط للجداول الرسمية",
+  "shortTopicEn": "Future Arrangements & Timetables",
+  "shortTopicAr": "الترتيبات المستقبلية والجداول",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Hana",
+      "roleEn": "Event Coordinator",
+      "roleAr": "منسقة الفعالية",
+      "voice": "cora",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Tarek",
+      "roleEn": "Science Researcher",
+      "roleAr": "باحث علمي",
+      "voice": "jupiter",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Salma",
+      "roleEn": "Lab Intern",
+      "roleAr": "متدربة المختبر",
+      "voice": "phoebe",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a2-10-t1",
+      "speaker": "A",
+      "text": "Good morning, team! Are we all ready for Friday's university lab open day?",
+      "translationAr": "صباح الخير أيها الفريق! هل نحن مستعدون جميعاً لليوم المفتوح في المختبر يوم الجمعة؟"
+    },
+    {
+      "id": "a2-10-t2",
+      "speaker": "B",
+      "text": "Almost. My morning train arrives at eight forty, so I'm walking straight to campus.",
+      "translationAr": "تقريباً. قطاري الصباحي يصل في الثامنة وأربعين، لذا سأمشي مباشرة إلى الحرم الجامعي."
+    },
+    {
+      "id": "a2-10-t3",
+      "speaker": "C",
+      "text": "And I'm setting up the welcome desk at eight thirty before visitors start arriving.",
+      "translationAr": "وأنا أجهّز مكتب الترحيب في الثامنة والنصف قبل بدء وصول الزوار."
+    },
+    {
+      "id": "a2-10-t4",
+      "speaker": "A",
+      "text": "Awesome! Remember the main gates open at nine, and the welcome talk starts at nine thirty.",
+      "translationAr": "رائع! تذكرا أن البوابات الرئيسية تُفتح في التاسعة، وتبدأ كلمة الترحيب في التاسعة والنصف."
+    },
+    {
+      "id": "a2-10-t5",
+      "speaker": "B",
+      "text": "Good—what time does the very first guided robotics lab tour begin?",
+      "translationAr": "جيد — في أي وقت تبدأ أول جولة إرشادية في مختبر الروبوتات؟"
+    },
+    {
+      "id": "a2-10-t6",
+      "speaker": "C",
+      "text": "It begins at eleven sharp, and I'm handing out safety glasses right by the entrance.",
+      "translationAr": "تبدأ في الحادية عشرة تماماً، وسأوزّع نظارات السلامة عند المدخل مباشرة."
+    },
+    {
+      "id": "a2-10-t7",
+      "speaker": "A",
+      "text": "Perfect. And Dr. Sherif is giving the guest lecture at two in Hall B.",
+      "translationAr": "ممتاز. والدكتور شريف سيلقي محاضرة الضيف في الثانية في القاعة ب."
+    },
+    {
+      "id": "a2-10-t8",
+      "speaker": "B",
+      "text": "Right! We're meeting him for lunch at one o'clock inside the faculty café.",
+      "translationAr": "صحيح! سنلتقي به لتناول الغداء في الساعة الواحدة داخل مقهى الكلية."
+    },
+    {
+      "id": "a2-10-t9",
+      "speaker": "C",
+      "text": "Excuse me—is there a campus shuttle running from the train station for families?",
+      "translationAr": "معذرةً — هل توجد حافلة مكوكية تعمل من محطة القطار للعائلات؟"
+    },
+    {
+      "id": "a2-10-t10",
+      "speaker": "A",
+      "text": "Yes, the shuttle leaves every fifteen minutes starting at eight fifteen in the morning.",
+      "translationAr": "نعم، تنطلق الحافلة المكوكية كل خمس عشرة دقيقة ابتداءً من الثامنة والربع صباحاً."
+    },
+    {
+      "id": "a2-10-t11",
+      "speaker": "B",
+      "text": "I'm also calling my hotel tonight at seven to confirm my late weekend checkout.",
+      "translationAr": "وسأتصل أيضاً بفندقي الليلة في السابعة لتأكيد تسجيل المغادرة المتأخر."
+    },
+    {
+      "id": "a2-10-t12",
+      "speaker": "C",
+      "text": "Great! What time does the mandatory safety briefing begin for volunteers?",
+      "translationAr": "رائع! متى تبدأ إحاطة السلامة الإلزامية للمتطوعين؟"
+    },
+    {
+      "id": "a2-10-t13",
+      "speaker": "A",
+      "text": "It starts at nine fifteen sharp—don't miss it because we check every lab exit.",
+      "translationAr": "تبدأ في التاسعة والربع تماماً — لا تفوّتها لأننا نفحص كل مخرج بالمختبر."
+    },
+    {
+      "id": "a2-10-t14",
+      "speaker": "B",
+      "text": "I'm picking up twenty printed program posters from the copy shop at noon today.",
+      "translationAr": "سأستلم عشرين ملصق برنامج مطبوعاً من مطبعة الجامعة عند الظهر اليوم."
+    },
+    {
+      "id": "a2-10-t15",
+      "speaker": "C",
+      "text": "Awesome! And I'm bringing extra markers and name tags tomorrow morning at eight.",
+      "translationAr": "ممتاز! وسأحضر أقلاماً إضافية وبطاقات أسماء صباح الغد في الثامنة."
+    },
+    {
+      "id": "a2-10-t16",
+      "speaker": "A",
+      "text": "One last check: the final closing demonstration finishes at four thirty sharp.",
+      "translationAr": "مراجعة أخيرة: العرض الختامي ينتهي في الرابعة والنصف تماماً."
+    },
+    {
+      "id": "a2-10-t17",
+      "speaker": "B",
+      "text": "Crystal clear. I'll send Dr. Sherif a quick reminder email right after lunch.",
+      "translationAr": "واضح تماماً. سأرسل للدكتور شريف بريداً تذكيرياً سريعاً بعد الغداء مباشرة."
+    },
+    {
+      "id": "a2-10-t18",
+      "speaker": "C",
+      "text": "Thanks, both of you! This open day is going to run like clockwork.",
+      "translationAr": "شكراً لكما! هذا اليوم المفتوح سيسير بدقة الساعة."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Distinguish personal future arrangements from fixed official schedules.",
+    "roleAr": "تُستخدم للتفريق بين الترتيبات الشخصية المستقبلية والجداول الرسمية الثابتة.",
+    "topicEn": "Present Continuous (Arrangements) vs. Present Simple (Timetables)",
+    "topicAr": "المضارع المستمر للترتيبات المستقبلية المؤكدة والمضارع البسيط للجداول الرسمية",
+    "patternFormula": "Personal arrangement: am/is/are + verb-ing + future time | Fixed timetable: Present Simple + time",
+    "explanationAr": "نستخدم المضارع المستمر (am/is/are + verb-ing) للترتيب الشخصي المؤكد مع شخص ومكان ووقت محددين: We're meeting him at one، و I'm picking up posters at noon. أما المضارع البسيط فنستعمله للجداول الرسمية الثابتة مثل القطارات والحافلات وفتح البوابات: The gates open at nine، و My train arrives at eight forty.",
+    "explanationEn": "Use Present Continuous (am/is/are + verb-ing) for personal future arrangements already scheduled with a time and place (We're meeting him for lunch at one). Use Present Simple for fixed official timetables like trains, shuttles, doors opening, and talks starting (The gates open at nine).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "My morning train arrives at eight forty",
+        "noteAr": "مضارع بسيط لجدول قطار رسمي ثابت.",
+        "noteEn": "Present simple describes a fixed train timetable."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "We're meeting him for lunch at one o'clock",
+        "noteAr": "مضارع مستمر لترتيب شخصي محدد مع الدكتور شريف.",
+        "noteEn": "Present continuous expresses a confirmed personal meeting."
+      },
+      {
+        "segmentIndex": 9,
+        "highlight": "the shuttle leaves every fifteen minutes",
+        "noteAr": "مضارع بسيط لوصف جدول متكرر ثابت للحافلة المكوكية.",
+        "noteEn": "Present simple describes a repeating shuttle timetable."
+      },
+      {
+        "segmentIndex": 13,
+        "highlight": "I'm picking up twenty printed program posters",
+        "noteAr": "مضارع مستمر لخطة شخصية محددة عند الظهر.",
+        "noteEn": "Present continuous for a planned personal task at noon."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "open day",
+      "ipa": "/ˈoʊpən deɪ/",
+      "meaningEn": "an event when a place welcomes visitors to tour",
+      "meaningAr": "يوم مفتوح للزوار",
+      "wordType": "noun phrase",
+      "example": "Friday's university lab open day begins at nine."
+    },
+    {
+      "chunk": "welcome desk",
+      "ipa": "/ˈwelkəm desk/",
+      "meaningEn": "the front table where guests sign in and ask questions",
+      "meaningAr": "مكتب الترحيب",
+      "wordType": "noun phrase",
+      "example": "Salma is setting up the welcome desk early."
+    },
+    {
+      "chunk": "welcome talk",
+      "ipa": "/ˈwelkəm tɔːk/",
+      "meaningEn": "a short opening speech greeting visitors",
+      "meaningAr": "كلمة الترحيب",
+      "wordType": "noun phrase",
+      "example": "The welcome talk starts at nine thirty."
+    },
+    {
+      "chunk": "lab tour",
+      "ipa": "/læb tʊr/",
+      "meaningEn": "a guided walk around a laboratory",
+      "meaningAr": "جولة في المختبر",
+      "wordType": "noun phrase",
+      "example": "The robotics lab tour begins at eleven sharp."
+    },
+    {
+      "chunk": "safety glasses",
+      "ipa": "/ˈseɪfti ˈɡlæsɪz/",
+      "meaningEn": "clear protective eyewear worn in labs",
+      "meaningAr": "نظارات السلامة",
+      "wordType": "noun phrase",
+      "example": "Hand out safety glasses right by the entrance."
+    },
+    {
+      "chunk": "guest lecture",
+      "ipa": "/ɡest ˈlektʃər/",
+      "meaningEn": "a special talk given by an invited speaker",
+      "meaningAr": "محاضرة ضيف",
+      "wordType": "noun phrase",
+      "example": "Dr. Sherif is giving the guest lecture at two."
+    },
+    {
+      "chunk": "campus shuttle",
+      "ipa": "/ˈkæmpəs ˈʃʌtəl/",
+      "meaningEn": "a regular bus linking the station and university",
+      "meaningAr": "حافلة الجامعة المكوكية",
+      "wordType": "noun phrase",
+      "example": "The campus shuttle leaves every fifteen minutes."
+    },
+    {
+      "chunk": "safety briefing",
+      "ipa": "/ˈseɪfti ˈbriːfɪŋ/",
+      "meaningEn": "a short session explaining emergency rules",
+      "meaningAr": "إحاطة السلامة",
+      "wordType": "noun phrase",
+      "example": "The safety briefing starts at nine fifteen sharp."
+    },
+    {
+      "chunk": "pick up",
+      "ipa": "/pɪk ʌp/",
+      "meaningEn": "collect printed items or packages from a shop",
+      "meaningAr": "يستلم",
+      "wordType": "phrasal verb",
+      "example": "I'm picking up the posters at noon."
+    },
+    {
+      "chunk": "run like clockwork",
+      "ipa": "/rʌn laɪk ˈklɑːkwɜːrk/",
+      "meaningEn": "go smoothly and strictly on time",
+      "meaningAr": "يسير بدقة الساعة",
+      "wordType": "idiom",
+      "example": "With clear schedules, the event will run like clockwork."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a2-10-q1",
+      "questionEn": "What time does Tarek's morning train arrive?",
+      "questionAr": "في أي وقت يصل قطار طارق الصباحي؟",
+      "options": [
+        "At 8:15",
+        "At 8:40",
+        "At 9:00",
+        "At 9:30"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال طارق: My morning train arrives at eight forty.",
+      "explanationEn": "Tarek's train arrives at eight forty."
+    },
+    {
+      "id": "a2-10-q2",
+      "questionEn": "What will Salma hand out right by the entrance during the first tour?",
+      "questionAr": "ماذا ستوزع سلمى عند المدخل أثناء الجولة الأولى؟",
+      "options": [
+        "Printed posters",
+        "Lunch tickets",
+        "Safety glasses",
+        "Hotel keys"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قالت سلمى إنها ستوزّع نظارات السلامة عند المدخل.",
+      "explanationEn": "Salma says she is handing out safety glasses right by the entrance."
+    },
+    {
+      "id": "a2-10-q3",
+      "questionEn": "When is the team meeting Dr. Sherif for lunch?",
+      "questionAr": "متى يلتقي الفريق بالدكتور شريف لتناول الغداء؟",
+      "options": [
+        "At eleven",
+        "At noon",
+        "At one o'clock",
+        "At two o'clock"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قال طارق: We're meeting him for lunch at one o'clock.",
+      "explanationEn": "They are meeting Dr. Sherif for lunch at one inside the faculty café."
+    },
+    {
+      "id": "a2-10-q4",
+      "questionEn": "What time does the final closing demonstration finish?",
+      "questionAr": "في أي وقت ينتهي العرض الختامي؟",
+      "options": [
+        "At 2:00",
+        "At 3:15",
+        "At 4:30 sharp",
+        "At 5:00"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قالت هناء إن العرض الختامي ينتهي في الرابعة والنصف تماماً.",
+      "explanationEn": "Hana confirms the closing demonstration finishes at four thirty sharp."
+    },
+    {
+      "id": "a2-10-q5",
+      "questionEn": "Which sentence describes a fixed official timetable?",
+      "questionAr": "أي جملة تصف جدولاً رسمياً ثابتاً؟",
+      "options": [
+        "We're meeting Dr. Sherif at one.",
+        "The main gates open at nine.",
+        "I'm picking up the posters at noon.",
+        "I'm calling my hotel tonight."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "نستخدم المضارع البسيط (open) لموعد فتح البوابة الثابت.",
+      "explanationEn": "The main gates open at nine uses Present Simple for a fixed timetable.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-10-q6",
+      "questionEn": "Which sentence expresses a confirmed personal arrangement?",
+      "questionAr": "أي جملة تعبّر عن ترتيب شخصي مؤكد؟",
+      "options": [
+        "The shuttle leaves every fifteen minutes.",
+        "The safety briefing starts at 9:15.",
+        "I'm bringing extra markers tomorrow morning at eight.",
+        "The closing demo finishes at 4:30."
+      ],
+      "correctIndex": 2,
+      "explanationAr": "نستخدم المضارع المستمر (I'm bringing) مع وقت محدد للترتيب الشخصي.",
+      "explanationEn": "Use Present Continuous with a future time for a confirmed personal arrangement.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-10-q7",
+      "questionEn": "Complete the timetable sentence: 'The first tour ___ at eleven sharp.'",
+      "questionAr": "أكمل جملة الجدول الرسمي: 'The first tour ___ at eleven sharp.'",
+      "options": [
+        "begin",
+        "begins",
+        "beginning",
+        "will beginning"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الفاعل مفرد (first tour) في المضارع البسيط لذا نضيف -s: begins.",
+      "explanationEn": "With a singular subject in a timetable, use Present Simple with -s: begins.",
+      "testsGrammar": true
+    }
+  ]
+}

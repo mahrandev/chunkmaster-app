@@ -1,0 +1,376 @@
+{
+  "id": "a2-listening-24",
+  "level": "A2",
+  "orderInLevel": 24,
+  "titleAr": "اختيار ورشة عمل نهاية الأسبوع في المركز الثقافي",
+  "titleEn": "Picking a Weekend Workshop at the Arts Center",
+  "scenarioAr": "تزور المصممة الداخلية أميرة ومهندس الأنظمة مازن مكتب الاستقبال بالمركز الثقافي للتسجيل في ورشة نهاية الأسبوع. تشرح لهما موظفة الاستقبال داليا خطوات التسجيل وتقارن بين ثلاث ورش قبل أن يكتشفا امتلاء ورشة الفخار ويجدا حلاً يناسب وقتهما.",
+  "scenarioEn": "Interior designer Amira and systems engineer Mazen visit the arts center front desk to pick a weekend workshop. Receptionist Dalia explains the registration steps and compares class options; after learning the pottery class is full, they find a workshop that fits both schedules.",
+  "shortScenarioAr": "تختار أميرة ومازن ورشة نهاية الأسبوع بمساعدة موظفة الاستقبال داليا.",
+  "shortScenarioEn": "Amira and Mazen pick a weekend workshop with help from receptionist Dalia.",
+  "topicAr": "أدوات التسلسل والسبب والنتيجة والاقتران (both...and / either...or / neither...nor)",
+  "shortTopicEn": "Sequencing & Paired Connectors",
+  "shortTopicAr": "أدوات التسلسل والاقتران",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Amira",
+      "roleEn": "Interior Designer",
+      "roleAr": "مصممة داخلية",
+      "voice": "cora",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Mazen",
+      "roleEn": "Systems Engineer",
+      "roleAr": "مهندس أنظمة",
+      "voice": "mars",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Dalia",
+      "roleEn": "Front Desk Receptionist",
+      "roleAr": "موظفة استقبال",
+      "voice": "phoebe",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a2-24-t1",
+      "speaker": "C",
+      "text": "Welcome to the Arts Center! Are you here to sign up for a weekend workshop?",
+      "translationAr": "أهلاً بكما في المركز الثقافي! هل أنتما هنا للتسجيل في ورشة نهاية الأسبوع؟"
+    },
+    {
+      "id": "a2-24-t2",
+      "speaker": "A",
+      "text": "Yes, we want something creative—something that is both relaxing and hands-on.",
+      "translationAr": "نعم، نريد شيئاً إبداعياً، شيئاً يكون مريحاً وعملياً معاً."
+    },
+    {
+      "id": "a2-24-t3",
+      "speaker": "B",
+      "text": "And we're only free on Saturday, because I work late on Friday evenings.",
+      "translationAr": "ونحن متاحان يوم السبت فقط، لأنني أعمل حتى وقت متأخر مساء الجمعة."
+    },
+    {
+      "id": "a2-24-t4",
+      "speaker": "C",
+      "text": "Good to know! First, fill out this yellow form with your names and phone numbers.",
+      "translationAr": "جيد أن أعرف ذلك! أولاً، املآ هذه الاستمارة الصفراء باسميكما وأرقام هواتفكما."
+    },
+    {
+      "id": "a2-24-t5",
+      "speaker": "A",
+      "text": "Easy enough! We can pick either pottery making or watercolor painting on Saturday morning.",
+      "translationAr": "سهل جداً! يمكننا اختيار إما صناعة الفخار أو الرسم بالألوان المائية صباح السبت."
+    },
+    {
+      "id": "a2-24-t6",
+      "speaker": "C",
+      "text": "Wait—let me check my screen. Oh, sorry! The pottery class is already full this week.",
+      "translationAr": "لحظة، دعيني أتحقق من شاشتي. أوه، عذراً! حصة الفخار مكتملة بالفعل هذا الأسبوع."
+    },
+    {
+      "id": "a2-24-t7",
+      "speaker": "B",
+      "text": "Too bad! I want neither a long lecture nor a screen-based class after staring at laptops all week.",
+      "translationAr": "خسارة! لا أريد محاضرة طويلة ولا حصة تعتمد على الشاشات بعد التحديق في الحواسيب طوال الأسبوع."
+    },
+    {
+      "id": "a2-24-t8",
+      "speaker": "C",
+      "text": "Then check out our studio options. Next, look at the watercolor room and the woodblock printing room.",
+      "translationAr": "إذن اطّلعا على خيارات الاستوديو لدينا. بعد ذلك، شاهدا غرفة الألوان المائية وغرفة الطباعة على الخشب."
+    },
+    {
+      "id": "a2-24-t9",
+      "speaker": "A",
+      "text": "Oh, both watercolor and woodblock printing are open on Saturday at ten!",
+      "translationAr": "أوه، كلٌّ من الألوان المائية والطباعة على الخشب متاحان يوم السبت في العاشرة!"
+    },
+    {
+      "id": "a2-24-t10",
+      "speaker": "B",
+      "text": "I like woodblock printing, so I'm happy with either morning or afternoon.",
+      "translationAr": "تعجبني الطباعة على الخشب، لذا أنا سعيد بإما الصباح أو بعد الظهر."
+    },
+    {
+      "id": "a2-24-t11",
+      "speaker": "A",
+      "text": "Oh, look at the brochure—both classes are quick and affordable, and all brushes and ink are included in the fee.",
+      "translationAr": "أوه، انظر إلى الكتيب—كلتا الحصتين سريعة ومعقولة السعر، وجميع الفرش والأحبار مشمولة في الرسوم."
+    },
+    {
+      "id": "a2-24-t12",
+      "speaker": "B",
+      "text": "Awesome! Wait—what happens after we pay at the front desk?",
+      "translationAr": "رائع! لحظة، ماذا يحدث بعد أن ندفع عند مكتب الاستقبال؟"
+    },
+    {
+      "id": "a2-24-t13",
+      "speaker": "C",
+      "text": "Then I print your wristbands. After that, our helper gives you clean aprons by room two.",
+      "translationAr": "ثم أطبع لكما أساور الدخول. وبعد ذلك، يعطيكما مساعدنا مراييل نظيفة قرب الغرفة الثانية."
+    },
+    {
+      "id": "a2-24-t14",
+      "speaker": "B",
+      "text": "And finally, we just walk inside and pick a bench beside the big north window, right?",
+      "translationAr": "وأخيراً، ندخل ببساطة ونختار مقعداً بجانب النافذة الشمالية الكبيرة، أليس كذلك؟"
+    },
+    {
+      "id": "a2-24-t15",
+      "speaker": "C",
+      "text": "Exactly! Oh, remember: neither loud music nor phone calls are allowed inside the studio.",
+      "translationAr": "بالضبط! وتذكرا: لا الموسيقى الصاخبة ولا المكالمات الهاتفية مسموح بها داخل الاستوديو."
+    },
+    {
+      "id": "a2-24-t16",
+      "speaker": "A",
+      "text": "Perfect—I prefer quiet focus anyway. Let's choose woodblock printing together, Mazen!",
+      "translationAr": "مثالي، أنا أفضل التركيز الهادئ على أي حال. لنختر الطباعة على الخشب معاً يا مازن!"
+    },
+    {
+      "id": "a2-24-t17",
+      "speaker": "B",
+      "text": "Sounds great! Here's our completed yellow form, and I'll pay with my card so we keep it simple.",
+      "translationAr": "يبدو رائعاً! ها هي استمارتنا الصفراء المكتملة، وسأدفع ببطاقتي حتى نبقي الأمر بسيطاً."
+    },
+    {
+      "id": "a2-24-t18",
+      "speaker": "C",
+      "text": "All booked! Both of your seats are confirmed, so enjoy a fun creative Saturday!",
+      "translationAr": "تم الحجز بالكامل! تم تأكيد مقعديكما معاً، فاستمتعا بيوم سبت إبداعي ممتع!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Order steps in a process and link balanced ideas with both...and, either...or, and neither...nor.",
+    "roleAr": "تُستخدم لترتيب خطوات العملية وربط الأفكار بأدوات الاقتران المتوازية.",
+    "topicEn": "Sequencing, Reason, Result & Correlative Connectors",
+    "topicAr": "أدوات التسلسل والسبب والنتيجة والاقتران",
+    "patternFormula": "Sequence: First, ... Next, ... Then, ... After that, ... Finally, ... | both A and B (+ plural verb) | either A or B | neither A nor B (+ affirmative verb!)",
+    "explanationAr": "لترتيب خطوات أي عملية بوضوح نستخدم أدوات التسلسل: First ثم Next ثم Then ثم After that وأخيراً Finally. ولربط السبب نستخدم because وللنتيجة so. أما أدوات الاقتران المتوازية فثلاث: both A and B للاثنين معاً مع فعل جمع (both watercolor and woodblock printing are open، وboth relaxing and hands-on)، وeither A or B للاختيار بين اثنين (either pottery making or watercolor painting)، وneither A nor B لنفي الاثنين معاً مع فعل مثبت دون نفي مزدوج! نقول: I want neither a long lecture nor a screen-based class (خطأ: I don't want neither...).",
+    "explanationEn": "Use sequencing words to put steps in clear order: First, Next, Then, After that, and Finally. Use because for reason and so for result. Paired connectors link balanced ideas: both A and B joins two things and takes a plural verb (both watercolor and woodblock printing are open). Either A or B offers a choice between two options. Neither A nor B says NO to both—always use a POSITIVE verb with neither...nor (I want neither a long lecture nor a screen-based class. Never use don't + neither!).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "both relaxing and hands-on",
+        "noteAr": "both ... and يربط بين صفتين متوازيتين معاً.",
+        "noteEn": "Both ... and joins two balanced adjectives together."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "either pottery making or watercolor painting",
+        "noteAr": "either ... or للاختيار بين خيارين.",
+        "noteEn": "Either ... or offers a choice between two options."
+      },
+      {
+        "segmentIndex": 6,
+        "highlight": "I want neither a long lecture nor a screen-based class",
+        "noteAr": "neither ... nor ينفي الخيارين مع فعل مثبت (want وليس don't want).",
+        "noteEn": "Neither ... nor uses a positive verb (want, NOT don't want) to negate both."
+      },
+      {
+        "segmentIndex": 12,
+        "highlight": "Then ... After that",
+        "noteAr": "أدوات التسلسل توضح ترتيب الخطوات بعد الدفع.",
+        "noteEn": "Sequencing words show the exact order of steps after paying."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "weekend workshop",
+      "ipa": "/ˈwiːkˌend ˈwɜːrkʃɑːp/",
+      "meaningEn": "a short hands-on class held on the weekend",
+      "meaningAr": "ورشة نهاية الأسبوع",
+      "wordType": "noun phrase",
+      "example": "They signed up for a creative weekend workshop."
+    },
+    {
+      "chunk": "hands-on",
+      "ipa": "/ˌhændz ˈɑːn/",
+      "meaningEn": "learning by actually making or doing things",
+      "meaningAr": "عملي / تطبيقي",
+      "wordType": "adjective",
+      "example": "Amira wanted a relaxing and hands-on class."
+    },
+    {
+      "chunk": "yellow form",
+      "ipa": "/ˈjeloʊ fɔːrm/",
+      "meaningEn": "the yellow registration paper you fill in",
+      "meaningAr": "الاستمارة الصفراء",
+      "wordType": "noun phrase",
+      "example": "Fill out the yellow form with your names."
+    },
+    {
+      "chunk": "pottery making",
+      "ipa": "/ˈpɑːtəri ˈmeɪkɪŋ/",
+      "meaningEn": "shaping bowls or cups out of clay",
+      "meaningAr": "صناعة الفخار",
+      "wordType": "noun phrase",
+      "example": "The pottery making class is full this week."
+    },
+    {
+      "chunk": "watercolor painting",
+      "ipa": "/ˈwɔːtərˌkʌlər ˈpeɪntɪŋ/",
+      "meaningEn": "painting pictures with soft water-based paints",
+      "meaningAr": "الرسم بالألوان المائية",
+      "wordType": "noun phrase",
+      "example": "Watercolor painting starts at ten on Saturday."
+    },
+    {
+      "chunk": "woodblock printing",
+      "ipa": "/ˈwʊdblɑːk ˈprɪntɪŋ/",
+      "meaningEn": "making art prints with carved wooden stamps",
+      "meaningAr": "الطباعة على الخشب",
+      "wordType": "noun phrase",
+      "example": "They chose woodblock printing together."
+    },
+    {
+      "chunk": "included in the fee",
+      "ipa": "/ɪnˈkluːdɪd ɪn ðə fiː/",
+      "meaningEn": "already paid for in the class price",
+      "meaningAr": "مشمول في الرسوم",
+      "wordType": "phrase",
+      "example": "Brushes and ink are included in the fee."
+    },
+    {
+      "chunk": "wristbands",
+      "ipa": "/ˈrɪstˌbændz/",
+      "meaningEn": "paper bands worn around your wrist to enter",
+      "meaningAr": "أساور الدخول",
+      "wordType": "noun",
+      "example": "Dalia prints their wristbands right after payment."
+    },
+    {
+      "chunk": "clean aprons",
+      "ipa": "/kliːn ˈeɪprənz/",
+      "meaningEn": "cloth covers worn over clothes to stay clean",
+      "meaningAr": "مراييل نظيفة",
+      "wordType": "noun phrase",
+      "example": "A helper hands out clean aprons near room two."
+    },
+    {
+      "chunk": "north window",
+      "ipa": "/nɔːrθ ˈwɪndoʊ/",
+      "meaningEn": "the large window facing north for even light",
+      "meaningAr": "النافذة الشمالية",
+      "wordType": "noun phrase",
+      "example": "They hope to sit beside the big north window."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a2-24-q1",
+      "questionEn": "Why are Amira and Mazen only free on Saturday?",
+      "questionAr": "لماذا أميرة ومازن متاحان يوم السبت فقط؟",
+      "options": [
+        "The center is closed on Friday",
+        "Mazen works late on Friday evenings",
+        "Amira travels every Friday",
+        "Pottery only runs on Saturday"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال مازن إنه يعمل حتى وقت متأخر مساء الجمعة، لذا فهما متاحان السبت فقط.",
+      "explanationEn": "Mazen says he works late on Friday evenings, so they are only free on Saturday."
+    },
+    {
+      "id": "a2-24-q2",
+      "questionEn": "Why can't they join the pottery making class this week?",
+      "questionAr": "لماذا لا يستطيعان الانضمام إلى حصة صناعة الفخار هذا الأسبوع؟",
+      "options": [
+        "It costs too much",
+        "It is already full",
+        "It uses laptops",
+        "It starts too early"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "تحققت داليا من شاشتها وأخبرتهما أن حصة الفخار مكتملة بالفعل هذا الأسبوع.",
+      "explanationEn": "Dalia checks her screen and tells them the pottery class is already full."
+    },
+    {
+      "id": "a2-24-q3",
+      "questionEn": "Who hands out the clean aprons near room two?",
+      "questionAr": "من الذي يوزع المراييل النظيفة قرب الغرفة الثانية؟",
+      "options": [
+        "Dalia at the front desk",
+        "The arts center helper",
+        "Mazen",
+        "Amira"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت داليا إن مساعد المركز يعطيهما مراييل نظيفة قرب الغرفة الثانية بعد طباعة الأساور.",
+      "explanationEn": "Dalia says their helper gives them clean aprons by room two."
+    },
+    {
+      "id": "a2-24-q4",
+      "questionEn": "Which workshop do Amira and Mazen finally pick?",
+      "questionAr": "أي ورشة عمل يختار أميرة ومازن في النهاية؟",
+      "options": [
+        "Pottery making",
+        "Watercolor painting",
+        "Woodblock printing",
+        "Digital poster design"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قالت أميرة في النهاية إنهما سيختاران ورشة الطباعة على الخشب معاً.",
+      "explanationEn": "Amira suggests picking woodblock printing together, and Mazen pays for both seats."
+    },
+    {
+      "id": "a2-24-q5",
+      "questionEn": "Which sentence uses 'neither ... nor' correctly?",
+      "questionAr": "أي جملة تستخدم 'neither ... nor' بشكل صحيح؟",
+      "options": [
+        "I don't want neither a lecture nor a screen class.",
+        "I want neither a lecture nor a screen class.",
+        "I want neither a lecture or a screen class.",
+        "I don't want either a lecture nor a screen class."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "مع neither ... nor نستخدم فعلاً مثبتاً (want) ونطابق neither مع nor (وليس or).",
+      "explanationEn": "Use a positive verb (want) with neither ... nor, and never combine it with don't or or.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-24-q6",
+      "questionEn": "Complete the sentence: Both watercolor and woodblock printing ___ open on Saturday.",
+      "questionAr": "أكمل الجملة: Both watercolor and woodblock printing ___ open on Saturday.",
+      "options": [
+        "is",
+        "are",
+        "was",
+        "has"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الفاعل المرتبط بـ both ... and يُعامل معاملة الجمع، فنستخدم are.",
+      "explanationEn": "Subjects joined with both ... and are plural, so use are.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-24-q7",
+      "questionEn": "Choose the right connector pair: You can pick ___ pottery ___ watercolor.",
+      "questionAr": "اختر الزوج الصحيح: You can pick ___ pottery ___ watercolor.",
+      "options": [
+        "either / nor",
+        "both / or",
+        "either / or",
+        "neither / and"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "للاختيار بين خيارين متاحين نستخدم الثنائي المتوازن either ... or.",
+      "explanationEn": "For a choice between two options, pair either with or.",
+      "testsGrammar": true
+    }
+  ]
+}

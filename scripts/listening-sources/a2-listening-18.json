@@ -1,0 +1,376 @@
+{
+  "id": "a2-listening-18",
+  "level": "A2",
+  "orderInLevel": 18,
+  "titleAr": "تجهيز فعالية تبادل الكتب بالحي",
+  "titleEn": "Setting Up the Neighborhood Book Swap",
+  "scenarioAr": "يجتمع المتطوع طارق وأمينة المكتبة سلمى وطالب الدراسات العليا فارس صباحاً لتجهيز فعالية تبادل الكتب بالحي. يتحدثون عن سبب قدومهم مبكراً وخططهم لتنظيم الطاولات، ثم يتوقفون لحل مشكلة نقص اللافتات قبل وصول الزوار.",
+  "scenarioEn": "Community volunteer Tariq, school librarian Salma, and graduate student Fares meet early to set up a neighborhood book swap. They explain why they arrived early and how they plan to sort tables, then solve a missing-sign mix-up before neighbors arrive.",
+  "shortScenarioAr": "يجهّز طارق وسلمى وفارس الطاولات والصناديق لفعالية تبادل الكتب.",
+  "shortScenarioEn": "Tariq, Salma, and Fares set up tables and boxes for a neighborhood book swap.",
+  "topicAr": "أنماط الأفعال الأساسية (to + المصدر مقابل -ing) ومصدر الغاية (to + verb)",
+  "shortTopicEn": "Verb Patterns & Purpose",
+  "shortTopicAr": "أنماط الأفعال ومصدر الغاية",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Tariq",
+      "roleEn": "Community Volunteer",
+      "roleAr": "متطوع في الحي",
+      "voice": "apollo",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Salma",
+      "roleEn": "School Librarian",
+      "roleAr": "أمينة مكتبة مدرسية",
+      "voice": "thalia",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Fares",
+      "roleEn": "Graduate Student",
+      "roleAr": "طالب دراسات عليا",
+      "voice": "atlas",
+      "provider": "cloudflare",
+      "ageGroup": "young",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a2-18-t1",
+      "speaker": "A",
+      "text": "Good morning, everyone! I came early to set up the folding tables before ten o'clock.",
+      "translationAr": "صباح الخير جميعاً! جئت مبكراً لأجهّز الطاولات القابلة للطي قبل الساعة العاشرة."
+    },
+    {
+      "id": "a2-18-t2",
+      "speaker": "B",
+      "text": "Thanks, Tariq. I also stopped at the corner shop for a box of thick markers.",
+      "translationAr": "شكراً يا طارق. لقد توقفت أيضاً عند متجر الناصية من أجل علبة أقلام تخطيط سميكة."
+    },
+    {
+      "id": "a2-18-t3",
+      "speaker": "C",
+      "text": "Awesome! I enjoy sorting books by topic, so I can organize the science shelf right now.",
+      "translationAr": "رائع! أنا أستمتع بفرز الكتب حسب الموضوع، لذا يمكنني ترتيب رف العلوم الآن."
+    },
+    {
+      "id": "a2-18-t4",
+      "speaker": "B",
+      "text": "We decided to put children's stories near the entrance so young readers see them immediately.",
+      "translationAr": "قررنا وضع قصص الأطفال قرب المدخل كي يراها القراء الصغار فوراً."
+    },
+    {
+      "id": "a2-18-t5",
+      "speaker": "A",
+      "text": "Good plan. Do you mind helping me carry this heavy crate of history novels upstairs?",
+      "translationAr": "خطة جيدة. هل تمانع في مساعدتي على حمل هذا الصندوق الثقيل من روايات التاريخ إلى الأعلى؟"
+    },
+    {
+      "id": "a2-18-t6",
+      "speaker": "C",
+      "text": "Not at all! Wait—where are the paper labels we printed to mark each book table?",
+      "translationAr": "على الإطلاق! لحظة، أين الملصقات الورقية التي طبعناها لتمييز كل طاولة كتب؟"
+    },
+    {
+      "id": "a2-18-t7",
+      "speaker": "B",
+      "text": "Oh no, I promised to bring them, and I left the whole folder beside my front door.",
+      "translationAr": "يا إلهي، لقد وعدت بإحضارها، وتركت الملف كاملاً بجانب باب منزلي."
+    },
+    {
+      "id": "a2-18-t8",
+      "speaker": "A",
+      "text": "Don't worry, Salma. We can use those thick markers to write clear signs on cardboard.",
+      "translationAr": "لا تقلقي يا سلمى. يمكننا استخدام أقلام التخطيط السميكة تلك لكتابة لافتات واضحة على الكرتون."
+    },
+    {
+      "id": "a2-18-t9",
+      "speaker": "C",
+      "text": "I suggest keeping the labels short and bold, like Fiction, Travel, and Cooking.",
+      "translationAr": "أقترح إبقاء الملصقات قصيرة وواضحة، مثل: الروايات والسفر والطبخ."
+    },
+    {
+      "id": "a2-18-t10",
+      "speaker": "B",
+      "text": "Great idea. My neighbor actually came for a box of cookbooks last year and missed them.",
+      "translationAr": "فكرة رائعة. لقد جاء جاري العام الماضي من أجل صندوق كتب طبخ ولم ينتبه لها."
+    },
+    {
+      "id": "a2-18-t11",
+      "speaker": "A",
+      "text": "And I hope to finish making the signs in ten minutes, before the first family arrives.",
+      "translationAr": "وآمل أن أنتهي من صنع اللافتات خلال عشر دقائق، قبل وصول أول عائلة."
+    },
+    {
+      "id": "a2-18-t12",
+      "speaker": "C",
+      "text": "Let's also keep putting free bookmarks beside each pile to welcome new visitors.",
+      "translationAr": "ولنستمر أيضاً في وضع فواصل كتب مجانية بجانب كل كومة للترحيب بالزوار الجدد."
+    },
+    {
+      "id": "a2-18-t13",
+      "speaker": "B",
+      "text": "Wait—I just finished counting the mystery books, and we have over forty copies!",
+      "translationAr": "لحظة، انتهيت للتو من عدّ كتب الغموض، ولدينا أكثر من أربعين نسخة!"
+    },
+    {
+      "id": "a2-18-t14",
+      "speaker": "A",
+      "text": "Really? Then we need to add another small table in order to spread them out neatly.",
+      "translationAr": "حقاً؟ إذن نحتاج إلى إضافة طاولة صغيرة أخرى لكي نفردها بترتيب."
+    },
+    {
+      "id": "a2-18-t15",
+      "speaker": "C",
+      "text": "I'll grab one from the hall closet. Do you want to borrow my tape dispenser too?",
+      "translationAr": "سأحضر واحدة من خزانة الممر. هل تريدون استعارة حامل الشريط اللاصق الخاص بي أيضاً؟"
+    },
+    {
+      "id": "a2-18-t16",
+      "speaker": "B",
+      "text": "Yes, please! I'm learning to tape the corners lightly so we don't damage the wall paint.",
+      "translationAr": "نعم من فضلك! أنا أتعلم إلصاق الزوايا برفق حتى لا نتلف طلاء الجدار."
+    },
+    {
+      "id": "a2-18-t17",
+      "speaker": "A",
+      "text": "Everything looks sharp now. People are already walking up the steps to browse the tables.",
+      "translationAr": "كل شيء يبدو مرتباً الآن. الناس يصعدون الدرج بالفعل لتصفح الطاولات."
+    },
+    {
+      "id": "a2-18-t18",
+      "speaker": "C",
+      "text": "Perfect timing! Next month, I plan to bring my engineering textbooks to share with students.",
+      "translationAr": "توقيت مثالي! في الشهر القادم أخطط لإحضار كتب الهندسة الخاصة بي لأشاركها مع الطلاب."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Choose to + verb or verb-ing after common verbs and explain why someone does an action.",
+    "roleAr": "تُستخدم لاختيار الصيغة الصحيحة بعد الأفعال وبيان الغاية من القيام بالفعل.",
+    "topicEn": "Basic Verb Patterns & Infinitive of Purpose",
+    "topicAr": "أنماط الأفعال الأساسية (to + المصدر مقابل -ing) ومصدر الغاية",
+    "patternFormula": "want / need / plan / decide / hope / promise / learn + to + verb | enjoy / finish / mind / suggest / keep + verb-ing | Purpose: to / in order to + base verb (vs. for + noun)",
+    "explanationAr": "تنقسم الأفعال الأساسية في الإنجليزية إلى مجموعتين: أفعال تتبع بـ to + المصدر مثل decide to، وpromise to، وhope to، وplan to، وneed to، وlearn to؛ وأفعال تتبع بـ verb-ing مثل enjoy sorting، وmind helping، وsuggest keeping، وkeep putting، وfinish counting. أما للتعبير عن الغاية أو السبب من فعل يقوم به شخص (لماذا؟)، فنستخدم to + الفعل المجرد (أو in order to + الفعل): I came early to set up the tables، ولا نستخدم for + الفعل في هذا السياق (لا نقول came early for set up). ونستخدم for قبل الاسم: I stopped for a box of markers.",
+    "explanationEn": "Some verbs are followed by to + base verb: decide to, promise to, hope to, plan to, need to, and learn to. Other verbs are followed by verb-ing: enjoy sorting, mind helping, suggest keeping, keep putting, and finish counting. To explain why a person does an action (purpose), use to or in order to + base verb: I came early to set up the tables (NOT for set up). Use for before a noun: I stopped for a box of markers.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "came early to set up",
+        "noteAr": "مصدر الغاية (to + base verb) يشرح سبب قدوم طارق مبكراً.",
+        "noteEn": "Infinitive of purpose (to + base verb) explains why Tariq arrived early."
+      },
+      {
+        "segmentIndex": 1,
+        "highlight": "for a box of thick markers",
+        "noteAr": "نستخدم for قبل الاسم (a box)، وليس قبل الفعل.",
+        "noteEn": "Use for before a noun (a box), not before a verb."
+      },
+      {
+        "segmentIndex": 2,
+        "highlight": "enjoy sorting",
+        "noteAr": "الفعل enjoy يتبعه دائماً verb-ing لا to + المصدر.",
+        "noteEn": "The verb enjoy is always followed by verb-ing, never to + verb."
+      },
+      {
+        "segmentIndex": 13,
+        "highlight": "need to add ... in order to spread",
+        "noteAr": "الفعل need يتبعه to + المصدر، وin order to تعبّر عن الغاية بوضوح.",
+        "noteEn": "Need takes to + base verb, and in order to clearly expresses purpose."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "folding tables",
+      "ipa": "/ˈfoʊldɪŋ ˈteɪbəlz/",
+      "meaningEn": "tables you can fold flat to carry or store",
+      "meaningAr": "طاولات قابلة للطي",
+      "wordType": "noun phrase",
+      "example": "Tariq arrived early to set up the folding tables."
+    },
+    {
+      "chunk": "corner shop",
+      "ipa": "/ˈkɔːrnər ʃɑːp/",
+      "meaningEn": "a small store near the end of a street",
+      "meaningAr": "متجر الناصية",
+      "wordType": "noun phrase",
+      "example": "She stopped at the corner shop for markers."
+    },
+    {
+      "chunk": "thick markers",
+      "ipa": "/θɪk ˈmɑːrkərz/",
+      "meaningEn": "wide ink pens for writing big signs",
+      "meaningAr": "أقلام تخطيط سميكة",
+      "wordType": "noun phrase",
+      "example": "We used thick markers to write on cardboard."
+    },
+    {
+      "chunk": "near the entrance",
+      "ipa": "/nɪr ði ˈentrəns/",
+      "meaningEn": "close to the door where people walk in",
+      "meaningAr": "قرب المدخل",
+      "wordType": "phrase",
+      "example": "Children's stories are near the entrance."
+    },
+    {
+      "chunk": "heavy crate",
+      "ipa": "/ˈhevi kreɪt/",
+      "meaningEn": "a strong heavy box used for carrying items",
+      "meaningAr": "صندوق ثقيل",
+      "wordType": "noun phrase",
+      "example": "They carried a heavy crate of history books."
+    },
+    {
+      "chunk": "paper labels",
+      "ipa": "/ˈpeɪpər ˈleɪbəlz/",
+      "meaningEn": "printed paper tags that name each section",
+      "meaningAr": "ملصقات ورقية",
+      "wordType": "noun phrase",
+      "example": "Salma forgot the paper labels at home."
+    },
+    {
+      "chunk": "free bookmarks",
+      "ipa": "/friː ˈbʊkmɑːrks/",
+      "meaningEn": "flat cards given free to save a page in a book",
+      "meaningAr": "فواصل كتب مجانية",
+      "wordType": "noun phrase",
+      "example": "They put free bookmarks beside each pile."
+    },
+    {
+      "chunk": "spread out",
+      "ipa": "/spred aʊt/",
+      "meaningEn": "arrange things over a wider space",
+      "meaningAr": "يفرد أو يوزّع بمساحة",
+      "wordType": "phrasal verb",
+      "example": "We added a table to spread out the mystery books."
+    },
+    {
+      "chunk": "tape dispenser",
+      "ipa": "/teɪp dɪˈspensər/",
+      "meaningEn": "a small holder that cuts sticky tape easily",
+      "meaningAr": "حامل الشريط اللاصق",
+      "wordType": "noun phrase",
+      "example": "Fares lent them his tape dispenser."
+    },
+    {
+      "chunk": "perfect timing",
+      "ipa": "/ˈpɜːrfɪkt ˈtaɪmɪŋ/",
+      "meaningEn": "happening at the exact right moment",
+      "meaningAr": "توقيت مثالي",
+      "wordType": "phrase",
+      "example": "You finished the signs with perfect timing!"
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a2-18-q1",
+      "questionEn": "Why did Tariq arrive early to the book swap?",
+      "questionAr": "لماذا وصل طارق مبكراً إلى فعالية تبادل الكتب؟",
+      "options": [
+        "To borrow cookbooks first",
+        "To set up the folding tables",
+        "To paint the hallway wall",
+        "To print new paper labels"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال طارق في البداية إنه جاء مبكراً لتجهيز الطاولات القابلة للطي.",
+      "explanationEn": "Tariq says he arrived early to set up the folding tables."
+    },
+    {
+      "id": "a2-18-q2",
+      "questionEn": "What problem does Salma discover during the setup?",
+      "questionAr": "ما المشكلة التي تكتشفها سلمى أثناء التجهيز؟",
+      "options": [
+        "They ran out of history novels",
+        "She left the printed paper labels at home",
+        "The hall closet was locked",
+        "No families came to the event"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت سلمى إنها نسيت ملف الملصقات الورقية المطبوعة بجانب باب منزلها.",
+      "explanationEn": "Salma realized she left the folder of printed paper labels beside her front door."
+    },
+    {
+      "id": "a2-18-q3",
+      "questionEn": "Who suggests keeping the new cardboard signs short and bold?",
+      "questionAr": "من يقترح جعل اللافتات الكرتونية الجديدة قصيرة وواضحة؟",
+      "options": [
+        "Tariq",
+        "Salma",
+        "Fares, the graduate student",
+        "Salma's neighbor"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "فارس هو من اقترح إبقاء الملصقات قصيرة وواضحة مثل الروايات والسفر والطبخ.",
+      "explanationEn": "Fares suggests keeping the labels short and bold, like Fiction, Travel, and Cooking."
+    },
+    {
+      "id": "a2-18-q4",
+      "questionEn": "Why do they add another small table near the end?",
+      "questionAr": "لماذا أضافوا طاولة صغيرة أخرى قرب النهاية؟",
+      "options": [
+        "They have over forty mystery books to spread out",
+        "To sell hot coffee and snacks",
+        "To hold Salma's backpack",
+        "Because the first table broke"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "بعد أن عدّت سلمى كتب الغموض ووجدت أكثر من أربعين نسخة، أضافوا طاولة أخرى لفردها بترتيب.",
+      "explanationEn": "Salma counted over forty mystery books, so they added another table to spread them out neatly."
+    },
+    {
+      "id": "a2-18-q5",
+      "questionEn": "Which sentence expresses purpose correctly?",
+      "questionAr": "أي جملة تعبّر عن الغاية بشكل صحيح؟",
+      "options": [
+        "I came early for set up the tables.",
+        "I came early for setting up the tables.",
+        "I came early to set up the tables.",
+        "I came early set up the tables."
+      ],
+      "correctIndex": 2,
+      "explanationAr": "لبيان سبب القيام بالفعل نستخدم to + الفعل المجرد (to set up)، وليس for + verb.",
+      "explanationEn": "Use to + base verb (to set up) for purpose, never for + verb.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-18-q6",
+      "questionEn": "Complete the sentence: Do you mind ___ me carry this heavy crate?",
+      "questionAr": "أكمل الجملة: Do you mind ___ me carry this heavy crate?",
+      "options": [
+        "to help",
+        "helping",
+        "help",
+        "for help"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الفعل mind يتبعه دائماً verb-ing (helping).",
+      "explanationEn": "The verb mind is always followed by verb-ing (helping).",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-18-q7",
+      "questionEn": "Choose the correct pair: I stopped ___ markers, and I hope ___ soon.",
+      "questionAr": "اختر الثنائي الصحيح: I stopped ___ markers, and I hope ___ soon.",
+      "options": [
+        "to / finishing",
+        "for / to finish",
+        "for / finishing",
+        "to / finish"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "نستخدم for قبل الاسم (markers)، والفعل hope يتبعه to + المصدر (to finish).",
+      "explanationEn": "Use for before a noun (markers), and hope takes to + base verb (to finish).",
+      "testsGrammar": true
+    }
+  ]
+}

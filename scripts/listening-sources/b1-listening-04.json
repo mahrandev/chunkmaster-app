@@ -1,0 +1,376 @@
+{
+  "id": "b1-listening-04",
+  "level": "B1",
+  "orderInLevel": 4,
+  "titleAr": "نقل مستجدات اجتماع الفريق",
+  "titleEn": "Passing Along Team Updates",
+  "scenarioAr": "تصل محللة البيانات فريدة متأخرة عن إيجاز الصباح بسبب تأخر القطار، فتسأل المنسق زين والمطور نبيل عما قاله المدير سمير. يكتشفان تضارباً بسيطاً في موعد العرض النهائي بين ملاحظتيهما قبل أن يراجعا رسالة التأكيد.",
+  "scenarioEn": "Data analyst Farida misses Mr. Samir's morning briefing because her train ran late. Coordinator Zain and developer Nabil relay what was said, catch a date discrepancy between Wednesday and Thursday in their notes, and confirm every request before noon.",
+  "shortScenarioAr": "تراجع فريدة مستجدات إيجاز الصباح مع زين ونبيل بعد تأخر قطارها.",
+  "shortScenarioEn": "Farida catches up on Mr. Samir's morning briefing with Zain and Nabil.",
+  "topicAr": "الكلام المنقول (said / told / asked / reminded)",
+  "shortTopicEn": "Reported Speech",
+  "shortTopicAr": "الكلام المنقول",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Farida",
+      "roleEn": "Data Analyst",
+      "roleAr": "محللة بيانات",
+      "voice": "athena",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Zain",
+      "roleEn": "Project Coordinator",
+      "roleAr": "منسق المشروع",
+      "voice": "odysseus",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Nabil",
+      "roleEn": "Software Developer",
+      "roleAr": "مطور برمجيات",
+      "voice": "draco",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b1-04-t1",
+      "speaker": "A",
+      "text": "Sorry I missed Mr. Samir's morning briefing—my train arrived twenty minutes late. What did he say?",
+      "translationAr": "آسفة لأنني فوّتُ إيجاز الأستاذ سمير الصباحي—وصل قطاري متأخراً عشرين دقيقة. ماذا قال؟"
+    },
+    {
+      "id": "b1-04-t2",
+      "speaker": "B",
+      "text": "Don't worry, I took clear notes. He told us that the client had approved our draft design.",
+      "translationAr": "لا تقلقي، دوّنت ملاحظات واضحة. أخبرنا أن العميل وافق على مسودة تصميمنا."
+    },
+    {
+      "id": "b1-04-t3",
+      "speaker": "C",
+      "text": "Yes, and he said that the budget limit wouldn't change for the next phase.",
+      "translationAr": "نعم، وقال إن سقف الميزانية لن يتغير للمرحلة القادمة."
+    },
+    {
+      "id": "b1-04-t4",
+      "speaker": "A",
+      "text": "That's great news! Did he say when the final presentation would take place?",
+      "translationAr": "هذه أخبار رائعة! هل قال متى سيُعقد العرض النهائي؟"
+    },
+    {
+      "id": "b1-04-t5",
+      "speaker": "B",
+      "text": "He told me that the main presentation was moving to Thursday afternoon instead of Wednesday.",
+      "translationAr": "أخبرني أن العرض الرئيسي سينتقل إلى عصر الخميس بدلاً من الأربعاء."
+    },
+    {
+      "id": "b1-04-t6",
+      "speaker": "C",
+      "text": "Wait a second—my notes say Wednesday! Are you sure he said Thursday afternoon?",
+      "translationAr": "انتظر ثانية—ملاحظاتي تقول الأربعاء! هل أنت متأكد أنه قال عصر الخميس؟"
+    },
+    {
+      "id": "b1-04-t7",
+      "speaker": "A",
+      "text": "Whoa, let's check that carefully so I don't book the wrong conference room!",
+      "translationAr": "يا إلهي، لنراجع ذلك بدقة حتى لا أحجز قاعة المؤتمرات الخطأ!"
+    },
+    {
+      "id": "b1-04-t8",
+      "speaker": "B",
+      "text": "Oh, right—first he mentioned Wednesday, then he said he had just received a calendar change for Thursday.",
+      "translationAr": "أوه صحيح—ذكر الأربعاء أولاً، ثم قال إنه استلم للتو تعديل تقويم ليوم الخميس."
+    },
+    {
+      "id": "b1-04-t9",
+      "speaker": "C",
+      "text": "Aha! I stepped out to grab water right then, so I missed that update. Thanks, Zain!",
+      "translationAr": "آها! خرجتُ لأحضر ماءً في تلك اللحظة، ففاتني ذلك التحديث. شكراً يا زين!"
+    },
+    {
+      "id": "b1-04-t10",
+      "speaker": "A",
+      "text": "Good catch! Did Mr. Samir ask anything specifically about my March summary charts?",
+      "translationAr": "ملاحظة ممتازة! هل سأل الأستاذ سمير أي شيء محدد عن رسوم ملخص مارس؟"
+    },
+    {
+      "id": "b1-04-t11",
+      "speaker": "B",
+      "text": "Yes—he asked if you could double-check the March summary table before four o'clock today.",
+      "translationAr": "نعم—سأل ما إذا كان بإمكانكِ إعادة فحص جدول ملخص مارس قبل الرابعة اليوم."
+    },
+    {
+      "id": "b1-04-t12",
+      "speaker": "C",
+      "text": "And he asked me whether our staging server was ready to handle live demo traffic.",
+      "translationAr": "وسألني ما إذا كان خادم التجربة لدينا جاهزاً لتحمل ضغط العرض المباشر."
+    },
+    {
+      "id": "b1-04-t13",
+      "speaker": "A",
+      "text": "Easy—I can finish the table by three. Did he tell us not to change anything else?",
+      "translationAr": "سهل—يمكنني إنهاء الجدول بحلول الثالثة. هل أخبرنا ألا نغيّر أي شيء آخر؟"
+    },
+    {
+      "id": "b1-04-t14",
+      "speaker": "B",
+      "text": "He told us not to add unapproved animations that might slow down the projector laptop.",
+      "translationAr": "أخبرنا ألا نضيف حركات غير معتمدة قد تبطئ حاسوب جهاز العرض."
+    },
+    {
+      "id": "b1-04-t15",
+      "speaker": "C",
+      "text": "And he reminded the whole team to export the slides as PDF so formatting wouldn't shift.",
+      "translationAr": "وذكّر الفريق بأكمله بتصدير الشرائح بصيغة PDF حتى لا يتغيّر التنسيق."
+    },
+    {
+      "id": "b1-04-t16",
+      "speaker": "A",
+      "text": "Look—Mr. Samir just sent a quick recap email confirming Thursday at two o'clock!",
+      "translationAr": "انظرا—أرسل الأستاذ سمير للتو بريداً موجزاً يؤكد يوم الخميس الساعة الثانية!"
+    },
+    {
+      "id": "b1-04-t17",
+      "speaker": "B",
+      "text": "Perfect! That matches my notes word for word—we're all on the same page now.",
+      "translationAr": "مثالي! هذا يطابق ملاحظاتي حرفياً—كلنا متفقون على نفس الصورة الآن."
+    },
+    {
+      "id": "b1-04-t18",
+      "speaker": "C",
+      "text": "I'll run the staging load test after lunch, then we'll be ready ahead of Thursday's demo.",
+      "translationAr": "سأجري اختبار حمل الخادم بعد الغداء، ثم نكون جاهزين قبل عرض الخميس."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Report what someone said, asked, or told you to do while shifting tenses and word order.",
+    "roleAr": "تُستخدم لنقل ما قاله أو سأله أو طلبه شخص آخر مع تغيير الأزمنة وترتيب الكلمات.",
+    "topicEn": "Reported Speech (Statements, Yes/No Questions & Requests)",
+    "topicAr": "الكلام المنقول (الجمل الخبرية، الأسئلة، والطلبات)",
+    "patternFormula": "told + person + (that) | said + (that) | asked (+ obj) + if/whether + Subject + Verb | told/reminded + person + (not) to + verb",
+    "explanationAr": "عند نقل كلام قيل في الماضي تعود الأزمنة عادة خطوة للخلف: will → would، is moving → was moving، can → could، approved → had approved. التمييز الأهم: الفعل told يحتاج مفعولاً شخصياً بعده مباشرة (told us that)، أما said فلا يأخذ مفعولاً قبل that (said that). ولنقل سؤال نعم/لا نستخدم asked if / whether مع ترتيب الجملة الخبرية (الفاعل قبل الفعل). وللطلبات والأوامر نستخدم told / reminded + مفعول + (not) to + المصدر.",
+    "explanationEn": "When reporting past speech, shift verbs one step back: will -> would, is moving -> was moving, can -> could, approved -> had approved. ALWAYS use an object after told (told us that), and NEVER right after said (said that). For yes/no questions, use asked if/whether + statement order. For commands and reminders, use told/reminded + person + (not) to + base verb.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "told us that the client had approved",
+        "noteAr": "told + مفعول (us) مع عودة الماضي البسيط للماضي التام.",
+        "noteEn": "Told takes an object (us) and shifts past approval to had approved."
+      },
+      {
+        "segmentIndex": 2,
+        "highlight": "said that the budget limit wouldn't change",
+        "noteAr": "said بدون مفعول مباشر، وwon't تحولت إلى wouldn't.",
+        "noteEn": "Said takes no direct object, and won't shifts back to wouldn't."
+      },
+      {
+        "segmentIndex": 10,
+        "highlight": "asked if you could double-check",
+        "noteAr": "نقل سؤال هل مع if وعودة can إلى could.",
+        "noteEn": "Yes/no reported question using if + could."
+      },
+      {
+        "segmentIndex": 13,
+        "highlight": "told us not to add",
+        "noteAr": "نقل النهي/التحذير بصيغة told + مفعول + not to + المصدر.",
+        "noteEn": "Reported negative instruction: told + object + not to + base verb."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "morning briefing",
+      "ipa": "/ˈmɔːrnɪŋ ˈbriːfɪŋ/",
+      "meaningEn": "a short update meeting at the start of the day",
+      "meaningAr": "إيجاز الصباح",
+      "wordType": "noun phrase",
+      "example": "Farida missed the morning briefing because her train was late."
+    },
+    {
+      "chunk": "took clear notes",
+      "ipa": "/tʊk klɪr noʊts/",
+      "meaningEn": "wrote organized summary points while listening",
+      "meaningAr": "دوّن ملاحظات واضحة",
+      "wordType": "verb phrase",
+      "example": "Zain took clear notes throughout the briefing."
+    },
+    {
+      "chunk": "budget limit",
+      "ipa": "/ˈbʌdʒɪt ˈlɪmɪt/",
+      "meaningEn": "the maximum amount of money allowed to be spent",
+      "meaningAr": "سقف الميزانية",
+      "wordType": "noun phrase",
+      "example": "Mr. Samir said the budget limit wouldn't change."
+    },
+    {
+      "chunk": "take place",
+      "ipa": "/teɪk pleɪs/",
+      "meaningEn": "happen or be held at a scheduled time",
+      "meaningAr": "ينعقد / يقام",
+      "wordType": "verb phrase",
+      "example": "The presentation will take place on Thursday."
+    },
+    {
+      "chunk": "calendar change",
+      "ipa": "/ˈkælɪndər tʃeɪndʒ/",
+      "meaningEn": "a newly updated meeting date or time",
+      "meaningAr": "تعديل في التقويم",
+      "wordType": "noun phrase",
+      "example": "He received a last-minute calendar change for Thursday."
+    },
+    {
+      "chunk": "staging server",
+      "ipa": "/ˈsteɪdʒɪŋ ˈsɜːrvər/",
+      "meaningEn": "a practice server used to test apps before launch",
+      "meaningAr": "خادم التجربة",
+      "wordType": "noun phrase",
+      "example": "Nabil checked whether the staging server was ready."
+    },
+    {
+      "chunk": "unapproved animations",
+      "ipa": "/ˌʌnəˈpruːvd ˌænɪˈmeɪʃənz/",
+      "meaningEn": "moving slide effects that were not agreed on",
+      "meaningAr": "حركات غير معتمدة",
+      "wordType": "noun phrase",
+      "example": "Avoid unapproved animations that slow the laptop."
+    },
+    {
+      "chunk": "formatting wouldn't shift",
+      "ipa": "/ˈfɔːrmætɪŋ ˈwʊdənt ʃɪft/",
+      "meaningEn": "text and slide layout staying aligned across computers",
+      "meaningAr": "لا يتغير تنسيق الشرائح",
+      "wordType": "phrase",
+      "example": "Export to PDF so formatting wouldn't shift."
+    },
+    {
+      "chunk": "recap email",
+      "ipa": "/ˈriːkæp ˈiːmeɪl/",
+      "meaningEn": "a short message summarizing key meeting points",
+      "meaningAr": "بريد ملخّص للاجتماع",
+      "wordType": "noun phrase",
+      "example": "A recap email confirmed Thursday at two."
+    },
+    {
+      "chunk": "on the same page",
+      "ipa": "/ɑːn ðə seɪm peɪdʒ/",
+      "meaningEn": "sharing the exact same understanding or plan",
+      "meaningAr": "على اتفاق ووضوح واحد",
+      "wordType": "idiom",
+      "example": "Everyone is finally on the same page now."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b1-04-q1",
+      "questionEn": "Why did Nabil's notes say Wednesday instead of Thursday?",
+      "questionAr": "لماذا ذكرت ملاحظات نبيل يوم الأربعاء بدلاً من الخميس؟",
+      "options": [
+        "He heard Mr. Samir wrong intentionally",
+        "He stepped out to grab water before the calendar change was announced",
+        "He missed the entire morning",
+        "Farida sent him the wrong file"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال نبيل إنه خرج لإحضار الماء لحظة إعلان تعديل التقويم ليوم الخميس.",
+      "explanationEn": "Nabil says he stepped out to grab water right when the Thursday update came in."
+    },
+    {
+      "id": "b1-04-q2",
+      "questionEn": "What did Mr. Samir ask Farida to double-check before four o'clock?",
+      "questionAr": "ماذا طلب الأستاذ سمير من فريدة أن تراجعه قبل الرابعة؟",
+      "options": [
+        "The staging server",
+        "The conference room keys",
+        "The March summary table",
+        "The budget receipt"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قال زين إن سمير سأل إن كانت تستطيع مراجعة جدول ملخص مارس قبل الرابعة اليوم.",
+      "explanationEn": "Zain says Mr. Samir asked if she could double-check the March summary table."
+    },
+    {
+      "id": "b1-04-q3",
+      "questionEn": "Who reminded the team to export slides as PDF?",
+      "questionAr": "من نقل تذكير المدير بتصدير الشرائح بصيغة PDF؟",
+      "options": [
+        "Farida",
+        "Zain",
+        "Nabil, the software developer",
+        "The client"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "نبيل هو من نقل تذكير الأستاذ سمير بتصدير الشرائح PDF كي لا يتغيّر التنسيق.",
+      "explanationEn": "Nabil relays Mr. Samir's reminder to export the slides as PDF."
+    },
+    {
+      "id": "b1-04-q4",
+      "questionEn": "When does Mr. Samir's recap email confirm the final presentation?",
+      "questionAr": "متى يؤكد البريد الملخّص موعد العرض النهائي؟",
+      "options": [
+        "Wednesday at three",
+        "Thursday at two o'clock",
+        "Friday at nine",
+        "Today at four"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت فريدة إن البريد الملخص أكد الخميس الساعة الثانية.",
+      "explanationEn": "Farida says the recap email confirms Thursday at two o'clock."
+    },
+    {
+      "id": "b1-04-q5",
+      "questionEn": "Which reported sentence uses 'said' or 'told' correctly?",
+      "questionAr": "أي جملة كلام منقول تستخدم said أو told بشكل صحيح؟",
+      "options": [
+        "He told that the client agreed.",
+        "He said us the meeting moved.",
+        "He told us that the client had approved the draft.",
+        "He asked if could we test it."
+      ],
+      "correctIndex": 2,
+      "explanationAr": "told يتبعها مفعول (us)، ولا نضع مفعولاً مباشراً بعد said.",
+      "explanationEn": "Told needs an object (us); said does not take a direct object before that.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-04-q6",
+      "questionEn": "Complete the reported negative request: He told us ___ unapproved animations.",
+      "questionAr": "أكمل الطلب المنفي المنقول: He told us ___ unapproved animations.",
+      "options": [
+        "to not add",
+        "not to add",
+        "don't add",
+        "adding not"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "النمط الصحيح هو told + مفعول + not to + المصدر.",
+      "explanationEn": "Negative reported requests follow told + object + not to + base verb.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-04-q7",
+      "questionEn": "Choose the correct yes/no reported question:",
+      "questionAr": "اختر سؤال نعم/لا المنقول الصحيح:",
+      "options": [
+        "He asked if was the server ready.",
+        "He asked whether the server was ready.",
+        "He asked did the server ready.",
+        "He asked if ready was the server."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "بعد whether/if نستخدم ترتيب الجملة الخبرية: الفاعل قبل الفعل.",
+      "explanationEn": "After whether/if, use statement order: the server was ready.",
+      "testsGrammar": true
+    }
+  ]
+}

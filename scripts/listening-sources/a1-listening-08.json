@@ -1,0 +1,289 @@
+{
+  "id": "a1-listening-08",
+  "level": "A1",
+  "orderInLevel": 8,
+  "titleAr": "الدردشة عن أحداث عطلة نهاية الأسبوع",
+  "titleEn": "Catching Up After a Busy Weekend",
+  "scenarioAr": "يتحدث حسام وليلى ورامي صباح الأحد عن الأنشطة التي قاموا بها في عطلة نهاية الأسبوع الماضية باستعمال الماضي البسيط للأفعال المنتظمة و was / were.",
+  "scenarioEn": "Classmates Hossam, Layla, and Rami catch up on Sunday morning about how they spent the weekend using regular Past Simple verbs (-ed) and was/were.",
+  "shortScenarioAr": "يتحدث حسام وليلى ورامي صباح الأحد عن أنشطة عطلة نهاية الأسبوع.",
+  "shortScenarioEn": "Hossam, Layla, and Rami share what they did over the weekend.",
+  "topicAr": "الماضي البسيط مع الأفعال المنتظمة و was/were",
+  "shortTopicEn": "Past Simple",
+  "shortTopicAr": "الماضي البسيط",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Hossam",
+      "roleEn": "Classmate",
+      "roleAr": "زميل الدراسة",
+      "voice": "hermes",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Layla",
+      "roleEn": "Classmate",
+      "roleAr": "زميلة الدراسة",
+      "voice": "luna",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Rami",
+      "roleEn": "Study Partner",
+      "roleAr": "شريك المذاكرة",
+      "voice": "atlas",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a1-08-t1",
+      "speaker": "A",
+      "text": "Good morning, everyone! How was your weekend?",
+      "translationAr": "صباح الخير جميعاً! كيف كانت عطلة نهاية الأسبوع؟"
+    },
+    {
+      "id": "a1-08-t2",
+      "speaker": "B",
+      "text": "It was really relaxing! Yesterday I stayed at home and rested.",
+      "translationAr": "كانت مريحة جداً! بالأمس بقيت في المنزل واسترحت."
+    },
+    {
+      "id": "a1-08-t3",
+      "speaker": "C",
+      "text": "Nice! Did you finish your math homework, Layla?",
+      "translationAr": "جميل! هل أنهيتِ واجب الرياضيات يا ليلى؟"
+    },
+    {
+      "id": "a1-08-t4",
+      "speaker": "B",
+      "text": "Yes, I finished it first. Then my sister and I baked chocolate cookies.",
+      "translationAr": "نعم، أنهيته أولاً. ثم خبزت أنا وأختي بسكويت الشوكولاتة."
+    },
+    {
+      "id": "a1-08-t5",
+      "speaker": "A",
+      "text": "Sounds delicious! Were your parents at home with you?",
+      "translationAr": "يبدو شهياً! هل كان والداكِ في المنزل معكما؟"
+    },
+    {
+      "id": "a1-08-t6",
+      "speaker": "B",
+      "text": "Yes, they were in the living room watching a nature show.",
+      "translationAr": "نعم، كانا في غرفة المعيشة يشاهدان برنامج طبيعة."
+    },
+    {
+      "id": "a1-08-t7",
+      "speaker": "C",
+      "text": "What about you, Hossam? Where were you on Saturday morning?",
+      "translationAr": "وماذا عنك يا حسام؟ أين كنت صباح السبت؟"
+    },
+    {
+      "id": "a1-08-t8",
+      "speaker": "A",
+      "text": "I visited my uncle in Alexandria with my father on Saturday.",
+      "translationAr": "زرت عمي في الإسكندرية مع والدي يوم السبت."
+    },
+    {
+      "id": "a1-08-t9",
+      "speaker": "C",
+      "text": "Awesome! I stayed busy too—I cleaned my desk and organized my notebooks.",
+      "translationAr": "رائع! كنت مشغولاً أيضاً — نظّفت مكتبي ورتّبت دفاتري."
+    },
+    {
+      "id": "a1-08-t10",
+      "speaker": "A",
+      "text": "Did you walk near the sea, or was the weather windy? We walked a whole hour!",
+      "translationAr": "هل مشيت قرب البحر، أم كان الجو عاصفاً؟ مشينا نحن ساعة كاملة!"
+    },
+    {
+      "id": "a1-08-t11",
+      "speaker": "B",
+      "text": "That sounds wonderful! I hope we all have a sunny weekend next week too.",
+      "translationAr": "هذا يبدو رائعاً! أتمنى أن نحظى جميعاً بعطلة مشمسة الأسبوع القادم أيضاً."
+    },
+    {
+      "id": "a1-08-t12",
+      "speaker": "C",
+      "text": "Me too! Now let's open our books before class starts.",
+      "translationAr": "وأنا أيضاً! الآن لنفتح كتبنا قبل بدء الحصة."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Talk about finished past events and describe where people or things were.",
+    "roleAr": "تُستخدم للتحدث عن أحداث انتهت في الماضي ووصف أماكن الأشخاص أو الأشياء في الماضي.",
+    "topicEn": "Past Simple (Regular Verbs -ed & was / were)",
+    "topicAr": "الماضي البسيط مع الأفعال المنتظمة و was / were",
+    "patternFormula": "Subject + verb-ed | Did + subject + base verb? | was (singular) / were (plural)",
+    "explanationAr": "للتحدث عن حدث انتهى في الماضي نضيف -ed للفعل المنتظم مثل stayed و visited و walked و cleaned. في السؤال نستعمل Did مع إعادة الفعل للمصدر (Did you finish?). أما فعل الكينونة في الماضي فنستخدم was مع المفرد (I / he / she / it) و were مع you والجمع (we / they).",
+    "explanationEn": "Add -ed to regular verbs to talk about finished past events (stayed, visited, walked, cleaned). In questions, use did plus the base verb (Did you finish?). Use was for singular subjects and were for you and plural subjects.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "stayed at home and rested",
+        "noteAr": "أفعال منتظمة في الماضي بإضافة -ed.",
+        "noteEn": "Regular past simple verbs ending in -ed."
+      },
+      {
+        "segmentIndex": 5,
+        "highlight": "they were in the living room",
+        "noteAr": "استخدام were مع الضمير they في الماضي.",
+        "noteEn": "Use were with plural subjects like they."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "I visited my uncle in Alexandria",
+        "noteAr": "الفعل المنتظم visit يصبح visited في الماضي.",
+        "noteEn": "The regular verb visit becomes visited in the past."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "stayed at home",
+      "ipa": "/steɪd æt hoʊm/",
+      "meaningEn": "did not leave one's house",
+      "meaningAr": "بقي في المنزل",
+      "wordType": "verb phrase",
+      "example": "Yesterday I stayed at home and rested."
+    },
+    {
+      "chunk": "math homework",
+      "ipa": "/mæθ ˈhoʊmwɜːrk/",
+      "meaningEn": "school exercises in mathematics done at home",
+      "meaningAr": "واجب الرياضيات",
+      "wordType": "noun phrase",
+      "example": "I finished my math homework first."
+    },
+    {
+      "chunk": "sounds delicious",
+      "ipa": "/saʊndz dɪˈlɪʃəs/",
+      "meaningEn": "seems very tasty when described",
+      "meaningAr": "يبدو شهياً جداً",
+      "wordType": "expression",
+      "example": "Chocolate cookies? That sounds delicious!"
+    },
+    {
+      "chunk": "living room",
+      "ipa": "/ˈlɪvɪŋ ruːm/",
+      "meaningEn": "the main room in a house for relaxing",
+      "meaningAr": "غرفة المعيشة",
+      "wordType": "noun phrase",
+      "example": "My parents were in the living room."
+    },
+    {
+      "chunk": "nature show",
+      "ipa": "/ˈneɪtʃər ʃoʊ/",
+      "meaningEn": "a television program about animals and outdoor life",
+      "meaningAr": "برنامج عن الطبيعة",
+      "wordType": "noun phrase",
+      "example": "They watched a quiet nature show."
+    },
+    {
+      "chunk": "cleaned my desk",
+      "ipa": "/kliːnd maɪ desk/",
+      "meaningEn": "tidied and wiped a study or work table",
+      "meaningAr": "نظّفت مكتبي",
+      "wordType": "verb phrase",
+      "example": "I cleaned my desk on Saturday afternoon."
+    },
+    {
+      "chunk": "a whole hour",
+      "ipa": "/ə hoʊl ˈaʊər/",
+      "meaningEn": "sixty full minutes",
+      "meaningAr": "ساعة كاملة",
+      "wordType": "time phrase",
+      "example": "We walked by the sea for a whole hour."
+    },
+    {
+      "chunk": "sounds wonderful",
+      "ipa": "/saʊndz ˈwʌndərfəl/",
+      "meaningEn": "seems great and enjoyable",
+      "meaningAr": "يبدو رائعاً",
+      "wordType": "expression",
+      "example": "A sunny weekend sounds wonderful!"
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a1-08-q1",
+      "questionEn": "What did Layla do first yesterday?",
+      "questionAr": "ماذا فعلت ليلى أولاً يوم أمس؟",
+      "options": [
+        "Baked chocolate cookies",
+        "Visited Alexandria",
+        "Cleaned her desk",
+        "Finished her math homework"
+      ],
+      "correctIndex": 3,
+      "explanationAr": "قالت ليلى: I finished it first قبل أن تخبز البسكويت.",
+      "explanationEn": "Layla finished her math homework before baking cookies."
+    },
+    {
+      "id": "a1-08-q2",
+      "questionEn": "Where did Hossam go on Saturday morning?",
+      "questionAr": "أين ذهب حسام صباح السبت؟",
+      "options": [
+        "To visit his uncle in Alexandria",
+        "To Rami's house",
+        "To the bakery",
+        "To Layla's living room"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "زار حسام عمه في الإسكندرية مع والده.",
+      "explanationEn": "Hossam visited his uncle in Alexandria with his father."
+    },
+    {
+      "id": "a1-08-q3",
+      "questionEn": "What did Rami organize over the weekend?",
+      "questionAr": "ماذا رتّب رامي خلال عطلة نهاية الأسبوع؟",
+      "options": [
+        "Chocolate cookies",
+        "His notebooks and desk",
+        "A beach walk",
+        "A nature show"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال رامي: I cleaned my desk and organized my notebooks.",
+      "explanationEn": "Rami cleaned his desk and organized his notebooks."
+    },
+    {
+      "id": "a1-08-q4",
+      "questionEn": "Which Past Simple question is grammatically correct?",
+      "questionAr": "أي سؤال في الماضي البسيط صحيح نحوياً؟",
+      "options": [
+        "Did you finished your homework?",
+        "Were your parents at home yesterday?",
+        "Was your parents in the living room?",
+        "Did you watched the show?"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "مع الجمع (your parents) نستخدم Were، وبعد Did يعود الفعل للمصدر.",
+      "explanationEn": "Use Were with plural nouns like your parents.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a1-08-q5",
+      "questionEn": "Choose the right verb: 'I ___ my uncle in Alexandria last Saturday.'",
+      "questionAr": "اختر الفعل الصحيح: 'I ___ my uncle in Alexandria last Saturday.'",
+      "options": [
+        "visit",
+        "visited",
+        "visiting",
+        "visits"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الحدث انتهى في الماضي (last Saturday) لذا نضيف -ed للفعل المنتظم.",
+      "explanationEn": "Because last Saturday is finished, add -ed: visited.",
+      "testsGrammar": true
+    }
+  ]
+}

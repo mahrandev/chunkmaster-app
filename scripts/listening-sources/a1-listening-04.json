@@ -1,0 +1,271 @@
+{
+  "id": "a1-listening-04",
+  "level": "A1",
+  "orderInLevel": 4,
+  "titleAr": "طلب القهوة والفطور في الكافيه",
+  "titleEn": "Ordering at a Café",
+  "scenarioAr": "تطلب ليلى مشروباً وفطيرة في الكافيه مستخدمة صيغ الطلب المهذبة وتسأل عن الدفع والواي فاي.",
+  "scenarioEn": "Layla orders coffee and a pastry at a café using polite requests and asks about payment and Wi-Fi.",
+  "shortScenarioAr": "تطلب ليلى قهوة وفطيرة في الكافيه وتسأل عن الدفع والواي فاي.",
+  "shortScenarioEn": "Layla orders coffee and a pastry at a café and asks about payment and Wi-Fi.",
+  "topicAr": "الطلب في المطعم والكافيه",
+  "shortTopicEn": "Can / Can't & Polite Requests",
+  "shortTopicAr": "الاستطاعة والطلبات المهذبة",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Omar",
+      "roleEn": "Barista",
+      "roleAr": "معدّ القهوة",
+      "voice": "arcas",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Layla",
+      "roleEn": "Customer",
+      "roleAr": "الزبونة",
+      "voice": "athena",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a1-04-t1",
+      "speaker": "A",
+      "text": "Hi there! What can I get for you today?",
+      "translationAr": "أهلاً بكِ! ماذا أُحضر لكِ اليوم؟"
+    },
+    {
+      "id": "a1-04-t2",
+      "speaker": "B",
+      "text": "Hello! Could I have a medium iced latte, please?",
+      "translationAr": "مرحباً! هل يمكنني الحصول على لاتيه مثلج وسط، من فضلك؟"
+    },
+    {
+      "id": "a1-04-t3",
+      "speaker": "A",
+      "text": "Of course. Can I add any flavor, or just regular milk?",
+      "translationAr": "بالطبع. هل أضيف أي نكهة، أم حليباً عادياً فقط؟"
+    },
+    {
+      "id": "a1-04-t4",
+      "speaker": "B",
+      "text": "Regular milk is great, thanks. Could I also get a cheese croissant?",
+      "translationAr": "الحليب العادي ممتاز، شكراً. وهل يمكنني أخذ كرواسون بالجبن أيضاً؟"
+    },
+    {
+      "id": "a1-04-t5",
+      "speaker": "A",
+      "text": "Sure! Would you like it warm or cold?",
+      "translationAr": "أكيد! هل تفضلينه ساخناً أم بارداً؟"
+    },
+    {
+      "id": "a1-04-t6",
+      "speaker": "B",
+      "text": "Warm, please. Can I sit by the window to study on my laptop?",
+      "translationAr": "ساخناً من فضلك. هل أستطيع الجلوس بجانب النافذة للمذاكرة على حاسوبي؟"
+    },
+    {
+      "id": "a1-04-t7",
+      "speaker": "A",
+      "text": "Yes, you can sit anywhere near the window. Unfortunately, we cannot print documents here.",
+      "translationAr": "نعم، يمكنكِ الجلوس في أي مكان قرب النافذة. للأسف لا يمكننا طباعة المستندات هنا."
+    },
+    {
+      "id": "a1-04-t8",
+      "speaker": "B",
+      "text": "No problem at all. Could you tell me the Wi-Fi password?",
+      "translationAr": "لا مشكلة إطلاقاً. هل يمكنك إخباري بكلمة مرور الواي فاي؟"
+    },
+    {
+      "id": "a1-04-t9",
+      "speaker": "A",
+      "text": "It is on your receipt right at the bottom.",
+      "translationAr": "إنها موجودة في الإيصال في الأسفل تماماً."
+    },
+    {
+      "id": "a1-04-t10",
+      "speaker": "B",
+      "text": "Can I pay by card, or only cash?",
+      "translationAr": "هل أستطيع الدفع بالبطاقة، أم نقداً فقط؟"
+    },
+    {
+      "id": "a1-04-t11",
+      "speaker": "A",
+      "text": "You can pay by card or cash, either way works.",
+      "translationAr": "يمكنكِ الدفع بالبطاقة أو نقداً، كلتا الطريقتين متاحتان."
+    },
+    {
+      "id": "a1-04-t12",
+      "speaker": "B",
+      "text": "Awesome, here is my card. Thank you!",
+      "translationAr": "رائع، تفضل بطاقتي. شكراً لك!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Talk about ability and permission, and make polite requests in cafés and shops.",
+    "roleAr": "تُستخدم للتحدث عن القدرة والإذن وتقديم طلبات مهذبة في المقاهي والمتاجر.",
+    "topicEn": "Can / Can't & Polite Requests (Could I have...?)",
+    "topicAr": "الاستطاعة والمنع (Can / Can't) والطلب المهذب (Could I...?)",
+    "patternFormula": "Can + subject + base verb | Could I / Could you + base verb + please?",
+    "explanationAr": "نستخدم Can و Cannot / Can't للتعبير عن الإمكانية أو الاستطاعة، ويأتي بعدهما الفعل في المصدر بدون to. وفي المطاعم والمتاجر نستخدم Could I have...? أو Could you...? لتوجيه طلب مهذب، ونختم بـ please.",
+    "explanationEn": "Use can and cannot (can't) for ability or permission, followed directly by the base verb (no to). In cafés and shops, use Could I have...? or Could you...? for polite requests.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "Could I have a medium iced latte, please?",
+        "noteAr": "أسلوب الطلب المهذب الشائع في الكافيه والمطعم.",
+        "noteEn": "Standard polite way to order at a café or restaurant."
+      },
+      {
+        "segmentIndex": 6,
+        "highlight": "you can sit anywhere near the window. Unfortunately, we cannot print documents",
+        "noteAr": "استخدام can للإذن و cannot للمنع/عدم التوفر.",
+        "noteEn": "Use can for permission and cannot for what is unavailable."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "Could you tell me the Wi-Fi password?",
+        "noteAr": "استخدام Could you + الفعل في المصدر (tell) لطلب مساعدة مهذب.",
+        "noteEn": "Use Could you plus the base verb tell for a polite request."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "Could I have",
+      "ipa": "/kʊd aɪ hæv/",
+      "meaningEn": "polite expression for ordering food, drink, or items",
+      "meaningAr": "هل يمكنني الحصول على",
+      "wordType": "polite request",
+      "example": "Could I have a cup of tea, please?"
+    },
+    {
+      "chunk": "What can I get for you",
+      "ipa": "/wʌt kæn aɪ ɡɛt fɔːr juː/",
+      "meaningEn": "friendly café/shop question asking what you want to order",
+      "meaningAr": "ماذا أُحضر لك؟",
+      "wordType": "question phrase",
+      "example": "Welcome in! What can I get for you today?"
+    },
+    {
+      "chunk": "by the window",
+      "ipa": "/baɪ ðə ˈwɪndoʊ/",
+      "meaningEn": "beside the glass window",
+      "meaningAr": "بجانب النافذة",
+      "wordType": "prepositional phrase",
+      "example": "She likes to sit by the window to read."
+    },
+    {
+      "chunk": "No problem at all",
+      "ipa": "/noʊ ˈprɒbləm æt ɔːl/",
+      "meaningEn": "it does not bother me; completely fine",
+      "meaningAr": "لا مشكلة إطلاقاً",
+      "wordType": "expression",
+      "example": "No problem at all, I can wait a minute."
+    },
+    {
+      "chunk": "at the bottom",
+      "ipa": "/æt ðə ˈbɒtəm/",
+      "meaningEn": "on the lowest part of a page or receipt",
+      "meaningAr": "في الأسفل",
+      "wordType": "prepositional phrase",
+      "example": "The Wi-Fi code is at the bottom of the ticket."
+    },
+    {
+      "chunk": "pay by card",
+      "ipa": "/peɪ baɪ kɑːrd/",
+      "meaningEn": "complete a purchase using a debit or credit card",
+      "meaningAr": "يدفع بالبطاقة",
+      "wordType": "collocation",
+      "example": "Can I pay by card here?"
+    },
+    {
+      "chunk": "either way works",
+      "ipa": "/ˈiːðər weɪ wɜːrks/",
+      "meaningEn": "both choices are completely acceptable",
+      "meaningAr": "كلتا الطريقتين مناسبة",
+      "wordType": "expression",
+      "example": "Tea or coffee — either way works for me."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a1-04-q1",
+      "questionEn": "What does Layla order to drink and eat?",
+      "questionAr": "ماذا طلبت ليلى للشرب والأكل؟",
+      "options": [
+        "A medium iced latte and a warm cheese croissant",
+        "A hot black tea and a chocolate muffin",
+        "A large cold latte and orange juice",
+        "Only a cup of water"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "طلبت لاتيه مثلج وسط وكرواسون بالجبن ساخناً.",
+      "explanationEn": "Layla orders a medium iced latte and a warm cheese croissant."
+    },
+    {
+      "id": "a1-04-q2",
+      "questionEn": "What service is unavailable at this café?",
+      "questionAr": "ما الخدمة غير المتوفرة في هذا الكافيه؟",
+      "options": [
+        "Printing documents",
+        "Card payments",
+        "Free Wi-Fi",
+        "Seating by the window"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "قال الباريستا عمر: Unfortunately, we cannot print documents here.",
+      "explanationEn": "Omar says they cannot print documents at the café."
+    },
+    {
+      "id": "a1-04-q3",
+      "questionEn": "Where can Layla find the Wi-Fi password?",
+      "questionAr": "أين ستجد ليلى كلمة مرور الواي فاي؟",
+      "options": [
+        "At the bottom of her receipt",
+        "Painted on the window",
+        "Behind the coffee machine",
+        "She cannot use Wi-Fi"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "أخبرها أنها موجودة في أسفل الإيصال (on your receipt right at the bottom).",
+      "explanationEn": "Omar tells her it is at the bottom of her receipt."
+    },
+    {
+      "id": "a1-04-q4",
+      "questionEn": "Which polite request follows A1 grammar accurately?",
+      "questionAr": "أي طلب مهذب صحيح نحوياً؟",
+      "options": [
+        "Could I have a bottle of water, please?",
+        "Could I to have a bottle of water?",
+        "Can I having a bottle of water?",
+        "Could you tells me the password?"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "بعد Could و Can يأتي الفعل في المصدر المجرد (have / tell) دون to أو -ing.",
+      "explanationEn": "After Could or Can, use the base verb (have) without to or -ing.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a1-04-q5",
+      "questionEn": "How does Omar allow window seating and decline printing?",
+      "questionAr": "كيف عبّر عمر عن الإمكانية والمنع باستخدام can/cannot؟",
+      "options": [
+        "You can sit near the window, but we cannot print here.",
+        "You can sitting near the window, but we not can print.",
+        "You can to sit near the window, we can't to print.",
+        "You are can sit near the window."
+      ],
+      "correctIndex": 0,
+      "explanationAr": "الصيغة الصحيحة هي can/cannot + الفعل في المصدر (sit / print).",
+      "explanationEn": "Use can/cannot followed directly by the base verbs sit and print.",
+      "testsGrammar": true
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "bookId": "treasure_island_a2",
+  "mode": "book",
+  "questions": [
+    {
+      "id": "treasure_island_a2_q1",
+      "questionEn": "What was the name of the inn run by Jim Hawkins's family?",
+      "questionAr": "ما هو اسم النزل الذي تديره عائلة جيم هوكينز؟",
+      "options": [
+        "The Admiral Benbow",
+        "The Spyglass Hill",
+        "The Bristol Harbor",
+        "The Skeleton Island"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "The text states that Jim's family ran a quiet seaside inn called the Admiral Benbow.",
+      "explanationAr": "تنص النص على أن عائلة جيم كانت تدير نزلاً هادئاً على ساحل البحر يسمى الأدميرال بينبو."
+    },
+    {
+      "id": "treasure_island_a2_q2",
+      "questionEn": "What specific visitor was the old sailor paying Jim to watch for?",
+      "questionAr": "ما هو الزائر المحدد الذي كان البحار العجوز يدفع لجيم ليراقب قدومه؟",
+      "options": [
+        "A man with a golden tooth",
+        "A seafaring man with one leg",
+        "A tall doctor with a spyglass",
+        "A pirate wearing a red coat"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The Captain paid Jim to keep watch for 'a seafaring man with one leg.'",
+      "explanationAr": "كان الكابتن يدفع لجيم ليراقب 'رجلاً بحاراً ذو ساق واحدة'."
+    },
+    {
+      "id": "treasure_island_a2_q3",
+      "questionEn": "Who opened the leather packet from the sea chest and found the map?",
+      "questionAr": "من الذي فتح الحزمة الجلدية من صندوق البحر ووجد الخريطة؟",
+      "options": [
+        "Jim Hawkins",
+        "Captain Smollett",
+        "Dr. Livesey",
+        "Long John Silver"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "The text says Dr. Livesey carefully opened the packet and unfolded a yellowed parchment sheet around his study lamp.",
+      "explanationAr": "يقول النص إن الدكتور ليفسي فتح الحزمة بعناية وبسط ورقة رق مصفرة حول مصباح دراسته."
+    },
+    {
+      "id": "treasure_island_a2_q4",
+      "questionEn": "What animal sits on Long John Silver's shoulder?",
+      "questionAr": "ما هو الحيوان الذي يجلس على كتف لونغ جون سيلفر؟",
+      "options": [
+        "A black cat",
+        "A bright green parrot",
+        "A small monkey",
+        "A noisy seagull"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "A bright green parrot shouting 'Pieces of eight!' sat on Silver's shoulder.",
+      "explanationAr": "ببغاء أخضر زاهٍ يصرخ 'قطع من الثمانية!' كان يجلس على كتف سيلفر."
+    },
+    {
+      "id": "treasure_island_a2_q5",
+      "questionEn": "Where did Jim hide when he overheard Long John Silver talking to the pirates?",
+      "questionAr": "أين اختبأ جيم عندما سمع بالصدفة لونغ جون سيلفر وهو يتحدث إلى القراصنة؟",
+      "options": [
+        "Inside the wooden apple barrel",
+        "Behind the high lookout mast",
+        "Underneath the captain's bed",
+        "Inside the ship's galley kitchen"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "Jim climbed right inside the big wooden apple barrel to reach the last apple.",
+      "explanationAr": "تسلق جيم داخل برميل التفاح الخشب الكبير ليصل إلى التفاحة الأخيرة."
+    },
+    {
+      "id": "treasure_island_a2_q6",
+      "questionEn": "How long had Ben Gunn been alone on the island?",
+      "questionAr": "كم من الوقت قضاه بن گان وحيداً على الجزيرة؟",
+      "options": [
+        "One year",
+        "Two long years",
+        "Three long years",
+        "Five years"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Ben Gunn stated that he had not spoken to a friendly soul in three long years.",
+      "explanationAr": "ذكر بن گان أنه لم يتحدث إلى روح ودودة منذ ثلاث سنوات طويلة."
+    },
+    {
+      "id": "treasure_island_a2_q7",
+      "questionEn": "What did Ben Gunn ask Jim for when they first met?",
+      "questionAr": "ماذا طلب بن گان من جيم عندما التقيا لأول مرة؟",
+      "options": [
+        "A sharp knife",
+        "A piece of real cheese",
+        "A cup of fresh water",
+        "A metal compass"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Ben Gunn eagerly asked Jim if he had a piece of real cheese in his pocket.",
+      "explanationAr": "سأل بن گان جيم بحماس عما إذا كان لديه قطعة من الجبن الحقيقي في جيبه."
+    },
+    {
+      "id": "treasure_island_a2_q8",
+      "questionEn": "What did Jim do to the Hispaniola at night while staying at the fort?",
+      "questionAr": "ماذا فعل جيم بسفينة هيسبانيولا ليلاً أثناء بقائه في القلعة؟",
+      "options": [
+        "He burned her down completely",
+        "He loaded her with gold coins",
+        "He cut her anchor rope and hid her in a northern bay",
+        "He sailed her back to Bristol alone"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Jim cut the anchor rope and steered the empty ship to hide her behind tall palm trees in a quiet northern bay.",
+      "explanationAr": "قطع جيم حبل المرساة وقاد السفينة الفارغة لإخفائها خلف أشجار النخيل الطويلة في خليج شمالي هادئ."
+    },
+    {
+      "id": "treasure_island_a2_q9",
+      "questionEn": "What did the pirates find when they reached the spot marked by the red crosses?",
+      "questionAr": "ماذا وجد القراصنة عندما وصلوا إلى المكان المحدود بالصلبان الحمراء؟",
+      "options": [
+        "A huge empty hole with two broken spades and a single coin",
+        "Heaps of sparkling Spanish gold coins",
+        "Captain Flint's old skeleton",
+        "Locked wooden chests full of jewels"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "They found a huge empty hole dug into the earth containing only two broken spades and a single two-guinea coin.",
+      "explanationAr": "وجדו حفرة فارغة ضخمة محفورة في الأرض تحتوي فقط على مجرفتين مكسورتين وعملة معدنية واحدة."
+    },
+    {
+      "id": "treasure_island_a2_q10",
+      "questionEn": "Who had actually found the buried treasure before the pirates did?",
+      "questionAr": "من الذي عثر فعلياً على الكنز المدفون قبل القراصنة؟",
+      "options": [
+        "Captain Smollett",
+        "Dr. Livesey",
+        "Long John Silver",
+        "Ben Gunn"
+      ],
+      "correctIndex": 3,
+      "explanationEn": "Ben Gunn had found the treasure himself during his three years on the island and moved it to his cave.",
+      "explanationAr": "عثر بن گان على الكنز بنفسه خلال سنواته الثلاث على الجزيرة ونقله إلى كهفه."
+    }
+  ]
+}

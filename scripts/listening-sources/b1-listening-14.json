@@ -1,0 +1,376 @@
+{
+  "id": "b1-listening-14",
+  "level": "B1",
+  "orderInLevel": 14,
+  "titleAr": "حل مشكلة بطء الحاسوب قبل تسليم البحث",
+  "titleEn": "Troubleshooting a Slow Laptop Before a Deadline",
+  "scenarioAr": "يتجمد حاسوب الطالب سيف قبل ساعات من تسليم بحثه الجامعي، فتساعده فنية المعمل نور والبروفيسور أوين في تجربة عدة حلول. يتذكران خطوات الحفظ، ويتوقفان لتجربة إعادة التشغيل، ويكتشفان سبباً غير متوقع للبطء.",
+  "scenarioEn": "University student Seif panics when his laptop freezes hours before a paper deadline. Lab technician Nour and Prof. Owen guide him through restarting steps and remember a cloud backup, before catching a runaway video-editing program slowing down the whole machine.",
+  "shortScenarioAr": "يساعد نور وبروف أوين الطالب سيف في إصلاح حاسوبه قبل تسليم البحث.",
+  "shortScenarioEn": "Seif, technician Nour, and Prof. Owen fix a freezing laptop before a deadline.",
+  "topicAr": "أفعال يتغير معناها جذرياً بين (-ing) و(to + المصدر)",
+  "shortTopicEn": "Verbs Changing Meaning",
+  "shortTopicAr": "أفعال يتغير معناها مع الصيغة",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Seif",
+      "roleEn": "University Student",
+      "roleAr": "طالب جامعي",
+      "voice": "arcas",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Nour",
+      "roleEn": "Lab Technician",
+      "roleAr": "فنية معمل",
+      "voice": "thalia",
+      "provider": "cloudflare",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Prof. Owen",
+      "roleEn": "Research Professor",
+      "roleAr": "أستاذ باحث",
+      "voice": "hyperion",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b1-14-t1",
+      "speaker": "A",
+      "text": "Nour, help! My laptop froze again, and I've tried to open my final paper three times!",
+      "translationAr": "نور، ساعديني! تجمد حاسوبي مجدداً، وحاولتُ فتح بحثي النهائي ثلاث مرات!"
+    },
+    {
+      "id": "b1-14-t2",
+      "speaker": "B",
+      "text": "Take a breath, Seif. Try restarting the system first—that often clears stuck background apps.",
+      "translationAr": "خذ نفساً يا سيف. جرّب إعادة تشغيل النظام أولاً—هذا يفرغ التطبيقات العالقة في الخلفية غالباً."
+    },
+    {
+      "id": "b1-14-t3",
+      "speaker": "C",
+      "text": "And before you do, Seif, did you remember saving the latest draft to the cloud?",
+      "translationAr": "وقبل أن تفعل ذلك يا سيف، هل تذكرتَ حفظ المسودة الأخيرة على السحابة؟"
+    },
+    {
+      "id": "b1-14-t4",
+      "speaker": "A",
+      "text": "Yes, I clearly remember uploading it at noon! Wait—I regret buying such an old battery though.",
+      "translationAr": "نعم، أتذكر بوضوح أنني رفعتها ظهراً! لحظة—أندم على شراء بطارية قديمة كهذه رغم ذلك."
+    },
+    {
+      "id": "b1-14-t5",
+      "speaker": "B",
+      "text": "Actually, I regret to tell you that the lab outlets by row three are out of order today.",
+      "translationAr": "في الواقع، يؤسفني إخبارك بأن مقابس المعمل عند الصف الثالث معطلة اليوم."
+    },
+    {
+      "id": "b1-14-t6",
+      "speaker": "C",
+      "text": "No problem—we stopped to grab a spare power strip from my office on the way down.",
+      "translationAr": "لا مشكلة—لقد توقفنا لأخذ موزع كهرباء احتياطي من مكتبي في طريقنا للأسفل."
+    },
+    {
+      "id": "b1-14-t7",
+      "speaker": "A",
+      "text": "Oh, thank you! You know, I stopped running heavy games last week to protect this laptop.",
+      "translationAr": "أوه، شكراً لك! كما تعلم، توقفتُ عن تشغيل الألعاب الثقيلة الأسبوع الماضي لحماية هذا الحاسوب."
+    },
+    {
+      "id": "b1-14-t8",
+      "speaker": "B",
+      "text": "Wait a second—look at Task Manager! A video editor never stopped rendering in the background!",
+      "translationAr": "انتظر ثانية—انظر إلى مدير المهام! برنامج تحرير فيديو لم يتوقف أبداً عن المعالجة في الخلفية!"
+    },
+    {
+      "id": "b1-14-t9",
+      "speaker": "C",
+      "text": "Aha! I'll never forget losing an entire chapter once because of an open program like that.",
+      "translationAr": "آها! لن أنسى أبداً خسارة فصل كامل ذات مرة بسبب برنامج مفتوح كهذا."
+    },
+    {
+      "id": "b1-14-t10",
+      "speaker": "A",
+      "text": "And I always forget to close old tabs before starting new assignments. I'm closing it now.",
+      "translationAr": "وأنا دائماً أنسى إغلاق التبويبات القديمة قبل بدء مهام جديدة. أنا أغلقه الآن."
+    },
+    {
+      "id": "b1-14-t11",
+      "speaker": "B",
+      "text": "Nice! Once it shuts down, try switching off auto-sync for a minute so Word responds faster.",
+      "translationAr": "رائع! بمجرد إغلاقه، جرّب إيقاف المزامنة التلقائية لدقيقة كي يستجيب برنامج Word أسرع."
+    },
+    {
+      "id": "b1-14-t12",
+      "speaker": "C",
+      "text": "And remember to back up your finished PDF on a USB drive before leaving the campus.",
+      "translationAr": "وتذكّر أن تنسخ ملف PDF النهائي احتياطياً على ذاكرة فلاش قبل مغادرة الحرم."
+    },
+    {
+      "id": "b1-14-t13",
+      "speaker": "A",
+      "text": "Oh, wow! It opened instantly! Should I go on editing the conclusion here?",
+      "translationAr": "يا إلهي! فتح فوراً! هل أستمر في تعديل الخاتمة هنا؟"
+    },
+    {
+      "id": "b1-14-t14",
+      "speaker": "B",
+      "text": "Yes, go on editing until the file feels solid, then go on to check your reference list.",
+      "translationAr": "نعم، استمر في التعديل حتى يصبح الملف متكاملاً، ثم انتقل لمراجعة قائمة المراجع."
+    },
+    {
+      "id": "b1-14-t15",
+      "speaker": "C",
+      "text": "Excellent advice. Try to keep every citation exact—graders really notice careful formatting.",
+      "translationAr": "نصيحة ممتازة. حاول إبقاء كل توثيق دقيقاً—فالمقيّمون يلاحظون التنسيق المتقن حقاً."
+    },
+    {
+      "id": "b1-14-t16",
+      "speaker": "A",
+      "text": "I promise! I really don't want to regret skipping a final proofread tonight.",
+      "translationAr": "أعدك! لا أريد حقاً أن أندم على تفويت المراجعة اللغوية النهائية الليلة."
+    },
+    {
+      "id": "b1-14-t17",
+      "speaker": "B",
+      "text": "And I'll stay ten extra minutes to confirm the campus printer works smoothly for you.",
+      "translationAr": "وسأبقى عشر دقائق إضافية للتأكد أن طابعة الحرم تعمل بسلاسة من أجلك."
+    },
+    {
+      "id": "b1-14-t18",
+      "speaker": "C",
+      "text": "We turned a crisis into an easy win—just never stop checking your background apps!",
+      "translationAr": "حوّلنا أزمة إلى فوز سهل—فقط لا تتوقف عن فحص تطبيقات الخلفية!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Understand how gerund and infinitive after verbs like remember, stop, try, and regret change the meaning.",
+    "roleAr": "تُستخدم لفهم كيف يغيّر اختيار صيغة الفعل المعنى بعد أفعال مثل remember وstop وtry وregret.",
+    "topicEn": "Verbs Changing Meaning (Gerund vs. Infinitive)",
+    "topicAr": "أفعال يتغير معناها جذرياً بين (-ing) و(to + المصدر)",
+    "patternFormula": "remember/forget/regret + -ing (past) vs. + to (duty/news) | stop + -ing (quit) vs. + to (pause for) | try + -ing (experiment) vs. + to (effort) | go on + -ing (same) vs. + to (next step)",
+    "explanationAr": "مجموعة أفعال شهيرة يتغير معناها تماماً بحسب الصيغة بعدها: (1) remember / forget: مع -ing للذكرى الماضية (I remember uploading it / I'll never forget losing a chapter)، ومع to للواجب المطلوب (remember to back up / forget to close). (2) stop: مع -ing للتوقف عن فعل أو عادة (stopped running heavy apps)، ومع to للتوقف مؤقتاً لفعل شيء آخر (stopped to grab a power strip). (3) try: مع -ing لتجربة حل كاختبار (Try restarting the system)، ومع to لبذل مجهود صعب (I tried to open my paper). (4) regret: مع -ing للندم على ماضٍ (regret buying)، ومع to لخبر مؤسف رسمي (regret to tell you). (5) go on: مع -ing للاستمرار في نفس العمل، ومع to للانتقال لخطوة جديدة.",
+    "explanationEn": "Some verbs change meaning completely depending on -ing vs. to + verb: remember/forget + -ing = past memory (I remember uploading it); + to = future duty (Remember to back up). stop + -ing = quit an action (stopped running games); + to = pause to do something else (stopped to grab a strip). try + -ing = test an idea (Try restarting); + to = make a hard effort (tried to open). regret + -ing = feel sorry about the past; + to = announce bad news politely. go on + -ing = continue the same thing; + to = move to the next step.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "tried to open",
+        "noteAr": "try + to = بذل مجهود صعب لتحقيق هدف.",
+        "noteEn": "Try + to means making an effort to do something difficult."
+      },
+      {
+        "segmentIndex": 1,
+        "highlight": "Try restarting",
+        "noteAr": "try + verb-ing = تجربة حل كاختبار لمعرفة إن كان ينجح.",
+        "noteEn": "Try + verb-ing means testing a possible solution as an experiment."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "regret to tell you",
+        "noteAr": "regret + to = الأسف عند إبلاغ خبر سيئ (مقابل regret buying للندم على الماضي).",
+        "noteEn": "Regret + to introduces bad news politely (unlike regret buying for past regret)."
+      },
+      {
+        "segmentIndex": 13,
+        "highlight": "go on editing ... go on to check",
+        "noteAr": "go on + -ing للاستمرار في التعديل، وgo on to للانتقال لخطوة جديدة (المراجع).",
+        "noteEn": "Go on + -ing continues the same task; go on to moves to the next step."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "froze again",
+      "ipa": "/froʊz əˈɡen/",
+      "meaningEn": "a computer screen suddenly stopped responding",
+      "meaningAr": "تجمّد الجهاز مجدداً",
+      "wordType": "verb phrase",
+      "example": "My laptop froze again before I could print."
+    },
+    {
+      "chunk": "background apps",
+      "ipa": "/ˈbækɡraʊnd æps/",
+      "meaningEn": "programs still running silently behind the main screen",
+      "meaningAr": "تطبيقات الخلفية",
+      "wordType": "noun phrase",
+      "example": "Stuck background apps make computers very slow."
+    },
+    {
+      "chunk": "out of order",
+      "ipa": "/aʊt əv ˈɔːrdər/",
+      "meaningEn": "broken and not working right now",
+      "meaningAr": "معطّل / خارج الخدمة",
+      "wordType": "phrase",
+      "example": "The power outlets by row three are out of order."
+    },
+    {
+      "chunk": "power strip",
+      "ipa": "/ˈpaʊər strɪp/",
+      "meaningEn": "a bar with several electrical sockets",
+      "meaningAr": "موزّع كهرباء",
+      "wordType": "noun phrase",
+      "example": "Prof. Owen brought a spare power strip."
+    },
+    {
+      "chunk": "video editor",
+      "ipa": "/ˈvɪdioʊ ˈedɪtər/",
+      "meaningEn": "software used to cut and build videos",
+      "meaningAr": "برنامج تحرير فيديو",
+      "wordType": "noun phrase",
+      "example": "The video editor was still rendering secretly."
+    },
+    {
+      "chunk": "auto-sync",
+      "ipa": "/ˈɔːtoʊ sɪŋk/",
+      "meaningEn": "automatic copying of files to cloud storage",
+      "meaningAr": "المزامنة التلقائية",
+      "wordType": "noun",
+      "example": "Switching off auto-sync helped Word open faster."
+    },
+    {
+      "chunk": "back up",
+      "ipa": "/bæk ʌp/",
+      "meaningEn": "save a safe extra copy of files",
+      "meaningAr": "ينسخ احتياطياً",
+      "wordType": "phrasal verb",
+      "example": "Always back up your paper on a USB drive."
+    },
+    {
+      "chunk": "reference list",
+      "ipa": "/ˈrefərəns lɪst/",
+      "meaningEn": "the final section naming all books and sources used",
+      "meaningAr": "قائمة المراجع",
+      "wordType": "noun phrase",
+      "example": "He checked his reference list carefully."
+    },
+    {
+      "chunk": "final proofread",
+      "ipa": "/ˈfaɪnəl ˈpruːfriːd/",
+      "meaningEn": "one last read-through to catch spelling or grammar errors",
+      "meaningAr": "مراجعة لغوية نهائية",
+      "wordType": "noun phrase",
+      "example": "Never skip a final proofread before submitting."
+    },
+    {
+      "chunk": "easy win",
+      "ipa": "/ˈiːzi wɪn/",
+      "meaningEn": "a simple success after solving a worry",
+      "meaningAr": "فوز سهل",
+      "wordType": "noun phrase",
+      "example": "They turned a laptop crisis into an easy win."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b1-14-q1",
+      "questionEn": "What was secretly slowing down Seif's laptop?",
+      "questionAr": "ما الذي كان يبطئ حاسوب سيف في الخفية؟",
+      "options": [
+        "A broken keyboard",
+        "A video editor still rendering in the background",
+        "Too many photos on a USB drive",
+        "A computer virus from email"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "اكتشفت نور عبر مدير المهام أن برنامج تحرير فيديو كان لا يزال يعمل في الخلفية.",
+      "explanationEn": "Nour checks Task Manager and sees a video editor still rendering in the background."
+    },
+    {
+      "id": "b1-14-q2",
+      "questionEn": "Why couldn't Seif plug in his laptop at row three?",
+      "questionAr": "لماذا لم يستطع سيف توصيل حاسوبه في الصف الثالث؟",
+      "options": [
+        "His charger was missing",
+        "The lab outlets by row three were out of order",
+        "Row three had no desks",
+        "The lights were switched off"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "أبلغته نور أن مقابس الكهرباء عند الصف الثالث معطلة اليوم.",
+      "explanationEn": "Nour tells him the lab outlets by row three are out of order today."
+    },
+    {
+      "id": "b1-14-q3",
+      "questionEn": "Who warns Seif to back up the PDF on a USB drive before leaving?",
+      "questionAr": "من يحذّر سيف بضرورة نسخ ملف PDF احتياطياً على فلاشة قبل المغادرة؟",
+      "options": [
+        "Nour",
+        "Prof. Owen",
+        "Seif himself",
+        "A classmate"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الأستاذ أوين هو من ذكّره بنسخ الملف النهائي احتياطياً على ذاكرة USB.",
+      "explanationEn": "Prof. Owen reminds him to back up his finished PDF on a USB drive."
+    },
+    {
+      "id": "b1-14-q4",
+      "questionEn": "What extra help does Nour offer at the end?",
+      "questionAr": "ما المساعدة الإضافية التي تعرضها نور في النهاية؟",
+      "options": [
+        "To rewrite his conclusion",
+        "To lend him a new battery",
+        "To stay ten extra minutes to check the campus printer",
+        "To email his professor"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قالت نور إنها ستبقى عشر دقائق إضافية للتأكد أن الطابعة تعمل بسلاسة.",
+      "explanationEn": "Nour says she will stay ten extra minutes to confirm the campus printer works smoothly."
+    },
+    {
+      "id": "b1-14-q5",
+      "questionEn": "What does 'We stopped to grab a spare power strip' mean?",
+      "questionAr": "ماذا تعني جملة 'We stopped to grab a spare power strip'؟",
+      "options": [
+        "We quit using power strips forever.",
+        "We paused walking in order to pick up a power strip.",
+        "We dropped the power strip.",
+        "We forgot the power strip."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "stop + to تعني التوقف مؤقتاً عن السير من أجل القيام بفعل آخر.",
+      "explanationEn": "Stop + to + verb means pausing one action in order to do another.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-14-q6",
+      "questionEn": "Choose the right form to suggest testing an idea: ___ the system first!",
+      "questionAr": "اختر الصيغة الصحيحة لاقتراح تجربة حل: ___ the system first!",
+      "options": [
+        "Try to restart",
+        "Try restarting",
+        "Try restart",
+        "Tried restarting"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "عند تجربة فكرة كاختبار لمعرفة إن كانت تنجح نستخدم try + verb-ing.",
+      "explanationEn": "Use try + verb-ing when suggesting an experiment to see if it works.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-14-q7",
+      "questionEn": "Which sentence describes a PAST memory?",
+      "questionAr": "أي جملة تصف ذكرى لحدث تم بالفعل في الماضي؟",
+      "options": [
+        "Remember to save the file.",
+        "I remember uploading the file at noon.",
+        "Don't forget to back up the PDF.",
+        "I forgot to close old tabs."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "remember + verb-ing يشير إلى تذكّر فعل حدث بالفعل في الماضي.",
+      "explanationEn": "Remember + verb-ing recalls a past action that already happened.",
+      "testsGrammar": true
+    }
+  ]
+}

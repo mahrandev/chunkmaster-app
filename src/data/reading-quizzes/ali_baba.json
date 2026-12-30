@@ -1,0 +1,147 @@
+{
+  "bookId": "ali_baba",
+  "mode": "book",
+  "questions": [
+    {
+      "id": "ali_baba_q1",
+      "questionEn": "What does Ali Baba do to earn money for his family?",
+      "questionAr": "ماذا يفعل علي بابا لكسب المال لعائلته؟",
+      "options": [
+        "He sells fruit in the market",
+        "He cuts and sells dry wood",
+        "He works as a horse rider",
+        "He sells oil in the village"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Ali Baba takes his donkey to the forest, cuts dry wood, and sells it in the market.",
+      "explanationAr": "يأخذ علي بابا حماره إلى الغابة ويقطع الحطب الجاف ويبيعه في السوق."
+    },
+    {
+      "id": "ali_baba_q2",
+      "questionEn": "Why does Ali Baba climb a tall tree?",
+      "questionAr": "لماذا يتسلق علي بابا شجرة طويلة؟",
+      "options": [
+        "To pick fruit for his donkey",
+        "To look for his lost animals",
+        "Because he hears horses and feels scared",
+        "To find the magic cave easily"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Ali Baba hears many horses and climbs the tree to hide because he feels scared.",
+      "explanationAr": "يسمع علي بابا أصوات خيول كثيرة ويتسلق الشجرة للاختباء لأنه يشعر بالخوف."
+    },
+    {
+      "id": "ali_baba_q3",
+      "questionEn": "What magic words does the leader use to open the rock?",
+      "questionAr": "ما هي الكلمات السحرية التي يستخدمها القائد لفتح الصخرة؟",
+      "options": [
+        "Open, Barley!",
+        "Open, Sesame!",
+        "Open, Wheat!",
+        "Open, Cave!"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The leader shouts 'Open, Sesame!' to make the big rock open like a door.",
+      "explanationAr": "يصيح القائد 'افتح يا سمسم!' لكي تفتح الصخرة الكبيرة مثل الباب."
+    },
+    {
+      "id": "ali_baba_q4",
+      "questionEn": "What does Ali Baba find inside the secret cave?",
+      "questionAr": "ماذا يجد علي بابا داخل الكهف السري؟",
+      "options": [
+        "Wild animals and trees",
+        "Food and water for his donkey",
+        "Gold coins, silver cups, and bright lamps",
+        "Forty horses and oil jars"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Ali Baba sees bright lamps and mountains of gold coins and silver cups inside.",
+      "explanationAr": "يراه علي بابا مصابيح مضيئة وجبالاً من العملات الذهبية والأكواب الفضية في الداخل."
+    },
+    {
+      "id": "ali_baba_q5",
+      "questionEn": "How many small bags of gold does Ali Baba take from the cave?",
+      "questionAr": "كم عدد أكياس الذهب الصغيرة التي يأخذها علي بابا من الكهف؟",
+      "options": [
+        "Only two small bags",
+        "Ten large bags",
+        "Forty heavy bags",
+        "He takes no gold at all"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "Ali Baba takes only two small bags of gold coins and puts them on his donkey.",
+      "explanationAr": "يأخذ علي بابا أكياسارين صغيرين فقط من العملات الذهبية ويضعهما على حماره."
+    },
+    {
+      "id": "ali_baba_q6",
+      "questionEn": "What is the name of Ali Baba's rich brother?",
+      "questionAr": "ما هو اسم شقيق علي بابا الغني؟",
+      "options": [
+        "Morgiana",
+        "Cassim",
+        "Sesame",
+        "The leader"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Ali Baba has a rich brother named Cassim who sees the gold coins.",
+      "explanationAr": "لدى علي بابا شقيق غني يدعى قاسم يرى العملات الذهبية."
+    },
+    {
+      "id": "ali_baba_q7",
+      "questionEn": "Why does Cassim get trapped inside the cave?",
+      "questionAr": "لماذا يُحتجز قاسم داخل الكهف؟",
+      "options": [
+        "He breaks his ten donkeys",
+        "He falls asleep in the dark",
+        "He forgets the magic word",
+        "The leader locks him outside"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "When Cassim wants to leave, he forgets the magic word and tries wrong words.",
+      "explanationAr": "عندما يريد قاسم المغادرة، ينسى الكلمة السحرية ويحاول كلمات خاطئة."
+    },
+    {
+      "id": "ali_baba_q8",
+      "questionEn": "How do the thieves hide themselves to enter Ali Baba's house?",
+      "questionAr": "كيف يختبئ اللصوص للدخول إلى منزل علي بابا؟",
+      "options": [
+        "They hide inside large oil jars",
+        "They dress up as friendly wood sellers",
+        "They climb tall trees near the house",
+        "They hide inside the ten donkeys"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "The leader puts thirty-nine thieves hiding inside thirty-nine large oil jars.",
+      "explanationAr": "يضع القائد تسعة وثلاثين لصوصاً مختبئين داخل جرات زيت كبيرة."
+    },
+    {
+      "id": "ali_baba_q9",
+      "questionEn": "Who discovers the hidden thieves in the oil jars?",
+      "questionAr": "من يكتشف اللصوص المختبئين في جرات الزيت؟",
+      "questionAr_check": "من يكتشف اللصوص المختبئين في جرات الزيت؟",
+      "options": [
+        "Ali Baba",
+        "Cassim",
+        "Morgiana",
+        "The leader"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Morgiana needs oil for her lamp, hears a voice from a jar, and discovers the danger.",
+      "explanationAr": "تحتاج مرجانة إلى الزيت لمصباحها، فتسمع صوتاً من إزالة وتكتشف الخطر."
+    },
+    {
+      "id": "ali_baba_q10",
+      "questionEn": "What does Morgiana use to stop the thieves in the jars?",
+      "questionAr": "ماذا تستخدم مرجانة لوقف اللصوص في الجرات؟",
+      "options": [
+        "Cold water",
+        "Hot oil",
+        "Dry wood",
+        "Gold coins"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Morgiana pours hot oil from the first jar into the other jars and stops all the thieves.",
+      "explanationAr": "تسكب مرجانة الزيت الساخن من الجرة الأولى إلى الجرات الأخرى وتوقف كل اللصوص."
+    }
+  ]
+}

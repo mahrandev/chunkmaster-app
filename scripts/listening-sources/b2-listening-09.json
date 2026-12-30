@@ -1,0 +1,376 @@
+{
+  "id": "b2-listening-09",
+  "level": "B2",
+  "orderInLevel": 9,
+  "titleAr": "التحضير لاحتفالية مرور عشر سنوات على الفرع",
+  "titleEn": "Celebrating a Decade of Regional Expansion",
+  "scenarioAr": "يراجع مدير الفرع تامر وقائدة العمليات نادية والمحاسب الأول السيد فؤاد تحضيرات الذكرى العاشرة لافتتاح الفرع الإقليمي. يتأملون عدد السنوات التي سيقضونها في هذا المبنى بحلول الشهر القادم، ويسترجعون الخطط القديمة التي كادت تتغير بالكامل عام التأسيس.",
+  "scenarioEn": "Branch director Tamer, operations lead Nadia, and senior accountant Mr. Fouad prepare for their regional office's tenth anniversary. They reflect on how long key teams will have been running by next month and laugh over original launch plans that were about to change at the very last minute.",
+  "shortScenarioAr": "يجهز تامر ونادية والسيد فؤاد لذكرى مرور عشر سنوات على الفرع الإقليمي.",
+  "shortScenarioEn": "Tamer, Nadia, and Mr. Fouad prepare for their branch's tenth anniversary.",
+  "topicAr": "المستقبل التام المستمر (will have been -ing) والمستقبل من منظور الماضي",
+  "shortTopicEn": "Future Perf. Cont. & Past-Future",
+  "shortTopicAr": "المستقبل التام المستمر ومستقبل الماضي",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Tamer",
+      "roleEn": "Branch Director",
+      "roleAr": "مدير الفرع",
+      "voice": "apollo",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Nadia",
+      "roleEn": "Operations Lead",
+      "roleAr": "قائدة العمليات",
+      "voice": "pandora",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Mr. Fouad",
+      "roleEn": "Senior Accountant",
+      "roleAr": "محاسب أول",
+      "voice": "zeus",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b2-09-t1",
+      "speaker": "A",
+      "text": "Hard to believe, isn't it? By November first, this regional branch will have been operating for ten full years.",
+      "translationAr": "يصعب تصديق ذلك، أليس كذلك؟ بحلول الأول من نوفمبر سيكون هذا الفرع الإقليمي قد عمل لعشر سنوات كاملة."
+    },
+    {
+      "id": "b2-09-t2",
+      "speaker": "B",
+      "text": "And by December, you'll have been leading the entire northern cluster for nearly six years, Tamer!",
+      "translationAr": "وبحلول ديسمبر ستكون قد قُدتَ المجموعة الشمالية بأكملها لقرابة ست سنوات يا تامر!"
+    },
+    {
+      "id": "b2-09-t3",
+      "speaker": "C",
+      "text": "Don't leave me out—by next spring, I will have been auditing these ledgers for a straight decade.",
+      "translationAr": "لا تنسَياني—بحلول الربيع القادم سأكون قد دقّقتُ هذه الدفاتر لعقد متواصل."
+    },
+    {
+      "id": "b2-09-t4",
+      "speaker": "A",
+      "text": "Funny story: in year one, headquarters was going to close this office after just six quiet months.",
+      "translationAr": "قصة طريفة: في السنة الأولى كان المقر الرئيسي سيغلق هذا المكتب بعد ستة أشهر هادئة فقط."
+    },
+    {
+      "id": "b2-09-t5",
+      "speaker": "B",
+      "text": "Really? I knew early demand would take months to build, though I didn't realize closure was that close!",
+      "translationAr": "حقاً؟ كنت أعلم أن بناء الطلب المبكر سيستغرق أشهراً، لكنني لم أدرك أن الإغلاق كان بهذه القرب!"
+    },
+    {
+      "id": "b2-09-t6",
+      "speaker": "C",
+      "text": "Oh, it was! We were about to sign the lease cancellation when our first major hospital contract landed.",
+      "translationAr": "أوه، لقد كان كذلك! كنا على وشك توقيع إلغاء عقد الإيجار عندما وصل أول عقد مستشفى كبير لنا."
+    },
+    {
+      "id": "b2-09-t7",
+      "speaker": "A",
+      "text": "Talk about timing! And that very press release was due to go out at noon the next morning.",
+      "translationAr": "يا له من توقيت! وكان من المقرر صدور ذلك البيان الصحفي نفسه ظهر اليوم التالي."
+    },
+    {
+      "id": "b2-09-t8",
+      "speaker": "B",
+      "text": "Thank goodness it never ran. By Friday's gala, our support team will have resolved over forty thousand cases.",
+      "translationAr": "الحمد لله أنه لم يُنشر. بحلول حفل الجمعة سيكون فريق الدعم لدينا قد حلّ أكثر من أربعين ألف حالة."
+    },
+    {
+      "id": "b2-09-t9",
+      "speaker": "C",
+      "text": "Wait—let's double-check the tribute video. Who originally thought regional offices would fail online?",
+      "translationAr": "انتظرا—لنراجع فيديو التكريم. من الذي ظن في الأصل أن الفروع الإقليمية ستفشل عبر الإنترنت؟"
+    },
+    {
+      "id": "b2-09-t10",
+      "speaker": "A",
+      "text": "Our former board chair! She kept warning us that clients would never trust video consultations.",
+      "translationAr": "رئيسة مجلس الإدارة السابقة! كانت تحذرنا باستمرار من أن العملاء لن يثقوا أبداً بالاستشارات المرئية."
+    },
+    {
+      "id": "b2-09-t11",
+      "speaker": "B",
+      "text": "Meanwhile, by midnight tonight, our crew will have been rehearsing the stage slides for three solid hours.",
+      "translationAr": "وفي الوقت نفسه، بحلول منتصف الليل سيكون طاقمنا قد تدرّب على شرائح المسرح لثلاث ساعات متواصلة."
+    },
+    {
+      "id": "b2-09-t12",
+      "speaker": "C",
+      "text": "Wait—isn't the keynote deck also due to go to the AV technician before five o'clock?",
+      "translationAr": "انتظرا—أليس من المقرر أيضاً إرسال عرض الكلمة الرئيسية لفني الصوتيات قبل الخامسة؟"
+    },
+    {
+      "id": "b2-09-t13",
+      "speaker": "A",
+      "text": "Yes, Nadia was going to email it an hour ago, until we spotted two outdated chart labels.",
+      "translationAr": "نعم، كانت نادية سترسله قبل ساعة حتى لاحظنا عنوانين قديمين في الرسم البياني."
+    },
+    {
+      "id": "b2-09-t14",
+      "speaker": "B",
+      "text": "I fixed both labels five minutes ago—and our designer promised the updated cover would arrive by four.",
+      "translationAr": "أصلحتُ العنوانين قبل خمس دقائق—ووعد مصممنا بأن الغلاف المحدّث سيصل بحلول الرابعة."
+    },
+    {
+      "id": "b2-09-t15",
+      "speaker": "C",
+      "text": "Lovely! Just remind the caterer we were about to add extra vegan trays before the final RSVP dropped.",
+      "translationAr": "رائع! ذكّرا متعهد الطعام فقط أننا كنا على وشك إضافة صوانٍ نباتية إضافية قبل تأكيد الحضور النهائي."
+    },
+    {
+      "id": "b2-09-t16",
+      "speaker": "A",
+      "text": "Done! By the time guests clap for our founders, we will have been building this community for a decade.",
+      "translationAr": "تم! بحلول وقت تصفيق الضيوف لمؤسسينا سنكون قد بنينا هذا المجتمع طوال عقد كامل."
+    },
+    {
+      "id": "b2-09-t17",
+      "speaker": "B",
+      "text": "And I still remember when headquarters assumed our first small room would stay empty all winter.",
+      "translationAr": "وما زلت أتذكر حين افترض المقر الرئيسي أن غرفتنا الصغيرة الأولى ستبقى فارغة طوال الشتاء."
+    },
+    {
+      "id": "b2-09-t18",
+      "speaker": "C",
+      "text": "Cheers to proving them wrong—let's finalize the gala seating chart and enjoy Friday night!",
+      "translationAr": "تحية لإثبات عكس ظنهم—لننهِ مخطط مقاعد الحفل ونستمتع بأمسية الجمعة!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Measure how long an activity continues up to a future date, and describe plans that looked ahead from the past.",
+    "roleAr": "تُستخدم لحساب مدة نشاط مستمر حتى موعد مستقبلي، ووصف خطط كانت مستقبلية من منظور الماضي.",
+    "topicEn": "Future Perfect Continuous & Future in the Past",
+    "topicAr": "المستقبل التام المستمر (will have been -ing) والمستقبل من منظور الماضي",
+    "patternFormula": "By + future time, S + will have been + verb-ing + for (duration) | vs. will have + PP (completed result) | Future in Past: was/were going to / was about to / was due to / would + verb",
+    "explanationAr": "قواعد زمنية دقيقة في B2: (1) المستقبل التام المستمر (will have been + verb-ing) يقيس **مدة استمرار** نشاط حتى لحظة مستقبلية: By November first, this branch will have been operating for ten years (بينما المستقبل التام البسيط will have resolved يبرز **نتيجة مكتملة**). (2) المستقبل من منظور الماضي (Future in the Past): عند سرد خطط أو توقعات كانت مستقبلية في لحظة ماضية، يُمنع استخدام will ونستخدم بدلاً منها: was/were going to (نية تغيرت)، was/were about to (على وشك الحدوث تماماً)، was/were due to (موعد مجدول)، أو would (توقع/وعد في الماضي: knew demand would take months).",
+    "explanationEn": "Two nuanced B2 time lenses: (1) Future Perfect Continuous (will have been + verb-ing) measures DURATION up to a future point (will have been operating for ten years), whereas Future Perfect Simple (will have resolved) highlights a completed total. (2) Future in the Past looks forward from a past moment—swap 'will' for was/were going to (changed plan), was/were about to (imminent action), was/were due to (scheduled), or 'would' (past prediction/promise).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "will have been operating for ten full years",
+        "noteAr": "مستقبل تام مستمر لإبراز مدة استمرار التشغيل حتى تاريخ مستقبلي.",
+        "noteEn": "Future perfect continuous emphasizes ten years of ongoing operation up to Nov 1."
+      },
+      {
+        "segmentIndex": 3,
+        "highlight": "was going to close",
+        "noteAr": "خطة كانت مستقبلية في السنة الأولى ثم تغيّرت ← was going to.",
+        "noteEn": "A past plan that never happened uses was/were going to + base verb."
+      },
+      {
+        "segmentIndex": 5,
+        "highlight": "were about to sign",
+        "noteAr": "حدث كان على وشك الوقوع لحظة المقاطعة (when our first contract landed).",
+        "noteEn": "Were about to shows an imminent past action interrupted by another event."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "will have resolved over forty thousand cases",
+        "noteAr": "قارن مع المستقبل التام البسيط الذي يركز على العدد المكتمل لا المدة.",
+        "noteEn": "Contrast: Future perfect simple highlights a completed count (40,000 cases)."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "northern cluster",
+      "ipa": "/ˈnɔːrðərn ˈklʌstər/",
+      "meaningEn": "the group of company branches located in the north region",
+      "meaningAr": "مجموعة الفروع الشمالية",
+      "wordType": "noun phrase",
+      "example": "Tamer leads the entire northern cluster."
+    },
+    {
+      "chunk": "straight decade",
+      "ipa": "/streɪt ˈdekeɪd/",
+      "meaningEn": "ten uninterrupted years in a row",
+      "meaningAr": "عقد كامل متواصل",
+      "wordType": "noun phrase",
+      "example": "Mr. Fouad has audited ledgers for a straight decade."
+    },
+    {
+      "chunk": "lease cancellation",
+      "ipa": "/liːs ˌkænsəˈleɪʃən/",
+      "meaningEn": "officially ending a building rental contract",
+      "meaningAr": "إلغاء عقد الإيجار",
+      "wordType": "noun phrase",
+      "example": "They were about to sign the lease cancellation."
+    },
+    {
+      "chunk": "press release",
+      "ipa": "/pres rɪˈliːs/",
+      "meaningEn": "an official public statement shared with news media",
+      "meaningAr": "بيان صحفي رسمي",
+      "wordType": "noun phrase",
+      "example": "The press release was due to go out at noon."
+    },
+    {
+      "chunk": "tribute video",
+      "ipa": "/ˈtrɪbjuːt ˈvɪdioʊ/",
+      "meaningEn": "a short celebratory film honoring milestones and staff",
+      "meaningAr": "فيديو تكريمي",
+      "wordType": "noun phrase",
+      "example": "They reviewed the tribute video before Friday's gala."
+    },
+    {
+      "chunk": "video consultations",
+      "ipa": "/ˈvɪdioʊ ˌkɑːnsəlˈteɪʃənz/",
+      "meaningEn": "professional advisory meetings held over online video",
+      "meaningAr": "استشارات مرئية عن بُعد",
+      "wordType": "noun phrase",
+      "example": "Clients grew to trust video consultations quickly."
+    },
+    {
+      "chunk": "keynote deck",
+      "ipa": "/ˈkiːnoʊt dek/",
+      "meaningEn": "the slide presentation for the event's main speech",
+      "meaningAr": "عرض الكلمة الرئيسية",
+      "wordType": "noun phrase",
+      "example": "The keynote deck had two outdated chart labels."
+    },
+    {
+      "chunk": "vegan trays",
+      "ipa": "/ˈviːɡən treɪz/",
+      "meaningEn": "platters of plant-based food prepared for guests",
+      "meaningAr": "صوانٍ نباتية بالكامل",
+      "wordType": "noun phrase",
+      "example": "They checked whether extra vegan trays were needed."
+    },
+    {
+      "chunk": "final RSVP",
+      "ipa": "/ˈfaɪnəl ˌɑːr es viː ˈpiː/",
+      "meaningEn": "the confirmed headcount of guests attending an event",
+      "meaningAr": "تأكيد الحضور النهائي",
+      "wordType": "noun phrase",
+      "example": "Wait for the final RSVP before changing catering."
+    },
+    {
+      "chunk": "seating chart",
+      "ipa": "/ˈsiːtɪŋ tʃɑːrt/",
+      "meaningEn": "a diagram showing where each guest sits at an event",
+      "meaningAr": "مخطط ترتيب المقاعد",
+      "wordType": "noun phrase",
+      "example": "They finalized the gala seating chart together."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b2-09-q1",
+      "questionEn": "What saved the regional branch from closing in its first year?",
+      "questionAr": "ما الذي أنقذ الفرع الإقليمي من الإغلاق في سنته الأولى؟",
+      "options": [
+        "A new northern manager",
+        "Its first major hospital contract arriving",
+        "A viral tribute video",
+        "Lower office rent"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال السيد فؤاد إنهم كانوا على وشك توقيع إلغاء الإيجار حين وصل أول عقد مستشفى كبير.",
+      "explanationEn": "Mr. Fouad says their first major hospital contract landed just before lease cancellation."
+    },
+    {
+      "id": "b2-09-q2",
+      "questionEn": "Who remembers that headquarters assumed early video consultations would fail?",
+      "questionAr": "من أشار إلى أن رئيسة مجلس الإدارة السابقة ظنت أن العملاء لن يثقوا بالاستشارات المرئية؟",
+      "options": [
+        "Tamer, the branch director",
+        "Nadia",
+        "Mr. Fouad",
+        "The AV technician"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "أجاب تامر على سؤال السيد فؤاد بأن رئيسة المجلس السابقة كانت تحذرهم من عدم ثقة العملاء بالاستشارات المرئية.",
+      "explanationEn": "Tamer recalls the former board chair warning clients would never trust video consultations."
+    },
+    {
+      "id": "b2-09-q3",
+      "questionEn": "Why did Nadia delay emailing the keynote deck to the AV technician?",
+      "questionAr": "لماذا أخّرت نادية إرسال عرض الكلمة الرئيسية إلى فني الصوتيات؟",
+      "options": [
+        "The projector broke",
+        "They spotted two outdated chart labels",
+        "The designer quit",
+        "Mr. Fouad requested a new font"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "ذكر تامر أنهم رصدوا عنوانين قديمين في الرسم البياني قبل الإرسال.",
+      "explanationEn": "They spotted two outdated chart labels that Nadia fixed before sending."
+    },
+    {
+      "id": "b2-09-q4",
+      "questionEn": "How many support cases will the team have resolved by Friday's gala?",
+      "questionAr": "كم حالة دعم سيكون الفريق قد حلّها بحلول حفل الجمعة؟",
+      "options": [
+        "Four thousand",
+        "Ten thousand",
+        "Over forty thousand",
+        "One hundred thousand"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "ذكرت نادية أن فريق الدعم سيكون قد حلّ أكثر من أربعين ألف حالة.",
+      "explanationEn": "Nadia states the team will have resolved over forty thousand cases."
+    },
+    {
+      "id": "b2-09-q5",
+      "questionEn": "Choose the sentence that correctly highlights DURATION up to a future date:",
+      "questionAr": "اختر الجملة الصحيحة التي تبرز المدة المستمرة حتى تاريخ مستقبلي:",
+      "options": [
+        "By December, you will lead this cluster for six years.",
+        "By December, you will have been leading this cluster for six years.",
+        "By December, you are leading this cluster for six years.",
+        "By December, you have been leading this cluster for six years."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "لقياس مدة مستمرة حتى موعد مستقبلي نستخدم المستقبل التام المستمر (will have been leading).",
+      "explanationEn": "Future perfect continuous (will have been leading) measures duration up to a future date.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-09-q6",
+      "questionEn": "Complete the Future-in-the-Past sentence: We ___ sign the cancellation when the contract arrived.",
+      "questionAr": "أكمل جملة مستقبل الماضي: We ___ sign the cancellation when the contract arrived.",
+      "options": [
+        "are about to",
+        "will about to",
+        "were about to",
+        "had about to"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "في السرد الماضي لوصف حدث كان على وشك الوقوع نستخدم were about to + المصدر.",
+      "explanationEn": "Use 'was/were about to' + base verb for an imminent action in the past.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-09-q7",
+      "questionEn": "Pick the correct Future-in-the-Past verb inside a past report: She warned us that clients ___ video calls.",
+      "questionAr": "اختر الفعل الصحيح في سياق الماضي: She warned us that clients ___ video calls.",
+      "options": [
+        "will never trust",
+        "would never trust",
+        "never will trust",
+        "trusting never"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "عند نقل توقع مستقبلي داخل إطار زمني ماضٍ (warned) تتحول will إلى would.",
+      "explanationEn": "Inside past narration, 'will' shifts to 'would' (Future in the Past).",
+      "testsGrammar": true
+    }
+  ]
+}

@@ -1,0 +1,510 @@
+{
+  "bookId": "call_of_the_wild",
+  "mode": "chapter",
+  "chapters": {
+    "0": [
+      {
+        "id": "call_of_the_wild_ch0_q1",
+        "questionEn": "Why were men rushing into the Northland at this time?",
+        "questionAr": "لماذا كان الرجال يندفعون نحو الشمال في هذا الوقت؟",
+        "options": [
+          "To buy large estates and farms",
+          "To find a yellow metal (gold)",
+          "To explore new tropical islands",
+          "To build railroads across the country"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Men were rushing into the North because they discovered gold there, which created a high demand for strong dogs.",
+        "explanationAr": "كان الرجال يندفعون إلى الشمال لأنهم اكتشفوا الذهب هناك، مما خلق طلباً كبيراً على الكلاب القوية."
+      },
+      {
+        "id": "call_of_the_wild_ch0_q2",
+        "questionEn": "What was Buck's life like at Judge Miller's place in the Santa Clara Valley?",
+        "questionAr": "كيف كانت حياة باك في منزل القاضي ميلر في وادي سانتا كلارا؟",
+        "options": [
+          "He lived as a working sled dog in the cold snow.",
+          "He was kept locked in a small kennel all day.",
+          "He lived the luxurious life of a sated aristocrat and ruler of the estate.",
+          "He was a neglected street dog who had to hunt for scraps."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Buck lived a privileged life as an aristocrat and ruled over the entire Judge Miller estate.",
+        "explanationAr": "عاش باك حياة مميزة كأرستقراطي وحكم بأمرٍ مطاع في مختلف أنحاء ملكية القاضي ميلر."
+      },
+      {
+        "id": "call_of_the_wild_ch0_q3",
+        "questionEn": "Who were Perrault and François?",
+        "questionAr": "من هما بيرو وفرانسوا؟",
+        "options": [
+          "French-Canadian men who bought Buck and proved to be fair and wise with dogs",
+          "Cruel thieves who stole Buck from Judge Miller's house",
+          "The Judge's sons who took Buck for morning swims",
+          "The captains of the ship who mistreated all the animals"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Perrault and François were French-Canadians who took charge of Buck and earned his respect for being fair and wise.",
+        "explanationAr": "كان بيرو وفرانسوا كنديين فرنسيين توليا أمر باك وكسبا احترامه لكونهما عادلين وحكيمين."
+      },
+      {
+        "id": "call_of_the_wild_ch0_q4",
+        "questionEn": "What kind of personality did the dog named Dave have?",
+        "questionAr": "ما هي طبيعة شخصية الكلب المسمى ديف؟",
+        "options": [
+          "Friendly and playful like a puppy",
+          "Treacherous and always trying to steal food",
+          "Gloomy, morose, and wanting only to be left alone",
+          "Extremely nervous and terrified of the ocean waves"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Dave was a gloomy and morose dog who took no interest in anything and just wanted to be left alone.",
+        "explanationAr": "كان ديف كلباً كئيباً وعبوساً لا يהتم بشيء سوى أن يُترك وشأنه."
+      },
+      {
+        "id": "call_of_the_wild_ch0_q5",
+        "questionEn": "What was Buck's reaction when he first encountered snow?",
+        "questionAr": "ما كانت ردة فعل باك عندما واجه الثلج لأول مرة؟",
+        "options": [
+          "He immediately attacked it like an enemy.",
+          "He stepped on it, tasted it with his tongue, and was puzzled by it.",
+          "He buried himself in it to keep warm from the southern heat.",
+          "He ignored it completely and went back to sleep."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Buck stepped on the white mushy stuff, licked it, and felt puzzled when it bit like fire and vanished.",
+        "explanationAr": "خطا باك على المادة البيضاء الطرية، ولعقها بلسانه، وأصيب بالحيرة عندما لدغت كالنار واختفت."
+      }
+    ],
+    "1": [
+      {
+        "id": "call_of_the_wild_ch1_q1",
+        "questionEn": "What did Buck learn from watching the other dogs attack Curly?",
+        "questionAr": "ما الذي تعلمه باك من مراقبة الكلاب الأخرى وهي تهاجم كارلي؟",
+        "options": [
+          "That fighting in a pack is the only way to be fair",
+          "That once a dog falls down, it will likely be killed",
+          "That he should try to save any dog who is attacked",
+          "That he must follow Spitz’s orders to survive"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Buck realizes that in the wild, there is no fair play and falling during a fight is a death sentence.",
+        "explanationAr": "يدرك باك أنه في البرية لا يوجد لعب عادل وأن السقوط أثناء القتال يعني الموت."
+      },
+      {
+        "id": "call_of_the_wild_ch1_q2",
+        "questionEn": "What was Buck's initial reaction to being put into a harness?",
+        "questionAr": "ماذا كان رد فعل باك الأولي عند وضعه في حزام السحب؟",
+        "options": [
+          "He felt his dignity was hurt but he obeyed",
+          "He became violent and attacked François",
+          "He ran away into the forest to be free",
+          "He refused to move and lay in the snow"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Buck felt insulted because he had been a house pet, but he was wise enough not to rebel against the work.",
+        "explanationAr": "شعر باك بالإهانة لأنه كان حيواناً أليفاً في السابق، لكنه كان حكيماً بما يكفي لعدم التمرد على العمل."
+      },
+      {
+        "id": "call_of_the_wild_ch1_q3",
+        "questionEn": "How did Buck feel about Spitz after witnessing the scene with Curly?",
+        "questionAr": "كيف شعر باك تجاه سبيتز بعد مشاهدة مشهد كارلي؟",
+        "explanationEn": "Buck hated Spitz because Spitz laughed while watching the other dogs kill Curly.",
+        "explanationAr": "كره باك سبيتز لأن سبيتز كان يضحك أثناء مشاهدة الكلاب الأخرى تقتل كارلي.",
+        "options": [
+          "He admired him for his strength",
+          "He felt afraid of him",
+          "He felt a bitter and deathless hatred for him",
+          "He wanted to be his friend"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "call_of_the_wild_ch1_q4",
+        "questionEn": "How did Buck's body change as he adapted to life in the North?",
+        "questionAr": "كيف تغير جسد باك بينما كان يتكيف مع الحياة في الشمال؟",
+        "options": [
+          "He became weak and tired easily",
+          "His muscles became hard as iron and he grew callous to pain",
+          "He lost his ability to hear well",
+          "He became afraid of the cold water"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Buck physically transformed to survive, becoming tougher, stronger, and more resilient to pain.",
+        "explanationAr": "تحول جسد باك ليتمكن من النجاة، فأصبح أكثر صلابة وقوة ومقاومة للألم."
+      },
+      {
+        "id": "call_of_the_wild_ch1_q5",
+        "questionEn": "Why did Buck’s ancestral instincts begin to return?",
+        "questionAr": "لماذا بدأت غرائز باك السلفية في العودة؟",
+        "options": [
+          "Because he was living in a warm environment",
+          "Because he was trying to learn human language",
+          "Because he had to survive in the wild like his ancestors did",
+          "Because he was training to be a show dog"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "As Buck adapts to the harsh wild, the primitive survival instincts of his ancestors wake up within him.",
+        "explanationAr": "بينما يتكيف باك مع البرية القاسية، تستيقظ غرائز البقاء البدائية لأسلافه بداخله."
+      }
+    ],
+    "2": [
+      {
+        "id": "call_of_the_wild_ch2_q1",
+        "questionEn": "Why did Buck initially avoid picking fights with Spitz along the trail?",
+        "questionAr": "لماذا تجنب باك في البداية الدخول في شجار مع سبيتز على طول الطريق؟",
+        "options": [
+          "He was too afraid of Spitz's physical size.",
+          "His newborn cunning gave him poise and control, making him cautious.",
+          "François threatened to whip him if he started any trouble.",
+          "He was too exhausted from pulling the heavy sled all day."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Buck's newborn cunning gave him poise and control, and he avoided rash actions while adjusting to trail life.",
+        "explanationAr": "منحته دهاؤه الجديد اتزاناً وسيطرة، فتجنب التصرفات المتهورة أثناء تأقلمه مع حياة المسار."
+      },
+      {
+        "id": "call_of_the_wild_ch2_q2",
+        "questionEn": "What unexpected event interrupted the first serious fight between Buck and Spitz?",
+        "questionAr": "ما هو الحدث غير المتوقع الذي قاطع الشجار الخطير الأول بين باك وسبيتز؟",
+        "options": [
+          "A sudden and violent snowstorm buried their camp.",
+          "François intervened with a heavy wooden club.",
+          "A score of starving, wild huskies invaded the camp for food.",
+          "Perrault called them back to harness them to the sled."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "A large pack of starving huskies suddenly invaded the camp, attracted by the smell of the food.",
+        "explanationAr": "اقتحمت مجموعة كبيرة من الكلاب المتوحشة الجائعة المخيم فجأة بسبب رائحة الطعام."
+      },
+      {
+        "id": "call_of_the_wild_ch2_q3",
+        "questionEn": "How did Buck finally manage to defeat Spitz in their final battle?",
+        "questionAr": "كيف تمكن باك في النهاية من هزيمة سبيتز في معركتهما الأخيرة؟",
+        "options": [
+          "He used his imagination and broke Spitz's forelegs using a clever trick.",
+          "He waited until Spitz collapsed from sheer exhaustion.",
+          "He tricked Spitz into backing into the circle of wild huskies.",
+          "He bit directly through Spitz's snow-white throat."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Buck used his imagination and intelligence to fake a shoulder trick before sweeping low and breaking Spitz's front legs.",
+        "explanationAr": "استخدم باك خياله وذكائه ليخدع سبيتز بحركة الكتف قبل أن ينخفض ويكسر ساقيه الأماميتين."
+      },
+      {
+        "id": "call_of_the_wild_ch2_q4",
+        "questionEn": "What role did the circle of starving huskies play during the final fight between Buck and Spitz?",
+        "questionAr": "ما الدور الذي لعبته دائرة الكلاب الجائعة أثناء المعركة الأخيرة بين باك وسبيتز؟",
+        "options": [
+          "They helped Spitz attack Buck to eliminate the competition.",
+          "They waited silently and greedily to finish off whichever dog went down.",
+          "They scared the dogs away by howling at the moon.",
+          "They fought against François and Perrault instead."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The silent, wolfish circle of dogs waited patiently and menacingly to consume whichever dog lost the fight.",
+        "explanationAr": "انتظرت دائرة الكلاب الصامتة والشبيهة بالذئاب بصبر وتهديد لالتهام أي كلب يخسر المعركة."
+      },
+      {
+        "id": "call_of_the_wild_ch2_q5",
+        "questionEn": "What character trait does the author say made for greatness in Buck during his fight?",
+        "questionAr": "ما هي سمة الشخصية التي يقول الكاتب إنها صنعت عظمة باك أثناء قتاله؟",
+        "options": [
+          "Blind rage",
+          "Pure physical strength",
+          "Imagination",
+          "Blind loyalty"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Buck possessed imagination, meaning he could fight by head and strategy rather than pure instinct alone.",
+        "explanationAr": "امتلك باك المخيلة، مما يعني أنه استطاع القتال بعقله واستراتيجيتة بدلاً من الغريزة وحدها."
+      }
+    ],
+    "3": [
+      {
+        "id": "call_of_the_wild_ch3_q1",
+        "questionEn": "What did François discover when he woke up the morning after Spitz's defeat?",
+        "questionAr": "ما الذي اكتشفه فرانسوا عندما استيقظ في الصباح بعد هزيمة سبيتز؟",
+        "options": [
+          "Spitz had run away to the woods.",
+          "Spitz was missing and Buck was covered in wounds.",
+          "All the food supplies had been stolen.",
+          "Sol-leks had taken over the leadership."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "François found Spitz missing and Buck covered in wounds from their fierce battle.",
+        "explanationAr": "وجد فرانسوا أن سبيتز مفقود وبوكس مغطى بالجروح الناتجة عن معركتهما الشرسة."
+      },
+      {
+        "id": "call_of_the_wild_ch3_q2",
+        "questionEn": "Why did Buck attack Sol-leks when the team was being harnessed?",
+        "questionAr": "لماذا هاجم باوك سول-ليكس عندما كان الفريق يستعد للربط في الزلاجات؟",
+        "options": [
+          "Because Sol-leks had stolen his food.",
+          "Because Sol-leks tried to bite him first.",
+          "Because Sol-leks was put in the lead position that Buck believed belonged to him.",
+          "Because he wanted to run away from the camp."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Buck felt he earned the leadership position and attacked Sol-leks when he was placed there instead.",
+        "explanationAr": "شعر باوك أنه يستحق قيادة الفريق، فهاجم سول-ليكس عندما تم وضعه في ذلك المكان بدلاً منه."
+      },
+      {
+        "id": "call_of_the_wild_ch3_q3",
+        "questionEn": "How did Buck show his refusal to accept any position other than leader?",
+        "questionAr": "كيف أظهر باوك رفضه قبول أي مكان سوى القيادة؟",
+        "options": [
+          "By biting François on the hand.",
+          "By running away into the forest completely.",
+          "By dodging the club and repeatedly replacing Sol-leks until he got the job.",
+          "By refusing to eat his meal."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Buck went on strike and kept dodging clubs while repeatedly taking the lead spot until the men gave in.",
+        "explanationAr": "دخل باوك في إضراب وظل يتفادى العصا ويعود لأخذ مكان القيادة مراراً وتكراراً حتى استسلم الرجلان."
+      },
+      {
+        "id": "call_of_the_wild_ch3_q4",
+        "questionEn": "What unusual behavior did the sick dog Dave show when he was denied his place in the traces?",
+        "questionAr": "ما هو السلوك غير العادي الذي أظهره الكلب المريض دايف عندما مُنع من مكانه في أشرطة الجر؟",
+        "options": [
+          "He bit through his own traces to stand in front of the sled.",
+          "He attacked the Scotch half-breed.",
+          "He slept peacefully by the fire.",
+          "He ran away back to Dyea."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Dave bit through Sol-leks's traces to take his proper place because working meant everything to him.",
+        "explanationAr": "قام دايف بقرض أشرطة سول-ليكس ليأخذ مكانه الصحيح لأن العمل كان يعني له كل شيء."
+      },
+      {
+        "id": "call_of_the_wild_ch3_q5",
+        "questionEn": "What happened to Dave at the end of the chapter?",
+        "questionAr": "ماذا حدث لدايف في نهاية الفصل؟",
+        "options": [
+          "He recovered from his illness and led the team.",
+          "He was left behind to live with a new master.",
+          "He was shot after becoming too weak to continue traveling with the team.",
+          "He ran away to join a pack of wolves."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Dave became too weak to travel, so the Scotch half-breed put him out of his misery with a revolver shot behind the trees.",
+        "explanationAr": "أصبح دايف أضعف من أن يستمر في السفر، فأنهى نصف الباسيفيك معاناته برصاصة مسدس خلف الأشجار."
+      }
+    ],
+    "4": [
+      {
+        "id": "call_of_the_wild_ch4_q1",
+        "questionEn": "What was the physical condition of Buck and the other dogs when they arrived at Skaguay?",
+        "questionAr": "ما هي الحالة الجسدية التي كان عليها باك والكلاب الأخرى عند وصولهم إلى سكاغواي؟",
+        "options": [
+          "They were energetic and ready for more work",
+          "They were extremely tired and had lost much weight",
+          "They were perfectly healthy but needed more food",
+          "They were aggressive because of the long journey"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The dogs were described as dead tired, footsore, and had lost significant body weight after traveling twenty-five hundred miles.",
+        "explanationAr": "وُصفت الكلاب بأنها منهكة تماماً وتؤلمها أقدامها وفقدت الكثير من وزنها بعد قطع مسافة ألفين وخمسمائة ميل."
+      },
+      {
+        "id": "call_of_the_wild_ch4_q2",
+        "questionEn": "Why did the mail drivers expect a long rest for the dogs?",
+        "questionAr": "لماذا توقع سائقو البريد فترة راحة طويلة للكلاب؟",
+        "options": [
+          "Because the government ordered them to retire",
+          "Because the dogs had run out of food completely",
+          "Because they felt the dogs deserved it after such a long and hard journey",
+          "Because there were no more sleds available in Skaguay"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The drivers believed that after traveling twelve hundred miles with little rest, the dogs deserved an interval of loafing.",
+        "explanationAr": "اعتقد السائقون أن الكلاب تستحق فترة من الراحة بعد قطع مسافة ألف ومائتي ميل مع قليل من الاستراحة."
+      },
+      {
+        "id": "call_of_the_wild_ch4_q3",
+        "questionEn": "How does the author describe Hal and Charles when they first appear?",
+        "questionAr": "كيف يصف الكاتب هال وتشارلز عند ظهورهما لأول مرة؟",
+        "options": [
+          "Experienced and tough gold miners",
+          "Prepared and professional travelers",
+          "Inexperienced and out of place in the North",
+          "Cruel and strong men who knew how to handle dogs"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The author notes that their appearance, especially Hal's oversized belt and weapons, advertised their complete lack of experience.",
+        "explanationAr": "أشار الكاتب إلى أن مظهرهما، وخاصة حزام هال المليء بالأسلحة، كان دليلاً على افتقارهما الكامل للخبرة."
+      },
+      {
+        "id": "call_of_the_wild_ch4_q4",
+        "questionEn": "What happened to Hal, Charles, and the other dogs at the end of the chapter?",
+        "questionAr": "ماذا حدث لهال وتشارلز والكلاب الأخرى في نهاية الفصل؟",
+        "options": [
+          "They reached their destination safely",
+          "They were rescued by John Thornton",
+          "They fell through a hole in the ice and disappeared",
+          "They decided to turn back to Skaguay"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The ice gave way beneath them, and the entire group disappeared into the water.",
+        "explanationAr": "انهار الجليد من تحتهم، واختفت المجموعة بأكملها في الماء."
+      },
+      {
+        "id": "call_of_the_wild_ch4_q5",
+        "questionEn": "How did John Thornton save Buck?",
+        "questionAr": "كيف أنقذ جون ثورنتون باك؟",
+        "explanationEn": "Thornton stepped in to stop Hal from beating Buck and eventually cut Buck's harness to free him from the sled.",
+        "explanationAr": "تدخل ثورنتون لمنع هال من ضرب باك، وفي النهاية قام بقطع حزام باك ليحرره من الزلاجة.",
+        "options": [
+          "He paid a large amount of money to buy him",
+          "He fought Hal and cut Buck's traces to release him",
+          "He scared them away by using his rifle",
+          "He tricked them into leaving the dog behind"
+        ],
+        "correctIndex": 1
+      }
+    ],
+    "5": [
+      {
+        "id": "call_of_the_wild_ch5_q1",
+        "questionEn": "How did Skeet, the little Irish setter, help Buck while he was recovering?",
+        "questionAr": "كيف ساعدت سكيت، الكلبة الأيرلندية الصغيرة، باكات أثناء تعافيه؟",
+        "options": [
+          "She hunted food for him every morning.",
+          "She washed and cleansed his wounds like a mother cat.",
+          "She taught him how to pull the heavy sled.",
+          "She guarded him from the other dogs."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Skeet had the doctor trait and regularly washed and cleansed Buck's wounds each morning.",
+        "explanationAr": "كانت تمتلك صفة الطبيب وتقوم بانتظام بتنظيف جروح باكات كل صباح."
+      },
+      {
+        "id": "call_of_the_wild_ch5_q2",
+        "questionEn": "What kind of love did Buck experience with John Thornton for the first time?",
+        "questionAr": "ما نوع الحب الذي اختبره باكات مع جون ثورنتون لأول مرة؟",
+        "options": [
+          "A working partnership based on hunting",
+          "A stately and dignified friendship",
+          "A feverish, burning adoration and madness",
+          "A pompous guardianship"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Unlike his previous relationships, Buck felt a genuine, passionate, feverish love and adoration for John Thornton.",
+        "explanationAr": "على عكس علاقاته السابقة، شعر باكات بحب حقيقي وعاطفي ومحموم تجاه جون ثورنتون."
+      },
+      {
+        "id": "call_of_the_wild_ch5_q3",
+        "questionEn": "What unique trick of love expression did Buck use that felt somewhat like hurt?",
+        "questionAr": "ما هي حريقة التعبير عن الحب الفريدة التي استخدمها باكات والتي كانت تبدو وكأنها أذى؟",
+        "options": [
+          "He would growl loudly and bare his teeth at Thornton.",
+          "He would lightly scratch Thornton's legs with his paws.",
+          "He would seize Thornton's hand in his mouth and close fiercely.",
+          "He would push Thornton firmly to the ground."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Buck expressed his love by seizing Thornton's hand in his mouth and closing so fiercely that his teeth left an impress.",
+        "explanationAr": "عبر باكات عن حبّه بالإمساك بيد ثورنتون بفمه وإغلاقها بقوة لدرجة أن أسنانه تركت أثراً."
+      },
+      {
+        "id": "call_of_the_wild_ch5_q4",
+        "questionEn": "How much did the Skookum Bench king eventually offer to pay for Buck?",
+        "questionAr": "كم عرض ملك سكوكوم بنتش في النهاية ليوافق على شراء باكات؟",
+        "options": [
+          "A thousand dollars, then twelve hundred",
+          "Five hundred dollars",
+          "Two thousand dollars",
+          "Eight hundred dollars"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The king offered a thousand, and then raised it to twelve hundred for Buck.",
+        "explanationAr": "عروض الملك ألف دولار، ثم رفع المبلغ إلى ألف ومائتي دولار مقابل باكات."
+      },
+      {
+        "id": "call_of_the_wild_ch5_q5",
+        "questionEn": "What was John Thornton's response to the offer to buy Buck?",
+        "questionAr": "ما كان رد جون ثورنتون على عرض شراء باكات؟",
+        "options": [
+          "He accepted the money happily.",
+          "He asked for more time to think about it.",
+          "He told him to go to hell and refused to sell.",
+          "He traded Buck for a new sled."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Thornton refused the huge sum of money, telling the man he could go to hell because he would not sell Buck.",
+        "explanationAr": "رفض ثورنتون المبلغ الضخم من المال، وأخبر الرجل أنه يمكنه الذهاب إلى الجحيم لأنه لن يبيع باكات."
+      }
+    ],
+    "6": [
+      {
+        "id": "call_of_the_wild_ch6_q1",
+        "questionEn": "What did John Thornton use the sixteen hundred dollars earned by Buck for?",
+        "questionAr": "لماذا استخدم جون ثورنتون الألف وستمائة دولار التي كسبها باك؟",
+        "options": [
+          "To buy a new house in the Southland",
+          "To pay off debts and journey into the East for a lost mine",
+          "To purchase more sled dogs for his business",
+          "To retire and live comfortably in a town"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Buck earned sixteen hundred dollars which allowed John Thornton to pay off debts and search for a fabled lost mine in the East.",
+        "explanationAr": "كسب باك ألف وستمائة دولار مما مكن جون ثورنتون من سداد الديون والبحث عن منجم مفقود أسطوري في الشرق."
+      },
+      {
+        "id": "call_of_the_wild_ch6_q2",
+        "questionEn": "How did John Thornton travel and live during their quest in the wilderness?",
+        "questionAr": "كيف سافر جون ثورنتون وعاش خلال رحلتهم في البرية؟",
+        "options": [
+          "He carried massive amounts of luxury supplies and canned food",
+          "He relied on a large team of guides to lead the way",
+          "He asked little of nature, hunting his dinner along the way like an Indian",
+          "He traveled only during the daytime and stayed in established cabins"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Thornton asked little of man or nature, hunting his dinner daily and traveling at ease like an Indian.",
+        "explanationAr": "لم يطلب ثورنتون الكثير من الرجل أو الطبيعة، وكان يصطاد عشاءه يومياً ويسافر براحة مثل الهنود الحمر."
+      },
+      {
+        "id": "call_of_the_wild_ch6_q3",
+        "questionEn": "Which animal did Buck recognize and touch noses with when he met the wolf pack?",
+        "questionAr": "أي حيوان تعرف عليه باك ولمس أنفه عندما التقى بقطيع الذئاب؟",
+        "options": [
+          "A fierce alpha wolf that attacked him immediately",
+          "The wild brother with whom he had run for a night and a day",
+          "An old, battle-scarred wolf that chased him away",
+          "A lost sled dog from another camp"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Buck recognized the friendly wild brother with whom he had previously run and they touched noses.",
+        "explanationAr": "تعرف باك على الأخ البري الودود الذي ركض معه سابقاً وتلامساً بالأنوف."
+      },
+      {
+        "id": "call_of_the_wild_ch6_q4",
+        "questionEn": "What do the Yeehats call the legendary dog that runs at the head of the wolf pack?",
+        "questionAr": "ماذا يطلق الييهات على الكلب الأسطوري الذي يركض في مقدمة قطيع الذئاب؟",
+        "options": [
+          "The Ghost Dog",
+          "The Golden Master",
+          "The Northern Spirit",
+          "The Lost Leader"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The Yeehats tell stories of a fearsome Ghost Dog with great cunning that runs at the head of the wolf pack.",
+        "explanationAr": "تروي قبائل الييهات قصصاً عن كلب شبحي مخيف يتمتع بدهاء كبير ويركض في مقدمة قطيع الذئاب."
+      },
+      {
+        "id": "call_of_the_wild_ch6_q5",
+        "questionEn": "What does Buck do during the summers when he visits a certain valley alone?",
+        "questionAr": "ماذا يفعل باك خلال الصيف عندما يزور وادياً معيناً بمفرده؟",
+        "options": [
+          "He hunts down the Yeehat hunters to scare them",
+          "He digs for more gold nuggets in the yellow stream",
+          "He muses for a time and howls once, long and mournfully",
+          "He builds a shelter near the old ramshackle cabin"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "In the summers, Buck visits the valley where the yellow stream flows, musing for a time and howling mournfully.",
+        "explanationAr": "في الصيف، يزور باك الوادي حيث يتدفق النهر الأصفر، ويتأمل لفترة من الوقت ويطيل العواء بحزن."
+      }
+    ]
+  }
+}

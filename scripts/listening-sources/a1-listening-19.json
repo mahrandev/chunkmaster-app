@@ -1,0 +1,251 @@
+{
+  "id": "a1-listening-19",
+  "level": "A1",
+  "orderInLevel": 19,
+  "titleAr": "جرد مستلزمات العزيمة في المنزل",
+  "titleEn": "Checking Supplies Before a Family Gathering",
+  "scenarioAr": "يفحص زوجان مكونات المطبخ والمشروبات قبل وصول الضيوف ويكتبان قائمة المشتريات بمحددات الكمية والعبوات.",
+  "scenarioEn": "A couple checks kitchen supplies before guests arrive and makes a shopping list using quantifiers and containers.",
+  "shortScenarioAr": "يفحص زوجان مستلزمات المطبخ قبل وصول الضيوف ويكتبان قائمة مشتريات.",
+  "shortScenarioEn": "A couple checks kitchen supplies before guests arrive and writes a shopping list.",
+  "topicAr": "محددات الكمية وألفاظ العبوات والتجزئة",
+  "shortTopicEn": "Quantifiers & Containers",
+  "shortTopicAr": "محددات الكمية والعبوات",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Waleed",
+      "roleEn": "Husband",
+      "roleAr": "الزوج",
+      "voice": "zeus",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Reem",
+      "roleEn": "Wife",
+      "roleAr": "الزوجة",
+      "voice": "luna",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a1-19-t1",
+      "speaker": "A",
+      "text": "Reem, our guests arrive at six! Let's check what we already have in the kitchen.",
+      "translationAr": "ريم، ضيوفنا سيصلون الساعة السادسة! هيا نفحص ما لدينا بالفعل في المطبخ."
+    },
+    {
+      "id": "a1-19-t2",
+      "speaker": "B",
+      "text": "Good idea, Waleed! There is a lot of chicken in the fridge, and we have lots of fresh salad.",
+      "translationAr": "فكرة جيدة يا وليد! يوجد الكثير من الدجاج في الثلاجة، ولدينا الكثير من السلطة الطازجة."
+    },
+    {
+      "id": "a1-19-t3",
+      "speaker": "A",
+      "text": "Nice! How about drinks? Do we have enough water and juice?",
+      "translationAr": "جميل! ماذا عن المشروبات؟ هل لدينا ما يكفي من الماء والعصير؟"
+    },
+    {
+      "id": "a1-19-t4",
+      "speaker": "B",
+      "text": "Well, there is not much orange juice left—only two bottles of water and one carton of juice.",
+      "translationAr": "حسناً، لم يتبقَ الكثير من عصير البرتقال — فقط زجاجتا ماء وعلبة عصير واحدة."
+    },
+    {
+      "id": "a1-19-t5",
+      "speaker": "A",
+      "text": "Okay, I will buy six bottles of water and two boxes of tea. How many lemons do we have?",
+      "translationAr": "حسناً، سأشتري ست زجاجات ماء وعلبتي شاي. كم حبة ليمون لدينا؟"
+    },
+    {
+      "id": "a1-19-t6",
+      "speaker": "B",
+      "text": "We only have a few lemons in the basket, and there are not many tomatoes either.",
+      "translationAr": "لدينا القليل من الليمون فقط في السلة، ولا يوجد الكثير من الطماطم أيضاً."
+    },
+    {
+      "id": "a1-19-t7",
+      "speaker": "A",
+      "text": "Alright, I will grab a kilo of tomatoes and a bag of white rice from the corner store.",
+      "translationAr": "موافق، سأجلب كيلو من الطماطم وكيساً من الأرز الأبيض من متجر الزاوية."
+    },
+    {
+      "id": "a1-19-t8",
+      "speaker": "B",
+      "text": "Thanks! Please check the sugar jar too. We have a little sugar, but we need one more bag.",
+      "translationAr": "شكراً! تفقد برطمان السكر أيضاً. لدينا القليل من السكر، لكننا نحتاج إلى كيس إضافي."
+    },
+    {
+      "id": "a1-19-t9",
+      "speaker": "A",
+      "text": "Wait, what about dessert? Is there any cake left from yesterday?",
+      "translationAr": "انتظري، ماذا عن الحلوى؟ هل تبقى أي كعك من الأمس؟"
+    },
+    {
+      "id": "a1-19-t10",
+      "speaker": "B",
+      "text": "Yes! There are still a few slices of chocolate cake, and a little honey for the tea!",
+      "translationAr": "نعم! ما زالت توجد بضع شرائح من كعك الشوكولاتة، والقليل من العسل للشاي!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Talk about amounts of countable and uncountable items using containers and quantity words.",
+    "roleAr": "تُستخدم للتعبير عن كميات الأشياء المعدودة وغير المعدودة باستخدام ألفاظ الكمية والعبوات.",
+    "topicEn": "Quantifiers & Containers / Partitives",
+    "topicAr": "محددات الكمية وألفاظ العبوات والتجزئة",
+    "patternFormula": "a lot of / lots of (both) | a few (countable) vs. a little (uncountable) | not many / not much | a cup / glass / bottle / slice / kilo / box of + noun",
+    "explanationAr": "نختار محدد الكمية بحسب نوع الاسم: نستخدم a few و not many مع الأسماء المعدودة الجمع فقط (a few lemons, not many tomatoes)، ونستخدم a little و not much مع الأسماء غير المعدودة فقط (a little sugar, not much orange juice). أما a lot of و lots of فتصلحان للاثنين. ولعدّ المواد غير المعدودة مثل الماء والأرز والكعك، لا نجمع الكلمة مباشرة بل نستخدم عبوات أو وحدات تجزئة (two bottles of water, a bag of rice, a kilo of tomatoes, a few slices of cake).",
+    "explanationEn": "Use a few and not many with plural countable nouns (a few lemons, not many tomatoes). Use a little and not much with uncountable nouns (a little sugar, not much juice). A lot of and lots of work with both. To count liquids or mass foods, add container words before of (two bottles of water, a bag of rice, a few slices of cake).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "a lot of chicken ... lots of fresh salad",
+        "noteAr": "تصلح a lot of و lots of مع غير المعدود وكذلك مع الجمع المعدود في الجمل المثبتة.",
+        "noteEn": "A lot of and lots of both work easily in positive sentences."
+      },
+      {
+        "segmentIndex": 5,
+        "highlight": "a few lemons ... not many tomatoes",
+        "noteAr": "استخدام a few و not many مع الأسماء المعدودة الجمع (lemons, tomatoes).",
+        "noteEn": "A few and not many match plural countable nouns."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "a little sugar",
+        "noteAr": "استخدام a little مع الاسم غير المعدود (sugar) للدلالة على كمية صغيرة.",
+        "noteEn": "A little pairs with uncountable nouns like sugar."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "a lot of",
+      "ipa": "/ə lɑːt ʌv/",
+      "meaningEn": "a large number or amount of something",
+      "meaningAr": "الكثير من",
+      "wordType": "quantifier",
+      "example": "There is a lot of fresh salad on the table."
+    },
+    {
+      "chunk": "bottles of water",
+      "ipa": "/ˈbɑːtəlz ʌv ˈwɔːtər/",
+      "meaningEn": "measured plastic or glass containers holding water",
+      "meaningAr": "زجاجات من الماء",
+      "wordType": "partitive phrase",
+      "example": "Please buy six bottles of water for the trip."
+    },
+    {
+      "chunk": "carton of juice",
+      "ipa": "/ˈkɑːrtən ʌv dʒuːs/",
+      "meaningEn": "a paperboard box container holding fruit juice",
+      "meaningAr": "عبوة عصير كرتونية",
+      "wordType": "partitive phrase",
+      "example": "We have one carton of orange juice in the fridge."
+    },
+    {
+      "chunk": "a few",
+      "ipa": "/ə fjuː/",
+      "meaningEn": "a small number of countable things",
+      "meaningAr": "بضع / قليل من (للمعدود)",
+      "wordType": "quantifier",
+      "example": "We need a few lemons for the salad."
+    },
+    {
+      "chunk": "a little",
+      "ipa": "/ə ˈlɪtəl/",
+      "meaningEn": "a small amount of an uncountable substance",
+      "meaningAr": "قليل من (لغير المعدود)",
+      "wordType": "quantifier",
+      "example": "I put a little honey in my warm tea."
+    },
+    {
+      "chunk": "slices of cake",
+      "ipa": "/ˈslaɪsɪz ʌv keɪk/",
+      "meaningEn": "thin flat pieces cut from a whole cake",
+      "meaningAr": "شرائح من الكعك",
+      "wordType": "partitive phrase",
+      "example": "There are three slices of cake left on the plate."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a1-19-q1",
+      "questionEn": "When do Waleed and Reem's guests arrive?",
+      "questionAr": "متى يصل ضيوف وليد وريم؟",
+      "options": [
+        "At four",
+        "At five",
+        "At six",
+        "At eight"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قال وليد في بداية الحوار: our guests arrive at six!",
+      "explanationEn": "Waleed says their guests arrive at six."
+    },
+    {
+      "id": "a1-19-q2",
+      "questionEn": "What does Waleed plan to buy for drinks?",
+      "questionAr": "ماذا يخطط وليد لشرائه من المشروبات؟",
+      "options": [
+        "Two cartons of milk",
+        "Six bottles of water and two boxes of tea",
+        "A lot of soda and coffee",
+        "Ten bottles of orange juice"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال وليد: I will buy six bottles of water and two boxes of tea.",
+      "explanationEn": "Waleed plans to buy six bottles of water and two boxes of tea."
+    },
+    {
+      "id": "a1-19-q3",
+      "questionEn": "Which dessert is still left from yesterday?",
+      "questionAr": "أي حلوى ما زالت متبقية من الأمس؟",
+      "options": [
+        "A few slices of chocolate cake",
+        "A box of date cookies",
+        "A bowl of ice cream",
+        "A kilo of fresh apples"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "ذكرت ريم أنه ما زالت توجد بضع شرائح من كعك الشوكولاتة.",
+      "explanationEn": "Reem says there are still a few slices of chocolate cake."
+    },
+    {
+      "id": "a1-19-q4",
+      "questionEn": "Choose the grammatically correct sentence with quantifiers:",
+      "questionAr": "اختر الجملة الصحيحة نحوياً بمحددات الكمية:",
+      "options": [
+        "We have a little lemons and a few sugar.",
+        "There is not many orange juice in the fridge.",
+        "We have a few lemons and a little sugar.",
+        "There are not much tomatoes in the basket."
+      ],
+      "correctIndex": 2,
+      "explanationAr": "تُستخدم a few مع المعدود الجمع (lemons)، و a little مع غير المعدود (sugar).",
+      "explanationEn": "A few matches countable lemons, and a little matches uncountable sugar.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a1-19-q5",
+      "questionEn": "Which phrase correctly counts uncountable food or drink?",
+      "questionAr": "أي عبارة تعدّ الطعام أو الشراب غير المعدود بشكل صحيح؟",
+      "options": [
+        "Two waters and one rice",
+        "Two bottles of water and a bag of rice",
+        "A slice of water and a carton of rice",
+        "Six water bottles of and a rice bag of"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "نعدّ الماء والأرز عبر ألفاظ العبوات والتجزئة المتبوعة بـ of (bottles of water, a bag of rice).",
+      "explanationEn": "Two bottles of water and a bag of rice use valid partitive containers.",
+      "testsGrammar": true
+    }
+  ]
+}

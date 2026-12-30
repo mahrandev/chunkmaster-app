@@ -1,0 +1,251 @@
+{
+  "id": "a1-listening-16",
+  "level": "A1",
+  "orderInLevel": 16,
+  "titleAr": "مكالمة صباح ممطر في الطريق للعمل",
+  "titleEn": "A Rainy Morning Commute",
+  "scenarioAr": "يقارن زميلان في مكالمة صباحية ممطرة بين روتين تنقلهما اليومي وما يفعلانه اليوم تحديداً.",
+  "scenarioEn": "Two coworkers on a rainy morning phone call compare their normal daily commute with what they are doing today.",
+  "shortScenarioAr": "يقارن زميلان روتين الطريق المعتاد بما يفعلانه في صباح ممطر.",
+  "shortScenarioEn": "Two coworkers compare their usual commute with what they are doing on a rainy morning.",
+  "topicAr": "الفرق بين المضارع البسيط للعادات والمضارع المستمر للآن",
+  "shortTopicEn": "Present Simple vs. Continuous",
+  "shortTopicAr": "المضارع البسيط مقابل المستمر",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Sami",
+      "roleEn": "Coworker at Home",
+      "roleAr": "زميل يعمل من المنزل",
+      "voice": "atlas",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Hana",
+      "roleEn": "Commuting Coworker",
+      "roleAr": "زميلة في الطريق",
+      "voice": "cora",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a1-16-t1",
+      "speaker": "A",
+      "text": "Hi Hana! Where are you right now? Listen to that heavy rain outside!",
+      "translationAr": "أهلاً هناء! أين أنتِ الآن؟ اسمعي صوت هذا المطر الغزير في الخارج!"
+    },
+    {
+      "id": "a1-16-t2",
+      "speaker": "B",
+      "text": "Hey Sami! I am standing under a shop roof near the station. Look at these wet streets!",
+      "translationAr": "أهلاً سامي! أنا واقفة تحت مظلة متجر قرب المحطة. انظر إلى هذه الشوارع المبتلة!"
+    },
+    {
+      "id": "a1-16-t3",
+      "speaker": "A",
+      "text": "Oh no! I usually take the morning bus, but today I am working from home.",
+      "translationAr": "أوه لا! أنا عادةً أستقل حافلة الصباح، لكنني اليوم أعمل من المنزل."
+    },
+    {
+      "id": "a1-16-t4",
+      "speaker": "B",
+      "text": "Lucky you! Every morning I walk to the metro, and I normally arrive at eight thirty.",
+      "translationAr": "يا لحسن حظك! كل صباح أمشي إلى المترو، وأصل عادةً الساعة الثامنة والنصف."
+    },
+    {
+      "id": "a1-16-t5",
+      "speaker": "A",
+      "text": "So why are you waiting by the shops at the moment? Is the train late?",
+      "translationAr": "إذاً لماذا تنتظرين عند المتاجر في هذه اللحظة؟ هل القطار متأخر؟"
+    },
+    {
+      "id": "a1-16-t6",
+      "speaker": "B",
+      "text": "Yes, this week the city is fixing the tracks, so I am taking a taxi today.",
+      "translationAr": "نعم، هذا الأسبوع تصلح المدينة القضبان، لذا سأستقل تاكسي اليوم."
+    },
+    {
+      "id": "a1-16-t7",
+      "speaker": "A",
+      "text": "I understand. Wait, do you want a hot coffee when you reach the office?",
+      "translationAr": "أتفهم ذلك. انتظري، هل تريدين قهوة ساخنة عندما تصلين للمكتب؟"
+    },
+    {
+      "id": "a1-16-t8",
+      "speaker": "B",
+      "text": "Yes, I need a big warm cup right now! You always remember my favorite drink.",
+      "translationAr": "نعم، أحتاج إلى كوب كبير دافئ الآن! أنت تتذكر دائماً مشروبي المفضل."
+    },
+    {
+      "id": "a1-16-t9",
+      "speaker": "A",
+      "text": "Of course! I know everyone's order on Fridays. Tell the driver to go slowly in the rain.",
+      "translationAr": "بالطبع! أنا أعرف طلب كل شخص أيام الجمعة. أخبري السائق أن يقود ببطء في المطر."
+    },
+    {
+      "id": "a1-16-t10",
+      "speaker": "B",
+      "text": "Thanks! My driver knows these roads well. I am getting into the car now—talk soon!",
+      "translationAr": "شكراً! سائقي يعرف هذه الطرق جيداً. أنا أركب السيارة الآن — نتحدث قريباً!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Contrast permanent routines with temporary actions happening now or today.",
+    "roleAr": "تُستخدم للتفريق بين العادات الثابتة والأفعال المؤقتة الجارية الآن أو اليوم.",
+    "topicEn": "Present Simple vs. Present Continuous (Routine vs. Right Now)",
+    "topicAr": "الفرق بين المضارع البسيط للعادات والمضارع المستمر للآن",
+    "patternFormula": "Routine (every day / usually): Verb(-s) | Happening now / today (now / at the moment): am/is/are + verb-ing",
+    "explanationAr": "نستخدم المضارع البسيط للعادات الثابتة والروتين المتكرر مع كلمات مثل always و usually و every morning و on Fridays. ونستخدم المضارع المستمر (am/is/are + verb-ing) للأفعال الجارية لحظة الكلام أو الخطط المؤقتة هذا الأسبوع فقط مع كلمات مثل right now و today و at the moment و this week و Look! / Listen!. وتذكر أن أفعال المشاعر والمعرفة مثل want و need و know و understand و remember لا تأخذ -ing في A1 حتى لو كنا نتكلم عن اللحظة الحالية.",
+    "explanationEn": "Use Present Simple for daily habits and routines with words like usually, always, and every morning. Use Present Continuous (am/is/are + verb-ing) for actions happening right now or temporary plans today or this week. Verbs of thought and feeling like want, need, know, and understand stay in Present Simple, never -ing.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 2,
+        "highlight": "usually take ... today I am working",
+        "noteAr": "الفرق المباشر بين العادة المعتادة (usually take) والوضع المؤقت اليوم (today I am working).",
+        "noteEn": "Usually take shows routine; today I am working shows a change today."
+      },
+      {
+        "segmentIndex": 5,
+        "highlight": "this week ... is fixing ... am taking ... today",
+        "noteAr": "أحداث مؤقتة هذا الأسبوع واليوم بصيغة المضارع المستمر.",
+        "noteEn": "This week and today show temporary actions in Present Continuous."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "need ... right now ... always remember",
+        "noteAr": "الفعل need لا يأخذ -ing حتى مع right now، و remember يعبر عن عادة مع always.",
+        "noteEn": "Need stays simple even with right now; always remember shows a habit."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "heavy rain",
+      "ipa": "/ˈhɛvi reɪn/",
+      "meaningEn": "a strong downpour of rain falling quickly",
+      "meaningAr": "مطر غزير",
+      "wordType": "collocation",
+      "example": "Many people stay inside during heavy rain."
+    },
+    {
+      "chunk": "work from home",
+      "ipa": "/wɜːrk frʌm hoʊm/",
+      "meaningEn": "to do your job remotely from your house instead of an office",
+      "meaningAr": "العمل من المنزل",
+      "wordType": "verb phrase",
+      "example": "Today I am working from home because of the storm."
+    },
+    {
+      "chunk": "at the moment",
+      "ipa": "/æt ðə ˈmoʊmənt/",
+      "meaningEn": "right now; during this present minute",
+      "meaningAr": "في هذه اللحظة",
+      "wordType": "time expression",
+      "example": "She is waiting at the station at the moment."
+    },
+    {
+      "chunk": "lucky you",
+      "ipa": "/ˈlʌki juː/",
+      "meaningEn": "friendly expression meaning someone is fortunate",
+      "meaningAr": "يا لحسن حظك",
+      "wordType": "expression",
+      "example": "You have Friday off? Lucky you!"
+    },
+    {
+      "chunk": "get into",
+      "ipa": "/ɡɛt ˈɪntuː/",
+      "meaningEn": "to enter a car or taxi",
+      "meaningAr": "يركب (السيارة)",
+      "wordType": "phrasal verb",
+      "example": "She is getting into the taxi right now."
+    },
+    {
+      "chunk": "talk soon",
+      "ipa": "/tɔːk suːn/",
+      "meaningEn": "a casual friendly goodbye before ending a call",
+      "meaningAr": "نتحدث قريباً",
+      "wordType": "expression",
+      "example": "I am entering a meeting now—talk soon!"
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a1-16-q1",
+      "questionEn": "Where is Sami working today?",
+      "questionAr": "أين يعمل سامي اليوم؟",
+      "options": [
+        "At the main train station",
+        "From home",
+        "At a coffee shop",
+        "On the morning bus"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال سامي: today I am working from home.",
+      "explanationEn": "Sami says he is working from home today."
+    },
+    {
+      "id": "a1-16-q2",
+      "questionEn": "Why is Hana taking a taxi today instead of the train?",
+      "questionAr": "لماذا تستقل هناء سيارة أجرة اليوم بدلاً من القطار؟",
+      "options": [
+        "Because the city is fixing the train tracks this week",
+        "Because she always takes a taxi every morning",
+        "Because she forgot her bus ticket at home",
+        "Because she arrived at the office at eight"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "ذكرت هناء أن المدينة تصلح القضبان هذا الأسبوع (the city is fixing the tracks).",
+      "explanationEn": "Hana explains the city is fixing the tracks this week."
+    },
+    {
+      "id": "a1-16-q3",
+      "questionEn": "What does Hana want when she reaches the office?",
+      "questionAr": "ماذا تريد هناء عندما تصل إلى المكتب؟",
+      "options": [
+        "An umbrella",
+        "A cold juice",
+        "A big warm cup of coffee",
+        "A ride home"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قالت هناء إنها تحتاج إلى كوب قهوة كبير دافئ الآن.",
+      "explanationEn": "Hana says she needs a big warm cup of hot coffee."
+    },
+    {
+      "id": "a1-16-q4",
+      "questionEn": "Choose the sentence that contrasts a daily habit and today's action correctly:",
+      "questionAr": "اختر الجملة التي تفرق بين العادة اليومية وما يحدث اليوم بشكل صحيح:",
+      "options": [
+        "I am walking to work every morning, but today I take a taxi.",
+        "I usually walk to work, but today I am taking a taxi.",
+        "I usually walking to work, and today I taking a taxi.",
+        "I walk to work at the moment, and I am arriving at eight every day."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "العادة المتكررة تأخذ المضارع البسيط (usually walk)، والحدث الاستثنائي اليوم يأخذ المضارع المستمر (am taking).",
+      "explanationEn": "Use Present Simple (walk) for the habit and Present Continuous (am taking) for today.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a1-16-q5",
+      "questionEn": "Which sentence uses a state verb correctly in English?",
+      "questionAr": "أي جملة تستخدم فعل الشعور والمعرفة بشكل صحيح؟",
+      "options": [
+        "I am knowing these roads very well.",
+        "She is wanting a hot coffee right now.",
+        "I understand the problem, and I need some coffee now.",
+        "He is understanding the lesson every day."
+      ],
+      "correctIndex": 2,
+      "explanationAr": "أفعال مثل understand و need و know و want لا تُصاغ في المضارع المستمر.",
+      "explanationEn": "Understand and need stay in Present Simple rather than using -ing.",
+      "testsGrammar": true
+    }
+  ]
+}

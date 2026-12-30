@@ -1,0 +1,376 @@
+{
+  "id": "b2-listening-05",
+  "level": "B2",
+  "orderInLevel": 5,
+  "titleAr": "فكّ ملابسات خطأ حجز السفر",
+  "titleEn": "Unpacking a Travel Mix-Up",
+  "scenarioAr": "يصل المسافر حاتم إلى مكتب الاستقبال ليجد التباساً في رقم غرفته وتوقيت حافلة المطار مع المديرة نرمين والمرشد سمير. يتتبع الثلاثة الخطأ باستخدام أفعال الندم والاستنتاج في الماضي قبل حل المشكلة وترقية الغرفة مجاناً.",
+  "scenarioEn": "Business traveler Hatem checks into a hotel with guide Samir only to encounter a reservation mix-up handled by manager Nermine. Reviewing confirmation emails and airport timing through past modals, they clear up the booking error and secure an upgraded quiet room.",
+  "shortScenarioAr": "يحل حاتم والمديرة نرمين والمرشد سمير التباس حجز الفندق.",
+  "shortScenarioEn": "Hatem, manager Nermine, and guide Samir resolve a hotel booking mix-up.",
+  "topicAr": "أفعال المودال في الماضي (should / could / might / couldn't / needn't have)",
+  "shortTopicEn": "Past Modals of Criticism & Deduction",
+  "shortTopicAr": "أفعال المودال في الماضي",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Hatem",
+      "roleEn": "Business Traveler",
+      "roleAr": "مسافر عمل",
+      "voice": "orpheus",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Nermine",
+      "roleEn": "Front Desk Manager",
+      "roleAr": "مديرة الاستقبال",
+      "voice": "aurora",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Samir",
+      "roleEn": "Tour Guide",
+      "roleAr": "مرشد سياحي",
+      "voice": "draco",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b2-05-t1",
+      "speaker": "A",
+      "text": "Good evening—I have a confirmation under Hatem Mansour, though your desk says no standard room is open.",
+      "translationAr": "مساء الخير—لديّ تأكيد باسم حاتم منصور، لكن الاستقبال يقول إنه لا توجد غرفة قياسية متاحة."
+    },
+    {
+      "id": "b2-05-t2",
+      "speaker": "B",
+      "text": "I'm so sorry, Mr. Mansour. Our night shift must have entered the wrong arrival date from the agency feed.",
+      "translationAr": "أنا آسفة جداً يا سيد منصور. لا بد أن المناوبة الليلية أدخلت تاريخ وصول خطأ من نظام الوكالة."
+    },
+    {
+      "id": "b2-05-t3",
+      "speaker": "C",
+      "text": "Wait—we shouldn't have ignored that automated reminder email at noon! It looked slightly different.",
+      "translationAr": "لحظة—لم يكن ينبغي أن نتجاهل رسالة التذكير التلقائية ظهراً! بدت مختلفة قليلاً."
+    },
+    {
+      "id": "b2-05-t4",
+      "speaker": "A",
+      "text": "True, I should have opened it on the train, and I needn't have rushed through security with two heavy bags.",
+      "translationAr": "صحيح، كان يجب أن أفتحها بالقطار، ولم يكن هناك داعٍ للاستعجال عبر الأمن بحقيبتين ثقيلتين."
+    },
+    {
+      "id": "b2-05-t5",
+      "speaker": "B",
+      "text": "Well, it couldn't have been the agency's payment—your deposit cleared three full weeks ago.",
+      "translationAr": "حسناً، يستحيل أن يكون الأمر بسبب دفعة الوكالة—فقد وصلت دفعتك المقدمة قبل ثلاثة أسابيع كاملة."
+    },
+    {
+      "id": "b2-05-t6",
+      "speaker": "C",
+      "text": "Aha! Maybe the booking software might have dropped a digit when syncing with the hotel server.",
+      "translationAr": "آها! ربما أسقط برنامج الحجز رقماً أثناء المزامنة مع خادم الفندق."
+    },
+    {
+      "id": "b2-05-t7",
+      "speaker": "B",
+      "text": "Let me check—yes! Your code ends in forty-two, not twenty-four. What a classic transposition error!",
+      "translationAr": "دعيني أتحقق—نعم! رمزك ينتهي بـ 42 وليس 24. يا له من خطأ عكس أرقام تقليدي!"
+    },
+    {
+      "id": "b2-05-t8",
+      "speaker": "A",
+      "text": "Phew! Wait—I also paid for a printed paper voucher at the airport. I needn't have spent ten dollars on that!",
+      "translationAr": "يا للارتياح! لحظة—دفعتُ أيضاً مقابل قسيمة ورقية مطبوعة بالمطار. لم يكن هناك داعٍ لإنفاق عشرة دولارات على ذلك!"
+    },
+    {
+      "id": "b2-05-t9",
+      "speaker": "B",
+      "text": "No, your digital QR code works fine—and I'm upgrading you to a quiet corner suite free of charge.",
+      "translationAr": "لا، رمز QR الرقمي يعمل جيداً—وسأقوم بترقيتك إلى جناح هادئ على الناصية مجاناً."
+    },
+    {
+      "id": "b2-05-t10",
+      "speaker": "C",
+      "text": "Brilliant! Though honestly, Hatem, you could have called the hotel straight from the airport lounge.",
+      "translationAr": "رائع! رغم أنه بصراحة يا حاتم، كان يمكنك الاتصال بالفندق مباشرة من صالة المطار."
+    },
+    {
+      "id": "b2-05-t11",
+      "speaker": "A",
+      "text": "Fair enough—I should have checked my phone battery too, because it died right before landing!",
+      "translationAr": "معك حق—كان يجب أن أتفقد بطارية هاتفي أيضاً، لأنها نفدت قبل الهبوط مباشرة!"
+    },
+    {
+      "id": "b2-05-t12",
+      "speaker": "B",
+      "text": "Look, our system flagged two missing breakfast passes as well—that must have come from the same sync glitch.",
+      "translationAr": "انظرا، نبّه نظامنا إلى بطاقتَي إفطار مفقودتَين أيضاً—لا بد أن ذلك جاء من نفس خلل المزامنة."
+    },
+    {
+      "id": "b2-05-t13",
+      "speaker": "C",
+      "text": "Good catch! We might have shown up at the buffet tomorrow morning and held up the whole tour group.",
+      "translationAr": "ملاحظة ممتازة! لربما كنا وصلنا إلى البوفيه صباح الغد وعطّلنا مجموعة الرحلة كلها."
+    },
+    {
+      "id": "b2-05-t14",
+      "speaker": "B",
+      "text": "I've already added both breakfast vouchers and a complimentary late checkout until two o'clock.",
+      "translationAr": "أضفتُ بالفعل قسيمتَي الإفطار ومغادرة متأخرة مجانية حتى الساعة الثانية."
+    },
+    {
+      "id": "b2-05-t15",
+      "speaker": "A",
+      "text": "You've handled this wonderfully, Nermine. It can't have been easy untangling a booking glitch during check-in rush.",
+      "translationAr": "تصرفتِ بروعة يا نرمين. لا بد أنه لم يكن سهلاً فك خلل حجز وقت ذروة تسجيل الوصول."
+    },
+    {
+      "id": "b2-05-t16",
+      "speaker": "C",
+      "text": "Definitely! I'll message the agency tomorrow so future travelers won't face a misplaced confirmation code.",
+      "translationAr": "بالتأكيد! سأراسل الوكالة غداً حتى لا يواجه مسافرون مستقبلاً رمز تأكيد في غير محله."
+    },
+    {
+      "id": "b2-05-t17",
+      "speaker": "B",
+      "text": "Here are your two keycards for room 608. Take the right elevator for the quietest garden view.",
+      "translationAr": "ها هما بطاقتا مفتاحك للغرفة 608. خذ المصعد الأيمن لأهدأ إطلالة على الحديقة."
+    },
+    {
+      "id": "b2-05-t18",
+      "speaker": "A",
+      "text": "Thank you both! Next trip, I'll double-check every code and save myself the adrenaline rush.",
+      "translationAr": "شكراً لكما! في الرحلة القادمة، سأراجع كل رمز مرتين وأوفر على نفسي هذا التوتر المفاجئ."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Criticize or regret past actions, make deductions about the past, and say something was unnecessary.",
+    "roleAr": "تُستخدم لنقد الماضي أو الندم عليه والاستنتاج حوله وبيان أن شيئاً لم يكن ضرورياً.",
+    "topicEn": "Past Modals (should / could / might / must / couldn't / needn't have)",
+    "topicAr": "أفعال المودال في الماضي (النقد والاستنتاج وعدم الضرورة)",
+    "patternFormula": "modal + have + past participle | should(n't) have (regret/criticism) | must have (sure YES) | can't/couldn't have (sure NO) | might/could have (possible) | needn't have (done unnecessarily)",
+    "explanationAr": "تُستعمل أفعال المودال + have + التصريف الثالث للحديث عن الماضي بدقة: (1) should(n't) have للندم أو اللوم (I should have opened it / we shouldn't have ignored). (2) must have للاستنتاج القوي بالإثبات (must have entered the wrong date). (3) couldn't / can't have للاستنتاج المستحيل (couldn't have been the payment). (4) might / could have لاحتمال ماضٍ أو شيء كان ممكناً (might have dropped a digit / could have called). (5) needn't have لشيء فُعل فعلاً لكن لم يكن له داعٍ (needn't have spent ten dollars).",
+    "explanationEn": "Use modal + have + past participle to reflect on past events: should(n't) have = regret/criticism (I should have opened it). must have = almost sure YES (must have entered the wrong date). couldn't/can't have = almost sure NO (couldn't have been the payment). might/could have = possible or missed option (could have called). needn't have = you DID something that turned out unnecessary (needn't have spent ten dollars).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "must have entered the wrong arrival date",
+        "noteAr": "استنتاج منطقي قوي عن سبب الخطأ في الماضي.",
+        "noteEn": "Strong positive past deduction using must have + PP."
+      },
+      {
+        "segmentIndex": 2,
+        "highlight": "shouldn't have ignored",
+        "noteAr": "لوم وندم على فعل تم في الماضي (تجاهل الرسالة).",
+        "noteEn": "Criticism/regret about a past action using shouldn't have + PP."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "couldn't have been the agency's payment",
+        "noteAr": "استبعاد منطقي قطعي في الماضي لأن الدفعة وصلت بالفعل.",
+        "noteEn": "Logical impossibility in the past: couldn't have been."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "needn't have spent",
+        "noteAr": "دفع بالفعل عشرة دولارات لكن اتضح أنه لم يكن هناك داعٍ لذلك.",
+        "noteEn": "He actually spent ten dollars, though it was unnecessary."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "agency feed",
+      "ipa": "/ˈeɪdʒənsi fiːd/",
+      "meaningEn": "the automated booking stream coming from a travel agency",
+      "meaningAr": "نظام بيانات وكالة السفر",
+      "wordType": "noun phrase",
+      "example": "The mistake came from the agency feed sync."
+    },
+    {
+      "chunk": "deposit cleared",
+      "ipa": "/dɪˈpɑːzɪt klɪrd/",
+      "meaningEn": "the advance payment was successfully received",
+      "meaningAr": "تم تحصيل الدفعة المقدمة",
+      "wordType": "verb phrase",
+      "example": "His deposit cleared three weeks before arrival."
+    },
+    {
+      "chunk": "transposition error",
+      "ipa": "/ˌtrænspəˈzɪʃən ˈerər/",
+      "meaningEn": "a mistake from swapping two neighboring digits or letters",
+      "meaningAr": "خطأ عكس الأرقام أو الحروف",
+      "wordType": "noun phrase",
+      "example": "Writing 24 instead of 42 is a transposition error."
+    },
+    {
+      "chunk": "paper voucher",
+      "ipa": "/ˈpeɪpər ˈvaʊtʃər/",
+      "meaningEn": "a printed ticket or booking proof sheet",
+      "meaningAr": "قسيمة حجز ورقية",
+      "wordType": "noun phrase",
+      "example": "He needn't have paid for a paper voucher."
+    },
+    {
+      "chunk": "corner suite",
+      "ipa": "/ˈkɔːrnər swiːt/",
+      "meaningEn": "a larger hotel room located at the quiet end corner",
+      "meaningAr": "جناح على الناصية",
+      "wordType": "noun phrase",
+      "example": "Nermine upgraded Hatem to a corner suite."
+    },
+    {
+      "chunk": "free of charge",
+      "ipa": "/friː əv tʃɑːrdʒ/",
+      "meaningEn": "without paying any extra money",
+      "meaningAr": "مجاناً بلا أي رسوم",
+      "wordType": "phrase",
+      "example": "The room upgrade was completely free of charge."
+    },
+    {
+      "chunk": "sync glitch",
+      "ipa": "/sɪŋk ɡlɪtʃ/",
+      "meaningEn": "a brief technical error when systems exchange data",
+      "meaningAr": "خلل في مزامنة الأنظمة",
+      "wordType": "noun phrase",
+      "example": "Two missing passes came from a sync glitch."
+    },
+    {
+      "chunk": "held up",
+      "ipa": "/held ʌp/",
+      "meaningEn": "delayed a person or group from moving on time",
+      "meaningAr": "عطّل أو أخّر المجموعة",
+      "wordType": "phrasal verb",
+      "example": "Missing passes would have held up the tour group."
+    },
+    {
+      "chunk": "complimentary late checkout",
+      "ipa": "/ˌkɑːmpləˈmentəri leɪt ˈtʃekaʊt/",
+      "meaningEn": "free permission to leave the room later than usual",
+      "meaningAr": "مغادرة متأخرة مجانية",
+      "wordType": "noun phrase",
+      "example": "She offered complimentary late checkout until two."
+    },
+    {
+      "chunk": "adrenaline rush",
+      "ipa": "/əˈdrenəlɪn rʌʃ/",
+      "meaningEn": "a sudden burst of stress or fast excitement",
+      "meaningAr": "تدفّق مفاجئ من التوتر والأدرينالين",
+      "wordType": "noun phrase",
+      "example": "Checking codes early prevents that adrenaline rush."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b2-05-q1",
+      "questionEn": "What exact error caused the hotel booking mix-up?",
+      "questionAr": "ما الخطأ المحدد الذي سبّب التباس حجز الفندق؟",
+      "options": [
+        "His deposit bounced",
+        "A transposition error in the code (42 vs. 24)",
+        "He flew to the wrong city",
+        "The hotel closed for repairs"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "اكتشفت نرمين أن الرمز ينتهي بـ 42 وليس 24 وهو خطأ عكس أرقام.",
+      "explanationEn": "Nermine discovers a classic transposition error: 42 instead of 24."
+    },
+    {
+      "id": "b2-05-q2",
+      "questionEn": "Why did Hatem regret buying the printed paper voucher at the airport?",
+      "questionAr": "لماذا ندم حاتم على شراء القسيمة الورقية المطبوعة بالمطار؟",
+      "options": [
+        "The airport printer failed",
+        "His digital QR code worked fine, so it was unnecessary",
+        "The voucher expired",
+        "He dropped it on the train"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت نرمين إن رمز QR الرقمي يعمل جيداً فلم يكن هناك داعٍ لدفع 10 دولارات.",
+      "explanationEn": "His digital QR code worked fine, so he needn't have spent ten dollars."
+    },
+    {
+      "id": "b2-05-q3",
+      "questionEn": "Who points out that Hatem could have called the hotel straight from the airport lounge?",
+      "questionAr": "من أشار إلى أنه كان بإمكان حاتم الاتصال بالفندق مباشرة من صالة المطار؟",
+      "options": [
+        "Hatem",
+        "Nermine",
+        "Samir, the tour guide",
+        "The agency clerk"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "المرشد سمير هو من قال إن حاتم كان يمكنه الاتصال بالفندق من صالة المطار.",
+      "explanationEn": "Samir says Hatem could have called the hotel straight from the airport lounge."
+    },
+    {
+      "id": "b2-05-q4",
+      "questionEn": "What extras does Nermine include to make up for the booking glitch?",
+      "questionAr": "ما المزايا الإضافية التي تمنحها نرمين لتعويض خلل الحجز؟",
+      "options": [
+        "A free return flight",
+        "A corner suite upgrade, breakfast vouchers, and late checkout until two",
+        "Ten dollars cash",
+        "A free tour bus"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "رقّته إلى جناح هادئ مجاناً وأضافت قسيمتي إفطار ومغادرة متأخرة حتى الثانية.",
+      "explanationEn": "She grants a free corner suite upgrade, breakfast vouchers, and 2 p.m. late checkout."
+    },
+    {
+      "id": "b2-05-q5",
+      "questionEn": "What does 'I needn't have spent ten dollars' mean?",
+      "questionAr": "ماذا تعني جملة 'I needn't have spent ten dollars'؟",
+      "options": [
+        "I didn't spend ten dollars.",
+        "I spent ten dollars, but it turned out unnecessary.",
+        "I was forced to spend ten dollars.",
+        "I should spend ten dollars later."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "needn't have + PP تعني أنك فعلت الشيء بالفعل لكنه اتضح غير ضروري.",
+      "explanationEn": "Needn't have + PP means an action happened unnecessarily.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-05-q6",
+      "questionEn": "Choose the correct past deduction of impossibility:",
+      "questionAr": "اختر الاستنتاج الماضي الصحيح للاستحالة المنطقية:",
+      "options": [
+        "It mustn't have been the agency's payment.",
+        "It couldn't have been the agency's payment.",
+        "It shouldn't have been the agency's payment.",
+        "It mightn't can been the payment."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "نستخدم couldn't have (أو can't have) وليس mustn't have للاستحالة في الماضي.",
+      "explanationEn": "Use couldn't have / can't have for logical impossibility in the past.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b2-05-q7",
+      "questionEn": "Complete the criticism: We ___ ignored that reminder email at noon.",
+      "questionAr": "أكمل جملة النقد والندم: We ___ ignored that reminder email at noon.",
+      "options": [
+        "shouldn't have",
+        "mustn't have",
+        "needn't had",
+        "couldn't be"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "للوم والندم على فعل ماضٍ نستخدم shouldn't have + التصريف الثالث.",
+      "explanationEn": "Use shouldn't have + past participle to criticize a past choice.",
+      "testsGrammar": true
+    }
+  ]
+}

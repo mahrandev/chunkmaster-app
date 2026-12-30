@@ -1,0 +1,289 @@
+{
+  "id": "a1-listening-10",
+  "level": "A1",
+  "orderInLevel": 10,
+  "titleAr": "المقارنة بين هاتفين في المتجر",
+  "titleEn": "Comparing Two Phones",
+  "scenarioAr": "يقارن رامي ودينا بين ثلاثة هواتف بسيطة بمساعدة موظف المتجر يونس باستعمال صفات المقارنة (-er / more) والتفضيل (the -est / best).",
+  "scenarioEn": "Buyers Rami and Dina compare simple phones for reading and listening lessons with store assistant Younes, using comparatives (-er, more) and superlatives (the clearest, the heaviest, the best).",
+  "shortScenarioAr": "يقارن رامي ودينا بين هواتف المتجر بمساعدة الموظف يونس.",
+  "shortScenarioEn": "Rami and Dina compare phones with store assistant Younes to pick the best value.",
+  "topicAr": "صفات المقارنة والتفضيل (-er / more / the most)",
+  "shortTopicEn": "Comparatives & Superlatives",
+  "shortTopicAr": "المقارنة والتفضيل",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Rami",
+      "roleEn": "Buyer",
+      "roleAr": "المشتري",
+      "voice": "orpheus",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Younes",
+      "roleEn": "Store Assistant",
+      "roleAr": "موظف المتجر",
+      "voice": "mars",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Dina",
+      "roleEn": "Sister",
+      "roleAr": "الأخت",
+      "voice": "iris",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a1-10-t1",
+      "speaker": "A",
+      "text": "Excuse me! I want a simple phone for reading and listening lessons. Which one is better?",
+      "translationAr": "عفواً! أريد هاتفاً بسيطاً للقراءة ودروس الاستماع. أيهما أفضل؟"
+    },
+    {
+      "id": "a1-10-t2",
+      "speaker": "B",
+      "text": "Let's look at these two models. The silver phone is lighter than the black one.",
+      "translationAr": "لنلقِ نظرة على هذين الموديلين. الهاتف الفضي أخف وزناً من الأسود."
+    },
+    {
+      "id": "a1-10-t3",
+      "speaker": "C",
+      "text": "It feels very comfortable in my hand! What about battery life?",
+      "translationAr": "ملمسه مريح جداً في اليد! ماذا عن عمر البطارية؟"
+    },
+    {
+      "id": "a1-10-t4",
+      "speaker": "B",
+      "text": "The black phone has a bigger battery, so it lasts longer between charges.",
+      "translationAr": "الهاتف الأسود بطاريته أكبر، لذا يدوم أطول بين مرات الشحن."
+    },
+    {
+      "id": "a1-10-t5",
+      "speaker": "A",
+      "text": "A bigger battery helps a lot. Is the black model more expensive?",
+      "translationAr": "البطارية الأكبر تفيد كثيراً. هل الموديل الأسود أغلى سعراً؟"
+    },
+    {
+      "id": "a1-10-t6",
+      "speaker": "B",
+      "text": "Actually, no! Today it is cheaper than the silver model by twenty dollars.",
+      "translationAr": "في الواقع لا! اليوم هو أرخص من الموديل الفضي بعشرين دولاراً."
+    },
+    {
+      "id": "a1-10-t7",
+      "speaker": "C",
+      "text": "Twenty dollars cheaper is great! Which phone has the clearest screen on this table?",
+      "translationAr": "أرخص بعشرين دولاراً أمر رائع! أي هاتف يملك أوضح شاشة على هذه الطاولة؟"
+    },
+    {
+      "id": "a1-10-t8",
+      "speaker": "B",
+      "text": "The blue phone has the brightest and clearest screen, but it is the heaviest.",
+      "translationAr": "الهاتف الأزرق شاشته هي الأكثر سطوعاً ووضوحاً، لكنه الأثقل وزناً."
+    },
+    {
+      "id": "a1-10-t9",
+      "speaker": "A",
+      "text": "I carry my phone all day, so a heavy model isn't good for me.",
+      "translationAr": "أحمل هاتفي طوال اليوم، لذا الموديل الثقيل لا يناسبني."
+    },
+    {
+      "id": "a1-10-t10",
+      "speaker": "C",
+      "text": "Agreed! Then the black phone is smarter for daily listening and reading.",
+      "translationAr": "متفقة معك! إذاً الهاتف الأسود أذكى خيار للاستماع والقراءة يومياً."
+    },
+    {
+      "id": "a1-10-t11",
+      "speaker": "A",
+      "text": "You're right—I'll take the black phone! Thank you for comparing them clearly.",
+      "translationAr": "معكِ حق — سآخذ الهاتف الأسود! شكراً لك على المقارنة الواضحة."
+    },
+    {
+      "id": "a1-10-t12",
+      "speaker": "C",
+      "text": "Let's pay at the counter—you picked the best value in the store!",
+      "translationAr": "لندفع عند المحاسب — لقد اخترت أفضل قيمة في المتجر!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Compare two things or pick one item as the best or most extreme in a group.",
+    "roleAr": "تُستخدم للمقارنة بين شيئين أو تفضيل شيء على مجموعة كاملة.",
+    "topicEn": "Comparatives (-er / more ... than) & Superlatives (the -est / most)",
+    "topicAr": "صفات المقارنة بين اثنين والتفضيل بين مجموعة",
+    "patternFormula": "adj-er + than / more + adj + than | the + adj-est / the most + adj | good -> better -> the best",
+    "explanationAr": "للمقارنة بين شيئين نضيف -er للصفة القصيرة مع than (lighter than, cheaper than, bigger)، أو نضع more قبل الصفة الطويلة (more expensive). وللتفضيل بين أكثر من اثنين نستخدم the + -est (the clearest, the heaviest, the brightest). الصفة good شاذة: better في المقارنة و the best في التفضيل.",
+    "explanationEn": "To compare two things, add -er to short adjectives with than (lighter than, cheaper than) or use more before long adjectives (more expensive). For three or more things, use the + -est (the clearest, the heaviest). Good is irregular: better and the best.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "The silver phone is lighter than the black one",
+        "noteAr": "مقارنة بين اثنين بصفة قصيرة + -er + than.",
+        "noteEn": "Short adjective comparative: lighter than."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "more expensive",
+        "noteAr": "صفة طويلة (expensive) فنستخدم more قبلها لا -er.",
+        "noteEn": "Long adjective uses more before it instead of -er."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "the brightest and clearest screen",
+        "noteAr": "تفضيل (the + -est) لمقارنة هاتف بكل المجموعة.",
+        "noteEn": "Superlative form compares one phone against all the others."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "simple phone",
+      "ipa": "/ˈsɪmpəl foʊn/",
+      "meaningEn": "an easy-to-use basic smartphone",
+      "meaningAr": "هاتف بسيط وسهل",
+      "wordType": "noun phrase",
+      "example": "I want a simple phone for reading lessons."
+    },
+    {
+      "chunk": "battery life",
+      "ipa": "/ˈbætəri laɪf/",
+      "meaningEn": "how long a battery works before recharging",
+      "meaningAr": "عمر البطارية",
+      "wordType": "noun phrase",
+      "example": "Strong battery life helps during long trips."
+    },
+    {
+      "chunk": "lasts longer",
+      "ipa": "/læsts ˈlɔːŋɡər/",
+      "meaningEn": "continues working for more hours",
+      "meaningAr": "يدوم وقتاً أطول",
+      "wordType": "verb phrase",
+      "example": "A bigger battery lasts longer between charges."
+    },
+    {
+      "chunk": "helps a lot",
+      "ipa": "/helps ə lɑːt/",
+      "meaningEn": "is very useful",
+      "meaningAr": "يساعد كثيراً",
+      "wordType": "phrase",
+      "example": "Daily practice helps a lot."
+    },
+    {
+      "chunk": "more expensive",
+      "ipa": "/mɔːr ɪkˈspensɪv/",
+      "meaningEn": "costing more money",
+      "meaningAr": "أغلى سعراً",
+      "wordType": "comparative",
+      "example": "Is the black model more expensive?"
+    },
+    {
+      "chunk": "all day",
+      "ipa": "/ɔːl deɪ/",
+      "meaningEn": "throughout the entire daytime",
+      "meaningAr": "طوال اليوم",
+      "wordType": "time phrase",
+      "example": "I carry my phone all day."
+    },
+    {
+      "chunk": "best value",
+      "ipa": "/best ˈvæljuː/",
+      "meaningEn": "highest quality for the price paid",
+      "meaningAr": "أفضل قيمة مقابل السعر",
+      "wordType": "noun phrase",
+      "example": "You picked the best value in the store."
+    },
+    {
+      "chunk": "at the counter",
+      "ipa": "/æt ðə ˈkaʊntər/",
+      "meaningEn": "at the payment desk in a shop",
+      "meaningAr": "عند المحاسب / الكاشير",
+      "wordType": "prepositional phrase",
+      "example": "Let's pay at the counter."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a1-10-q1",
+      "questionEn": "Which phone is lighter between the silver and black models?",
+      "questionAr": "أي هاتف أخف بين الفضي والأسود؟",
+      "options": [
+        "The black phone",
+        "The silver phone",
+        "The blue phone",
+        "Both weigh the same"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال يونس: The silver phone is lighter than the black one.",
+      "explanationEn": "Younes states the silver phone is lighter than the black one."
+    },
+    {
+      "id": "a1-10-q2",
+      "questionEn": "Why does Rami skip the blue phone?",
+      "questionAr": "لماذا لم يختر رامي الهاتف الأزرق؟",
+      "options": [
+        "Its screen is dim",
+        "It is the heaviest model",
+        "It is sold out",
+        "Its battery dies quickly"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الهاتف الأزرق هو الأثقل ورامي يحمل هاتفه طوال اليوم.",
+      "explanationEn": "The blue phone is the heaviest, and Rami carries his phone all day."
+    },
+    {
+      "id": "a1-10-q3",
+      "questionEn": "Which model does Rami choose to buy?",
+      "questionAr": "أي موديل اختار رامي شراءه؟",
+      "options": [
+        "The silver model",
+        "The blue model",
+        "The black model",
+        "None of them"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قال رامي: I'll take the black phone!",
+      "explanationEn": "Rami decides to buy the black phone."
+    },
+    {
+      "id": "a1-10-q4",
+      "questionEn": "Which comparison uses grammar correctly?",
+      "questionAr": "أي جملة مقارنة صحيحة نحوياً؟",
+      "options": [
+        "The silver phone is more lighter than the black one.",
+        "This model is the most cheapest today.",
+        "The blue phone has the clearest screen.",
+        "The black phone is better as the silver one."
+      ],
+      "correctIndex": 2,
+      "explanationAr": "نستخدم the + clearest للتفضيل ولا نجمع بين more و -er.",
+      "explanationEn": "Use the + clearest for superlatives; never combine more and -er.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a1-10-q5",
+      "questionEn": "Choose the right comparative for a long adjective: 'Is this phone ___ than that one?'",
+      "questionAr": "اختر المقارنة الصحيحة لصفة طويلة: 'Is this phone ___ than that one?'",
+      "options": [
+        "expensiver",
+        "more expensive",
+        "most expensive",
+        "the expensive"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الصفة الطويلة expensive تأخذ more في المقارنة بين اثنين.",
+      "explanationEn": "Long adjectives like expensive use more for comparisons.",
+      "testsGrammar": true
+    }
+  ]
+}

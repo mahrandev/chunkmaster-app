@@ -1,0 +1,222 @@
+{
+  "bookId": "heart_of_darkness",
+  "mode": "chapter",
+  "chapters": {
+    "0": [
+      {
+        "id": "heart_of_darkness_ch0_q1",
+        "questionEn": "Where are the men gathered at the beginning of the chapter?",
+        "questionAr": "أين مجتمع الرجال في بداية الفصل؟",
+        "options": [
+          "On a cruising yawl named the Nellie anchored on the Thames",
+          "On a large commercial steamship crossing the Atlantic Ocean",
+          "At a bustling train station in the center of London",
+          "Inside a dark warehouse near the African coastline"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The story opens on the Nellie, a cruising yawl waiting for the turn of the tide on the River Thames.",
+        "explanationAr": "تبدأ القصة على متن السفينة نيللي، وهي قارب شراعي ينتظر تغيير المد على نهر التيمز."
+      },
+      {
+        "id": "heart_of_darkness_ch0_q2",
+        "questionEn": "Which character is described as having sunken cheeks, a yellow complexion, and resembling an idol?",
+        "questionAr": "أي شخصية تم وصفها بأن لها وجنتين غائرتين وبشرة صفراء وتشبه تمثالاً؟",
+        "options": [
+          "The Director of Companies",
+          "The Lawyer",
+          "The Accountant",
+          "Marlow"
+        ],
+        "correctIndex": 3,
+        "explanationEn": "Marlow is sitting cross-legged aft, bearing an ascetic aspect that resembles an idol.",
+        "explanationAr": "جلس مارلو متربعاً في المؤخرة بمظهر زاهد يشبه التمثال."
+      },
+      {
+        "id": "heart_of_darkness_ch0_q3",
+        "questionEn": "What specific item was Marlow waiting for to repair his steamboat?",
+        "questionAr": "ما هو الغرض المحدد الذي كان مارلو ينتظره لإصلاح قاربهم البخاري؟",
+        "options": [
+          "Rivets",
+          "Engine oil",
+          "A new anchor",
+          "Steel plates"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Marlow spent a long time waiting for rivets to arrive so he could repair the steamboat.",
+        "explanationAr": "أمضى مارلو وقتاً طويلاً في انتظار وصول المسامير البرشامية (البرشام) لكي يتمكن من إصلاح القارب البخاري."
+      },
+      {
+        "id": "heart_of_darkness_ch0_q4",
+        "questionEn": "What was the name of the greedy and reckless expedition led by the manager's uncle?",
+        "questionAr": "ما هو اسم الحملة الجشعة والمتهورة التي قادها خال المدير؟",
+        "options": [
+          "The Thames Trading Company",
+          "The Eldorado Exploring Expedition",
+          "The Inner Station Pioneers",
+          "The Ivory Coast Syndicate"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The group of men who arrived without foresight or moral purpose called themselves the Eldorado Exploring Expedition.",
+        "explanationAr": "مجموعة الرجال الذين وصلوا دون استبصار أو هدف أخلاقي أطلقوا على أنفسهم اسم حملة إلдораدو الاستكشافية."
+      },
+      {
+        "id": "heart_of_darkness_ch0_q5",
+        "questionEn": "How does Marlow describe the general talk and behavior of the Eldorado Exploring Expedition?",
+        "questionAr": "كيف يصف مارلو الحديث العام والسلوك الخاص بحملة إلдораدو الاستكشافية؟",
+        "options": [
+          "As noble and scientifically driven",
+          "As highly organized and courageous",
+          "As the talk of sordid buccaneers without moral purpose",
+          "As deeply religious and philosophical"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Marlow states their talk was like that of sordid buccaneers, being greedy without audacity and cruel without courage.",
+        "explanationAr": "يصرح مارلو بأن حديثهم كان كحديث القراصنة الدنئين، حيث اتسموا بالطمع بلا جرأة والقسوة بلا شجاعة."
+      }
+    ],
+    "1": [
+      {
+        "id": "heart_of_darkness_ch1_q1",
+        "questionEn": "What are the manager and his uncle discussing about Kurtz near the steamboat?",
+        "questionAr": "ما الذي يناقشه المدير وعمه بخصوص كورتز بالقرب من القارب البخاري؟",
+        "options": [
+          "Kurtz's plans to return to Europe immediately",
+          "Kurtz's unusual influence and his success in collecting ivory",
+          "The possibility of Kurtz being a secret agent",
+          "Kurtz's request for more supplies and medicine"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The manager and his uncle express frustration and fear regarding the amount of ivory Kurtz is producing and the influence he commands.",
+        "explanationAr": "يعبر المدير وعمه عن إحباطهما وخوفهما فيما يتعلق بكمية العاج التي ينتجها كورتز والنفوذ الذي يتمتع به."
+      },
+      {
+        "id": "heart_of_darkness_ch1_q2",
+        "questionEn": "What surprising action did Kurtz take when he was three hundred miles down the river?",
+        "questionAr": "ما هو التصرف المفاجئ الذي قام به كورتز عندما كان على بعد ثلاثمائة ميل أسفل النهر؟",
+        "options": [
+          "He sold all his ivory to a passing merchant",
+          "He decided to turn back to his remote station alone",
+          "He joined a group of explorers heading to the coast",
+          "He asked the manager to send him more armed guards"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Kurtz unexpectedly decided to abandon his journey toward the coast and return to the wilderness station in a small dugout.",
+        "explanationAr": "قرر كورتز بشكل غير متوقع التخلي عن رحلته نحو الساحل والعودة إلى المحطة النائية في قارب صغير."
+      },
+      {
+        "id": "heart_of_darkness_ch1_q3",
+        "questionEn": "How does the young Russian trader describe his relationship with Kurtz?",
+        "questionAr": "كيف يصف التاجر الروسي الشاب علاقته بكورتز؟",
+        "options": [
+          "He feels that Kurtz has expanded his mind",
+          "He believes Kurtz is a dangerous criminal",
+          "He sees Kurtz as a bitter rival in the ivory trade",
+          "He finds Kurtz to be a man who knows nothing about the wilderness"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The Russian trader speaks with admiration, claiming that Kurtz has significantly expanded his mind through their interactions.",
+        "explanationAr": "يتحدث التاجر الروسي بإعجاب، مدعياً أن كورتز قد وسع مداركه بشكل كبير من خلال تفاعلاتهما."
+      },
+      {
+        "id": "heart_of_darkness_ch1_q4",
+        "questionEn": "What item does the narrator give to the Russian trader that makes him extremely happy?",
+        "questionAr": "ما هو الشيء الذي أعطاه الراوي للتاجر الروسي وجعله سعيداً للغاية؟",
+        "options": [
+          "A map of the Congo River",
+          "A collection of English tobacco",
+          "A book by Towson",
+          "A letter from the Dutch trading house"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The trader reacts ecstatically upon receiving Towson's book, which he thought he had lost.",
+        "explanationAr": "يتفاعل التاجر بحماس شديد عند تلقي كتاب توسون، الذي كان يعتقد أنه فقده."
+      },
+      {
+        "id": "heart_of_darkness_ch1_q5",
+        "questionEn": "Why does the Russian trader claim the local people attacked them?",
+        "questionAr": "لماذا يدعي التاجر الروسي أن السكان المحليين هاجموهم؟",
+        "options": [
+          "They wanted to steal the tobacco",
+          "They were angry about the ivory trade",
+          "They did not want Kurtz to leave the area",
+          "They were trying to rescue the Russian from Kurtz"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The Russian indicates that the local people attacked because they wanted to prevent Kurtz from leaving.",
+        "explanationAr": "يشير الروسي إلى أن السكان المحليين هاجموا لأنهم أرادوا منع كورتز من المغادرة."
+      }
+    ],
+    "2": [
+      {
+        "id": "heart_of_darkness_ch2_q1",
+        "questionEn": "How does Marlow describe the young Russian harlequin's appearance and spirit?",
+        "questionAr": "كيف يصف مارلو مظهر وحماس الشاب الروسي (الهارلكين)؟",
+        "options": [
+          "As a dangerous and calculating criminal hiding in the jungle",
+          "As a pathetic and miserable beggar who regrets his journey",
+          "As a colorful, uncalculating spirit of pure adventure dressed in patches",
+          "As a wealthy merchant who lost his trading goods to the natives"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Marlow compares the patched youth to a mime driven by a pure, uncalculating spirit of adventure.",
+        "explanationAr": "يقارن مارلو الشاب المرقع بممثل صامت مدفوع بروح مغامرة نقية وغير محسوبة."
+      },
+      {
+        "id": "heart_of_darkness_ch2_q2",
+        "questionEn": "According to the young Russian, what did he and Kurtz primarily talk about during their long nights in the forest?",
+        "questionAr": "وفقًا للشاب الروسي، ما الذي تحدث عنه هو وكرتز بشكل أساسي خلال لياليهما الطويلة في الغابة؟",
+        "options": [
+          "They talked about everything, including love and general ideas.",
+          "They plotted a rebellion against the company management.",
+          "They discussed ways to escape the wilderness and return to Europe.",
+          "They argued constantly about ivory collection and trading strategies."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The Russian explains that they talked of everything, including love in a general way, forgetting about sleep.",
+        "explanationAr": "يوضح الشاب الروسي أنهما تحدثا عن كل شيء، بما في ذلك الحب بشكل عام، لدرجة نسيان النوم."
+      },
+      {
+        "id": "heart_of_darkness_ch2_q3",
+        "questionEn": "What did Kurtz's Intended ask Marlow to do regarding Kurtz's final moments?",
+        "questionAr": "ماذا طلبت خطيبة كرتز من مارلو أن يفعله بخصوص اللحظات الأخيرة لكرتز؟",
+        "options": [
+          "To give her all the ivory Kurtz had collected",
+          "To repeat Kurtz's last words so she would have something to live with",
+          "To help her take revenge on the company officials",
+          "To take her deep into the jungle to see where Kurtz died"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The Intended insists that Marlow repeat Kurtz's last words because she wants something to live with.",
+        "explanationAr": "تصر خطيبة كرتز على أن يكرر مارلو كلماتها الأخيرة لأنها تريد شيئاً تعيش به."
+      },
+      {
+        "id": "heart_of_darkness_ch2_q4",
+        "questionEn": "What did Marlow actually tell Kurtz's Intended when she asked for Kurtz's final words?",
+        "questionAr": "ماذا أخبر مارلو خطيبة كرتز فعلياً عندما سألت عن كلمات كرتز الأخيرة؟",
+        "options": [
+          "He told her that Kurtz's last words were 'The horror! The horror!'",
+          "He told her that Kurtz died cursing the wilderness and the company.",
+          "He told her that the last word Kurtz pronounced was her name.",
+          "He told her that Kurtz had gone completely mad before dying."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "To spare her from the dark truth, Marlow lied and told her that Kurtz's last word was her name.",
+        "explanationAr": "لكي جنبها الحقيقة المظلمة، كذب مارلو وأخبرها أن كلمة كرتز الأخيرة كانت اسمها."
+      },
+      {
+        "id": "heart_of_darkness_ch2_q5",
+        "questionEn": "How does the story conclude as Marlow finishes recounting his tale?",
+        "questionAr": "كيف تنتهي القصة عندما ينهي مارلو سرد حكايته؟",
+        "options": [
+          "The ship arrives safely back in a bustling European harbor.",
+          "The Director comments on the tide, and the waterway seems to lead into an immense darkness.",
+          "The listeners cheer and demand another story about Africa.",
+          "Marlow decides to pack his bags and return immediately to the jungle."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The Director mentions the ebb tide, and the waterway under the overcast sky seems to flow into the heart of an immense darkness.",
+        "explanationAr": "يشير المدير إلى المد والجزر، ويبدو المجرى المائي تحت السماء الغائمة وكأنه يتدفق نحو قلب ظلام هائل."
+      }
+    ]
+  }
+}

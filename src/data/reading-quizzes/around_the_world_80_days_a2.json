@@ -1,0 +1,146 @@
+{
+  "bookId": "around_the_world_80_days_a2",
+  "mode": "book",
+  "questions": [
+    {
+      "id": "around_the_world_80_days_a2_q1",
+      "questionEn": "Why did Phileas Fogg make a bet with his friends?",
+      "questionAr": "لماذا قام فيلياس فوغ بالمراهنة مع أصدقائه؟",
+      "options": [
+        "Because he wanted to travel for fun",
+        "Because his friends did not believe he could circle the earth in eighty days",
+        "Because he needed money for his servant",
+        "Because he hated living in London"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Fogg made the bet after his friends laughed at his claim that a traveler could circle the earth in eighty days.",
+      "explanationAr": "قام فوغ بالمراهنة بعد أن ضحك أصدقاؤه من زعمه بأنه يمكن للمسافر الدوران حول الأرض في ثمانين يوماً."
+    },
+    {
+      "id": "around_the_world_80_days_a2_q2",
+      "questionEn": "What was Passepartout’s dream when he started working for Mr. Fogg?",
+      "questionAr": "ماذا كان حلم باسبارتو عندما بدأ العمل لدى السيد فوغ؟",
+      "options": [
+        "To travel around the world",
+        "To work in a circus",
+        "To have a quiet and predictable life",
+        "To become a detective"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Passepartout was tired of the circus and wanted a quiet, predictable life in London.",
+      "explanationAr": "كان باسبارتو متعباً من السيرك وأراد حياة هادئة ومتوقعة في لندن."
+    },
+    {
+      "id": "around_the_world_80_days_a2_q3",
+      "questionEn": "Why did Detective Fix think Phileas Fogg was a bank robber?",
+      "questionAr": "لماذا اعتقد المحقق فيكس أن فيلياس فوغ هو لص البنك؟",
+      "options": [
+        "Because Fogg looked like the thief in the description",
+        "Because Fogg told him he stole money",
+        "Because he saw Fogg steal a bank in India",
+        "Because Fogg had no passport"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "The description of the thief who stole fifty-five thousand pounds matched Phileas Fogg.",
+      "explanationAr": "كان وصف اللص الذي سرق خمسة وخمسين ألف جنيه مطابقاً لمواصفات فيلياس فوغ."
+    },
+    {
+      "id": "around_the_world_80_days_a2_q4",
+      "questionEn": "How did Fogg and his servant travel when the train track ended in India?",
+      "questionAr": "كيف سافر فوغ وخادمه عندما انتهت سكة القطار في الهند؟",
+      "options": [
+        "They walked for fifty miles",
+        "They rode an elephant",
+        "They took a boat",
+        "They stayed in a village"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Fogg bought an elephant named Kiouni to travel through the jungle where the track was missing.",
+      "explanationAr": "اشترى فوغ فيلاً يدعى كيوني للسفر عبر الغابة حيث كانت السكة مفقودة."
+    },
+    {
+      "id": "around_the_world_80_days_a2_q5",
+      "questionEn": "Why did Detective Fix try to keep Passepartout busy in Hong Kong?",
+      "questionAr": "لماذا حاول المحقق فيكس إشغال باسبارتو في هونغ كونغ؟",
+      "options": [
+        "Because he wanted to be friends with him",
+        "Because he wanted to delay Fogg's trip",
+        "Because he wanted to help them catch the ship",
+        "Because he wanted to steal their money"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Fix wanted to slow Fogg down so he could arrest him before they left Hong Kong.",
+      "explanationAr": "أراد فيكس إبطاء رحلة فوغ حتى يتمكن من القبض عليه قبل مغادرتهما هونغ كونغ."
+    },
+    {
+      "id": "around_the_world_80_days_a2_q6",
+      "questionEn": "What goal did Detective Fix and Phileas Fogg eventually share?",
+      "questionAr": "ما هو الهدف الذي تشاركه المحقق فيكس وفيلياس فوغ في النهاية؟",
+      "options": [
+        "To return to England as quickly as possible",
+        "To win the bet together",
+        "To stop the ship from sinking",
+        "To find the real robber in Japan"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "Fix wanted Fogg to return to England so he could legally arrest him on home soil.",
+      "explanationAr": "أراد فيكس عودة فوغ إلى إنجلترا حتى يتمكن من القبض عليه قانونياً على أرض وطنه."
+    },
+    {
+      "id": "around_the_world_80_days_a2_q7",
+      "questionEn": "What did Fogg use as fuel when his ship ran out of coal?",
+      "questionAr": "ماذا استخدم فوغ كوقود عندما نفد الفحم من سفينته؟",
+      "options": [
+        "Old newspapers",
+        "Wooden decks from the ship",
+        "Dried trees from the coast",
+        "Heavy bags of luggage"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Fogg bought the ship's wooden decks and burned them in the furnace to keep the ship moving.",
+      "explanationAr": "اشترى فوغ الأسطح الخشبية للسفينة وأحرقها في الفرن لإبقاء السفينة متحركة."
+    },
+    {
+      "id": "around_the_world_80_days_a2_q8",
+      "questionEn": "Why did Detective Fix apologize to Phileas Fogg in Liverpool?",
+      "questionAr": "لماذا اعتذر المحقق فيكس لفيلياس فوغ في ليفربول؟",
+      "options": [
+        "Because he had arrested the wrong person",
+        "Because he lost their passports",
+        "Because he made them miss the train",
+        "Because he stole the prize money"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "Fix realized the real bank robber had already been caught three days earlier.",
+      "explanationAr": "أدرك فيكس أن لص البنك الحقيقي قد تم القبض عليه بالفعل قبل ثلاثة أيام."
+    },
+    {
+      "id": "around_the_world_80_days_a2_q9",
+      "questionEn": "Why was Fogg confused about the date when he arrived in London?",
+      "questionAr": "لماذا كان فوغ مرتبكاً بشأن التاريخ عند وصوله إلى لندن؟",
+      "options": [
+        "Because he had lost his watch",
+        "Because he did not check his notebook",
+        "Because traveling eastward had given them an extra day",
+        "Because his servant lied to him"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "By traveling eastward toward the sun, they gained a full day in their schedule.",
+      "explanationAr": "من خلال السفر شرقاً باتجاه الشمس، كسبوا يوماً كاملاً في جدول رحلتهم."
+    },
+    {
+      "id": "around_the_world_80_days_a2_q10",
+      "questionEn": "Did Phileas Fogg win his bet?",
+      "questionAr": "هل ربح فيلياس فوغ رهانه؟",
+      "options": [
+        "Yes, he arrived with three seconds to spare",
+        "No, he was one day late",
+        "No, the train station was closed",
+        "Yes, but he spent all his money"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "Fogg successfully returned to the Reform Club just before the eighty-day deadline.",
+      "explanationAr": "عاد فوغ بنجاح إلى نادي الإصلاح قبل الموعد النهائي بثمانين يوماً بثلاث ثوانٍ فقط."
+    }
+  ]
+}

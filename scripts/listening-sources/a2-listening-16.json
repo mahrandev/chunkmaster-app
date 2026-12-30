@@ -1,0 +1,399 @@
+{
+  "id": "a2-listening-16",
+  "level": "A2",
+  "orderInLevel": 16,
+  "titleAr": "جولة في متحف العلوم التفاعلي",
+  "titleEn": "Exploring the Interactive Science Museum",
+  "scenarioAr": "تزور المعلمة ليلى وابنتها الصغيرة مايا والجد حسن متحف العلوم التفاعلي مع المرشد باسل. يتحدثون عن العرض المثير في القبة الفلكية، وكيف شعرت مايا بالحماس أولاً ثم بالتعب قليلاً، وتتعثر في شرح اللوحة الإرشادية المحيّرة قبل أن يشرحها لهم باسل بطريقة ممتعة ومدهشة.",
+  "scenarioEn": "Elementary teacher Layla, her young daughter Maya, and Grandpa Hassan tour an interactive science museum with guide Basel. They compare the exciting planetarium show, Maya's tiredness after walking, and a confusing space-map sign that Basel turns into a surprising hands-on demonstration.",
+  "shortScenarioAr": "تتبادل ليلى والجد حسن والطفلة مايا انطباعاتهم مع المرشد باسل في متحف العلوم.",
+  "shortScenarioEn": "Layla, Grandpa Hassan, and young Maya share reactions with museum guide Basel.",
+  "topicAr": "صفات الشعور (-ed) والمسبّب (-ing)",
+  "shortTopicEn": "Feelings vs. Causes Adjectives",
+  "shortTopicAr": "صفات الشعور والمسبب",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Layla",
+      "roleEn": "Elementary Teacher",
+      "roleAr": "معلمة مرحلة ابتدائية",
+      "voice": "athena",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Maya",
+      "roleEn": "Young Daughter",
+      "roleAr": "الابنة الصغيرة",
+      "voice": "en-US-AnaNeural",
+      "provider": "edge",
+      "ageGroup": "child",
+      "gender": "female",
+      "rate": "-5%"
+    },
+    {
+      "id": "C",
+      "name": "Grandpa Hassan",
+      "roleEn": "Retired Grandfather",
+      "roleAr": "الجد المتقاعد",
+      "voice": "zeus",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    },
+    {
+      "id": "D",
+      "name": "Basel",
+      "roleEn": "Museum Guide",
+      "roleAr": "مرشد المتحف",
+      "voice": "arcas",
+      "provider": "cloudflare",
+      "ageGroup": "young",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a2-16-t1",
+      "speaker": "B",
+      "text": "Mom, I am so excited about the space room! Look at those glowing planets!",
+      "translationAr": "أمي، أنا متحمسة جداً لغرفة الفضاء! انظري إلى تلك الكواكب المتوهجة!"
+    },
+    {
+      "id": "a2-16-t2",
+      "speaker": "A",
+      "text": "I know, sweetheart. This new museum is really exciting for kids and adults.",
+      "translationAr": "أعلم يا حبيبتي. هذا المتحف الجديد مثير حقاً للأطفال والكبار."
+    },
+    {
+      "id": "a2-16-t3",
+      "speaker": "C",
+      "text": "Honestly, I was worried it might be boring, but I'm actually very interested in the rocket model.",
+      "translationAr": "بصراحة، كنت قلقاً أن يكون مملاً، لكنني مهتم جداً بنموذج الصاروخ فعلاً."
+    },
+    {
+      "id": "a2-16-t4",
+      "speaker": "D",
+      "text": "Welcome to the Astronomy Hall! Most visitors find our star show really amazing.",
+      "translationAr": "أهلاً بكم في قاعة الفلك! يجد معظم الزوار عرض النجوم لدينا مدهشاً حقاً."
+    },
+    {
+      "id": "a2-16-t5",
+      "speaker": "B",
+      "text": "Is the show long? I do not want to get bored in the dark.",
+      "translationAr": "هل العرض طويل؟ لا أريد أن أشعر بالملل في الظلام."
+    },
+    {
+      "id": "a2-16-t6",
+      "speaker": "D",
+      "text": "Not at all! It's only fifteen minutes, and the moving stars are never boring.",
+      "translationAr": "على الإطلاق! مدته خمس عشرة دقيقة فقط، والنجوم المتحركة ليست مملة أبداً."
+    },
+    {
+      "id": "a2-16-t7",
+      "speaker": "A",
+      "text": "Wait, Maya—don't touch that screen yet. These map instructions are a bit confusing.",
+      "translationAr": "لحظة يا مايا، لا تلمسي تلك الشاشة بعد. تعليمات الخريطة هذه محيّرة قليلاً."
+    },
+    {
+      "id": "a2-16-t8",
+      "speaker": "C",
+      "text": "Yes, I felt confused too. Why are there two blue buttons side by side?",
+      "translationAr": "نعم، شعرت بالحيرة أيضاً. لماذا يوجد زران أزرقان جنباً إلى جنب؟"
+    },
+    {
+      "id": "a2-16-t9",
+      "speaker": "D",
+      "text": "Good catch! One shows daylight hours, and the other shows night stars. Sorry about the annoying label.",
+      "translationAr": "ملاحظة ممتازة! أحدهما يعرض ساعات النهار، والآخر يعرض نجوم الليل. عذراً على الملصق المزعج."
+    },
+    {
+      "id": "a2-16-t10",
+      "speaker": "B",
+      "text": "Oh, now I understand! I am amazed by how bright Jupiter looks at night.",
+      "translationAr": "أوه، الآن فهمت! أنا مندهشة من شدة سطوع كوكب المشتري في الليل."
+    },
+    {
+      "id": "a2-16-t11",
+      "speaker": "C",
+      "text": "That really is surprising. I never knew it had so many moons!",
+      "translationAr": "هذا مدهش فعلاً. لم أكن أعرف أبداً أنه يملك كل هذه الأقمار!"
+    },
+    {
+      "id": "a2-16-t12",
+      "speaker": "A",
+      "text": "Basel, you're such an interesting guide. My students would love a trip here.",
+      "translationAr": "باسل، أنت مرشد مثير للاهتمام حقاً. سيحب طلابي رحلة إلى هنا."
+    },
+    {
+      "id": "a2-16-t13",
+      "speaker": "D",
+      "text": "Thank you! Next month we'll open the ocean lab, which is even more surprising.",
+      "translationAr": "شكراً لك! الشهر القادم سنفتح مختبر المحيطات، وهو أكثر إدهاشاً."
+    },
+    {
+      "id": "a2-16-t14",
+      "speaker": "B",
+      "text": "Grandpa, are you okay? You look a little tired after all those stairs.",
+      "translationAr": "جدي، هل أنت بخير؟ تبدو متعباً قليلاً بعد كل هذه الدرجات."
+    },
+    {
+      "id": "a2-16-t15",
+      "speaker": "C",
+      "text": "A bit, sweetheart. Three floors of walking is tiring for an old man like me.",
+      "translationAr": "قليلاً يا حبيبتي. المشي في ثلاثة طوابق مُتعب لرجل مسن مثلي."
+    },
+    {
+      "id": "a2-16-t16",
+      "speaker": "A",
+      "text": "Let's sit in the garden café for a short break. Maya looks slightly annoyed at her empty juice box anyway.",
+      "translationAr": "لنجلس في مقهى الحديقة لاستراحة قصيرة. تبدو مايا منزعجة قليلاً من علبة العصير الفارغة على أي حال."
+    },
+    {
+      "id": "a2-16-t17",
+      "speaker": "B",
+      "text": "I am not annoyed anymore. I just feel really surprised that my legs are tired too!",
+      "translationAr": "لم أعد منزعجة بعد الآن. أنا فقط متفاجئة جداً لأن ساقيّ متعبتان أيضاً!"
+    },
+    {
+      "id": "a2-16-t18",
+      "speaker": "C",
+      "text": "And I feel very proud that you asked so many smart questions today.",
+      "translationAr": "وأنا فخور جداً لأنكِ طرحتِ كل هذه الأسئلة الذكية اليوم."
+    },
+    {
+      "id": "a2-16-t19",
+      "speaker": "D",
+      "text": "Wait before you go—here are free family passes for our ocean opening. Have a relaxing rest!",
+      "translationAr": "انتظروا قبل المغادرة، إليكم تذاكر عائلية مجانية لافتتاح قسم المحيطات. أتمنى لكم استراحة مريحة!"
+    },
+    {
+      "id": "a2-16-t20",
+      "speaker": "A",
+      "text": "Oh, how wonderful! We're definitely coming back—this visit was completely unforgettable.",
+      "translationAr": "أوه، ما أروع ذلك! سنعود بالتأكيد، فقد كانت هذه الزيارة لا تُنسى تماماً."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Describe how a person feels versus what causes that feeling.",
+    "roleAr": "تُستخدم لوصف شعور الشخص الداخلي مقابل وصف الشيء الذي يسبب ذلك الشعور.",
+    "topicEn": "-ed vs. -ing Adjectives (Feelings vs. Causes)",
+    "topicAr": "صفات الشعور (-ed) والمسبّب (-ing)",
+    "patternFormula": "Person / feeling = adj-ed (excited, bored, tired, confused, interested, surprised, annoyed) | Cause (thing, event, or person causing a feeling) = adj-ing (exciting, boring, tiring, confusing, interesting, surprising, annoying)",
+    "explanationAr": "القاعدة الذهبية: الصفات المنتهية بـ -ed تصف شعور الإنسان الداخلي: I am excited، وI felt confused، وI am interested in. أما الصفات المنتهية بـ -ing فتصف الشيء أو الموقف أو حتى الشخص الذي يسبّب ذلك الشعور للآخرين: This museum is exciting، وThe instructions are confusing، وYou are an interesting guide. انتبه لعدم الخلط: إذا قلت I am boring فمعناها أنك شخص ممل، والصواب I am bored أي أنا أشعر بالملل.",
+    "explanationEn": "Adjectives ending in -ed describe how a person feels inside: I am excited, I felt confused, and I am interested in the rocket. Adjectives ending in -ing describe the thing, situation, or person that causes the feeling: This museum is exciting, the instructions are confusing, and Basel is an interesting guide. Be careful! Saying I am boring means you make other people bored. Say I am bored to talk about your own feeling.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "I am so excited",
+        "noteAr": "مايا تصف شعورها الداخلي، لذا نستخدم excited (-ed).",
+        "noteEn": "Maya describes her own feeling inside, so we use excited (-ed)."
+      },
+      {
+        "segmentIndex": 1,
+        "highlight": "really exciting",
+        "noteAr": "المتحف هو سبب الإثارة والحماس، لذا نستخدم exciting (-ing).",
+        "noteEn": "The museum causes the feeling, so we use exciting (-ing)."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "I felt confused",
+        "noteAr": "الجد حسن يصف شعوره بالحيرة، لا التعليمات نفسها.",
+        "noteEn": "Grandpa Hassan describes his feeling, not the instructions themselves."
+      },
+      {
+        "segmentIndex": 14,
+        "highlight": "walking is tiring",
+        "noteAr": "المشي هو الذي يسبّب التعب، فنستخدم tiring (-ing).",
+        "noteEn": "Walking is what causes the tiredness, so we use tiring (-ing)."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "glowing planets",
+      "ipa": "/ˈɡloʊɪŋ ˈplænɪts/",
+      "meaningEn": "planets that shine with soft light",
+      "meaningAr": "كواكب متوهجة",
+      "wordType": "noun phrase",
+      "example": "Maya loved looking at the glowing planets."
+    },
+    {
+      "chunk": "rocket model",
+      "ipa": "/ˈrɑːkɪt ˈmɑːdəl/",
+      "meaningEn": "a smaller copy of a space rocket",
+      "meaningAr": "نموذج صاروخ فضائي",
+      "wordType": "noun phrase",
+      "example": "Grandpa was interested in the rocket model."
+    },
+    {
+      "chunk": "star show",
+      "ipa": "/ˈstɑːr ʃoʊ/",
+      "meaningEn": "a short show about stars and space",
+      "meaningAr": "عرض النجوم",
+      "wordType": "noun phrase",
+      "example": "The star show only lasts fifteen minutes."
+    },
+    {
+      "chunk": "side by side",
+      "ipa": "/ˌsaɪd baɪ ˈsaɪd/",
+      "meaningEn": "next to each other",
+      "meaningAr": "جنباً إلى جنب",
+      "wordType": "phrase",
+      "example": "Two blue buttons sit side by side on the screen."
+    },
+    {
+      "chunk": "daylight hours",
+      "ipa": "/ˈdeɪlaɪt ˈaʊərz/",
+      "meaningEn": "the times of day when it is bright outside",
+      "meaningAr": "ساعات النهار",
+      "wordType": "noun phrase",
+      "example": "The left button shows daylight hours."
+    },
+    {
+      "chunk": "good catch",
+      "ipa": "/ɡʊd kætʃ/",
+      "meaningEn": "nice job noticing a mistake or detail",
+      "meaningAr": "ملاحظة ذكية",
+      "wordType": "phrase",
+      "example": "Good catch! That label was confusing."
+    },
+    {
+      "chunk": "ocean lab",
+      "ipa": "/ˈoʊʃən læb/",
+      "meaningEn": "a science area for studying the sea",
+      "meaningAr": "مختبر المحيطات",
+      "wordType": "noun phrase",
+      "example": "The museum will open the ocean lab next month."
+    },
+    {
+      "chunk": "short break",
+      "ipa": "/ʃɔːrt breɪk/",
+      "meaningEn": "a brief rest from walking or working",
+      "meaningAr": "استراحة قصيرة",
+      "wordType": "noun phrase",
+      "example": "Let's take a short break in the café."
+    },
+    {
+      "chunk": "family passes",
+      "ipa": "/ˈfæməli ˈpæsɪz/",
+      "meaningEn": "tickets that let a whole family enter",
+      "meaningAr": "تذاكر عائلية",
+      "wordType": "noun phrase",
+      "example": "Basel gave them free family passes."
+    },
+    {
+      "chunk": "unforgettable",
+      "ipa": "/ˌʌnfərˈɡetəbəl/",
+      "meaningEn": "so good or special that you remember it forever",
+      "meaningAr": "لا يُنسى",
+      "wordType": "adjective",
+      "example": "Our visit to the science museum was unforgettable."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a2-16-q1",
+      "questionEn": "How long is the star show in the Astronomy Hall?",
+      "questionAr": "كم مدة عرض النجوم في قاعة الفلك؟",
+      "options": [
+        "Five minutes",
+        "Fifteen minutes",
+        "Forty-five minutes",
+        "One hour"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال باسل إن مدة عرض النجوم خمس عشرة دقيقة فقط.",
+      "explanationEn": "Basel says the star show lasts only fifteen minutes."
+    },
+    {
+      "id": "a2-16-q2",
+      "questionEn": "Why did Layla and Grandpa Hassan feel confused at the screen?",
+      "questionAr": "لماذا شعرت ليلى والجد حسن بالحيرة أمام الشاشة؟",
+      "options": [
+        "The screen was broken",
+        "The room was completely dark",
+        "Two blue buttons had a confusing label",
+        "Maya turned off the power"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "كان هناك زران أزرقان جنباً إلى جنب مع ملصق وتعليمات محيّرة.",
+      "explanationEn": "There were two blue buttons side by side with confusing instructions and a bad label."
+    },
+    {
+      "id": "a2-16-q3",
+      "questionEn": "Who gives the family free passes at the end of the tour?",
+      "questionAr": "من الذي يعطي العائلة تذاكر مجانية في نهاية الجولة؟",
+      "options": [
+        "Layla",
+        "Grandpa Hassan",
+        "Basel, the museum guide",
+        "Maya"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "أعطاهم مرشد المتحف باسل تذاكر عائلية مجانية لافتتاح مختبر المحيطات.",
+      "explanationEn": "Basel, the museum guide, gives them free family passes for the ocean opening."
+    },
+    {
+      "id": "a2-16-q4",
+      "questionEn": "What does Grandpa Hassan say about walking through three floors?",
+      "questionAr": "ماذا يقول الجد حسن عن المشي عبر ثلاثة طوابق؟",
+      "options": [
+        "It is easy and quick",
+        "It is tiring for him",
+        "It is very boring",
+        "It is too cold"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال الجد حسن إن المشي في ثلاثة طوابق مُتعب لرجل مسن مثله.",
+      "explanationEn": "Grandpa Hassan says three floors of walking is tiring for an old man like him."
+    },
+    {
+      "id": "a2-16-q5",
+      "questionEn": "Complete the sentence: I do not want to get ___ in the dark.",
+      "questionAr": "أكمل الجملة: I do not want to get ___ in the dark.",
+      "options": [
+        "boring",
+        "bored",
+        "bore",
+        "bores"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "المتحدث يتكلم عن شعوره هو، فنستخدم الصفة المنتهية بـ -ed: bored.",
+      "explanationEn": "The speaker is talking about her own feeling, so we use bored (-ed).",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-16-q6",
+      "questionEn": "Which sentence is correct?",
+      "questionAr": "أي جملة صحيحة؟",
+      "options": [
+        "I'm very interesting in the rocket model.",
+        "I'm very interested in the rocket model.",
+        "The rocket model is very interested.",
+        "The museum guide is very interested to listen to."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "نستخدم interested in لشعور الإنسان، وinteresting للشيء أو الشخص المسبّب للاهتمام.",
+      "explanationEn": "Use interested in for a person's feeling, and interesting for what causes interest.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-16-q7",
+      "questionEn": "Choose the right pair: Walking three floors is ___, so Grandpa feels ___.",
+      "questionAr": "اختر الثنائي الصحيح: Walking three floors is ___, so Grandpa feels ___.",
+      "options": [
+        "tired / tiring",
+        "tiring / tired",
+        "tiring / tiring",
+        "tired / tired"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "المشي هو المسبّب (tiring)، والجد هو الشخص الذي يشعر بالتعب (tired).",
+      "explanationEn": "Walking causes the feeling (tiring), and Grandpa feels it (tired).",
+      "testsGrammar": true
+    }
+  ]
+}

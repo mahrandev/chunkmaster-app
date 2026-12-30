@@ -1,0 +1,146 @@
+{
+  "bookId": "juha_funny_tales_a1",
+  "mode": "book",
+  "questions": [
+    {
+      "id": "juha_funny_tales_a1_q1",
+      "questionEn": "Why was Juha looking for his key under the lamp?",
+      "questionAr": "لماذا كان جحا يبحث عن مفتاحه تحت المصباح؟",
+      "options": [
+        "Because he dropped it there",
+        "Because there was more light there",
+        "Because it was near his house",
+        "Because he found it there earlier"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Juha explains that the light is much better under the lamp than in the dark area where he actually dropped it.",
+      "explanationAr": "أوضح جحا أن الضوء أفضل بكثير تحت المصباح من المنطقة المظلمة التي سقط فيها المفتاح فعلياً."
+    },
+    {
+      "id": "juha_funny_tales_a1_q2",
+      "questionEn": "What lesson does Juha teach his son about the donkey?",
+      "questionAr": "ما هو الدرس الذي علمه جحا لابنه حول الحمار؟",
+      "options": [
+        "Donkeys should not be used for riding",
+        "You should always listen to strangers",
+        "You can never please everyone",
+        "The boy should always walk"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Juha tells his son that it is impossible to satisfy everyone's opinions, so he should do what is right.",
+      "explanationAr": "أخبر جحا ابنه أنه من المستحيل إرضاء آراء الجميع، لذلك يجب عليه فعل ما هو صائب."
+    },
+    {
+      "id": "juha_funny_tales_a1_q3",
+      "questionEn": "Why did Kareem accept the tiny pot from Juha?",
+      "questionAr": "لماذا قبل كريم القدر الصغير من جحا؟",
+      "options": [
+        "He wanted to give it to a friend",
+        "He thought it was a magical gift",
+        "He was greedy and liked having more pots",
+        "He felt sorry for Juha"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "The story describes Kareem as a greedy neighbor who was delighted to receive an extra pot.",
+      "explanationAr": "تصف القصة كريم بأنه جار طماع، وكان مسروراً جداً لحصوله على قدر إضافي."
+    },
+    {
+      "id": "juha_funny_tales_a1_q4",
+      "questionEn": "How did Juha pay for the smell of the soup?",
+      "questionAr": "كيف دفع جحا ثمن رائحة الحساء؟",
+      "options": [
+        "With real silver coins",
+        "With a bag of food",
+        "With the sound of coins",
+        "By promising to work"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Juha shook the coins to let the owner hear their sound, matching the 'price' for a smell.",
+      "explanationAr": "هز جحا العملات المعدنية ليسمع صاحب المطعم صوتها، مما يعادل 'ثمن' الرائحة."
+    },
+    {
+      "id": "juha_funny_tales_a1_q5",
+      "questionEn": "What happened when Juha told both farmers they were right?",
+      "questionAr": "ماذا حدث عندما أخبر جحا كلا المزارعين بأنهما على حق؟",
+      "options": [
+        "They started fighting again",
+        "They laughed and fixed the fence",
+        "They left the town angry",
+        "They asked for their money back"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The farmers laughed at the situation and decided to work together to fix the fence.",
+      "explanationAr": "ضحك المزارعان على الموقف وقررا العمل معاً لإصلاح السياج."
+    },
+    {
+      "id": "juha_funny_tales_a1_q6",
+      "questionEn": "Why did Juha change his clothes at the merchant's feast?",
+      "questionAr": "لماذا غير جحا ملابسه في وليمة التاجر؟",
+      "options": [
+        "He felt cold",
+        "The first outfit was dirty",
+        "He wanted to show the merchant that people only care about appearances",
+        "The merchant asked him to wear silk"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Juha realized that he was treated badly in old clothes and well in fine clothes, showing that people judge by appearance.",
+      "explanationAr": "أدرك جحا أنه عومل بسوء في الملابس القديمة وبشكل جيد في الملابس الفاخرة، مما يظهر أن الناس يحكمون على المظاهر."
+    },
+    {
+      "id": "juha_funny_tales_a1_q7",
+      "questionEn": "How did Juha 'kill' the neighbor's pot?",
+      "questionAr": "كيف 'قتل' جحا قدر الجار؟",
+      "options": [
+        "He threw it on the ground",
+        "He said it died during the night",
+        "He lost it in the market",
+        "He gave it to someone else"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Juha used the neighbor's own logic against him by claiming the pot died.",
+      "explanationAr": "استخدم جحا منطق الجار نفسه ضده من خلال الادعاء بأن القدر قد مات."
+    },
+    {
+      "id": "juha_funny_tales_a1_q8",
+      "questionEn": "What was the traveler doing outside the restaurant?",
+      "questionAr": "ماذا كان يفعل المسافر خارج المطعم؟",
+      "options": [
+        "Buying soup",
+        "Cooking his own food",
+        "Holding bread over the steam of the soup",
+        "Asking for money"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "The traveler was holding his dry bread over the steam of the soup to add flavor.",
+      "explanationAr": "كان المسافر يمسك خبزه الجاف فوق بخار الحساء لإضافة النكهة."
+    },
+    {
+      "id": "juha_funny_tales_a1_q9",
+      "questionEn": "Who did Juha's wife agree with?",
+      "questionAr": "من وافقت زوجة جحا في الرأي؟",
+      "options": [
+        "The first farmer",
+        "The second farmer",
+        "Juha",
+        "Nobody"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "When Juha tells his wife she is also right, it reflects his humorous way of solving arguments.",
+      "explanationAr": "عندما أخبر جحا زوجته أنها على حق أيضاً، كان ذلك يعكس طريقته الفكاهية في حل الخلافات."
+    },
+    {
+      "id": "juha_funny_tales_a1_q10",
+      "questionEn": "What did the guests think when Juha fed his coat?",
+      "questionAr": "ماذا ظن الضيوف عندما أطعم جحا معطفه؟",
+      "options": [
+        "They thought he was very wise",
+        "They were surprised",
+        "They were happy for the coat",
+        "They joined him"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The guests were surprised because feeding a coat is a strange and unusual action.",
+      "explanationAr": "تفاجأ الضيوف لأن إطعام المعطف تصرف غريب وغير معتاد."
+    }
+  ]
+}

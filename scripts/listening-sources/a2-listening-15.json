@@ -1,0 +1,376 @@
+{
+  "id": "a2-listening-15",
+  "level": "A2",
+  "orderInLevel": 15,
+  "titleAr": "معاينة شقة مشمسة على الناصية",
+  "titleEn": "Inspecting a Bright Corner Apartment",
+  "scenarioAr": "تعرض المحاسبة منى وزوجها المهندس عادل شقة مشمسة على الناصية مع الوسيط العقاري وليد. تبدو غرفة المعيشة واسعة وجميلة، لكنهما يكتشفان أن المطبخ ضيق جداً وهناك ضوضاء مرورية كثيرة بالخارج. بعد مناقشة السعر ومساحة التخزين، يقارنانها بشقة أصغر في الطابق العلوي أكثر هدوءاً.",
+  "scenarioEn": "Accountant Mona and civil engineer Adel inspect a sunny corner apartment with real estate agent Waleed. The living room looks bright and welcoming, yet they notice the kitchen is too narrow and street traffic is noisy outside. After checking storage and rent, they ask to see a quieter upstairs unit.",
+  "shortScenarioAr": "يعاين عادل ومنى شقة مشمسة على الناصية مع الوسيط العقاري وليد.",
+  "shortScenarioEn": "Mona and Adel inspect a sunny corner apartment with property agent Waleed.",
+  "topicAr": "التعبير عن الزيادة السلبية والكفاية (too / too much / too many / enough / very)",
+  "shortTopicEn": "Too, Enough & Very",
+  "shortTopicAr": "التعبير عن الزيادة والكفاية",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Mona",
+      "roleEn": "Accountant",
+      "roleAr": "محاسبة",
+      "voice": "luna",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Adel",
+      "roleEn": "Civil Engineer",
+      "roleAr": "مهندس مدني",
+      "voice": "apollo",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Waleed",
+      "roleEn": "Real Estate Agent",
+      "roleAr": "وسيط عقاري",
+      "voice": "orion",
+      "provider": "cloudflare",
+      "ageGroup": "senior",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a2-15-t1",
+      "speaker": "C",
+      "text": "Welcome in! As you can see, this corner living room is very bright in the morning.",
+      "translationAr": "أهلاً بكما! كما تريان، غرفة المعيشة على الناصية هذه مشرقة جداً في الصباح."
+    },
+    {
+      "id": "a2-15-t2",
+      "speaker": "A",
+      "text": "Oh, the big windows are very nice, and the room feels warm and comfortable.",
+      "translationAr": "أوه، النوافذ الكبيرة جميلة جداً، والغرفة دافئة ومريحة."
+    },
+    {
+      "id": "a2-15-t3",
+      "speaker": "B",
+      "text": "Let's check the hallway and kitchen next. Is the kitchen big enough for two people?",
+      "translationAr": "لنفحص الممر والمطبخ بعد ذلك. هل المطبخ كبير بما يكفي لشخصين؟"
+    },
+    {
+      "id": "a2-15-t4",
+      "speaker": "A",
+      "text": "Hmm, I'm not sure. It looks too narrow to open the oven door easily.",
+      "translationAr": "همم، لست متأكدة. يبدو ضيقاً أكثر من اللازم لفتح باب الفرن بسهولة."
+    },
+    {
+      "id": "a2-15-t5",
+      "speaker": "C",
+      "text": "It is compact, yes, though there is enough space for a small breakfast table.",
+      "translationAr": "إنه مدمج الحجم، نعم، لكن توجد مساحة كافية لطاولة إفطار صغيرة."
+    },
+    {
+      "id": "a2-15-t6",
+      "speaker": "B",
+      "text": "And look at the cabinets. Do we have enough shelves for all our dishes and pots?",
+      "translationAr": "وانظر إلى الخزائن. هل لدينا رفوف كافية لكل أطباقنا وقدورنا؟"
+    },
+    {
+      "id": "a2-15-t7",
+      "speaker": "A",
+      "text": "Not really. Honestly, I don't think there are enough drawers in here either.",
+      "translationAr": "ليس حقاً. بصراحة، لا أعتقد أن هناك أدراجاً كافية هنا أيضاً."
+    },
+    {
+      "id": "a2-15-t8",
+      "speaker": "B",
+      "text": "Whoa—listen to the window! There are too many trucks passing on this corner.",
+      "translationAr": "يا إلهي، استمع إلى النافذة! هناك شاحنات كثيرة جداً تمر على هذه الناصية."
+    },
+    {
+      "id": "a2-15-t9",
+      "speaker": "A",
+      "text": "You're right. There's too much traffic noise for me to work from home.",
+      "translationAr": "معك حق. هناك ضوضاء مرور أكثر من اللازم بالنسبة لي لأعمل من المنزل."
+    },
+    {
+      "id": "a2-15-t10",
+      "speaker": "C",
+      "text": "Good point. The street gets busy during rush hour, especially around five o'clock.",
+      "translationAr": "ملاحظة جيدة. الشارع يصبح مزدحماً في وقت الذروة، خاصة حول الخامسة."
+    },
+    {
+      "id": "a2-15-t11",
+      "speaker": "A",
+      "text": "And what about the monthly rent? Even if we loved it, is the rent low enough?",
+      "translationAr": "وماذا عن الإيجار الشهري؟ حتى لو أحببناها، هل الإيجار منخفض بما يكفي؟"
+    },
+    {
+      "id": "a2-15-t12",
+      "speaker": "C",
+      "text": "This unit is nine hundred dollars. It is a little expensive for a tight kitchen.",
+      "translationAr": "هذه الوحدة بتسعمائة دولار. إنها غالية قليلاً على مطبخ ضيق."
+    },
+    {
+      "id": "a2-15-t13",
+      "speaker": "B",
+      "text": "Yeah, we'd spend too much money on something that isn't quiet enough for calls.",
+      "translationAr": "نعم، سننفق مالاً أكثر من اللازم على مكان ليس هادئاً بما يكفي للمكالمات."
+    },
+    {
+      "id": "a2-15-t14",
+      "speaker": "C",
+      "text": "Actually, I have another flat upstairs on the fourth floor. It faces the back garden.",
+      "translationAr": "في الحقيقة، لديّ شقة أخرى في الطابق الرابع. إنها تطل على الحديقة الخلفية."
+    },
+    {
+      "id": "a2-15-t15",
+      "speaker": "A",
+      "text": "That sounds very promising! Does it have enough light during the afternoon?",
+      "translationAr": "هذا يبدو واعداً جداً! هل بها إضاءة كافية خلال فترة بعد الظهر؟"
+    },
+    {
+      "id": "a2-15-t16",
+      "speaker": "C",
+      "text": "Yes, plenty of sun, and it isn't too far from the elevator.",
+      "translationAr": "نعم، شمس وفيرة، وليست بعيدة أكثر من اللازم عن المصعد."
+    },
+    {
+      "id": "a2-15-t17",
+      "speaker": "B",
+      "text": "And is it big enough for a home desk in the second bedroom?",
+      "translationAr": "وهل هي كبيرة بما يكفي لوضع مكتب منزلي في غرفة النوم الثانية؟"
+    },
+    {
+      "id": "a2-15-t18",
+      "speaker": "A",
+      "text": "Let's go check it right now before we waste too many minutes on this floor.",
+      "translationAr": "لنذهب لمعاينتها الآن قبل أن نضيع دقائق كثيرة جداً في هذا الطابق."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Describe excess that causes a problem, sufficient amounts, and neutral emphasis.",
+    "roleAr": "تُستخدم لوصف الزيادة المسببة لمشكلة والكفاية والتوكيد الحيادي.",
+    "topicEn": "Too, Too much / Too many, (not) Enough vs. Very",
+    "topicAr": "التعبير عن الزيادة السلبية والكفاية (too / too much / too many / enough / very)",
+    "patternFormula": "very + adj (strong, neutral/positive) | too + adj/adv (+ to + verb) (negative excess) | too many + plural countable | too much + uncountable | adj/adv + enough | enough + noun",
+    "explanationAr": "نستخدم very لتقوية الصفة بشكل إيجابي أو حيادي: very bright، very nice. أما too فتدل على زيادة تسبب مشكلة: too narrow to open the oven، أي أضيق من اللازم. ومع الأسماء نستخدم too many للمعدود الجمع (too many trucks) وtoo much لغير المعدود (too much traffic noise / too much money). أما enough فلها موضعان حاسمان: تأتي بعد الصفة/الظرف (big enough, quiet enough) وقبل الاسم (enough space, enough shelves, enough light).",
+    "explanationEn": "Use very + adjective to mean strongly in a good or neutral way, like very bright and very nice. Use too + adjective to show a problem or more than we want: too narrow to open the oven. Use too many with plural countable nouns (too many trucks) and too much with uncountable nouns (too much noise, too much money). Remember where enough goes: put enough after an adjective (big enough, quiet enough), and put enough before a noun (enough space, enough shelves).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "very nice",
+        "noteAr": "very تُستخدم للتقوية الإيجابية أو الحيادية، وليست بمعنى مشكلة مثل too.",
+        "noteEn": "Very makes an adjective stronger in a positive way, unlike too."
+      },
+      {
+        "segmentIndex": 2,
+        "highlight": "big enough",
+        "noteAr": "كلمة enough تأتي دائماً بعد الصفة (big enough)، لا قبلها.",
+        "noteEn": "Enough always comes after an adjective: big enough, not enough big."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "too many trucks",
+        "noteAr": "نستخدم too many مع الاسم المعدود الجمع trucks.",
+        "noteEn": "Use too many before plural countable nouns like trucks."
+      },
+      {
+        "segmentIndex": 8,
+        "highlight": "too much traffic noise",
+        "noteAr": "نستخدم too much مع الاسم غير المعدود traffic noise.",
+        "noteEn": "Use too much before uncountable nouns like traffic noise."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "corner living room",
+      "ipa": "/ˈkɔːrnər ˈlɪvɪŋ ruːm/",
+      "meaningEn": "a living room at the side corner of a building",
+      "meaningAr": "غرفة معيشة على الناصية",
+      "wordType": "noun phrase",
+      "example": "The corner living room gets light from two sides."
+    },
+    {
+      "chunk": "too narrow",
+      "ipa": "/tuː ˈnæroʊ/",
+      "meaningEn": "not wide enough for comfort",
+      "meaningAr": "ضيق أكثر من اللازم",
+      "wordType": "adjective phrase",
+      "example": "The kitchen is too narrow for two cooks."
+    },
+    {
+      "chunk": "compact",
+      "ipa": "/kəmˈpækt/",
+      "meaningEn": "small but neatly arranged",
+      "meaningAr": "مدمج وصغير ومرتب",
+      "wordType": "adjective",
+      "example": "The apartment is compact but comfortable."
+    },
+    {
+      "chunk": "enough space",
+      "ipa": "/ɪˈnʌf speɪs/",
+      "meaningEn": "as much room as you need",
+      "meaningAr": "مساحة كافية",
+      "wordType": "noun phrase",
+      "example": "Is there enough space for a breakfast table?"
+    },
+    {
+      "chunk": "traffic noise",
+      "ipa": "/ˈtræfɪk nɔɪz/",
+      "meaningEn": "loud sounds made by cars and trucks",
+      "meaningAr": "ضوضاء المرور",
+      "wordType": "noun phrase",
+      "example": "There is too much traffic noise near the window."
+    },
+    {
+      "chunk": "rush hour",
+      "ipa": "/ˈrʌʃ aʊər/",
+      "meaningEn": "the busiest time of day on the roads",
+      "meaningAr": "ساعة الذروة",
+      "wordType": "noun phrase",
+      "example": "The corner gets noisy during rush hour."
+    },
+    {
+      "chunk": "work from home",
+      "ipa": "/wɜːrk frʌm hoʊm/",
+      "meaningEn": "do your job from your house or apartment",
+      "meaningAr": "العمل من المنزل",
+      "wordType": "phrase",
+      "example": "She needs a quiet room to work from home."
+    },
+    {
+      "chunk": "back garden",
+      "ipa": "/bæk ˈɡɑːrdən/",
+      "meaningEn": "a garden behind a building",
+      "meaningAr": "الحديقة الخلفية",
+      "wordType": "noun phrase",
+      "example": "The fourth-floor flat faces the back garden."
+    },
+    {
+      "chunk": "plenty of sun",
+      "ipa": "/ˈplenti əv sʌn/",
+      "meaningEn": "a lot of natural sunlight",
+      "meaningAr": "شمس وفيرة",
+      "wordType": "phrase",
+      "example": "The upstairs rooms get plenty of sun."
+    },
+    {
+      "chunk": "home desk",
+      "ipa": "/hoʊm desk/",
+      "meaningEn": "a work desk placed in your home",
+      "meaningAr": "مكتب منزلي",
+      "wordType": "noun phrase",
+      "example": "We need room for a home desk in the second bedroom."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a2-15-q1",
+      "questionEn": "What do Mona and Adel like about the first apartment?",
+      "questionAr": "ما الذي أعجب منى وعادل في الشقة الأولى؟",
+      "options": [
+        "The quiet back garden",
+        "The bright living room with big windows",
+        "The wide kitchen cabinets",
+        "The low monthly rent"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "أُعجبا بغرفة المعيشة المشرقة ونوافذها الكبيرة المريحة.",
+      "explanationEn": "They like the bright corner living room and its big, nice windows."
+    },
+    {
+      "id": "a2-15-q2",
+      "questionEn": "Which problem do they find inside the kitchen?",
+      "questionAr": "ما المشكلة التي وجداها داخل المطبخ؟",
+      "options": [
+        "There is no oven",
+        "It is too narrow and lacks enough shelves and drawers",
+        "The sink is leaking water",
+        "There is no window"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "لاحظا أن المطبخ ضيق جداً لفتح باب الفرن بسهولة ولا توجد رفوف أو أدراج كافية.",
+      "explanationEn": "They notice the kitchen is too narrow to open the oven easily and lacks enough shelves and drawers."
+    },
+    {
+      "id": "a2-15-q3",
+      "questionEn": "Who mentions the upstairs flat facing the back garden?",
+      "questionAr": "من الذي ذكر الشقة العلوية المطلة على الحديقة الخلفية؟",
+      "options": [
+        "Mona",
+        "Adel",
+        "Waleed, the real estate agent",
+        "A neighbor"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "وليد الوسيط العقاري اقترح الشقة في الطابق الرابع المطلة على الحديقة الخلفية.",
+      "explanationEn": "Waleed, the real estate agent, suggests the fourth-floor flat facing the back garden."
+    },
+    {
+      "id": "a2-15-q4",
+      "questionEn": "What do they decide to do at the end?",
+      "questionAr": "ماذا يقرران أن يفعلا في النهاية؟",
+      "options": [
+        "Sign the lease for the corner flat",
+        "Go inspect the fourth-floor apartment right away",
+        "Meet Waleed next month",
+        "Look for a different neighborhood"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قررا الصعود فوراً لمعاينة الشقة في الطابق الرابع.",
+      "explanationEn": "They decide to go check the upstairs apartment right away."
+    },
+    {
+      "id": "a2-15-q5",
+      "questionEn": "Which sentence uses \"enough\" in the right word order?",
+      "questionAr": "أي جملة تستخدم enough في الترتيب الصحيح؟",
+      "options": [
+        "Is the kitchen enough big for two people?",
+        "Do we have shelves enough for our dishes?",
+        "Is the kitchen big enough for two people?",
+        "There is space enough for a table."
+      ],
+      "correctIndex": 2,
+      "explanationAr": "enough تأتي بعد الصفة (big enough) وقبل الاسم (enough space / enough shelves).",
+      "explanationEn": "Enough comes after an adjective (big enough) and before a noun (enough space).",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-15-q6",
+      "questionEn": "Choose the correct words: There are ___ trucks and ___ traffic noise.",
+      "questionAr": "اختر الكلمات الصحيحة: There are ___ trucks and ___ traffic noise.",
+      "options": [
+        "too much / too many",
+        "too many / too much",
+        "very many / enough much",
+        "too / too many"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "نستخدم too many مع الاسم المعدود الجمع trucks، وtoo much مع الاسم غير المعدود traffic noise.",
+      "explanationEn": "Use too many with plural countable trucks, and too much with uncountable traffic noise.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-15-q7",
+      "questionEn": "Which sentence means the sunny windows are a good thing?",
+      "questionAr": "أي جملة تعني أن النوافذ المشمسة ميزة إيجابية؟",
+      "options": [
+        "The living room is too bright to sit in.",
+        "The living room is very bright and comfortable.",
+        "The living room is not bright enough.",
+        "There is too much light to see."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "very تعطي معنى إيجابياً أو حيادياً، بينما too تعبّر عن زيادة سلبية تسبب مشكلة.",
+      "explanationEn": "Very gives a positive or neutral meaning, while too describes a negative problem.",
+      "testsGrammar": true
+    }
+  ]
+}

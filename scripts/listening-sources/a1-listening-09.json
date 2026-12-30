@@ -1,0 +1,289 @@
+{
+  "id": "a1-listening-09",
+  "level": "A1",
+  "orderInLevel": 9,
+  "titleAr": "خطط السفر والإجازة القادمة",
+  "titleEn": "Weekend & Holiday Plans",
+  "scenarioAr": "يشارك أمين زميلتيه سارة وهناء خطط عائلته لزيارة الأقصر الأسبوع القادم وركوب القطار المسائي وزيارة معبد الكرنك باستخدام صيغة be going to.",
+  "scenarioEn": "Amin shares his family's upcoming Luxor trip plans with coworkers Sara and Hana. They talk about train travel, riverfront hotels, and sightseeing using be going to.",
+  "shortScenarioAr": "يشارك أمين زميلتيه سارة وهناء خطط رحلة عائلته إلى الأقصر.",
+  "shortScenarioEn": "Amin tells Sara and Hana about his family's plans to visit Luxor.",
+  "topicAr": "التعبير عن الخطط المستقبلية بـ be going to",
+  "shortTopicEn": "Be going to",
+  "shortTopicAr": "التعبير عن الخطط المستقبلية",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Amin",
+      "roleEn": "Traveler",
+      "roleAr": "المسافر",
+      "voice": "odysseus",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Sara",
+      "roleEn": "Office Colleague",
+      "roleAr": "زميلة العمل",
+      "voice": "athena",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Hana",
+      "roleEn": "Project Assistant",
+      "roleAr": "مساعدة المشروع",
+      "voice": "aurora",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a1-09-t1",
+      "speaker": "A",
+      "text": "I am so excited! Next Friday, my family is going to travel to Luxor.",
+      "translationAr": "أنا متحمس جداً! يوم الجمعة القادم، ستسافر عائلتي إلى الأقصر."
+    },
+    {
+      "id": "a1-09-t2",
+      "speaker": "B",
+      "text": "Really? That sounds amazing! How are you going to get there?",
+      "translationAr": "حقاً؟ هذا يبدو رائعاً! كيف ستصلون إلى هناك؟"
+    },
+    {
+      "id": "a1-09-t3",
+      "speaker": "C",
+      "text": "Are you going to fly, or take the overnight train?",
+      "translationAr": "هل ستسافرون بالطائرة، أم ستأخذون قطار الليل؟"
+    },
+    {
+      "id": "a1-09-t4",
+      "speaker": "A",
+      "text": "We are going to take the evening train because the seats are comfortable.",
+      "translationAr": "سنأخذ قطار المساء لأن المقاعد مريحة."
+    },
+    {
+      "id": "a1-09-t5",
+      "speaker": "B",
+      "text": "Nice! Are you going to stay at a hotel near the Nile?",
+      "translationAr": "جميل! هل ستقيمون في فندق قريب من النيل؟"
+    },
+    {
+      "id": "a1-09-t6",
+      "speaker": "A",
+      "text": "Yes, we booked a small quiet hotel with a river view.",
+      "translationAr": "نعم، حجزنا فندقاً صغيراً وهادئاً بإطلالة على النهر."
+    },
+    {
+      "id": "a1-09-t7",
+      "speaker": "C",
+      "text": "What are you going to visit on your very first morning there?",
+      "translationAr": "ماذا ستزورون في صباحكم الأول هناك؟"
+    },
+    {
+      "id": "a1-09-t8",
+      "speaker": "A",
+      "text": "We are going to walk around Karnak Temple and take photos early.",
+      "translationAr": "سنتجول حول معبد الكرنك ونلتقط صوراً مبكراً."
+    },
+    {
+      "id": "a1-09-t9",
+      "speaker": "B",
+      "text": "Are you going to carry your big camera bag on the walk?",
+      "translationAr": "هل ستحمل حقيبة كاميرتك الكبيرة أثناء الجولة؟"
+    },
+    {
+      "id": "a1-09-t10",
+      "speaker": "C",
+      "text": "Yes, heavy bags get tiring fast in sunny warm weather!",
+      "translationAr": "نعم، الحقائب الثقيلة تُتعب بسرعة في الجو الدافئ المشمس!"
+    },
+    {
+      "id": "a1-09-t11",
+      "speaker": "B",
+      "text": "I am going to pack light next time I take a holiday too.",
+      "translationAr": "سأحزم أمتعة خفيفة في المرة القادمة التي أسافر فيها أيضاً."
+    },
+    {
+      "id": "a1-09-t12",
+      "speaker": "C",
+      "text": "Smart choice, Amin! Have a safe trip and show us your photos Monday!",
+      "translationAr": "اختيار ذكي يا أمين! رحلة آمنة وأرنا صورك يوم الإثنين!"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Share planned future intentions and arrangements already decided.",
+    "roleAr": "تُستخدم للتعبير عن الخطط والنوايا المستقبلية التي تم الترتيب لها مسبقاً.",
+    "topicEn": "Be going to (Future Plans & Intentions)",
+    "topicAr": "صيغة be going to للخطط والنوايا المستقبلية",
+    "patternFormula": "Subject + am / is / are + going to + base verb | Am / Is / Are + subject + going to + verb?",
+    "explanationAr": "نستخدم am / is / are + going to + الفعل في المصدر للتعبير عن خطة مستقبلية تم الترتيب لها مسبقاً مثل: my family is going to travel و we are going to take the evening train. وفي السؤال نعكس am / is / are قبل الفاعل.",
+    "explanationEn": "Use am, is, or are + going to + base verb for planned future intentions: my family is going to travel, we are going to take the evening train. For questions, move am, is, or are before the subject.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 0,
+        "highlight": "my family is going to travel to Luxor",
+        "noteAr": "my family هنا مفرد لذلك نستخدم is going to.",
+        "noteEn": "My family takes is going to plus the base verb travel."
+      },
+      {
+        "segmentIndex": 3,
+        "highlight": "We are going to take the evening train",
+        "noteAr": "خطة سفر مرتبة مسبقاً باستعمال are going to.",
+        "noteEn": "Planned travel intention using are going to."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "We are going to walk around Karnak Temple",
+        "noteAr": "خطة الصباح الأول في الأقصر.",
+        "noteEn": "Describes their planned first-morning activity in Luxor."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "next Friday",
+      "ipa": "/nekst ˈfraɪdeɪ/",
+      "meaningEn": "on the coming Friday",
+      "meaningAr": "يوم الجمعة القادم",
+      "wordType": "time phrase",
+      "example": "Next Friday, my family is traveling to Luxor."
+    },
+    {
+      "chunk": "evening train",
+      "ipa": "/ˈiːvnɪŋ treɪn/",
+      "meaningEn": "a train leaving in the evening",
+      "meaningAr": "قطار المساء",
+      "wordType": "noun phrase",
+      "example": "We are going to take the evening train."
+    },
+    {
+      "chunk": "river view",
+      "ipa": "/ˈrɪvər vjuː/",
+      "meaningEn": "a window or room looking out at a river",
+      "meaningAr": "إطلالة على النهر",
+      "wordType": "noun phrase",
+      "example": "We booked a quiet hotel with a river view."
+    },
+    {
+      "chunk": "take photos",
+      "ipa": "/teɪk ˈfoʊtoʊz/",
+      "meaningEn": "capture pictures with a camera or phone",
+      "meaningAr": "يلتقط صوراً",
+      "wordType": "verb phrase",
+      "example": "We are going to take photos early."
+    },
+    {
+      "chunk": "heavy bags",
+      "ipa": "/ˈhevi bæɡz/",
+      "meaningEn": "suitcases or backpacks that weigh a lot",
+      "meaningAr": "حقائب ثقيلة",
+      "wordType": "noun phrase",
+      "example": "Heavy bags get tiring fast in sunny weather."
+    },
+    {
+      "chunk": "pack light",
+      "ipa": "/pæk laɪt/",
+      "meaningEn": "bring only a few small items on a trip",
+      "meaningAr": "يحزم أمتعة خفيفة",
+      "wordType": "verb phrase",
+      "example": "I am going to pack light next time."
+    },
+    {
+      "chunk": "smart choice",
+      "ipa": "/smɑːrt tʃɔɪs/",
+      "meaningEn": "a wise and practical decision",
+      "meaningAr": "اختيار ذكي",
+      "wordType": "noun phrase",
+      "example": "Packing light is a smart choice."
+    },
+    {
+      "chunk": "have a safe trip",
+      "ipa": "/hæv ə seɪf trɪp/",
+      "meaningEn": "a friendly wish before someone travels",
+      "meaningAr": "رحلة آمنة",
+      "wordType": "expression",
+      "example": "Have a safe trip and show us your photos!"
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a1-09-q1",
+      "questionEn": "Why does Amin's family choose the evening train?",
+      "questionAr": "لماذا اختارت عائلة أمين قطار المساء؟",
+      "options": [
+        "The tickets are free",
+        "The seats are comfortable",
+        "It arrives in ten minutes",
+        "Sara drives it"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال أمين لأن المقاعد مريحة (the seats are comfortable).",
+      "explanationEn": "Amin says the seats on the evening train are comfortable."
+    },
+    {
+      "id": "a1-09-q2",
+      "questionEn": "What is the family going to visit on their first morning?",
+      "questionAr": "ماذا ستزور العائلة في صباحها الأول؟",
+      "options": [
+        "A local bakery",
+        "Karnak Temple",
+        "The office",
+        "A city park"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال أمين: We are going to walk around Karnak Temple and take photos early.",
+      "explanationEn": "They plan to walk around Karnak Temple and take photos early."
+    },
+    {
+      "id": "a1-09-q3",
+      "questionEn": "What does Sara plan to do on her next holiday?",
+      "questionAr": "ماذا تخطط سارة أن تفعل في إجازتها القادمة؟",
+      "options": [
+        "Carry a big camera bag",
+        "Pack light",
+        "Stay in the office",
+        "Walk to Alexandria"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت سارة: I am going to pack light next time.",
+      "explanationEn": "Sara says she is going to pack light on her next holiday."
+    },
+    {
+      "id": "a1-09-q4",
+      "questionEn": "Which sentence expresses a planned future intention correctly?",
+      "questionAr": "أي جملة تعبّر عن خطة مستقبلية بـ be going to بشكل صحيح؟",
+      "options": [
+        "We going to stay near the river.",
+        "She are going to bring her bag.",
+        "I am going to take photos tomorrow.",
+        "Are you going visit Luxor?"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "الصيغة الصحيحة: am/is/are + going to + الفعل في المصدر.",
+      "explanationEn": "Use am/is/are + going to + base verb: I am going to take.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a1-09-q5",
+      "questionEn": "Complete: 'How ___ you going to get to Luxor?'",
+      "questionAr": "أكمل: 'How ___ you going to get to Luxor?'",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "do"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "الضمير you يأخذ are مع going to.",
+      "explanationEn": "With you, use are: How are you going to get there?",
+      "testsGrammar": true
+    }
+  ]
+}

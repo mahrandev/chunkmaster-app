@@ -1,0 +1,376 @@
+{
+  "id": "b1-listening-20",
+  "level": "B1",
+  "orderInLevel": 20,
+  "titleAr": "تحليل نتائج استبيان رضا العملاء",
+  "titleEn": "Evaluating Customer Survey Results",
+  "scenarioAr": "يناقش محلل البيانات بسام والباحثة ربى ومديرة العمليات السيدة إنغريد نتائج استبيان العملاء للربع الثاني. يفرّقون بين القلة الكافية والقلة النادرة في الردود، ويقارنون أداء كل فرع قبل تعديل خطة الدعم.",
+  "scenarioEn": "Data analyst Bassam, research scientist Ruba, and operations director Mrs. Ingrid analyze quarterly customer survey responses. They contrast encouraging feedback with scarce complaints from rural branches and decide how to improve every branch individually.",
+  "shortScenarioAr": "يحلل بسام وربى وإنغريد نتائج استبيان العملاء لتطوير أداء الفروع.",
+  "shortScenarioEn": "Bassam, Ruba, and Mrs. Ingrid review survey findings to improve branch support.",
+  "topicAr": "إتقان محددات الكمية (few / a few / little / a little / each / every / most of)",
+  "shortTopicEn": "Quantifiers & Determiners",
+  "shortTopicAr": "إتقان محددات الكمية والتمييز",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Bassam",
+      "roleEn": "Data Analyst",
+      "roleAr": "محلل بيانات",
+      "voice": "odysseus",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Ruba",
+      "roleEn": "Research Scientist",
+      "roleAr": "باحثة علمية",
+      "voice": "aurora",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Mrs. Ingrid",
+      "roleEn": "Operations Director",
+      "roleAr": "مديرة عمليات",
+      "voice": "ophelia",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "female"
+    }
+  ],
+  "turns": [
+    {
+      "id": "b1-20-t1",
+      "speaker": "A",
+      "text": "Good afternoon! Most customers finished our new survey under three minutes, which pushed completion rates up.",
+      "translationAr": "مساء الخير! أنهى معظم العملاء استبياننا الجديد في أقل من ثلاث دقائق، مما رفع معدلات الإكمال."
+    },
+    {
+      "id": "b1-20-t2",
+      "speaker": "B",
+      "text": "That's encouraging—and most of the comments about delivery speed are genuinely positive this quarter.",
+      "translationAr": "هذا مشجع—ومعظم التعليقات حول سرعة التوصيل إيجابية حقاً هذا الربع."
+    },
+    {
+      "id": "b1-20-t3",
+      "speaker": "C",
+      "text": "Wait, let's inspect the regional gap. Did we get a few useful replies from our coastal towns?",
+      "translationAr": "انتظرا، لنفحص الفجوة الإقليمية. هل تلقينا بعض الردود المفيدة من بلداتنا الساحلية؟"
+    },
+    {
+      "id": "b1-20-t4",
+      "speaker": "A",
+      "text": "Yes, coastal stores gave us a few detailed suggestions—enough to spot two packaging flaws right away.",
+      "translationAr": "نعم، أعطتنا المتاجر الساحلية بعض المقترحات المفصلة—تكفي لاكتشاف عيبين في التغليف فوراً."
+    },
+    {
+      "id": "b1-20-t5",
+      "speaker": "B",
+      "text": "By contrast, few rural buyers answered at all—literally nine replies—so we lack real data there.",
+      "translationAr": "وعلى النقيض، قلّة ضئيلة من المشترين في الريف أجابوا أصلاً—تسعة ردود فقط—لذا تنقصنا بيانات حقيقية هناك."
+    },
+    {
+      "id": "b1-20-t6",
+      "speaker": "C",
+      "text": "Hmm, that matters. And how much patience do shoppers show when support chats run slow?",
+      "translationAr": "هذا مهم. وما مقدار الصبر الذي يُظهره المتسوقون عندما تتباطأ محادثات الدعم؟"
+    },
+    {
+      "id": "b1-20-t7",
+      "speaker": "A",
+      "text": "Very little patience! Honestly, there is little doubt that wait times over five minutes trigger cancellations.",
+      "translationAr": "صبر قليل جداً! بصراحة، لا يكاد يوجد شك بأن فترات الانتظار التي تتجاوز خمس دقائق تسبب الإلغاءات."
+    },
+    {
+      "id": "b1-20-t8",
+      "speaker": "B",
+      "text": "Still, we still have a little budget left to test instant SMS links for rural shoppers.",
+      "translationAr": "ومع ذلك، ما زال لدينا قليل من الميزانية يكفي لاختبار روابط الرسائل النصية الفورية للمتسوقين بالريف."
+    },
+    {
+      "id": "b1-20-t9",
+      "speaker": "C",
+      "text": "Good! Look at the two top managers—each of them requested simpler return labels for winter coats.",
+      "translationAr": "جيد! انظرا إلى أفضل مديرين—كل واحد منهما طلب ملصقات إرجاع أبسط للمعاطف الشتوية."
+    },
+    {
+      "id": "b1-20-t10",
+      "speaker": "A",
+      "text": "Actually, every branch in the north wants easier QR labels, not just those two stores.",
+      "translationAr": "في الواقع، كل فرع في الشمال يريد ملصقات QR أسهل، وليس هذين المتجرين فقط."
+    },
+    {
+      "id": "b1-20-t11",
+      "speaker": "B",
+      "text": "And none of the twelve survey reviewers noticed any confusion about the pricing page.",
+      "translationAr": "ولم يلاحظ أيٌّ من مراجعي الاستبيان الاثني عشر أي غموض في صفحة الأسعار."
+    },
+    {
+      "id": "b1-20-t12",
+      "speaker": "C",
+      "text": "Wait—neither of the two evening shifts hits our three-minute chat target yet, right?",
+      "translationAr": "انتظرا—ولا واحدة من المناوبتين المسائيتين تحقق هدف الدردشة البالغ ثلاث دقائق بعد، صحيح؟"
+    },
+    {
+      "id": "b1-20-t13",
+      "speaker": "A",
+      "text": "Right! Each shift has its own bottleneck: Monday lacks staff, while Thursday gets double orders.",
+      "translationAr": "صحيح! لكل مناوبة عقبتها الخاصة: الإثنين ينقصه موظفون، بينما يتلقى الخميس طلبات مضاعفة."
+    },
+    {
+      "id": "b1-20-t14",
+      "speaker": "B",
+      "text": "That's why every single employee should get a quick checklist before peak hours start.",
+      "translationAr": "لذلك ينبغي لكل موظف بعينه أن يحصل على قائمة سريعة قبل بدء ساعات الذروة."
+    },
+    {
+      "id": "b1-20-t15",
+      "speaker": "C",
+      "text": "Agreed. Also, let's check if all of the printed box flyers include the QR survey link.",
+      "translationAr": "متفقون. ولنتحقق أيضاً مما إذا كانت جميع المنشورات المطبوعة بالصناديق تتضمن رابط رمز QR للاستبيان."
+    },
+    {
+      "id": "b1-20-t16",
+      "speaker": "A",
+      "text": "Most of them do, except a few old batches left over from January in warehouse two.",
+      "translationAr": "معظمها يتضمنه، باستثناء بعض الدفعات القديمة المتبقية من يناير في المستودع الثاني."
+    },
+    {
+      "id": "b1-20-t17",
+      "speaker": "B",
+      "text": "Nice catch! Every one of those older flyers should be recycled before Friday's shipment.",
+      "translationAr": "ملاحظة ممتازة! يجب إعادة تدوير كل واحد من تلك المنشورات القديمة قبل شحنة الجمعة."
+    },
+    {
+      "id": "b1-20-t18",
+      "speaker": "C",
+      "text": "Brilliant! Send me the updated summary tonight, and each of us will brief one regional lead tomorrow.",
+      "translationAr": "رائع! أرسلا لي الملخص المحدث الليلة، وسيُطلع كلٌّ منا مسؤولاً إقليمياً واحداً غداً."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Show whether a small amount is enough or scarce, distinguish individuals from groups, and pair 'of' correctly.",
+    "roleAr": "تُستخدم للتفريق بين القلة الكافية والنادرة، وبين الفرد والمجموعة، واستخدام of.",
+    "topicEn": "Quantifiers & Determiners Mastery",
+    "topicAr": "إتقان محددات الكمية (few / a few / little / a little / each / every / most of)",
+    "patternFormula": "a few / a little (positive: enough) vs. few / little (negative: almost none) | each (2+, individual, each of) vs. every (3+, group, every one of) | most + noun vs. most of the + noun",
+    "explanationAr": "فروق كمية حاسمة في B1: (1) a few / a little تعني 'قليل لكن يكفي / إيجابي' (a few detailed suggestions / a little budget left)، أما few / little بدون a فتعني 'نادر جداً / لا يكفي / سلبي' (few rural buyers answered / little doubt). (2) each للحديث عن فردين فأكثر كأفراد (each of the two managers / each shift has...) وتقبل of مباشرة، أما every فلثلاثة فأكثر كمجموعة (every branch / every single employee) ولا تقبل every of بل every one of. (3) قبل الاسم العام نحذف of (most customers)، وقبل المعرفة نستخدم of (most of the comments / none of the twelve).",
+    "explanationEn": "Crucial B1 quantifier contrasts: (1) 'a few / a little' is positive (= some, enough), while 'few / little' WITHOUT 'a' is negative (= almost none, not enough). (2) Use 'each' for 2+ seen individually (each shift, each of them) and 'every' for 3+ as a group (every branch, every one of — NEVER 'every of'). (3) Omit 'of' for general nouns (most customers), include 'of' before specific determiners (most of the comments, none of the reviewers).",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 1,
+        "highlight": "most of the comments",
+        "noteAr": "أضفنا of لأننا نشير لمجموعة محددة معرّفة بـ the (مقابل most customers في الجملة الأولى).",
+        "noteEn": "Use 'of' before a specific determiner ('the comments'), unlike general 'most customers'."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "few rural buyers answered",
+        "noteAr": "few بدون a تحمل معنى سلبياً (عدد قليل جداً لا يكفي للتحليل).",
+        "noteEn": "Few without 'a' is negative: almost no rural buyers answered."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "a little budget left",
+        "noteAr": "a little مع اسم غير معدود تعني قليل لكنه كافٍ للاختبار.",
+        "noteEn": "A little + uncountable noun means a small amount that is still enough."
+      },
+      {
+        "segmentIndex": 8,
+        "highlight": "each of them requested",
+        "noteAr": "مع اثنين نستخدم each (وتقبل of مباشرة: each of them)، لا every.",
+        "noteEn": "With two items/people, use each (and 'each of them'), never every."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "completion rates",
+      "ipa": "/kəmˈpliːʃən reɪts/",
+      "meaningEn": "the percentage of people who finish a form or survey",
+      "meaningAr": "معدلات إكمال الاستبيان",
+      "wordType": "noun phrase",
+      "example": "Shorter questions boosted survey completion rates."
+    },
+    {
+      "chunk": "regional gap",
+      "ipa": "/ˈriːdʒənəl ɡæp/",
+      "meaningEn": "a noticeable difference between areas or cities",
+      "meaningAr": "فجوة إقليمية",
+      "wordType": "noun phrase",
+      "example": "They noticed a regional gap in rural replies."
+    },
+    {
+      "chunk": "packaging flaws",
+      "ipa": "/ˈpækɪdʒɪŋ flɔːz/",
+      "meaningEn": "mistakes in boxes or wrapping that damage orders",
+      "meaningAr": "عيوب التغليف",
+      "wordType": "noun phrase",
+      "example": "Coastal stores helped spot two packaging flaws."
+    },
+    {
+      "chunk": "little doubt",
+      "ipa": "/ˈlɪtəl daʊt/",
+      "meaningEn": "almost zero uncertainty; very clearly true",
+      "meaningAr": "لا يكاد يوجد شك",
+      "wordType": "phrase",
+      "example": "There is little doubt that slow chats lose sales."
+    },
+    {
+      "chunk": "return labels",
+      "ipa": "/rɪˈtɜːrn ˈleɪbəlz/",
+      "meaningEn": "printed stickers customers attach to send items back",
+      "meaningAr": "ملصقات الإرجاع",
+      "wordType": "noun phrase",
+      "example": "Managers asked for simpler QR return labels."
+    },
+    {
+      "chunk": "survey reviewers",
+      "ipa": "/ˈsɜːrveɪ rɪˈvjuːərz/",
+      "meaningEn": "staff members who test a survey before sending it out",
+      "meaningAr": "مراجعو الاستبيان",
+      "wordType": "noun phrase",
+      "example": "None of the survey reviewers found pricing confusing."
+    },
+    {
+      "chunk": "chat target",
+      "ipa": "/tʃæt ˈtɑːrɡɪt/",
+      "meaningEn": "the goal response time for online support messages",
+      "meaningAr": "هدف سرعة الدردشة",
+      "wordType": "noun phrase",
+      "example": "Evening shifts missed the three-minute chat target."
+    },
+    {
+      "chunk": "bottleneck",
+      "ipa": "/ˈbɑːtəlnek/",
+      "meaningEn": "a stage that slows down the whole process",
+      "meaningAr": "عنق زجاجة / عقبة معطلة",
+      "wordType": "noun",
+      "example": "Each evening shift has its own bottleneck."
+    },
+    {
+      "chunk": "box flyers",
+      "ipa": "/bɑːks ˈflaɪərz/",
+      "meaningEn": "small printed cards placed inside shipping boxes",
+      "meaningAr": "منشورات داخل الصناديق",
+      "wordType": "noun phrase",
+      "example": "Box flyers carry the QR link for quick feedback."
+    },
+    {
+      "chunk": "regional lead",
+      "ipa": "/ˈriːdʒənəl liːd/",
+      "meaningEn": "the manager responsible for all branches in one area",
+      "meaningAr": "المسؤول الإقليمي",
+      "wordType": "noun phrase",
+      "example": "Each team member will brief one regional lead."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "b1-20-q1",
+      "questionEn": "Why does the team lack reliable data from rural buyers?",
+      "questionAr": "لماذا تفتقر الفريق إلى بيانات موثوقة من المشترين في الريف؟",
+      "options": [
+        "Rural stores closed permanently",
+        "Only nine rural buyers replied to the survey",
+        "The database deleted coastal records",
+        "Rural buyers dislike winter coats"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قالت ربى إن تسعة ردود فقط وصلت من المشترين في الريف مما يضعف حجم البيانات.",
+      "explanationEn": "Ruba explains that literally only nine rural buyers replied, so they lack real data."
+    },
+    {
+      "id": "b1-20-q2",
+      "questionEn": "Who points out that evening chat shifts miss the three-minute target?",
+      "questionAr": "من تشير إلى أن المناوبتين المسائيتين لا تحققان هدف الدردشة البالغ ثلاث دقائق؟",
+      "options": [
+        "Bassam",
+        "Ruba",
+        "Mrs. Ingrid, the operations director",
+        "A regional lead"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "السيدة إنغريد مديرة العمليات هي من سألت مؤكّدة أن أياً من المناوبتين المسائيتين لا تحقق الهدف.",
+      "explanationEn": "Mrs. Ingrid checks that neither of the two evening shifts hits the three-minute target."
+    },
+    {
+      "id": "b1-20-q3",
+      "questionEn": "What triggers customer cancellations during support chats?",
+      "questionAr": "ما الذي يسبب إلغاء الطلبات أثناء محادثات الدعم؟",
+      "options": [
+        "Broken QR links",
+        "Wait times over five minutes",
+        "Unclear pricing pages",
+        "Missing box flyers"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال بسام إن الانتظار لأكثر من خمس دقائق يؤدي إلى إلغاءات.",
+      "explanationEn": "Bassam says wait times over five minutes trigger cancellations."
+    },
+    {
+      "id": "b1-20-q4",
+      "questionEn": "What should happen to the old January flyers in warehouse two?",
+      "questionAr": "ماذا ينبغي فعله بمنشورات يناير القديمة في المستودع الثاني؟",
+      "options": [
+        "Mail them to rural buyers",
+        "Keep them until next year",
+        "Recycle them before Friday's shipment",
+        "Add stickers manually"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "أشارت ربى إلى ضرورة إعادة تدوير المنشورات القديمة قبل شحنة الجمعة.",
+      "explanationEn": "Ruba says every one of those older flyers should be recycled before Friday's shipment."
+    },
+    {
+      "id": "b1-20-q5",
+      "questionEn": "Which sentence means 'almost NO rural buyers replied' (negative)?",
+      "questionAr": "أي جملة تعني 'لم يُجب تقريباً أي مشترين ريفيين' (بمعنى سلبي)؟",
+      "options": [
+        "A few rural buyers replied.",
+        "Few rural buyers replied.",
+        "A little rural buyers replied.",
+        "Most of rural buyers replied."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "few بدون a تعني عدداً ضئيلاً جداً لا يكفي (سلبي)، بعكس a few.",
+      "explanationEn": "Few without 'a' is negative and means almost none.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-20-q6",
+      "questionEn": "Choose the grammatically correct phrase:",
+      "questionAr": "اختر العبارة الصحيحة نحوياً:",
+      "options": [
+        "Every of those older flyers",
+        "Every one of those older flyers",
+        "Every flyers in the store",
+        "Each of flyer in the box"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "لا نكتب every of أبداً؛ الصيغة الصحيحة هي every one of + اسم جمع معرّف.",
+      "explanationEn": "Never say 'every of'—use 'every one of' + plural noun phrase.",
+      "testsGrammar": true
+    },
+    {
+      "id": "b1-20-q7",
+      "questionEn": "Fill in the blank: ___ customers finished the survey quickly, and ___ the comments were positive.",
+      "questionAr": "املأ الفراغ: ___ customers finished the survey quickly, and ___ the comments were positive.",
+      "options": [
+        "Most of / most",
+        "Most / most of",
+        "Most of / most of",
+        "Almost / mostly"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قبل الاسم العام نكتب most بدون of، وقبل المعرّف بـ the نكتب most of.",
+      "explanationEn": "Use 'most' with general nouns and 'most of' before 'the' + noun.",
+      "testsGrammar": true
+    }
+  ]
+}

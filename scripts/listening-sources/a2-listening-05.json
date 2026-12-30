@@ -1,0 +1,376 @@
+{
+  "id": "a2-listening-05",
+  "level": "A2",
+  "orderInLevel": 5,
+  "titleAr": "نصائح وقوانين الوظيفة الجديدة",
+  "titleEn": "Starting a New Office Job",
+  "scenarioAr": "تستقبل منسقة الموارد البشرية هبة والمدير مجدي الموظف الجديد نادر في صباح يومه الأول. يوضحان له القوانين الإلزامية والأمور الممنوعة وما هو اختياري مع نصائح عملية لأسبوعه الأول.",
+  "scenarioEn": "HR coordinator Heba and department director Mr. Magdy welcome new employee Nader on his first morning. They explain mandatory security rules, dress expectations, optional habits, and practical advice using must, mustn't, have to, don't have to, and should.",
+  "shortScenarioAr": "تستعرض هبة ومدير القسم مجدي قوانين المكتب ونصائحه مع نادر.",
+  "shortScenarioEn": "Heba and Mr. Magdy walk new hire Nader through office rules and advice.",
+  "topicAr": "أفعال الإلزام والنصيحة (must / have to / should)",
+  "shortTopicEn": "Modals of Obligation & Advice",
+  "shortTopicAr": "أفعال الإلزام والنصيحة",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Heba",
+      "roleEn": "HR Coordinator",
+      "roleAr": "منسقة الموارد البشرية",
+      "voice": "iris",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Nader",
+      "roleEn": "New Employee",
+      "roleAr": "الموظف الجديد",
+      "voice": "aries",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "male"
+    },
+    {
+      "id": "C",
+      "name": "Mr. Magdy",
+      "roleEn": "Department Director",
+      "roleAr": "مدير القسم",
+      "voice": "jupiter",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a2-05-t1",
+      "speaker": "A",
+      "text": "Welcome to the team, Nader! Let's go over a few office basics on your first morning.",
+      "translationAr": "أهلاً بك في الفريق يا نادر! لنراجع بعض أساسيات المكتب في صباحك الأول."
+    },
+    {
+      "id": "a2-05-t2",
+      "speaker": "B",
+      "text": "Thank you, Heba! Do I have to wear a formal suit here every single day?",
+      "translationAr": "شكراً لكِ يا هبة! هل يجب عليّ ارتداء بدلة رسمية هنا كل يوم؟"
+    },
+    {
+      "id": "a2-05-t3",
+      "speaker": "C",
+      "text": "Not at all! You don't have to wear a suit daily—smart casual is fine unless we meet clients.",
+      "translationAr": "على الإطلاق! لا يلزمك ارتداء بدلة يومياً — الملابس الأنيقة المريحة مقبولة ما لم نقابل عملاء."
+    },
+    {
+      "id": "a2-05-t4",
+      "speaker": "B",
+      "text": "Good to know! What are the strict rules I must follow with my new access badge?",
+      "translationAr": "جيد أن أعرف! ما القوانين الصارمة التي يجب أن أتبعها مع بطاقة الدخول الجديدة؟"
+    },
+    {
+      "id": "a2-05-t5",
+      "speaker": "A",
+      "text": "Security is serious here: you must scan your own badge, and you mustn't lend it to anyone.",
+      "translationAr": "الأمن جاد هنا: يجب أن تمرر بطاقتك الخاصة، ويُمنع منعاً باتاً إعارتها لأي شخص."
+    },
+    {
+      "id": "a2-05-t6",
+      "speaker": "C",
+      "text": "Exactly right. Also, you mustn't write your work password on sticky notes beside your screen.",
+      "translationAr": "صحيح تماماً. وأيضاً، يُمنع كتابة كلمة مرور العمل على أوراق لاصقة بجانب شاشتك."
+    },
+    {
+      "id": "a2-05-t7",
+      "speaker": "B",
+      "text": "Understood! What time do we have to send our daily progress update to the group?",
+      "translationAr": "مفهوم! متى يجب أن نرسل تحديث الإنجاز اليومي إلى المجموعة؟"
+    },
+    {
+      "id": "a2-05-t8",
+      "speaker": "A",
+      "text": "Everyone has to submit a brief three-line summary before four-thirty in the afternoon.",
+      "translationAr": "يجب على الجميع تسليم ملخص مختصر من ثلاثة أسطر قبل الرابعة والنصف عصراً."
+    },
+    {
+      "id": "a2-05-t9",
+      "speaker": "B",
+      "text": "That sounds easy. Do I have to eat in the break room, or can I step outside?",
+      "translationAr": "يبدو ذلك سهلاً. هل يجب أن آكل في غرفة الاستراحة، أم يمكنني الخروج؟"
+    },
+    {
+      "id": "a2-05-t10",
+      "speaker": "C",
+      "text": "You don't have to stay indoors—there's a shady park bench right across the street.",
+      "translationAr": "لا يلزمك البقاء في الداخل — يوجد مقعد حديقة مظلل على الجانب الآخر من الشارع."
+    },
+    {
+      "id": "a2-05-t11",
+      "speaker": "A",
+      "text": "One more note: you shouldn't skip your lunch break, even during a busy week.",
+      "translationAr": "ملاحظة أخرى: لا ينبغي أن تتجاهل استراحة الغداء، حتى خلال أسبوع مزدحم."
+    },
+    {
+      "id": "a2-05-t12",
+      "speaker": "B",
+      "text": "Thank you! Mr. Magdy, do you have any practical advice for my very first week?",
+      "translationAr": "شكراً! أستاذ مجدي، هل لديك أي نصيحة عملية لأسبوعي الأول؟"
+    },
+    {
+      "id": "a2-05-t13",
+      "speaker": "C",
+      "text": "Yes—you should ask questions right away instead of guessing, and write down helpful shortcuts.",
+      "translationAr": "نعم — أنصحك أن تسأل فوراً بدلاً من التخمين، وتدوّن الاختصارات المفيدة."
+    },
+    {
+      "id": "a2-05-t14",
+      "speaker": "A",
+      "text": "And everyone new should shadow a teammate during Tuesday's morning planning call.",
+      "translationAr": "وينبغي لكل موظف جديد أن يرافق زميلاً ويلاحظه أثناء مكالمة تخطيط صباح الثلاثاء."
+    },
+    {
+      "id": "a2-05-t15",
+      "speaker": "B",
+      "text": "Wait—must I prepare slides for tomorrow's meeting, or just listen and take notes?",
+      "translationAr": "لحظة — هل يجب أن أجهز شرائح لاجتماع الغد، أم أستمع وأدوّن ملاحظات فقط؟"
+    },
+    {
+      "id": "a2-05-t16",
+      "speaker": "C",
+      "text": "You don't have to present anything this week; just observe how our projects move forward.",
+      "translationAr": "لا يلزمك تقديم أي عرض هذا الأسبوع؛ فقط راقب كيف تتقدم مشاريعنا."
+    },
+    {
+      "id": "a2-05-t17",
+      "speaker": "A",
+      "text": "I'll show you to your desk now and make sure your laptop charger works cleanly.",
+      "translationAr": "سأريك مكتبك الآن وأتأكد أن شاحن حاسوبك يعمل بشكل جيد."
+    },
+    {
+      "id": "a2-05-t18",
+      "speaker": "B",
+      "text": "Thanks, both of you! Clear rules and honest advice make today feel much calmer.",
+      "translationAr": "شكراً لكما! القوانين الواضحة والنصيحة الصادقة تجعل اليوم أهدأ بكثير."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "State rules, prohibitions, optional actions, and give friendly advice at work.",
+    "roleAr": "تُستخدم لبيان الإلزام والمنع والأفعال الاختيارية وتقديم النصائح الودية.",
+    "topicEn": "Modals of Obligation & Advice (must / mustn't / have to / don't have to / should)",
+    "topicAr": "أفعال الإلزام والمنع والنصيحة (must / mustn't / have to / don't have to / should)",
+    "patternFormula": "must / have to (required) | mustn't (forbidden) | don't / doesn't have to (optional) | should / shouldn't (advice)",
+    "explanationAr": "نستعمل must و have to للأشياء الإلزامية، لكن الفرق الكبير يظهر في النفي: mustn't تعني ممنوع منعاً باتاً (you mustn't lend your badge)، بينما don't/doesn't have to تعني غير إلزامي/اختياري (you don't have to wear a suit daily). أما should و shouldn't فللنصيحة الودية المفيدة فقط.",
+    "explanationEn": "Both must and have to express strong necessity. The key difference appears in the negative: mustn't means strictly forbidden (you mustn't lend your badge), while don't/doesn't have to means optional or unnecessary (you don't have to wear a suit daily). Use should and shouldn't for friendly advice.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 2,
+        "highlight": "You don't have to wear a suit daily",
+        "noteAr": "don't have to تفيد أن الأمر اختياري وليس ممنوعاً.",
+        "noteEn": "Don't have to means optional, not forbidden."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "you mustn't lend it to anyone",
+        "noteAr": "mustn't تفيد المنع الصارم لسبب أمني.",
+        "noteEn": "Mustn't marks a strict security prohibition."
+      },
+      {
+        "segmentIndex": 7,
+        "highlight": "Everyone has to submit a brief three-line summary",
+        "noteAr": "مع Everyone (مفرد) نستعمل has to لا have to.",
+        "noteEn": "Everyone is singular, so use has to instead of have to."
+      },
+      {
+        "segmentIndex": 12,
+        "highlight": "you should ask questions right away",
+        "noteAr": "should لتقديم نصيحة عملية ودية.",
+        "noteEn": "Should gives helpful, friendly advice rather than a strict rule."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "go over",
+      "ipa": "/ɡoʊ ˈoʊvər/",
+      "meaningEn": "review or explain details step by step",
+      "meaningAr": "يستعرض / يراجع مع شخص",
+      "wordType": "phrasal verb",
+      "example": "Let's go over a few office basics."
+    },
+    {
+      "chunk": "smart casual",
+      "ipa": "/smɑːrt ˈkæʒuəl/",
+      "meaningEn": "neat, tidy everyday clothes without a full suit",
+      "meaningAr": "ملابس شبه رسمية أنيقة",
+      "wordType": "noun phrase",
+      "example": "Smart casual is fine unless we meet clients."
+    },
+    {
+      "chunk": "access badge",
+      "ipa": "/ˈækses bædʒ/",
+      "meaningEn": "an ID card used to unlock office doors",
+      "meaningAr": "بطاقة الدخول الإلكترونية",
+      "wordType": "noun phrase",
+      "example": "Never lend your access badge to anyone."
+    },
+    {
+      "chunk": "brief summary",
+      "ipa": "/briːf ˈsʌməri/",
+      "meaningEn": "a short note listing the main points",
+      "meaningAr": "ملخص مختصر",
+      "wordType": "noun phrase",
+      "example": "Submit a brief summary before four-thirty."
+    },
+    {
+      "chunk": "step outside",
+      "ipa": "/step ˌaʊtˈsaɪd/",
+      "meaningEn": "go out of the building for a short time",
+      "meaningAr": "يخرج قليلاً خارج المبنى",
+      "wordType": "verb phrase",
+      "example": "You can step outside during your lunch break."
+    },
+    {
+      "chunk": "lunch break",
+      "ipa": "/lʌntʃ breɪk/",
+      "meaningEn": "midday rest period to eat and recharge",
+      "meaningAr": "استراحة الغداء",
+      "wordType": "noun phrase",
+      "example": "You shouldn't skip your lunch break."
+    },
+    {
+      "chunk": "right away",
+      "ipa": "/raɪt əˈweɪ/",
+      "meaningEn": "immediately, without waiting",
+      "meaningAr": "فوراً / على الفور",
+      "wordType": "adverbial phrase",
+      "example": "Ask questions right away instead of guessing."
+    },
+    {
+      "chunk": "shadow a teammate",
+      "ipa": "/ˈʃædoʊ ə ˈtiːmmeɪt/",
+      "meaningEn": "follow and observe a coworker to learn the job",
+      "meaningAr": "يرافق زميلاً للتعلم منه",
+      "wordType": "verb phrase",
+      "example": "New hires shadow a teammate on Tuesday."
+    },
+    {
+      "chunk": "move forward",
+      "ipa": "/muːv ˈfɔːrwərd/",
+      "meaningEn": "make steady progress on a task or project",
+      "meaningAr": "يتقدم إلى الأمام",
+      "wordType": "phrasal verb",
+      "example": "Observe how our projects move forward."
+    },
+    {
+      "chunk": "honest advice",
+      "ipa": "/ˈɑːnɪst ədˈvaɪs/",
+      "meaningEn": "sincere, practical suggestions meant to help",
+      "meaningAr": "نصيحة صادقة وعملية",
+      "wordType": "collocation",
+      "example": "Clear rules and honest advice help new teammates."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a2-05-q1",
+      "questionEn": "When does Nader need to dress more formally than smart casual?",
+      "questionAr": "متى يحتاج نادر لملابس أكثر رسمية من الكاجوال الأنيق؟",
+      "options": [
+        "When he arrives late",
+        "When they meet clients",
+        "When sending the summary",
+        "Every Friday"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال مدير القسم: smart casual is fine unless we meet clients.",
+      "explanationEn": "Smart casual is allowed except when meeting clients."
+    },
+    {
+      "id": "a2-05-q2",
+      "questionEn": "What are TWO things Nader must NOT do for security?",
+      "questionAr": "ما الأمران الممنوعان على نادر لأسباب أمنية؟",
+      "options": [
+        "Wear a suit or eat outside",
+        "Lend his badge or write his password on sticky notes",
+        "Ask questions or take notes",
+        "Use a laptop or call Heba"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "يُمنع إعارة بطاقة الدخول أو كتابة كلمة المرور على أوراق لاصقة.",
+      "explanationEn": "He mustn't lend his access badge or write his password on sticky notes beside his screen."
+    },
+    {
+      "id": "a2-05-q3",
+      "questionEn": "Does Nader have to prepare slides for tomorrow's meeting?",
+      "questionAr": "هل يلزم نادر تجهيز شرائح لاجتماع الغد؟",
+      "options": [
+        "Yes, ten slides",
+        "No, he only needs to observe this week",
+        "Only if Mr. Magdy leaves",
+        "Yes, before four-thirty"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال مجدي: You don't have to present anything this week; just observe.",
+      "explanationEn": "Mr. Magdy says he doesn't have to present anything during his first week."
+    },
+    {
+      "id": "a2-05-q4",
+      "questionEn": "What friendly advice does Mr. Magdy give Nader?",
+      "questionAr": "ما النصيحة الودية التي قدمها الأستاذ مجدي لنادر؟",
+      "options": [
+        "Guess answers alone",
+        "Skip lunch during busy weeks",
+        "Ask questions right away and write down shortcuts",
+        "Stay indoors all day"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "نصحه أن يسأل فوراً بدلاً من التخمين ويدوّن الاختصارات المفيدة.",
+      "explanationEn": "He advises Nader to ask questions right away instead of guessing and write down shortcuts."
+    },
+    {
+      "id": "a2-05-q5",
+      "questionEn": "Which sentence uses 'don't have to' vs. 'mustn't' accurately?",
+      "questionAr": "أي جملة تفرّق بدقة بين don't have to و mustn't؟",
+      "options": [
+        "You mustn't wear a uniform if it is optional.",
+        "You don't have to come Saturday because attendance is optional.",
+        "You don't have to share passwords—it is strictly forbidden.",
+        "We should to follow every safety rule."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "don't have to تفيد الاختيار وعدم الإلزام، بينما المنع الصارم يتطلب mustn't.",
+      "explanationEn": "Don't have to means optional; mustn't means strictly prohibited.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-05-q6",
+      "questionEn": "Complete the sentence: 'Everyone ___ submit a summary before four-thirty.'",
+      "questionAr": "أكمل الجملة: 'Everyone ___ submit a summary before four-thirty.'",
+      "options": [
+        "have to",
+        "has to",
+        "should to",
+        "musts"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "الضمير Everyone يُعامل مفرداً دائماً لذا يأخذ has to.",
+      "explanationEn": "Everyone takes a singular verb, so use has to.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-05-q7",
+      "questionEn": "Choose the correct advice sentence:",
+      "questionAr": "اختر جملة النصيحة الصحيحة نحوياً:",
+      "options": [
+        "You shouldn't skip your lunch break.",
+        "You shouldn't to skip your lunch break.",
+        "You don't should skip your lunch break.",
+        "You should skipping your lunch break."
+      ],
+      "correctIndex": 0,
+      "explanationAr": "يتبع shouldn't الفعل في المصدر مباشرة بدون to أو -ing.",
+      "explanationEn": "Should/shouldn't is followed directly by the base verb without to.",
+      "testsGrammar": true
+    }
+  ]
+}

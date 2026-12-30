@@ -1,0 +1,396 @@
+{
+  "id": "a2-listening-12",
+  "level": "A2",
+  "orderInLevel": 12,
+  "titleAr": "تركيب رفوف المكتبة الجديدة",
+  "titleEn": "Assembling the New Bookshelves",
+  "scenarioAr": "في شقة عمر ولينا الجديدة، يحاول الأخوان تركيب رفوف مكتبة مفككة، لكن المثقاب معطّل وتظهر مشكلة أخرى: الجار فادي يطرق الباب بسبب الضجيج، ثم يقرر مساعدتهما بأدواته.",
+  "scenarioEn": "In Omar and Lina's new apartment, the brother and sister try to assemble flat-pack bookshelves, but their drill is dead and another problem appears: their neighbor Fady knocks about the noise, then decides to help them with his own tools.",
+  "shortScenarioAr": "يحاول عمر ولينا تركيب رفوف مكتبة بينما يساعدهما الجار فادي بأدواته.",
+  "shortScenarioEn": "Omar and Lina try to assemble bookshelves, and neighbor Fady offers his tools.",
+  "topicAr": "ضمائر الملكية المستقلة والضمائر الانعكاسية",
+  "shortTopicEn": "Possessive & Reflexive Pronouns",
+  "shortTopicAr": "ضمائر الملكية والانعكاسية",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Omar",
+      "roleEn": "Older Brother",
+      "roleAr": "الأخ الأكبر",
+      "voice": "apollo",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "male"
+    },
+    {
+      "id": "B",
+      "name": "Lina",
+      "roleEn": "Younger Sister",
+      "roleAr": "الأخت الصغرى",
+      "voice": "helena",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Fady",
+      "roleEn": "Neighbor",
+      "roleAr": "الجار",
+      "voice": "zeus",
+      "provider": "deepgram",
+      "ageGroup": "senior",
+      "gender": "male"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a2-12-t1",
+      "speaker": "A",
+      "text": "Okay, Lina, these two boxes are ours. Let's open them.",
+      "translationAr": "حسناً يا لينا، هذان الصندوقان لنا. هيا نفتحهما."
+    },
+    {
+      "id": "a2-12-t2",
+      "speaker": "B",
+      "text": "Wait, is this small bag yours? I think the screws are inside.",
+      "translationAr": "لحظة، هل هذه الحقيبة الصغيرة لكِ؟ أعتقد أن البراغي بداخلها."
+    },
+    {
+      "id": "a2-12-t3",
+      "speaker": "A",
+      "text": "No, that bag isn't mine. Mine is the blue one by the door.",
+      "translationAr": "لا، تلك الحقيبة ليست لي. حقيبتي هي الزرقاء عند الباب."
+    },
+    {
+      "id": "a2-12-t4",
+      "speaker": "B",
+      "text": "Found it. Okay, my shelf is the small one, and yours is the tall one.",
+      "translationAr": "وجدتها. حسناً، رفّي هو الصغير، ورفّك هو الطويل."
+    },
+    {
+      "id": "a2-12-t5",
+      "speaker": "A",
+      "text": "Right. I'll start with mine. Can you pass me the hammer?",
+      "translationAr": "صحيح. سأبدأ برفّي. هل يمكنك أن تمرر لي المطرقة؟"
+    },
+    {
+      "id": "a2-12-t6",
+      "speaker": "B",
+      "text": "Here you go. Careful, the head is a little loose.",
+      "translationAr": "تفضل. كن حذراً، رأس المطرقة مرتخٍ قليلاً."
+    },
+    {
+      "id": "a2-12-t7",
+      "speaker": "A",
+      "text": "Ouch! I hit my thumb with it.",
+      "translationAr": "آخ! لقد ضربت إبهامي بها."
+    },
+    {
+      "id": "a2-12-t8",
+      "speaker": "B",
+      "text": "Oh no. Did you hurt yourself badly?",
+      "translationAr": "أوه لا. هل جرحت نفسك بشدة؟"
+    },
+    {
+      "id": "a2-12-t9",
+      "speaker": "A",
+      "text": "I'm fine. I hurt myself a little, but I can still work.",
+      "translationAr": "أنا بخير. جرحت نفسي قليلاً، لكنني ما زلت قادراً على العمل."
+    },
+    {
+      "id": "a2-12-t10",
+      "speaker": "C",
+      "text": "Hello? Sorry to bother you. Is this apartment yours now?",
+      "translationAr": "مرحباً؟ عذراً على الإزعاج. هل هذه الشقة لكم الآن؟"
+    },
+    {
+      "id": "a2-12-t11",
+      "speaker": "B",
+      "text": "Yes, it's ours. We moved in on Friday. I hope the noise isn't a problem.",
+      "translationAr": "نعم، إنها لنا. انتقلنا للسكن يوم الجمعة. أتمنى ألا يكون الضجيج مشكلة."
+    },
+    {
+      "id": "a2-12-t12",
+      "speaker": "C",
+      "text": "Not at all. I'm Fady, from next door. Is that drill on the floor yours?",
+      "translationAr": "على الإطلاق. أنا فادي، من الشقة المجاورة. هل ذلك المثقاب على الأرض لكم؟"
+    },
+    {
+      "id": "a2-12-t13",
+      "speaker": "A",
+      "text": "No, it isn't ours. A friend of ours lent it to us, but the battery is dead.",
+      "translationAr": "لا، ليس لنا. صديق لنا أعارنا إياه، لكن البطارية فارغة."
+    },
+    {
+      "id": "a2-12-t14",
+      "speaker": "C",
+      "text": "I have two drills. The big one is mine, so you can borrow it.",
+      "translationAr": "لدي مثقابان. الكبير لي، فيمكنكم استعارته."
+    },
+    {
+      "id": "a2-12-t15",
+      "speaker": "B",
+      "text": "That's very kind. Did you build your shelves by yourself?",
+      "translationAr": "هذا لطف كبير. هل بنيت رفوفك بنفسك؟"
+    },
+    {
+      "id": "a2-12-t16",
+      "speaker": "C",
+      "text": "Yes, all by myself. It took two days, but I enjoyed it.",
+      "translationAr": "نعم، كلها بنفسي. استغرق الأمر يومين، لكنني استمتعت به."
+    },
+    {
+      "id": "a2-12-t17",
+      "speaker": "A",
+      "text": "We're teaching ourselves from a video, but it's slow.",
+      "translationAr": "نحن نعلّم أنفسنا من فيديو، لكنه بطيء."
+    },
+    {
+      "id": "a2-12-t18",
+      "speaker": "C",
+      "text": "The instructions themselves are confusing. Let's work together. We can help each other.",
+      "translationAr": "التعليمات نفسها مربكة. لنعمل معاً. يمكننا أن نساعد بعضنا بعضاً."
+    },
+    {
+      "id": "a2-12-t19",
+      "speaker": "B",
+      "text": "Deal! Help yourself to tea, Fady. The cups are in that box.",
+      "translationAr": "اتفقنا! تفضل بالشاي يا فادي. الأكواب في ذلك الصندوق."
+    },
+    {
+      "id": "a2-12-t20",
+      "speaker": "C",
+      "text": "Thanks. I'll bring my toolbox, and we can finish the shelves together.",
+      "translationAr": "شكراً. سأحضر صندوق أدواتي، ويمكننا إنهاء الرفوف معاً."
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Show ownership without repeating a noun and refer back to the same person or group.",
+    "roleAr": "تُستخدم للتعبير عن الملكية دون تكرار الاسم وللإشارة إلى نفس الشخص أو المجموعة.",
+    "topicEn": "Possessive Pronouns (mine / yours / his / hers / ours / theirs) & Reflexive Pronouns (myself / yourself / himself / herself / itself / ourselves / yourselves / themselves)",
+    "topicAr": "ضمائر الملكية المستقلة والضمائر الانعكاسية",
+    "patternFormula": "Possessive Pronouns (no noun after): mine / yours / his / hers / ours / theirs | Reflexives: myself / yourself / himself / herself / itself / ourselves / yourselves / themselves | by + reflexive = alone | each other = mutual help",
+    "explanationAr": "ضمائر الملكية المستقلة (mine, yours, his, hers, ours, theirs) تحل محل صفة الملكية + الاسم، فلا نضع اسماً بعدها: نقول That bag is mine ولا نقول That bag is mine bag. لاحظ الفرق بين my shelf (صفة + اسم) و yours (ضمير مستقل بلا اسم). أما الضمائر الانعكاسية (myself, yourself, himself, herself, itself, ourselves, yourselves, themselves) فنستخدمها عندما يكون الفاعل والمفعول نفس الشخص: I hurt myself، و Did you hurt yourself? وعبارة by + ضمير انعكاسي تعني بمفرده دون مساعدة: She built it by herself، بينما each other تعني التبادل بين طرفين أو أكثر: They helped each other. الأخطاء الشائعة: This is mine book، و hisself / theirselves، والخلط بين by themselves و each other.",
+    "explanationEn": "Possessive pronouns show who owns something: mine, yours, his, hers, ours, and theirs. Do not put a noun after them. Say that bag is mine, not that bag is mine bag. Reflexive pronouns are myself, yourself, himself, herself, itself, ourselves, yourselves, and themselves. Use them when the subject and the object are the same person. For example, I hurt myself. The phrase by plus a reflexive pronoun means alone, without help, as in she built it by herself. Use each other when two or more people help one another. Never say hisself or theirselves.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 2,
+        "highlight": "that bag isn't mine ... Mine is the blue one",
+        "noteAr": "ضمير الملكية mine يغني عن تكرار الاسم، ولا نضع بعده اسماً.",
+        "noteEn": "The possessive pronoun mine replaces the noun, and no noun comes after it."
+      },
+      {
+        "segmentIndex": 8,
+        "highlight": "I hurt myself a little",
+        "noteAr": "الفاعل I والمفعول نفس الشخص، لذا نستخدم الضمير الانعكاسي myself.",
+        "noteEn": "The subject I and the object are the same person, so we use the reflexive myself."
+      },
+      {
+        "segmentIndex": 15,
+        "highlight": "all by myself",
+        "noteAr": "عبارة by + myself تعني أنا بمفردي دون مساعدة من أحد.",
+        "noteEn": "The phrase by myself means alone, with no help from anyone."
+      },
+      {
+        "segmentIndex": 17,
+        "highlight": "We can help each other",
+        "noteAr": "each other تعني المساعدة المتبادلة بين طرفين، وليست themselves.",
+        "noteEn": "Each other means mutual help between two people, not themselves."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "flat-pack shelves",
+      "ipa": "/ˌflæt ˈpæk ʃelvz/",
+      "meaningEn": "shelves that come in pieces inside a box",
+      "meaningAr": "رفوف تُشترى مفككة في صندوق",
+      "wordType": "noun phrase",
+      "example": "We bought flat-pack shelves for the new apartment."
+    },
+    {
+      "chunk": "screwdriver",
+      "ipa": "/ˈskruːˌdraɪvər/",
+      "meaningEn": "a tool for turning screws",
+      "meaningAr": "مفك براغي",
+      "wordType": "noun",
+      "example": "Can you pass me the screwdriver, please?"
+    },
+    {
+      "chunk": "the battery is dead",
+      "ipa": "/ðə ˈbætəri ɪz ded/",
+      "meaningEn": "the battery has no power left",
+      "meaningAr": "البطارية فارغة",
+      "wordType": "phrase",
+      "example": "We can't use the drill because the battery is dead."
+    },
+    {
+      "chunk": "borrow",
+      "ipa": "/ˈbɑːroʊ/",
+      "meaningEn": "to use something and return it later",
+      "meaningAr": "يستعير",
+      "wordType": "verb",
+      "example": "You can borrow my drill for the afternoon."
+    },
+    {
+      "chunk": "lend",
+      "ipa": "/lend/",
+      "meaningEn": "to give something to someone for a short time",
+      "meaningAr": "يُعير",
+      "wordType": "verb",
+      "example": "A friend lent us his drill for the weekend."
+    },
+    {
+      "chunk": "move in",
+      "ipa": "/muːv ɪn/",
+      "meaningEn": "to start living in a new home",
+      "meaningAr": "ينتقل للسكن",
+      "wordType": "phrasal verb",
+      "example": "We moved in on Friday morning."
+    },
+    {
+      "chunk": "by myself",
+      "ipa": "/baɪ maɪˈself/",
+      "meaningEn": "alone, without help from anyone",
+      "meaningAr": "بمفردي",
+      "wordType": "phrase",
+      "example": "I built all the shelves by myself."
+    },
+    {
+      "chunk": "each other",
+      "ipa": "/iːtʃ ˈʌðər/",
+      "meaningEn": "one another, in both directions",
+      "meaningAr": "بعضنا بعضاً",
+      "wordType": "pronoun",
+      "example": "The neighbors help each other with heavy boxes."
+    },
+    {
+      "chunk": "help yourself",
+      "ipa": "/help jɔːrˈself/",
+      "meaningEn": "take what you want without waiting",
+      "meaningAr": "تفضل وخُذ ما تريد",
+      "wordType": "phrase",
+      "example": "Help yourself to tea and biscuits."
+    },
+    {
+      "chunk": "instructions",
+      "ipa": "/ɪnˈstrʌkʃənz/",
+      "meaningEn": "the steps that explain how to do something",
+      "meaningAr": "التعليمات",
+      "wordType": "noun",
+      "example": "The instructions are on the first page."
+    },
+    {
+      "chunk": "next door",
+      "ipa": "/ˌnekst ˈdɔːr/",
+      "meaningEn": "in the apartment or house beside yours",
+      "meaningAr": "في الشقة المجاورة",
+      "wordType": "adverb phrase",
+      "example": "Fady lives next door with his son."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a2-12-q1",
+      "questionEn": "Which bag is Omar's?",
+      "questionAr": "أي حقيبة هي حقيبة عمر؟",
+      "options": [
+        "The small bag on the table",
+        "The blue bag by the door",
+        "The bag with the hammer",
+        "Fady's toolbox"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال عمر: Mine is the blue one by the door، ثم وجدتها لينا.",
+      "explanationEn": "Omar says his bag is the blue one by the door, and then Lina finds it."
+    },
+    {
+      "id": "a2-12-q2",
+      "questionEn": "Why can't they use their friend's drill?",
+      "questionAr": "لماذا لا يستطيعون استخدام مثقاب صديقهم؟",
+      "options": [
+        "It is too heavy",
+        "The battery is dead",
+        "It belongs to Fady",
+        "It is in the car"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال عمر إن صديقهم أعارهم المثقاب، لكن البطارية فارغة.",
+      "explanationEn": "Omar says their friend lent them the drill, but the battery is dead."
+    },
+    {
+      "id": "a2-12-q3",
+      "questionEn": "Who lends Omar and Lina a drill?",
+      "questionAr": "من يُعير عمر ولينا مثقاباً؟",
+      "options": [
+        "Their friend",
+        "Fady",
+        "Lina's boss",
+        "The shop assistant"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال فادي: The big one is mine, so you can borrow it.",
+      "explanationEn": "Fady says the big drill is his, so they can borrow it."
+    },
+    {
+      "id": "a2-12-q4",
+      "questionEn": "Which sentence is correct?",
+      "questionAr": "أي جملة صحيحة؟",
+      "options": [
+        "That bag isn't mine book.",
+        "That bag isn't mine.",
+        "That bag isn't my.",
+        "That bag isn't me."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "ضمير الملكية mine يأتي وحده دون اسم بعده، ولا نستخدم my أو me هنا.",
+      "explanationEn": "The possessive pronoun mine stands alone with no noun after it, so my and me are wrong here.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-12-q5",
+      "questionEn": "Complete the sentence: Did you hurt ___ badly?",
+      "questionAr": "أكمل الجملة: Did you hurt ___ badly?",
+      "options": [
+        "you",
+        "your",
+        "yourself",
+        "yours"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "الفاعل you والمفعول نفس الشخص، لذا نستخدم الضمير الانعكاسي yourself.",
+      "explanationEn": "The subject you and the object are the same person, so we use the reflexive pronoun yourself.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-12-q6",
+      "questionEn": "Fady built his shelves ___.",
+      "questionAr": "بنى فادي رفوفه ___.",
+      "options": [
+        "by him",
+        "by himself",
+        "each other",
+        "himself by"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "عبارة by + ضمير انعكاسي تعني بمفرده دون مساعدة: by himself.",
+      "explanationEn": "The phrase by plus a reflexive pronoun means alone with no help: by himself.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a2-12-q7",
+      "questionEn": "What will they do next?",
+      "questionAr": "ماذا سيفعلون بعد ذلك؟",
+      "options": [
+        "Buy a new shelf",
+        "Finish the shelves together",
+        "Call a technician",
+        "Return the drill to the shop"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "قال فادي إنه سيحضر صندوق أدواته، ويمكنهم إنهاء الرفوف معاً بمساعدة بعضهم.",
+      "explanationEn": "Fady says he will bring his toolbox, and they can finish the shelves together by helping each other."
+    }
+  ]
+}

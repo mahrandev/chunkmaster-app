@@ -1,0 +1,146 @@
+{
+  "bookId": "anne_green_gables_a2",
+  "mode": "book",
+  "questions": [
+    {
+      "id": "anne_green_gables_a2_q1",
+      "questionEn": "Why did Matthew and Marilla Cuthbert decide to adopt a child?",
+      "questionAr": "لماذا قرر ماثيو وماريلا كوثبرت تبني طفل؟",
+      "options": [
+        "To help them work on their farm",
+        "To teach them how to read",
+        "Because they wanted a friend for their neighbor",
+        "To give the child a better education"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "They wanted an orphan boy to help Matthew with the chores on the farm.",
+      "explanationAr": "أرادا صبياً يتيماً لمساعدة ماثيو في أعمال المزرعة."
+    },
+    {
+      "id": "anne_green_gables_a2_q2",
+      "questionEn": "How did Marilla feel when she first saw Anne at Green Gables?",
+      "questionAr": "كيف شعرت ماريلا عندما رأت آن لأول مرة في 'جرين جابلز'؟",
+      "options": [
+        "Very happy and excited",
+        "Angry and surprised",
+        "Worried about the weather",
+        "Bored and tired"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Marilla was surprised because she expected a boy, not a girl.",
+      "explanationAr": "كانت ماريلا متفاجئة لأنها توقعت وصول صبي وليس فتاة."
+    },
+    {
+      "id": "anne_green_gables_a2_q3",
+      "questionEn": "Why did Anne get angry at Mrs. Lynde?",
+      "questionAr": "لماذا غضبت آن من السيدة ليند؟",
+      "options": [
+        "Because Mrs. Lynde did not give her cake",
+        "Because Mrs. Lynde told her to leave",
+        "Because Mrs. Lynde insulted her hair color",
+        "Because Mrs. Lynde broke her slate"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Anne got angry because Mrs. Lynde called her hair as red as carrots.",
+      "explanationAr": "غضبت آن لأن السيدة ليند وصفت لون شعرها بأنه أحمر كالجزر."
+    },
+    {
+      "id": "anne_green_gables_a2_q4",
+      "questionEn": "What did Anne and Diana want to be to each other?",
+      "questionAr": "ماذا أرادت آن وديانا أن تكونا لبعضهما البعض؟",
+      "options": [
+        "Sisters",
+        "School teachers",
+        "Enemies",
+        "Bosom friends"
+      ],
+      "correctIndex": 3,
+      "explanationEn": "Anne wanted to find a true 'bosom friend' who shared her dreams.",
+      "explanationAr": "أرادت آن أن تجد 'صديقة مقربة' تشاركها أحلامها."
+    },
+    {
+      "id": "anne_green_gables_a2_q5",
+      "questionEn": "Why did Anne and Gilbert Blythe stop speaking to each other?",
+      "questionAr": "لماذا توقفت آن وجيلبرت بليث عن التحدث مع بعضهما البعض؟",
+      "options": [
+        "Gilbert made fun of her at school",
+        "They fought over a book",
+        "Gilbert was mean to Marilla",
+        "Anne did not like his clothes"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "Gilbert teased Anne at school, which made her very angry.",
+      "explanationAr": "سخر جيلبرت من آن في المدرسة، مما جعلها تغضب كثيراً."
+    },
+    {
+      "id": "anne_green_gables_a2_q6",
+      "questionEn": "What happened during the raspberry cordial party?",
+      "questionAr": "ماذا حدث أثناء حفلة 'شراب التوت'؟",
+      "options": [
+        "Anne broke the teacups",
+        "Diana accidentally drank a different liquid",
+        "Marilla joined the party early",
+        "The kitchen floor caught fire"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Anne gave Diana the wrong drink by mistake, thinking it was cordial.",
+      "explanationAr": "قدمت آن لديانا المشروب الخاطئ بالخطأ، ظناً منها أنه شراب التوت."
+    },
+    {
+      "id": "anne_green_gables_a2_q7",
+      "questionEn": "What gift did Matthew give Anne for Christmas?",
+      "questionAr": "ما هي الهدية التي قدمها ماثيو لآن في عيد الميلاد؟",
+      "options": [
+        "A new slate",
+        "A red hat",
+        "A dress with puffed sleeves",
+        "A book of poems"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Matthew surprised Anne with a dress that had beautiful puffed sleeves.",
+      "explanationAr": "فاجأ ماثيو آن بفستان يحتوي على أكمام منفوخة جميلة."
+    },
+    {
+      "id": "anne_green_gables_a2_q8",
+      "questionEn": "What big award did Anne win at the end of her academy studies?",
+      "questionAr": "ما هي الجائزة الكبرى التي فازت بها آن في نهاية دراستها في الأكاديمية؟",
+      "options": [
+        "The Avery Scholarship",
+        "The school medal",
+        "A trip to Europe",
+        "A new house"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "Anne won the Avery Scholarship for her high marks in literature.",
+      "explanationAr": "فازت آن بمنحة 'أيفري' الدراسية بسبب درجاتها العالية في الأدب."
+    },
+    {
+      "id": "anne_green_gables_a2_q9",
+      "questionEn": "Why did Anne decide to stay at Green Gables instead of going to university?",
+      "questionAr": "لماذا قررت آن البقاء في 'جرين جابلز' بدلاً من الذهاب إلى الجامعة؟",
+      "options": [
+        "She didn't like Charlottetown",
+        "She wanted to marry Gilbert",
+        "She wanted to support Marilla",
+        "She failed her final exam"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "After Matthew died, Anne stayed to help Marilla save the farm.",
+      "explanationAr": "بعد وفاة ماثيو، بقيت آن لمساعدة ماريلا في إنقاذ المزرعة."
+    },
+    {
+      "id": "anne_green_gables_a2_q10",
+      "questionEn": "What happened to the relationship between Anne and Gilbert at the end?",
+      "questionAr": "ماذا حدث للعلاقة بين آن وجيلبرت في النهاية؟",
+      "options": [
+        "They decided to move away",
+        "They became good friends",
+        "They stopped talking forever",
+        "They opened a shop together"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Gilbert helped Anne, and they finally became close friends.",
+      "explanationAr": "ساعد جيلبرت آن، وأصبحا أخيراً صديقين مقربين."
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "bookId": "sherlock_holmes",
+  "mode": "book",
+  "questions": [
+    {
+      "id": "sherlock_holmes_q1",
+      "questionEn": "What city does Sherlock Holmes live in?",
+      "questionAr": "في أي مدينة يعيش شيرلوك هولمز؟",
+      "options": [
+        "Paris",
+        "London",
+        "New York",
+        "Berlin"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The text states that Sherlock Holmes lives in London.",
+      "explanationAr": "تنص القصة على أن شيرلوك هولمز يعيش في لندن."
+    },
+    {
+      "id": "sherlock_holmes_q2",
+      "questionEn": "What two items did Holmes have on a cold December morning?",
+      "questionAr": "ما هما الشيئان اللذان كانا مع هولمز في صباح ديسبر بارد؟",
+      "options": [
+        "A strange hat and a dead goose",
+        "A stolen gem and a blue stone",
+        "A letter and a map",
+        "An umbrella and a bag"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "Holmes called the narrator with a strange hat and a dead goose.",
+      "explanationAr": "اتصل هولمز بالراوي ومعه قبعة غريبة وزاوة ميتة."
+    },
+    {
+      "id": "sherlock_holmes_q3",
+      "questionEn": "Who found the beautiful blue stone inside the goose?",
+      "questionAr": "من وجد الحجر الأزرق الجميل داخل الأوزة؟",
+      "options": [
+        "Sherlock Holmes",
+        "Henry Baker",
+        "Mr. Peterson",
+        "James Ryder"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Mr. Peterson found a beautiful blue stone inside the goose.",
+      "explanationAr": "وجد السيد بيترسون حجرًا أزرق جميلاً داخل الأوزة."
+    },
+    {
+      "id": "sherlock_holmes_q4",
+      "questionEn": "To whom did the famous Blue Carbuncle belong?",
+      "questionAr": "إلى من كان ينتمي حجر الكاربونكل الأزرق الشهير؟",
+      "options": [
+        "The Countess of Morcar",
+        "John Horner",
+        "Henry Baker",
+        "Mr. Windigate"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "The text mentions the stone belonged to the Countess of Morcar.",
+      "explanationAr": "تذكر القصة أن الحجر كان يخص كونتيسة موركار."
+    },
+    {
+      "id": "sherlock_holmes_q5",
+      "questionEn": "Who was arrested by the police for stealing the gem?",
+      "questionAr": "من ألقت الشرطة القبض عليه بتهمة سرقة الجوهرة؟",
+      "options": [
+        "James Ryder",
+        "John Horner",
+        "Henry Baker",
+        "Mr. Peterson"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "The police arrested a poor plumber named John Horner.",
+      "explanationAr": "ألقت الشرطة القبض على سباك فقير يدعى جون هورنر."
+    },
+    {
+      "id": "sherlock_holmes_q6",
+      "questionEn": "How did Holmes plan to find the man who lost the goose?",
+      "questionAr": "كيف خطط هولمز للعثور على الرجل الذي فقد الأوزة؟",
+      "options": [
+        "By asking the police",
+        "By searching the hotel",
+        "By writing an advertisement in the newspapers",
+        "By going to Covent Garden"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Holmes said they must write an advertisement in the newspapers.",
+      "explanationAr": "قال هولمز إنه يجب عليهم كتابة إعلان في الصحف."
+    },
+    {
+      "id": "sherlock_holmes_q7",
+      "questionEn": "What did Holmes give to Henry Baker when he came to the house?",
+      "questionAr": "ماذا أعطى هولمز لهنري بيكر عندما جاء إلى المنزل؟",
+      "options": [
+        "A blue stone",
+        "A new goose",
+        "Some money",
+        "A strange hat"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Holmes gave Baker a new goose, and Baker was happy.",
+      "explanationAr": "أعطى هولمز لبيكر أوزة جديدة، وكان بيكر سعيداً."
+    },
+    {
+      "id": "sherlock_holmes_q8",
+      "questionEn": "Where did Henry Baker buy his goose?",
+      "questionAr": "من أين اشترى هنري بيكر أوزته؟",
+      "options": [
+        "Covent Garden",
+        "A hotel in London",
+        "The Alpha Inn",
+        "From the plumber"
+      ],
+      "correctIndex": 2,
+      "explanationEn": "Baker replied that he bought it from Mr. Windigate at the Alpha Inn.",
+      "explanationAr": "أجاب بيكر أنه اشتراها من السيد وينديغيت في حانة ألفا."
+    },
+    {
+      "id": "sherlock_holmes_q9",
+      "questionEn": "Who was the real thief of the Blue Carbuncle?",
+      "questionAr": "من هو اللص الحقيقي لكاربونكل الأزرق؟",
+      "options": [
+        "James Ryder",
+        "John Horner",
+        "Henry Baker",
+        "Mr. Windigate"
+      ],
+      "correctIndex": 0,
+      "explanationEn": "James Ryder confessed to stealing the gem.",
+      "explanationAr": "اعترف جيمس رايدر بسرقة الجوهرة."
+    },
+    {
+      "id": "sherlock_holmes_q10",
+      "questionEn": "Why did Holmes let the real thief go free?",
+      "questionAr": "لماذا ترك هولمز اللص الحقيقي يذهب حراً؟",
+      "options": [
+        "Because he returned the money",
+        "Because it was Christmas",
+        "Because John Horner helped him",
+        "Because he could not prove the crime"
+      ],
+      "correctIndex": 1,
+      "explanationEn": "Holmes let him go because it was Christmas.",
+      "explanationAr": "ترك هولمز اللص يذهب لأنه كان عيد الميلاد."
+    }
+  ]
+}

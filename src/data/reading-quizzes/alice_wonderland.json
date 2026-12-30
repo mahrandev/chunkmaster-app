@@ -1,0 +1,870 @@
+{
+  "bookId": "alice_wonderland",
+  "mode": "chapter",
+  "chapters": {
+    "0": [
+      {
+        "id": "alice_wonderland_ch0_q1",
+        "questionEn": "Why did Alice feel bored while sitting on the bank with her sister?",
+        "questionAr": "لماذا شعرت أليس بالملل أثناء جلوسها على الضفة مع أختها؟",
+        "options": [
+          "The weather was too cold and rainy.",
+          "Her sister would not let her play outside.",
+          "The book her sister was reading had no pictures or conversations.",
+          "She had lost her favorite toy."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Alice was bored because her sister's book lacked pictures and conversations.",
+        "explanationAr": "شعرت أليس بالملل لأن كتاب أختها كان يفتقر إلى الصور والمحادثات."
+      },
+      {
+        "id": "alice_wonderland_ch0_q2",
+        "questionEn": "What unusual thing did the White Rabbit do that made Alice run after it?",
+        "questionAr": "ما الذي فعله الأرنب الأبيض غير العادي والذي جعل أليس ترتجف وتجري خلفه؟",
+        "options": [
+          "It took a watch out of its waistcoat-pocket.",
+          "It spoke in perfect human French.",
+          "It flew up into the sky like a bird.",
+          "It changed its color from white to blue."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Alice started running after the rabbit when she saw it take a watch out of its waistcoat-pocket.",
+        "explanationAr": "بدأت أليس تجري خلف الأرنب عندما رأته يخرج ساعة من جيب صدريته."
+      },
+      {
+        "id": "alice_wonderland_ch0_q3",
+        "questionEn": "What was inside the jar labeled 'ORANGE MARMALADE' that Alice picked up during her fall?",
+        "questionAr": "ماذا كان داخل الجرة المكتوب عليها 'مربى البرتقال' التي أخذتها أليس أثناء سقوطها؟",
+        "options": [
+          "Delicious orange marmalade",
+          "Nothing, it was completely empty",
+          "Honey and water",
+          "A small golden key"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "To her great disappointment, the jar labeled 'ORANGE MARMALADE' was empty.",
+        "explanationAr": "لخيبة أملها الكبيرة، كانت الجرة التي تحمل ملصق 'مربى البرتقال' فارغة."
+      },
+      {
+        "id": "alice_wonderland_ch0_q4",
+        "questionEn": "How tall did Alice become after drinking from the bottle?",
+        "questionAr": "كم أصبح طول أليس بعد أن شربت من الزجاجة؟",
+        "options": [
+          "Nine feet tall",
+          "Two meters tall",
+          "Ten inches high",
+          "Exactly one foot high"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "After drinking from the bottle, Alice shrank until she was only ten inches high.",
+        "explanationAr": "بعد الشرب من الزجاجة، تقلصت أليس حتى أصبح طولها عشر بوصات فقط."
+      },
+      {
+        "id": "alice_wonderland_ch0_q5",
+        "questionEn": "Why couldn't Alice reach the little golden key on the glass table?",
+        "questionAr": "لماذا لم تستطيع أليس الوصول إلى المفتاح الذهبي الصغير على الطاولة الزجاجية؟",
+        "options": [
+          "The table legs were too slippery to climb.",
+          "The key vanished into thin air.",
+          "The table was guarded by the White Rabbit.",
+          "She grew too tall to reach down."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Alice tried to climb up one of the legs of the table, but it was too slippery.",
+        "explanationAr": "حاولت أليس تسلق إحدى أرجل الطاولة، لكنها كانت زلقة للغاية."
+      }
+    ],
+    "1": [
+      {
+        "id": "alice_wonderland_ch1_q1",
+        "questionEn": "Why does Alice plan to send a new pair of boots to her own feet every Christmas?",
+        "questionAr": "لماذا تخطط أليس لإرسال زوج جديد من الأحذية لقدميها في كل عيد ميلاد؟",
+        "options": [
+          "Because she is growing so tall that her feet are too far away",
+          "Because the hall is flooded with freezing cold water",
+          "Because she wants to thank them for running fast",
+          "Because the White Rabbit gave her special winter boots"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Alice thinks her feet are getting so far away as she grows that she will not be able to put shoes on them herself.",
+        "explanationAr": "تعتقد أليس أن قدميها تبتعدان كثيراً مع زيادة طولها لدرجة أنها لن تتمكن من إلباسهما الأحذية بنفسها."
+      },
+      {
+        "id": "alice_wonderland_ch1_q2",
+        "questionEn": "What does the White Rabbit drop when Alice speaks to him?",
+        "questionAr": "ماذا أسقط الأرنب الأبيض عندما تحدثت إليه أليس؟",
+        "options": [
+          "His pocket watch and a golden key",
+          "A pair of white kid gloves and a fan",
+          "A letter for the Duchess and a mirror",
+          "His umbrella and a small bottle of juice"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "When Alice speaks timidly to the White Rabbit, he gets startled and drops his white kid gloves and fan.",
+        "explanationAr": "عندما تحدثت أليس بخجل إلى الأرنب الأبيض، فزع وأسقط قفازيه المصنوعين من جلد الجدي ومروحته."
+      },
+      {
+        "id": "alice_wonderland_ch1_q3",
+        "questionEn": "How does Alice test whether she has been changed into another girl named Mabel?",
+        "questionAr": "كيف تحاول أليس معرفة ما إذا كانت قد تحولت إلى فتاة أخرى تدعى مابل؟",
+        "options": [
+          "By looking at her own reflection in the pool",
+          "By asking the White Rabbit if he recognizes her",
+          "By checking if she still remembers her school lessons",
+          "By searching her pockets for her favorite toys"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Alice tries to recall her multiplication tables and school facts to see if she still knows what she used to know.",
+        "explanationAr": "تحاول أليس تذكر جداول الضرب ومعلومات دروسها لترى ما إذا كانت لا تزال تعرف ما اعتادت معرفته."
+      },
+      {
+        "id": "alice_wonderland_ch1_q4",
+        "questionEn": "What body of water does Alice find herself swimming in?",
+        "questionAr": "في أي مسطح مائي تجد أليس نفسها تسبح؟",
+        "options": [
+          "A hidden river flowing beneath the garden",
+          "A salt sea that leads to her hometown",
+          "A magical fountain created by the White Rabbit",
+          "The pool of tears she cried while she was giant"
+        ],
+        "correctIndex": 3,
+        "explanationEn": "Alice realizes that the deep pool of salt water is made from the huge amount of tears she shed when she was giant.",
+        "explanationAr": "تدرك أليس أن بركة المياه المالحة العميقة تكونت من الدموع الكثيرة التي ذرفتها عندما كانت عملاقة."
+      },
+      {
+        "id": "alice_wonderland_ch1_q5",
+        "questionEn": "Why does the Mouse get angry and swim away from Alice?",
+        "questionAr": "لماذا يغضب الفأر ويسبح بعيداً عن أليس؟",
+        "options": [
+          "Because she talks enthusiastically about cats and a rat-killing dog",
+          "Because she accidentally splashes water into its eyes",
+          "Because she speaks to it in a language it cannot understand",
+          "Because she refuses to help the other animals reach the shore"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The Mouse is terrified and offended when Alice praises her cat Dinah and describes a terrier that kills rats.",
+        "explanationAr": "يشعر الفأر بالرعب والإهانة عندما تمدح أليس قطتها دينا وتصف كلباً يصطاد الجرذان."
+      }
+    ],
+    "2": [
+      {
+        "id": "alice_wonderland_ch2_q1",
+        "questionEn": "Why did the Mouse read a history lesson about William the Conqueror to the wet animals?",
+        "questionAr": "لماذا قرأ الفأر درسًا في التاريخ عن ويليام الفاتح للحيوانات المبتلة؟",
+        "options": [
+          "To teach them about English kings",
+          "To help them get dry because it was the driest thing he knew",
+          "To make them fall asleep quickly",
+          "To show that he was smarter than the Dodo"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The Mouse joked that the history lesson was the 'driest' thing he knew and hoped it would dry everyone off.",
+        "explanationAr": "مازح الفأر بأن درس التاريخ هو 'أجف' شيء يعرفه، وأمل أن يساعد ذلك في تجفيف الجميع."
+      },
+      {
+        "id": "alice_wonderland_ch2_q2",
+        "questionEn": "What did the Dodo suggest as the best way to get dry after the Mouse's story failed?",
+        "questionAr": "ماذا اقترح طائر الدودو كأفضل طريقة للجفاف بعد فشل قصة الفأر؟",
+        "options": [
+          "A Caucus-race",
+          "Sitting in the warm sun",
+          "Jumping into the river again",
+          "Singing a loud song together"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "When Alice said she was still wet, the Dodo solemnly suggested that a Caucus-race would be the best way to get dry.",
+        "explanationAr": "عندما قالت أليس إنها لا تزال مبتلة، اقترح الدودو بجدية أن سباق 'كوكس' سيكون أفضل طريقة للجفاف."
+      },
+      {
+        "id": "alice_wonderland_ch2_q3",
+        "questionEn": "Why did the Mouse get angry and walk away from Alice while telling its tale?",
+        "questionAr": "لماذا غضب الفأر وابتعد عن أليس أثناء سرد حكايته؟",
+        "options": [
+          "Alice laughed at his long tail",
+          "Alice interrupted him to ask about Dinah",
+          "Alice was not paying attention and confused 'not' with 'a knot'",
+          "Alice told him his story was too boring"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The Mouse became furious when Alice misunderstood 'I had not!' as 'A knot!' and offered to help undo it.",
+        "explanationAr": "غضب الفأر بشدة عندما أساءت أليس فهم عبارة 'لم أفعل' وظنتها 'عقدة' وعرضت مساعدته في فكها."
+      },
+      {
+        "id": "alice_wonderland_ch2_q4",
+        "questionEn": "How did the birds react when Alice talked about her cat, Dinah?",
+        "questionAr": "كيف كان رد فعل الطيور عندما تحدثت أليس عن قطتها دينا؟",
+        "options": [
+          "They asked Alice to bring Dinah to meet them",
+          "They laughed and clapped their wings",
+          "They promised to protect the Mouse from Dinah",
+          "They hurried away and made excuses to leave"
+        ],
+        "correctIndex": 3,
+        "explanationEn": "After Alice boasted that Dinah loved catching mice and eating little birds, the birds panicked and quickly left.",
+        "explanationAr": "بعد أن تفاخرت أليس بأن دينا تحب صيد الفئران وأكل الطيور الصغيرة، ذعرت الطيور وغادرت بسرعة."
+      },
+      {
+        "id": "alice_wonderland_ch2_q5",
+        "questionEn": "In the Mouse's poem, what does cunning old Fury want to do to the mouse?",
+        "questionAr": "في قصيدة الفأر، ماذا يريد 'فيوري' الماكر أن يفعل بالفأر؟",
+        "options": [
+          "Invite the mouse to a tea party",
+          "Act as both judge and jury and condemn the mouse to death",
+          "Help the mouse escape from the house",
+          "Ask the mouse to be his lawyer"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "In the poem, Fury tells the mouse that he will be both judge and jury, try the whole case, and condemn him to death.",
+        "explanationAr": "في القصيدة، يخبر فيوري الفأر أنه سيكون القاضي وهيئة المحلفين معًا، وسيحاكمه ويحكم عليه بالإعدام."
+      }
+    ],
+    "3": [
+      {
+        "id": "alice_wonderland_ch3_q1",
+        "questionEn": "Who does the White Rabbit mistake Alice for when he sees her?",
+        "questionAr": "بمن ظن الأرنب الأبيض أليس عندما رآها؟",
+        "options": [
+          "His housemaid Mary Ann",
+          "His sister Jane",
+          "The Duchess",
+          "His nurse Dinah"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The White Rabbit mistakes Alice for his housemaid, Mary Ann, and orders her to fetch his gloves and fan.",
+        "explanationAr": "ظن الأرنب الأبيض أن أليس هي خادمته ماري آن، وأمرها بإحضار قفازاته ومروحته‌ای."
+      },
+      {
+        "id": "alice_wonderland_ch3_q2",
+        "questionEn": "What happens after Alice drinks from the little bottle she finds in the Rabbit's house?",
+        "questionAr": "ماذا يحدث بعد أن تشرب أليس من الزجاجة الصغيرة التي تجدها في منزل الأرنب؟",
+        "options": [
+          "She shrinks until she is tiny",
+          "She grows so large that she fills the room",
+          "She turns into a rabbit",
+          "She falls fast asleep"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Drinking from the bottle causes Alice to grow so large that her head presses against the ceiling.",
+        "explanationAr": "الشرب من الزجاجة يجعل أليس تنمو لدرجة أن رأسها يضغط ضد السقف."
+      },
+      {
+        "id": "alice_wonderland_ch3_q3",
+        "questionEn": "What animal does Alice encounter later that plays with a stick like a cart-horse?",
+        "questionAr": "ما الحيوان الذي تقابله أليس لاحقاً والذي يلعب بعصا مثل حصان جر؟",
+        "options": [
+          "A fierce ferret",
+          "A large blue caterpillar",
+          "An enormous puppy",
+          "A small mouse"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Alice plays a game with an enormous puppy that chases a stick like a cart-horse.",
+        "explanationAr": "تلعب أليس مع جرو ضخم يطارد عصا مثل حصان الجر."
+      },
+      {
+        "id": "alice_wonderland_ch3_q4",
+        "questionEn": "What is Dinah in the story?",
+        "questionAr": "ما هي دينا في القصة؟",
+        "options": [
+          "Alice's cat",
+          "The Duchess's cook",
+          "The real housemaid",
+          "A white rabbit"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Alice mentions her cat, Dinah, while thinking about how strange it is to run errands for a rabbit.",
+        "explanationAr": "تذكر أليس قطتها دينا وهي تفكر في مدى غرابة القيام بمهام لأرنب."
+      },
+      {
+        "id": "alice_wonderland_ch3_q5",
+        "questionEn": "Who does Alice find sitting on top of the large mushroom at the end of the chapter?",
+        "questionAr": "من تجد أليس جالساً فوق الفطر الكبير في نهاية الفصل؟",
+        "options": [
+          "The White Rabbit",
+          "The Cheshire Cat",
+          "A large blue caterpillar",
+          "The Duchess"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Alice looks over the edge of a mushroom and meets a large blue caterpillar smoking a hookah.",
+        "explanationAr": "تنظر أليس فوق حافة الفطر وتقابل يرقة زرقاء كبيرة تدخن الشيشة."
+      }
+    ],
+    "4": [
+      {
+        "id": "alice_wonderland_ch4_q1",
+        "questionEn": "Why does Alice have difficulty answering the Caterpillar when asked who she is?",
+        "questionAr": "لماذا تجد أليس صعوبة في إخبار اليرقة بهويتها عندما سألتها من تكون؟",
+        "options": [
+          "She forgot her name entirely",
+          "She has changed sizes several times since the morning",
+          "She is pretending to be someone else",
+          "She does not understand the Caterpillar's language"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Alice explains that she hardly knows who she is because her size has changed so many times that day.",
+        "explanationAr": "توضح أليس أنها بالكاد تعرف من تكون لأن حجمها تغير عدة مرات في ذلك اليوم."
+      },
+      {
+        "id": "alice_wonderland_ch4_q2",
+        "questionEn": "When Alice turns to walk away, what \"important\" advice does the Caterpillar call out to tell her?",
+        "questionAr": "عندما تبتعد أليس، ما هي النصيحة \"المهمة\" التي تنادي بها اليرقة لتخبرها بها؟",
+        "options": [
+          "Eat the mushroom",
+          "Beware of the Pigeon",
+          "Look for the garden",
+          "Keep your temper"
+        ],
+        "correctIndex": 3,
+        "explanationEn": "The Caterpillar calls Alice back simply to tell her to keep her temper.",
+        "explanationAr": "تنادي اليرقة على أليس لتعود فقط لتخبرها بأن تتحكم في أعصابها."
+      },
+      {
+        "id": "alice_wonderland_ch4_q3",
+        "questionEn": "Why is the Pigeon convinced that Alice is actually a serpent?",
+        "questionAr": "لماذا تقتنع الحمامة بأن أليس في الحقيقة ثعبان؟",
+        "options": [
+          "Alice is hissing aggressively at the birds",
+          "Alice has a long neck reaching into the trees and admits she eats eggs",
+          "Alice is crawling quietly through the tall grass",
+          "Alice is trying to steal the Pigeon's nest"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The Pigeon insists Alice is a serpent because her neck is long enough to reach the treetops and she admits to eating eggs.",
+        "explanationAr": "تصر الحمامة على أن أليس ثعبان لأن عنقها طويل بما يكفي للوصول إلى قمم الأشجار ولأنها اعترفت بتناول البيض."
+      },
+      {
+        "id": "alice_wonderland_ch4_q4",
+        "questionEn": "What does Alice use to adjust and control her height?",
+        "questionAr": "ما الذي تستخدمه أليس لتعديل طولها والتحكم فيه؟",
+        "options": [
+          "A magic drink from a glass bottle",
+          "Leaves picked from a high tree branch",
+          "Pieces from opposite sides of a mushroom",
+          "A tiny sweet cake found in the grass"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Alice carefully nibbles pieces from different sides of the mushroom to make herself grow taller or shorter.",
+        "explanationAr": "تقضم أليس بحذر أجزاء من جوانب مختلفة من الفطر لتصبح أطول أو أقصر."
+      },
+      {
+        "id": "alice_wonderland_ch4_q5",
+        "questionEn": "Why does Alice shrink herself down to nine inches before approaching the little house?",
+        "questionAr": "لماذا تُقلّص أليس حجمها إلى تسع بوصات قبل الاقتراب من المنزل الصغير؟",
+        "options": [
+          "She fears frightening whoever lives in the four-foot-high house",
+          "The front door is locked and only opens with a tiny key",
+          "She wants to hide from the angry Pigeon in the trees",
+          "She must crawl through a tiny hole in the garden wall"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Alice worries that entering at normal height would frighten the inhabitants of the four-foot-high house out of their wits.",
+        "explanationAr": "تخشى أليس من أن دخولها بطولها المعتاد سيُرعب سكان ذلك المنزل الصغير الذي يبلغ ارتفاعه أربعة أقدام فقط."
+      }
+    ],
+    "5": [
+      {
+        "id": "alice_wonderland_ch5_q1",
+        "questionEn": "What did the Fish-Footman bring for the Duchess?",
+        "questionAr": "ماذا أحضر الخادم السمكة للدوقة؟",
+        "options": [
+          "A large plate from the kitchen",
+          "An invitation from the Queen to play croquet",
+          "A piece of mushroom to make her grow",
+          "A letter from the March Hare"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The Fish-Footman handed over a great letter containing an invitation from the Queen to play croquet.",
+        "explanationAr": "سلّم الخادم السمكة رسالة كبيرة تحتوي على دعوة من الملكة للعب الكروكيه."
+      },
+      {
+        "id": "alice_wonderland_ch5_q2",
+        "questionEn": "Why did the Frog-Footman say there was no use in knocking on the door?",
+        "questionAr": "لماذا قال الخادم الضفدع إنه لا فائدة من طرق الباب؟",
+        "options": [
+          "The Duchess was not at home",
+          "The door was locked from the outside",
+          "He was on the same side as Alice and the noise inside was too loud",
+          "Alice was too small to reach the knocker"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "He explained that he was on the same side of the door as Alice, and the howling and crashing inside were too loud.",
+        "explanationAr": "أوضح أنه كان على نفس الجانب من الباب مثل أليس، وأن الصراخ والتحطيم بالداخل كانا صاخبين جداً."
+      },
+      {
+        "id": "alice_wonderland_ch5_q3",
+        "questionEn": "How did the Cat prove that it was mad?",
+        "questionAr": "كيف أثبتت القطة أنها مجنونة؟",
+        "options": [
+          "By saying it growls when pleased and wags its tail when angry",
+          "By disappearing and leaving only its grin",
+          "By inviting Alice to play croquet",
+          "By telling Alice to visit the Hatter"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The Cat argued that unlike a dog, it growls when it is pleased and wags its tail when it is angry.",
+        "explanationAr": "جادلت القطة بأنه على عكس الكلب، فإنها تزمجر عندما تكون مسرورة وتهز ذيلها عندما تكون غاضبة."
+      },
+      {
+        "id": "alice_wonderland_ch5_q4",
+        "questionEn": "What did Alice tell the Cat had happened to the baby?",
+        "questionAr": "ماذا أخبرت أليس القطة أنه حدث للطفل؟",
+        "options": [
+          "It fell asleep in the kitchen",
+          "It ran away into the wood",
+          "It stayed with the cook",
+          "It turned into a pig"
+        ],
+        "correctIndex": 3,
+        "explanationEn": "When the Cat asked about the baby, Alice quietly replied that it had turned into a pig.",
+        "explanationAr": "عندما سألت القطة عن الطفل، أجابت أليس بهدوء أنه تحول إلى خنزير."
+      },
+      {
+        "id": "alice_wonderland_ch5_q5",
+        "questionEn": "How did Alice know she had found the March Hare's house?",
+        "questionAr": "كيف عرفت أليس أنها وجدت منزل أرنب مارس؟",
+        "options": [
+          "The March Hare was sitting outside waiting for her",
+          "There was a large sign on the front door",
+          "The chimneys were shaped like ears and the roof was covered with fur",
+          "She heard loud sneezing coming from the kitchen"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Alice recognized the house because its chimneys looked like ears and the roof was thatched with fur.",
+        "explanationAr": "تعرفت أليس على المنزل لأن مداخنه كانت تشبه الآذان وسقفه كان مغطى بالفراء."
+      }
+    ],
+    "6": [
+      {
+        "id": "alice_wonderland_ch6_q1",
+        "questionEn": "Who was sitting between the March Hare and the Hatter at the table?",
+        "questionAr": "من كان يجلس بين أرنب مارس وصانع القبعات على الطاولة؟",
+        "options": [
+          "A little girl named Alice",
+          "A sleeping Dormouse",
+          "A white rabbit",
+          "The Cheshire Cat"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The text states that a Dormouse was sitting between them, fast asleep.",
+        "explanationAr": "ينص النص على أن حيوان الزغبة كان يجلس بينهما وهو غارق في النوم."
+      },
+      {
+        "id": "alice_wonderland_ch6_q2",
+        "questionEn": "Why did the Hatter and the March Hare get angry at the Hatter's watch?",
+        "questionAr": "لماذا غضب صانع القبعات وأرنب مارس من ساعة صانع القبعات؟",
+        "options": [
+          "Because it was stolen",
+          "Because it was too expensive",
+          "Because butter and bread crumbs got into its works",
+          "Because it stopped ticking completely"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The Hatter complains that butter, and some crumbs from a knife, damaged the watch's internal works.",
+        "explanationAr": "يشكو صانع القبعات من أن الزبدة وبعض فتات الخبز قد أفسدت التروس الداخلية للساعة."
+      },
+      {
+        "id": "alice_wonderland_ch6_q3",
+        "questionEn": "What did the characters use to help them 'draw' things that begin with the letter M?",
+        "questionAr": "ما الذي استخدمته الشخصيات لمساعدتهم في 'رسم' أشياء تبدأ بحرف الميم (M)؟",
+        "options": [
+          "A treacle-well",
+          "A magic pencil",
+          "A set of watercolors",
+          "A large teapot"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The Dormouse explains that they were learning to draw things from a treacle-well.",
+        "explanationAr": "يشرح حيوان الزغبة أنهم كانوا يتعلمون الرسم من بئر دبس السكر."
+      },
+      {
+        "id": "alice_wonderland_ch6_q4",
+        "questionEn": "What was the reason Alice finally left the tea-party?",
+        "questionAr": "ما هو السبب الذي جعل أليس تغادر حفل الشاي في النهاية؟",
+        "options": [
+          "She had to find her way to the garden",
+          "She was tired of the Hatter's rudeness",
+          "The party was over",
+          "She was afraid of the Dormouse"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Alice leaves in disgust after the Hatter makes a rude comment about her talking.",
+        "explanationAr": "غادرت أليس المكان وهي تشعر بالاشمئزاز بعد أن وجه صانع القبعات تعليقاً وقحاً بشأن حديثها."
+      },
+      {
+        "id": "alice_wonderland_ch6_q5",
+        "questionEn": "What did Alice find inside the tree after she left the party?",
+        "questionAr": "ما الذي وجدته أليس داخل الشجرة بعد مغادرتها للحفل؟",
+        "options": [
+          "A mirror",
+          "A path leading to the tea-party again",
+          "A door leading to the garden",
+          "A sleeping mouse"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "After leaving the tea-party, Alice finds a tree with a door that leads her into the beautiful garden.",
+        "explanationAr": "بعد مغادرة حفل الشاي، وجدت أليس شجرة بها باب قادها إلى الحديقة الجميلة."
+      }
+    ],
+    "7": [
+      {
+        "id": "alice_wonderland_ch7_q1",
+        "questionEn": "What were the three gardeners doing at the rose-tree when Alice first saw them?",
+        "questionAr": "ماذا كان البستانيون الثلاثة يفعلون عند شجرة الورد عندما رأتهم أليس لأول مرة؟",
+        "options": [
+          "Watering the white roses",
+          "Painting white roses red",
+          "Plucking all the roses off the tree",
+          "Cutting down the rose-tree"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The gardeners were frantically painting the white roses red to avoid being beheaded by the Queen.",
+        "explanationAr": "كان البستانيون يصبغون الورد الأبيض باللون الأحمر بشكل محموم لتجنب قطع رقابهم من قبل الملكة."
+      },
+      {
+        "id": "alice_wonderland_ch7_q2",
+        "questionEn": "Why were the gardeners afraid of the Queen finding out about the rose-tree?",
+        "questionAr": "لماذا كان البستانيون خائفين من اكتشاف الملكة أمر شجرة الورد؟",
+        "options": [
+          "Because they had planted a white rose-tree by mistake instead of a red one",
+          "Because they stole the roses from the royal garden",
+          "Because they forgot to water the garden",
+          "Because they broke the branches of the tree"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "They accidentally planted a white rose-tree instead of a red one, which would anger the Queen.",
+        "explanationAr": "لقد زرعوا شجرة ورد بيضاء بالخطأ بدلًا من الحمراء، مما سيغضب الملكة."
+      },
+      {
+        "id": "alice_wonderland_ch7_q3",
+        "questionEn": "What did Alice realize about the members of the royal procession as they passed by?",
+        "questionAr": "ما الذي أدركته أليس بشأن أفراد موكب الملك أثناء مرورهم؟",
+        "options": [
+          "They were actual royalty from another country",
+          "They were magical creatures from the forest",
+          "They were only a pack of cards",
+          "They were talking animals in disguise"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Alice told herself they were only a pack of cards after all, so she didn't need to be afraid.",
+        "explanationAr": "قالت أليس لنفسها إنهم مجرد حزمة من أوراق اللعب في النهاية، لذا فهي لا تحتاج إلى الخوف منهم."
+      },
+      {
+        "id": "alice_wonderland_ch7_q4",
+        "questionEn": "What was the executioner's main argument regarding the Cheshire Cat's floating head?",
+        "questionAr": "ما هي حجة الجلاد الرئيسية بخصوص رأس قطة تشيشير العائم؟",
+        "options": [
+          "That cats cannot be beheaded under any circumstances",
+          "That you cannot cut off a head unless there is a body to cut it off from",
+          "That the cat belongs to the Duchess and should be spared",
+          "That the head is too small for his sword"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The executioner argued that you couldn't cut off a head unless there was a body to cut it from.",
+        "explanationAr": "جادل الجلاد بأنه لا يمكنك قطع رأس ما لم يكن هناك جسد يُقطع عنه."
+      },
+      {
+        "id": "alice_wonderland_ch7_q5",
+        "questionEn": "How did the Queen usually solve difficulties, whether great or small?",
+        "questionAr": "كيف كانت الملكة عادة تحل الصعوبات، الكبيرة منها والصغيرة؟",
+        "options": [
+          "By shouting at everyone until they cried",
+          "By sending the offenders to prison for life",
+          "By ordering 'Off with his head!'",
+          "By playing a game of croquet to settle disputes"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The Queen had only one way of settling all difficulties, which was shouting 'Off with his head!'.",
+        "explanationAr": "كان لدى الملكة طريقة واحدة فقط لحل جميع الصعوبات، وهي الصراخ بعبارة 'اطرقوا رقبته!'."
+      }
+    ],
+    "8": [
+      {
+        "id": "alice_wonderland_ch8_q1",
+        "questionEn": "What did the Duchess claim that everything in the world has?",
+        "questionAr": "ماذا ادّعت الدوقة أن كل شيء في العالم يمتلكه؟",
+        "options": [
+          "A hidden secret",
+          "A moral",
+          "A funny side",
+          "A useful purpose"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The Duchess insisted to Alice that everything has a moral lesson if only one can find it.",
+        "explanationAr": "أكدت الدوقة لأليس أن كل شيء يحتوي على عبرة أخلاقية إذا تمكن المرء من العثور عليها."
+      },
+      {
+        "id": "alice_wonderland_ch8_q2",
+        "questionEn": "According to Alice's theory, which ingredient makes people hot-tempered?",
+        "questionAr": "وفقاً لنظرية أليس، ما هو المكون الذي يجعل الناس سريعي الغضب؟",
+        "options": [
+          "Vinegar",
+          "Camomile",
+          "Pepper",
+          "Mustard"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Alice thought to herself that pepper is what makes people hot-tempered.",
+        "explanationAr": "فكرت أليس في نفسها بأن الفلفل هو الذي يجعل الناس سريعي الغضب."
+      },
+      {
+        "id": "alice_wonderland_ch8_q3",
+        "questionEn": "Which extra subject on the school bill proved to the Mock Turtle that his school was superior?",
+        "questionAr": "ما هي المادة الإضافية في فاتورة المدرسة التي أثبتت للسلحفاة المزيفة أن مدرسته كانت أفضل؟",
+        "options": [
+          "Washing",
+          "Music",
+          "French",
+          "Swimming"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The Mock Turtle was relieved because his sea school offered 'French, music, and washing' as extras.",
+        "explanationAr": "شعر السلحفاة المزيفة بالارتياح لأن مدرسته البحرية كانت تقدم 'الفرنسية، والموسيقى، والغسيل' كخدمات إضافية."
+      },
+      {
+        "id": "alice_wonderland_ch8_q4",
+        "questionEn": "What were the four branches of arithmetic taught at the Mock Turtle’s school?",
+        "questionAr": "ما هي الفروع الأربعة لعلم الحساب التي تم تدريسها في مدرسة السلحفاة المزيفة؟",
+        "options": [
+          "Addition, Subtraction, Multiplication, and Division",
+          "Reading, Writing, Drawing, and Painting",
+          "Reeling, Writhing, Drawling, and Fainting",
+          "Ambition, Distraction, Uglification, and Derision"
+        ],
+        "correctIndex": 3,
+        "explanationEn": "The Mock Turtle listed the branches of arithmetic as Ambition, Distraction, Uglification, and Derision.",
+        "explanationAr": "ذكر السلحفاة المزيفة أن فروع الحساب هي الطموح، والتشتت، والتقبيح، والازدراء."
+      },
+      {
+        "id": "alice_wonderland_ch8_q5",
+        "questionEn": "Why are school lessons called 'lessons' according to the Gryphon?",
+        "questionAr": "لماذا تُسمى الدروس المدرسية بهذا الاسم (lessons) حسب قول الغريفون؟",
+        "options": [
+          "Because they make children less foolish",
+          "Because their hours lessen from day to day",
+          "Because they teach good behavior",
+          "Because teachers give less homework over time"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The Gryphon explained that they are called lessons because the daily hours lessen as each day passes.",
+        "explanationAr": "أوضح الغريفون أنها تسمى دروساً لأن ساعاتها اليومية تقل وتتناقص مع مرور كل يوم."
+      }
+    ],
+    "9": [
+      {
+        "id": "alice_wonderland_ch9_q1",
+        "questionEn": "According to the Mock Turtle and the Gryphon, how does the Lobster Quadrille begin?",
+        "questionAr": "وفقاً للسلحفاة الوهمية والغريفون، كيف تبدأ رقصة الكركند الرباعية؟",
+        "options": [
+          "By forming two lines along the sea-shore and clearing away the jelly-fish",
+          "By swimming out to sea as far as possible without partners",
+          "By singing a sad song about turtle soup",
+          "By turning somersaults on the sand"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The Mock Turtle explains that dancers first form two lines along the sea-shore and clear all the jelly-fish out of the way.",
+        "explanationAr": "تشرح السلحفاة الوهمية أن الراقصين يشكلون أولاً صفين على طول شاطئ البحر ويزيلون قناديل البحر من الطريق."
+      },
+      {
+        "id": "alice_wonderland_ch9_q2",
+        "questionEn": "In the Mock Turtle's song, why does the snail refuse to join the dance?",
+        "questionAr": "في أغنية السلحفاة الوهمية، لماذا يرفض الحلزون الانضمام إلى الرقصة؟",
+        "options": [
+          "It is afraid of the porpoise behind the whiting",
+          "It does not know how to swim",
+          "It thinks being thrown out to sea is too far",
+          "It has to attend a trial"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "When the whiting mentions being thrown out to sea with the lobsters, the snail replies, 'Too far, too far!'",
+        "explanationAr": "عندما يذكر سمك البياض إلقاءهم في البحر مع الكركند، يرد الحلزون قائلاً: 'بعيد جداً، بعيد جداً!'"
+      },
+      {
+        "id": "alice_wonderland_ch9_q3",
+        "questionEn": "How do the Mock Turtle and the Gryphon demonstrate the first figure of the dance to Alice?",
+        "questionAr": "كيف يوضح السلحفاة الوهمية والغريفون الشكل الأول من الرقصة لأليس؟",
+        "options": [
+          "They ask Alice to act as a lobster",
+          "They dance round and round Alice without any lobsters",
+          "They jump into the sea to find real lobsters",
+          "They draw pictures of the dance in the sand"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The Mock Turtle says they can do without lobsters, so they solemnly dance round and round Alice while singing.",
+        "explanationAr": "تقول السلحفاة الوهمية إنه يمكنهم الاستغناء عن الكركند، لذلك يرقصان بوقار حول أليس وهما يغنيان."
+      },
+      {
+        "id": "alice_wonderland_ch9_q4",
+        "questionEn": "What does the Mock Turtle think of Alice's recitation of 'I passed by his garden'?",
+        "questionAr": "ما رأي السلحفاة الوهمية في إلقاء أليس لقصيدة 'مررت بحديقته'؟",
+        "options": [
+          "He thinks it is the most beautiful poem he has ever heard",
+          "He wants her to sing it to the tune of 'Turtle Soup'",
+          "He falls asleep before she finishes the first verse",
+          "He finds it very confusing because she does not explain it"
+        ],
+        "correctIndex": 3,
+        "explanationEn": "The Mock Turtle interrupts Alice, calling it 'by far the most confusing thing I ever heard' because she doesn't explain it as she goes.",
+        "explanationAr": "تقاطع السلحفاة الوهمية أليس، واصفةً إياها بأنها 'أكثر شيء محير سمعته على الإطلاق' لأنها لا تشرحها أثناء الإلقاء."
+      },
+      {
+        "id": "alice_wonderland_ch9_q5",
+        "questionEn": "What interrupts the Mock Turtle while he is singing 'Beautiful Soup'?",
+        "questionAr": "ما الذي يقاطع السلحفاة الوهمية أثناء غنائها 'حساء جميل'؟",
+        "options": [
+          "A cry in the distance announcing that the trial is beginning",
+          "A giant wave that washes them into the sea",
+          "The Queen of Hearts arriving to arrest them",
+          "The Gryphon forgetting the words to the chorus"
+        ],
+        "correctIndex": 0,
+        "explanationEn": "Just as the Mock Turtle begins to repeat the chorus, a cry of 'The trial’s beginning!' is heard in the distance, and the Gryphon hurries Alice off.",
+        "explanationAr": "بمجرد أن تبدأ السلحفاة الوهمية في تكرار اللازمة، يُسمع صراخ من بعيد يقول 'المحاكمة تبدأ!'، فيسرع الغريفون بأخذ أليس."
+      }
+    ],
+    "10": [
+      {
+        "id": "alice_wonderland_ch10_q1",
+        "questionEn": "Why were the jurors writing on their slates before the trial officially started?",
+        "questionAr": "لماذا كان المحلفون يكتبون على ألواحهم قبل بدء المحاكمة رسميًا؟",
+        "options": [
+          "To record the evidence provided by witnesses",
+          "To write down their names so they would not forget them",
+          "To draw pictures of the King and Queen",
+          "To keep track of how many tarts were stolen"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "The Gryphon explained that the jurors were writing their names to ensure they wouldn't forget them by the end of the trial.",
+        "explanationAr": "أوضح غريفون أن المحلفين كانوا يكتبون أسماءهم لضمان عدم نسيانها بحلول نهاية المحاكمة."
+      },
+      {
+        "id": "alice_wonderland_ch10_q2",
+        "questionEn": "How did the officers of the court 'suppress' the guinea-pigs when they cheered?",
+        "questionAr": "كيف قام ضباط المحكمة 'بقمي' خنازير غينيا عندما هتفوا؟",
+        "options": [
+          "By shouting at them to be quiet",
+          "By taking away their snacks",
+          "By putting them into a canvas bag and sitting on it",
+          "By forcing them to leave the courtroom immediately"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The chapter describes the suppression as putting the animal into a canvas bag, tying it, and then sitting on it.",
+        "explanationAr": "يصف الفصل عملية القمع بأنها وضع الحيوان في كيس قماشي، وربطه، ثم الجلوس عليه."
+      },
+      {
+        "id": "alice_wonderland_ch10_q3",
+        "questionEn": "What did the Hatter do when the King told him he could leave the court?",
+        "questionAr": "ماذا فعل صانع القبعات عندما أخبره الملك أنه يمكنه مغادرة المحكمة؟",
+        "options": [
+          "He stayed to finish his tea",
+          "He waited for the Queen's permission",
+          "He hurriedly left without even putting his shoes on",
+          "He asked to stay and listen to the rest of the trial"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "The Hatter was so eager to leave that he rushed out of the court without stopping to put on his shoes.",
+        "explanationAr": "كان صانع القبعات حريصًا جدًا على المغادرة لدرجة أنه خرج مسرعًا من المحكمة دون أن يتوقف لارتداء حذائه."
+      },
+      {
+        "id": "alice_wonderland_ch10_q4",
+        "questionEn": "What ingredient did the cook say tarts were mostly made of?",
+        "questionAr": "ما هو المكون الذي قالت الطاهية إن الفطائر مصنوعة منه في الغالب؟",
+        "options": [
+          "Treacle",
+          "Sugar",
+          "Pepper",
+          "Flour"
+        ],
+        "correctIndex": 2,
+        "explanationEn": "When the King asked what the tarts were made of, the cook replied that they were made mostly of pepper.",
+        "explanationAr": "عندما سأل الملك عما تتكون منه الفطائر، أجابت الطاهية بأنها مصنوعة في الغالب من الفلفل."
+      },
+      {
+        "id": "alice_wonderland_ch10_q5",
+        "questionEn": "Who was the next witness called by the White Rabbit at the end of the chapter?",
+        "questionAr": "من كان الشاهد التالي الذي استدعاه الأرنب الأبيض في نهاية الفصل؟",
+        "options": [
+          "The Hatter",
+          "Alice",
+          "The Gryphon",
+          "The Dormouse"
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Alice was surprised to hear the White Rabbit call out her own name as the next witness.",
+        "explanationAr": "فوجئت أليس بسماع الأرنب الأبيض ينادي باسمها كشاهد تالٍ."
+      }
+    ],
+    "11": [
+      {
+        "id": "alice_wonderland_ch11_q1",
+        "questionEn": "What accident did Alice cause when she jumped up in a hurry?",
+        "questionAr": "ما هو الحادث الذي سببته أليس عندما قفزت بسرعة؟",
+        "options": [
+          "She broke the King's crown.",
+          "She tipped over the jury-box and upset the jurymen.",
+          "She spilled the Queen's tea.",
+          "She knocked down the courtroom doors."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "Alice jumped up quickly and tipped over the jury-box with her skirt, spilling all the jurymen.",
+        "explanationAr": "قفزت أليس بسرعة وأسقطت صندوق المحلفين بتنورتها، مما أدى إلى سقوط جميع المحلفين."
+      },
+      {
+        "id": "alice_wonderland_ch11_q2",
+        "questionEn": "How did Alice answer when the King asked what she knew about the business?",
+        "questionAr": "كيف أجابت أليس عندما سألها الملك عما تعرفه عن الأمر؟",
+        "options": [
+          "She said she knew everything.",
+          "She said she knew nothing whatever.",
+          "She blamed the White Rabbit.",
+          "She refused to speak."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "When the King asked what she knew, Alice simply answered 'Nothing whatever.'",
+        "explanationAr": "عندما سأل الملك عما تعرفه، أجابت أليس ببساطة 'لا شيء على الإطلاق'."
+      },
+      {
+        "id": "alice_wonderland_ch11_q3",
+        "questionEn": "What rule did the King read out from his book to make Alice leave?",
+        "questionAr": "ما هي القاعدة التي تلاها الملك من كتابه لجعل أليس تغادر؟",
+        "options": [
+          "Rule Forty-two: All persons more than a mile high to leave the court.",
+          "Rule Ten: No animals allowed in the courtroom.",
+          "Rule One: Everyone must bow to the Queen.",
+          "Rule Twenty: Silence in the court."
+        ],
+        "correctIndex": 0,
+        "explanationEn": "The King read Rule Forty-two, stating that all persons more than a mile high must leave the court.",
+        "explanationAr": "تلا الملك القاعدة الثانية والاربعين التي تنص على أن كل شخص يبلغ ارتفاعه أكثر من ميل يجب أن يغادر المحكمة."
+      },
+      {
+        "id": "alice_wonderland_ch11_q4",
+        "questionEn": "What did Alice's sister do after Alice went off to her tea?",
+        "questionAr": "ماذا فعلت أخت أليس بعد أن ذهبت أليس لتناول شايها؟",
+        "options": [
+          "She went inside the house to have tea too.",
+          "She cleaned up the courtroom.",
+          "She sat still and dreamed about Wonderland.",
+          "She started reading a book."
+        ],
+        "correctIndex": 2,
+        "explanationEn": "Her sister sat still, watching the setting sun and dreaming about Alice's wonderful adventures.",
+        "explanationAr": "جلست أختها ساكنة، تراقب غروب الشمس وتحلم بمغامرات أليس الرجعة في بلاد العجائب."
+      },
+      {
+        "id": "alice_wonderland_ch11_q5",
+        "questionEn": "How did the sister imagine the noises of Wonderland would change in reality?",
+        "questionAr": "كيف تخيلت الأخت أن أصوات بلاد العجائب ستتحول في الواقع؟",
+        "options": [
+          "Into city traffic and car horns.",
+          "Into a busy farm-yard with cattle and sheep-bells.",
+          "Into quiet library sounds.",
+          "Into music and singing."
+        ],
+        "correctIndex": 1,
+        "explanationEn": "She imagined the noises would change to tinkling sheep-bells, a shepherd's voice, and the clamour of a busy farm-yard.",
+        "explanationAr": "تخيلت أن الأصوات ستتحول إلى أجراس الأغنام الرنانة، وصوت الراعي، وضوضاء حظيرة الماشية المزدحمة."
+      }
+    ]
+  }
+}

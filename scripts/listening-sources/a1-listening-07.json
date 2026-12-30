@@ -1,0 +1,290 @@
+{
+  "id": "a1-listening-07",
+  "level": "A1",
+  "orderInLevel": 7,
+  "titleAr": "تجهيز العشاء وفحص الثلاجة",
+  "titleEn": "Preparing Dinner & Checking the Fridge",
+  "scenarioAr": "تراجع سلمى ووالدتها نادية مع الطفلة الصغيرة لينا مكونات المطبخ قبل طهي المعكرونة للعشاء، باستعمال الأسماء المعدودة وغير المعدودة مع some و any و how many و how much.",
+  "scenarioEn": "Salma, her mother Nadia, and young daughter Lina check the kitchen fridge and dry basket before cooking pasta for dinner. They practice countable and uncountable nouns with some, any, how many, and how much.",
+  "shortScenarioAr": "تراجع سلمى ونادية ولينا مكونات المطبخ قبل طهي العشاء.",
+  "shortScenarioEn": "Salma, Nadia, and little Lina check kitchen ingredients before cooking pasta.",
+  "topicAr": "الأسماء المعدودة وغير المعدودة",
+  "shortTopicEn": "Countable & Uncountable Nouns",
+  "shortTopicAr": "الأسماء المعدودة وغير المعدودة",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Salma",
+      "roleEn": "Older Sister",
+      "roleAr": "الأخت الكبرى",
+      "voice": "thalia",
+      "provider": "deepgram",
+      "ageGroup": "young",
+      "gender": "female"
+    },
+    {
+      "id": "B",
+      "name": "Nadia",
+      "roleEn": "Mother",
+      "roleAr": "الأم",
+      "voice": "helena",
+      "provider": "deepgram",
+      "ageGroup": "adult",
+      "gender": "female"
+    },
+    {
+      "id": "C",
+      "name": "Lina",
+      "roleEn": "Little Sister",
+      "roleAr": "الأخت الصغيرة",
+      "voice": "en-US-AnaNeural",
+      "provider": "edge",
+      "ageGroup": "child",
+      "gender": "female",
+      "rate": "-10%"
+    }
+  ],
+  "turns": [
+    {
+      "id": "a1-07-t1",
+      "speaker": "A",
+      "text": "Mom, let's check the kitchen before we start making pasta for dinner.",
+      "translationAr": "أمي، لنفحص المطبخ قبل أن نبدأ في تحضير المعكرونة للعشاء."
+    },
+    {
+      "id": "a1-07-t2",
+      "speaker": "B",
+      "text": "Good idea, Salma. Open the fridge and see if we have some tomatoes.",
+      "translationAr": "فكرة جيدة يا سلمى. افتحي الثلاجة وانظري هل لدينا بعض الطماطم."
+    },
+    {
+      "id": "a1-07-t3",
+      "speaker": "C",
+      "text": "I can count them! We have six red tomatoes right here!",
+      "translationAr": "أستطيع عدّها! لدينا ست حبات طماطم حمراء هنا!"
+    },
+    {
+      "id": "a1-07-t4",
+      "speaker": "A",
+      "text": "Thanks, Lina! But Mom, we don't have any onions in the fridge.",
+      "translationAr": "شكراً يا لينا! لكن يا أمي، ليس لدينا أي بصل في الثلاجة."
+    },
+    {
+      "id": "a1-07-t5",
+      "speaker": "B",
+      "text": "Check the dry basket by the window. How many garlic cloves are there?",
+      "translationAr": "افحصي السلة الجافة بجانب النافذة. كم فص ثوم موجود هناك؟"
+    },
+    {
+      "id": "a1-07-t6",
+      "speaker": "C",
+      "text": "There are four garlic cloves, and look, two small onions are behind them!",
+      "translationAr": "هناك أربعة فصوص ثوم، وانظري، توجد بصلتان صغيرتان خلفها!"
+    },
+    {
+      "id": "a1-07-t7",
+      "speaker": "A",
+      "text": "Nice find! Mom, how much olive oil is left in the glass bottle?",
+      "translationAr": "اكتشاف جميل! أمي، كم مقدار زيت الزيتون المتبقي في الزجاجة؟"
+    },
+    {
+      "id": "a1-07-t8",
+      "speaker": "B",
+      "text": "Not much. There is only a little oil, maybe two big spoons.",
+      "translationAr": "ليس كثيراً. يوجد القليل فقط من الزيت، ربما ملعقتان كبيرتان."
+    },
+    {
+      "id": "a1-07-t9",
+      "speaker": "A",
+      "text": "Two spoons are fine for the sauce. Do we have any cheese?",
+      "translationAr": "ملعقتان تكفيان للصلصة. هل لدينا أي جبن؟"
+    },
+    {
+      "id": "a1-07-t10",
+      "speaker": "C",
+      "text": "I looked on the middle shelf. We don't have any cheese at all!",
+      "translationAr": "نظرتُ على الرف الأوسط. ليس لدينا أي جبن على الإطلاق!"
+    },
+    {
+      "id": "a1-07-t11",
+      "speaker": "B",
+      "text": "Good check, Lina! How much water do we need for the pasta pot?",
+      "translationAr": "فحص ممتاز يا لينا! كم مقدار الماء الذي نحتاجه لقدر المعكرونة؟"
+    },
+    {
+      "id": "a1-07-t12",
+      "speaker": "C",
+      "text": "Let's ask Dad to pick up cheese from the corner shop! Can I help fill the pot?",
+      "translationAr": "لنطلب من أبي إحضار الجبن من دكان الزاوية! هل يمكنني المساعدة في ملء القدر؟"
+    }
+  ],
+  "grammarFocus": {
+    "roleEn": "Ask about quantities of food and choose between countable and uncountable forms.",
+    "roleAr": "تُستخدم للسؤال عن الكميات والتفريق بين الأسماء المعدودة وغير المعدودة.",
+    "topicEn": "Countable vs. Uncountable Nouns (some / any / how many / how much)",
+    "topicAr": "الأسماء المعدودة وغير المعدودة مع some / any / many / much",
+    "patternFormula": "How many + plural countable? | How much + uncountable? | some (positive) | any (negative / questions)",
+    "explanationAr": "الأسماء المعدودة مثل tomatoes و onions تقبل الجمع ونسأل عنها بـ How many، أما غير المعدودة مثل olive oil و cheese و water فلا تُجمع ونسأل عنها بـ How much. نستخدم some غالباً في الإثبات و any في النفي والسؤال.",
+    "explanationEn": "Countable nouns (tomatoes, onions) have plural forms and use How many. Uncountable nouns (olive oil, cheese, water) have no plural and use How much. Use some in positive sentences and any in questions and negatives.",
+    "examplesFromDialogue": [
+      {
+        "segmentIndex": 3,
+        "highlight": "we don't have any onions",
+        "noteAr": "استخدام any في الجملة المنفية.",
+        "noteEn": "Use any in negative sentences."
+      },
+      {
+        "segmentIndex": 4,
+        "highlight": "How many garlic cloves are there",
+        "noteAr": "السؤال عن المعدود الجمع بـ How many.",
+        "noteEn": "Ask about plural countable nouns with How many."
+      },
+      {
+        "segmentIndex": 6,
+        "highlight": "how much olive oil is left",
+        "noteAr": "السؤال عن غير المعدود بـ How much.",
+        "noteEn": "Ask about uncountable nouns like oil with How much."
+      }
+    ]
+  },
+  "keyChunks": [
+    {
+      "chunk": "good idea",
+      "ipa": "/ɡʊd aɪˈdiːə/",
+      "meaningEn": "a smart or helpful suggestion",
+      "meaningAr": "فكرة جيدة",
+      "wordType": "noun phrase",
+      "example": "Checking the fridge first is a good idea."
+    },
+    {
+      "chunk": "garlic cloves",
+      "ipa": "/ˈɡɑːrlɪk kloʊvz/",
+      "meaningEn": "small separate pieces of a garlic bulb",
+      "meaningAr": "فصوص ثوم",
+      "wordType": "noun phrase",
+      "example": "There are four garlic cloves in the basket."
+    },
+    {
+      "chunk": "olive oil",
+      "ipa": "/ˈɑːlɪv ɔɪl/",
+      "meaningEn": "cooking oil pressed from olives",
+      "meaningAr": "زيت زيتون",
+      "wordType": "noun phrase",
+      "example": "How much olive oil is in the bottle?"
+    },
+    {
+      "chunk": "not much",
+      "ipa": "/nɑːt mʌtʃ/",
+      "meaningEn": "only a small amount",
+      "meaningAr": "ليس كثيراً",
+      "wordType": "phrase",
+      "example": "How much oil is left? Not much."
+    },
+    {
+      "chunk": "a little",
+      "ipa": "/ə ˈlɪtəl/",
+      "meaningEn": "a small quantity of an uncountable noun",
+      "meaningAr": "القليل من (غير المعدود)",
+      "wordType": "quantifier",
+      "example": "There is only a little oil left."
+    },
+    {
+      "chunk": "at all",
+      "ipa": "/æt ɔːl/",
+      "meaningEn": "used after negatives for strong emphasis",
+      "meaningAr": "على الإطلاق",
+      "wordType": "phrase",
+      "example": "We don't have any cheese at all!"
+    },
+    {
+      "chunk": "pick up",
+      "ipa": "/pɪk ʌp/",
+      "meaningEn": "buy or grab something on your way home",
+      "meaningAr": "يشتري / يحضر في طريقه",
+      "wordType": "phrasal verb",
+      "example": "Dad can pick up cheese from the shop."
+    },
+    {
+      "chunk": "corner shop",
+      "ipa": "/ˈkɔːrnər ʃɑːp/",
+      "meaningEn": "a small nearby grocery store",
+      "meaningAr": "دكان الزاوية / بقالة قريبة",
+      "wordType": "noun phrase",
+      "example": "Buy some milk at the corner shop."
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "a1-07-q1",
+      "questionEn": "What dish are they making for dinner?",
+      "questionAr": "ما الطبق الذي سيحضّرونه للعشاء؟",
+      "options": [
+        "Soup",
+        "Grilled fish",
+        "Pasta",
+        "Salad"
+      ],
+      "correctIndex": 2,
+      "explanationAr": "قالت سلمى: before we start making pasta for dinner.",
+      "explanationEn": "Salma says they are making pasta for dinner."
+    },
+    {
+      "id": "a1-07-q2",
+      "questionEn": "Where did Lina find two small onions?",
+      "questionAr": "أين وجدت لينا بصلتين صغيرتين؟",
+      "options": [
+        "Behind the garlic cloves in the dry basket",
+        "On the middle fridge shelf",
+        "Inside the oil bottle",
+        "At the corner shop"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "وجدت البصلتين خلف فصوص الثوم في السلة الجافة.",
+      "explanationEn": "Lina found two small onions behind the four garlic cloves."
+    },
+    {
+      "id": "a1-07-q3",
+      "questionEn": "What item do they still need Dad to buy?",
+      "questionAr": "ما الغرض الذي ما زالوا يحتاجون شراءه؟",
+      "options": [
+        "Tomatoes",
+        "Cheese",
+        "Garlic",
+        "Onions"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "لم يكن لديهم أي جبن على الإطلاق.",
+      "explanationEn": "They have no cheese left at all, so Dad can pick some up."
+    },
+    {
+      "id": "a1-07-q4",
+      "questionEn": "Which question correctly asks about an uncountable noun?",
+      "questionAr": "أي سؤال صحيح للاسم غير المعدود؟",
+      "options": [
+        "How many olive oil do we have?",
+        "How much olive oil is left?",
+        "How much tomatoes are there?",
+        "We don't have some cheese."
+      ],
+      "correctIndex": 1,
+      "explanationAr": "olive oil غير معدود لذا نسأل عنه بـ How much.",
+      "explanationEn": "Olive oil is uncountable, so use How much.",
+      "testsGrammar": true
+    },
+    {
+      "id": "a1-07-q5",
+      "questionEn": "Choose the right word: 'We don't have ___ cheese at all.'",
+      "questionAr": "اختر الكلمة الصحيحة: 'We don't have ___ cheese at all.'",
+      "options": [
+        "some",
+        "any",
+        "many",
+        "a"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "نستخدم any في الجمل المنفية مع المعدود وغير المعدود.",
+      "explanationEn": "Use any in negative sentences.",
+      "testsGrammar": true
+    }
+  ]
+}
